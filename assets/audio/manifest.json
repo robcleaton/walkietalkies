@@ -4993,5 +4993,15 @@
     "file": "kokoro/dulwich/john-lawson-johnston.mp3",
     "fileHash": "9ff6e9540b077b5b",
     "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "hospital-records": {
+    "file": "kokoro/forest-hill/hospital-records.mp3",
+    "fileHash": "e8878499acadd5c8",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "balamii": {
+    "file": "kokoro/peckham/balamii.mp3",
+    "fileHash": "2d0e3d9d91a2417d",
+    "fileVoice": "kokoro-v1.0/bf_alice"
   }
 }
