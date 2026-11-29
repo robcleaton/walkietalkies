@@ -1,4 +1,6 @@
-.claude/
+# Local Claude Code settings, but share the project skills.
+.claude/*
+!.claude/skills/
 .DS_Store
 node_modules/
 .env

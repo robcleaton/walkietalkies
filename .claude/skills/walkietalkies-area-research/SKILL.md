@@ -1,0 +1,186 @@
+---
+name: "walkietalkies-area-research"
+description: >-
+  Research and enrich an area of WalkieTalkies, the South East London history site (the Notion database behind walkietalkies.warface.co.uk), with historic sites, blue plaques, pubs, buildings, street art, food and drink, moments in history, and notable residents. Use this skill whenever the user names an SE London area (e.g. "Catford", "Deptford", "Nunhead") together with words like "add", "research", "look at", "populate", "enrich", "review", "what's missing", or "notable residents", or asks to cross-reference an area's Wikipedia page or the live walkietalkies.warface.co.uk site against the Notion dataset. Also trigger if the user references "the WalkieTalkies dataset", "the Notion database", or asks to keep scaling this out to other areas — even without naming a specific category, since the point of this skill is to check all categories systematically. Do not wait for the user to specify categories explicitly; that is what this skill is for.
+---
+
+# WalkieTalkies area research
+
+This skill fills in an area of WalkieTalkies — a Notion database of historic sites, plaques, pubs, art, food and drink and residents that powers the public site at walkietalkies.warface.co.uk. **The Notion database is the source of truth**: the site's front end loads data with JavaScript and can't be scraped, so read and write stops in Notion.
+
+This file holds the workflow and the rules shared by every category. Each category's sources and judgement calls live in `references/` — **read the matching reference file when you reach that category** (step 4), not all up front. The `scripts/` do the repeatable searches.
+
+| Reference file | Covers |
+|---|---|
+| `references/buildings.md` | Great building — churches, civic buildings, houses, listed buildings, orphan articles |
+| `references/people.md` | Notable residents and Blue plaque — "People from" categories, plaque schemes, choosing who to add |
+| `references/history-events.md` | Memorial & protest, and the area-history pass (battles, disasters, trials, name origins) |
+| `references/art.md` | Art & artists — murals, street art, public sculpture |
+| `references/food-and-drink.md` | Food & drink — breweries, Michelin-starred and historic places to eat |
+| `references/pubs.md` | Historic pub |
+| `references/places.md` | River & sea, Park & burial ground, Industry & invention, Museum & gallery |
+
+| Script (`python3 scripts/<name> --help`) | Finds |
+|---|---|
+| `geosearch.py --area "<Area>"` (`--km 0.8` for a small central area) | every Wikipedia article with coordinates across the area's extent — catches orphan articles nothing links to |
+| `category_sweep.py --area "<Area>" --also "<Parent>"` | members of `Category:<Area>`, `People from <Area>`, buildings/houses categories; `--borough <X> --listed` for listed-building categories |
+| `nhle_listings.py --area "<Area>"` | everything on Historic England's National Heritage List for the area — listed buildings, scheduled monuments, registered parks and gardens, battlefields, protected wrecks, World Heritage Sites — each with its postcode, and marked `[on site: <id>]` when an existing stop is within 50 m (`--new-only` hides those; `--types` to narrow; hides minor street furniture unless `--minor`; `--grade II*` for the top grades) |
+| `nhle_listings.py --all-areas --new-only --out <dir>` | the same for **every area page on the site** at once (areas read from `app.js`), each entry filed under its nearest area and kept only if its postcode is one the site covers; prints a summary table and writes `<dir>/<area>.txt` |
+| `websites.py --area "<Area>"` (or `--all`, `--id <id>`, `--name … --lat … --lon … --wiki …`) | official-website candidates for venue stops with none yet — Wikidata's "official website" via the stop's Wikipedia source, and the website on the matching OpenStreetMap feature within 200 m — each checked live with its page title. A shortlist to read, not answers (see "Websites") |
+| `check_images.py [--area "<Area>"] [--url <image url>…]` | photos used by more than one stop; `--url` checks whether a proposed photo is already taken |
+
+The scripts use only the Python standard library, take the area's extent from OpenStreetMap, and mark anything that looks like an existing stop in the repo's `data.js` (pass `--data` if it isn't found automatically). Run them from this skill's `scripts/` folder.
+
+## The dataset
+
+- Notion database: **WalkieTalkies Stops**, parent page "WalkieTalkies". Data source ID: `01900b20-4657-4f8f-bd14-9fceaa29ec67` (`collection://01900b20-4657-4f8f-bd14-9fceaa29ec67`). If the person hands you a Notion link, fetch it once to confirm the ID hasn't changed.
+- In the project repo (`walkieTalkies`), `.env` holds `NOTION_TOKEN` / `NOTION_DATABASE_ID`, so the Notion API (`@notionhq/client`, already in `node_modules`) is a reliable alternative to the Notion MCP tools — especially for bulk writes and schema changes. Never print the token.
+- The site reads `data.js`, regenerated from Notion by `node scripts/export-from-notion.js`. Only commit/push when the person asks.
+- The repo's **stop-entries** skill (`.claude/skills/stop-entries`) is the detailed reference for a single stop's fields, the Wikimedia Commons image workflow and the verification checks — follow it when writing each page.
+
+### Schema
+
+| Property | Type | Notes |
+|---|---|---|
+| Name | title | Stop name |
+| Category | select | See categories below. Fixed option list. |
+| Area | text | Free text, e.g. "Catford", "Lordship Lane, East Dulwich" |
+| Postcode | select | Fixed list: DA5, DA6, SE1, SE3–SE10, SE12–SE24, SE26, SE27 (no SE2, SE11, SE25 or SE28 yet) |
+| Address | text | Street address; leave blank rather than invent one. Cards show it under the title. |
+| Description | text | The full text — see "Writing" below. Used for search and read in full by the narration audio. |
+| Short description | text | **Up to 40 words**, shown on the stop cards. Fill it for every new page. |
+| Sources | text | Reference URLs actually used, **one per line**. Shown on the stop page as a numbered References list (Wikipedia and Historic England links by their title), so every line must be a real source a reader could follow. Fill it for every new page. Every place on Historic England's National Heritage List (https://historicengland.org.uk/listing/the-list/) must include its own list entry URL (`…/listing/the-list/list-entry/<number>`, from `nhle_listings.py`). That covers listed buildings, scheduled monuments, registered parks and protected wrecks. Never use the general list page. Every Michelin-starred restaurant must likewise include its own Michelin Guide page (`https://guide.michelin.com/gb/en/greater-london/london/restaurant/<name>`), not a list or round-up. |
+| Website | url | The place's own official website, shown as a "Visit" link on the stop page. Only for somewhere a person can visit or use today — pubs, restaurants, breweries, museums, galleries, theatres, working churches, parks, attractions. Leave blank for people, plaques, events, and demolished or closed places. See "Websites". |
+| Instagram | url | The venue's own Instagram, shown beside Website under "Visit". Optional; same rules. |
+| Era | text | Date/period phrase, e.g. "Built 1962", "Lived here 1887–1893" |
+| Year | number | One representative year, when confident |
+| Latitude / Longitude | number | Needed for maps, routes and "Near you". Geocode a confirmed address with OpenStreetMap Nominatim (`nominatim.openstreetmap.org/search?format=json&q=...`, ~1 request/sec) or use the Commons photo's coordinates; 4 decimal places. Never guess — leave blank if nothing verifies it. |
+| Image URL | url | **Required by the site.** A Wikimedia Commons `upload.wikimedia.org/.../thumb/.../330px-...` URL resolved via the Commons API (stop-entries skill). If Commons has nothing of the subject, fall back in order to a person named in the text, the artist/author, then a photo of the immediate street/site — and say so when you report. Never use an image of a different stop's subject. **Every stop gets its own photo** — see "One photo per stop" below. |
+| Slug ID | text | The stop's id on the site (kebab-case, unique), e.g. `fight-club-mural`. Set it on every new page; don't change it on existing ones. |
+
+### Categories
+
+Blue plaque, Great building, River & sea, Industry & invention, Museum & gallery, Memorial & protest, Park & burial ground, Historic pub, Art & artists, Food & drink, Notable residents.
+
+- "Food & drink" replaced "Brewery". The unused "Brewery" option still exists in Notion — don't use it.
+- Each category also has a key in the site code (`app.js` CATS and `scripts/export-from-notion.js`); a new category needs adding there too.
+- **New category or Postcode option:** propose the exact name first. The Notion MCP schema tool (`notion-update-data-source`) often fails with "No approval received" — don't keep retrying; use the Notion API from the repo (`dataSources.update`, adding the option alongside the existing ones) or ask the person to add it in the Notion UI. The API **can't rename** an option (the rename is silently ignored): add the new one, move the pages, and ask the person to delete the old option.
+
+## Workflow for one area
+
+1. **See what's already there.** Query the existing rows before anything else:
+   ```
+   notion-query-data-sources with data_source_urls: ["collection://01900b20-4657-4f8f-bd14-9fceaa29ec67"],
+   query: SELECT url, "Name", "Category", "Address", "Description", "Slug ID" FROM "collection://01900b20-4657-4f8f-bd14-9fceaa29ec67" WHERE "Area" LIKE '%<Area>%'
+   ```
+   (or read `data.js` in the repo). Don't rely on fetching walkietalkies.warface.co.uk or the public Notion view — both return only a page shell. Skip `notion-ai-search` / `notion-query-multiple-data-sources`; they're gated in this workspace.
+
+   Also query under the area's **other names** (see "Areas with another name" below). Existing stops tagged only "Upper Norwood" never appeared on the Crystal Palace page.
+
+2. **Read the area's own Wikipedia page end to end** — before any borough-wide list, which is consistently less complete (Brockley's own page named 40+ residents the Lewisham list omits). Go through the History section (a separate pass — see `references/history-events.md`), any landmarks/notable buildings section, the "Notable people" section (`references/people.md`), image captions, and footnote titles.
+
+3. **Run the three sweeps** — they find what the area page never mentions. The listed-buildings search (`nhle_listings.py`) is **required for every area**, including areas that already have stops — it's how 549 Lordship Lane, the Grade II Concrete House, was found missing after East Dulwich had been "done":
+   ```
+   python3 scripts/geosearch.py --area "<Area>"
+   python3 scripts/category_sweep.py --area "<Area>" --also "<parent or neighbouring name>"
+   python3 scripts/nhle_listings.py --area "<Area>" --new-only
+   ```
+   Add `--borough <X> --listed` to the category sweep for the borough's listed-building categories. Also check the **National Trust** (`site:nationaltrust.org.uk "<Area>"`) — rare in SE London, but a hit (Red House, the George Inn) is excellent source material. Wikipedia's categories don't always match the site's areas (549 Lordship Lane is in `Category:Dulwich` but in East Dulwich, SE22): file every stop by its actual street and postcode.
+
+   **The sweeps miss three kinds of place, so search for these separately:**
+   - **Unlisted pubs.** They are not on the heritage list, and most have no Wikipedia article. Do the CAMRA sweep in `references/pubs.md` for every area. Crystal Palace's four Triangle pubs were all missing for this reason.
+   - **Places with no Wikipedia article of their own** (a converted cinema, a chain shopfront, a temperance hall). Geosearch can't see them. Look for them in the area page's landmarks section, its image captions and its bibliography, and on local history sites (archiseek, borough photo archives, Cinema Treasures).
+   - **Places the sources file under another name.** Re-run the area-page read and the sweeps under each of the area's other names.
+
+4. **Go through all eleven categories**, reading each category's reference file as you reach it, and asking "what do the area page, the sweeps or a quick search surface here?" Don't skip the less obvious ones.
+
+5. **Check for the same thing under two names** — "Catford Constitutional Club" is the existing "Catford House"; a person may already be a Blue plaque. Search existing rows for name variants and nearby addresses. If it's already there, **update** that page (and enrich it) rather than adding a duplicate.
+
+   - **Check again just before writing.** Another session may be adding stops to the same area: an "RNVR memorial bell" was created while an "RNVR Trophy" was being researched. Match on the subject (coordinates within ~100 m, key words), not only the exact name.
+   - **Same name, different place.** "The White Hart" was already the Borough pub. Give the new stop a distinguishing name ("The White Hart, Crystal Palace") rather than skipping it.
+   - **Check existing stops' pins against their text.** The Paxton stop said Rockhills but was pinned to Westwood Hill. Call out mismatches like this as corrections.
+
+6. **Present the proposal before writing**, grouped by category, one line each on why it matters. Call out corrections to existing entries, conflicting or thin sources (keep the caveat in the description), category gaps you couldn't fill, and — for long candidate lists like people — the tiers and how many were left out.
+
+7. **Write.** Via `notion-create-pages` with `parent: {"data_source_id": "01900b20-4657-4f8f-bd14-9fceaa29ec67", "type": "data_source_id"}` (it's async — poll `notion-get-async-task` until it succeeds), plus `notion-update-page` for corrections. If a call fails with "No approval received", retry it once. For larger batches, a small Node script using the repo's `.env` and `@notionhq/client` (dry run first, then `--write`, ~3 requests/sec) is more reliable. Fill every field above, including Short description, Sources, Image URL, coordinates, Slug ID and — for a venue — Website.
+
+8. **Export and verify.** Run `node scripts/export-from-notion.js` and read its output (stops without coordinates, possible duplicate names), then the stop-entries checks (required fields, no duplicate ids, image URLs return 200) and `python3 scripts/check_images.py --area "<Area>"` (no photo shared with another stop). Report what was added, which stops use a street photo, and which were left without a photo for the person to supply.
+
+   - **Read the export diff.** Run `git diff data.js | grep "^[+-]    { id:"`. The export writes the whole database, so it also brings in anything another session added. Expect only your own IDs, and ask about any others before committing.
+   - **Run `check_images.py` from inside `scripts/`.** It imports `_common.py` from that folder.
+
+9. **Narrate.** New stops have no audio until a clip is made. Run `node scripts/kokoro/plan.js`, then `scripts/kokoro/run.sh`. This runs locally, costs nothing and takes about 20 seconds per clip.
+   - **Pronunciation first.** Before narrating, list unusual names in the new text and ask the person how they're said.
+   - **Adding a respelling.** Add each one to `PRONOUNCE` in `scripts/kokoro/narrate.py`. Use `scripts/kokoro/phonemes.py <Name> <Respelling>` to pick a respelling that sounds right. Examples: Anerley → Annerlee, Haslehurst → Hazelhurst, Streatfeild → Stretfield.
+   - **Re-narrating older stops.** Re-narrate every existing stop that uses the name: `plan.js --match=<Name>`, then `run.sh --force`. Each `plan.js` run replaces the last plan, so do one name at a time.
+
+10. **Commit only when asked.** Run `npm run build` first, because the `npm run dev` watcher leaves a development `build/app.js`. "Push" means branch, commit, push, open a PR, merge it, then pull `main`.
+
+## Areas with another name
+
+Many area pages use a name the sources don't. The Crystal Palace Triangle is officially **Upper Norwood**: Wikipedia, CAMRA and Historic England file its pubs, churches, library and shops under that name. Gipsy Hill and Dulwich Wood overlap it too.
+
+- **Before researching, list the area's other names.** Use the "contiguous with" or "forms part of" line on the area's Wikipedia page, the names the area's pubs use in CAMRA, and the ward names Historic England gives.
+- **Run the area-page read, the category sweep (`--also "<other name>"`) and the CAMRA search under each name.**
+- **Tag stops so they appear on the area page.** An area page lists a stop only when the area's name appears as a whole word in the stop's **Name or Area** text (`stopInArea` in `src/app/00-shared.js`). The postcode doesn't count. Write Area as "<local name>, <site area>", for example "Upper Norwood, Crystal Palace" or "Sydenham Hill, Sydenham". A stop tagged just "Upper Norwood" belongs to no area page.
+
+## Working alongside other sessions
+
+More than one Claude session may be working on the WalkieTalkies database at once. On 22 November 2026, two sessions added Crystal Palace stops within half an hour of each other.
+
+- **Look for other sessions first.** At the start, and before writing, run `ListAgents`. If another walkietalkies session is busy, message it with the area you're working on and agree who covers what.
+- **Agree duplicates before removing anything.** If you find a duplicate of another session's stop, message that session and agree which one stays before trashing or moving either page. Both sessions once removed their own copy of the RNVR stop at the same moment, leaving neither on the site.
+- **Leave other sessions' work alone.** Don't commit, rebuild or regenerate audio for their stops without saying so. If a pronunciation fix makes you re-narrate one of their stops, tell them.
+
+## Listed buildings across every area
+
+Historic England's list is the one source that covers every area evenly, so check it **site-wide**, not only for the area in hand:
+
+- **When asked to check listed buildings, heritage or "what's missing" without a single area named**, or when starting research on any area, run `python3 scripts/nhle_listings.py --all-areas --new-only --out <scratch dir>/nhle` first. The summary table shows how many designations in each area have no stop near them; the per-area files list them with grade, postcode and Historic England link.
+- **Triage, don't bulk-add.** A busy area can show 100+ Grade II entries, mostly terraces. Shortlist every Grade I and II* entry, every scheduled monument, registered park and World Heritage Site, and Grade II entries with a story (their own Wikipedia article — cross-check `geosearch.py` — an early building method, a famous architect, a first of its kind, a pub or war memorial). Read the Historic England entry before writing; its "Reasons for designation" and "History" sections are good Sources.
+- **"Already on site" is a heuristic.** A stop within 50 m counts, so a plaque on the same corner can hide a different building; skim the hidden count when a famous building seems to be missing. Equally, a listed entry may match a stop by a different name (“NUMBER 549 AND GATE PIERS” is the Concrete House) — check before proposing a duplicate.
+- **`[names stop: <id>]` is not "done".** It means a nearby stop's name sits inside the listing's name. Sometimes the stop covers it; often the listing is the bigger thing. Denmark Hill station was skipped because the Phoenix pub, its old booking hall, was already a stop; it got its own entry later. Ask whether the listing has a story the stop doesn't tell.
+- Use the postcode the script prints for the Postcode field, and the list entry URL in Sources. This applies to every stop that is on the list, including existing stops you edit: if a listed stop's Sources has no Historic England entry, add it.
+- **"Locally listed" is not "listed".** Council local lists, such as Anerley Town Hall's, aren't on the National Heritage List. Don't call those buildings Grade II, and don't expect `nhle_listings.py` to find them.
+- **A listing's name can be out of date.** The Greek Orthodox church on Westow Street is still listed as the "Church of St Andrew". Search Commons and the web under both names.
+
+## Websites
+
+Every stop someone can visit gets its official website in the **Website** field (the stop page shows it under "Visit"). Fill it when writing a new venue stop, and when an area is researched, run `python3 scripts/websites.py --area "<Area>"` for the stops already there that have none.
+
+- **Venues only.** Pubs, restaurants, breweries and taprooms, museums, galleries, theatres, cinemas, working churches, parks, cemeteries and attractions. Not people, plaques, events, films, murals with no venue, demolished buildings, or places the description says have closed (Meantime Brewing closed in 2024, so no Visit link even though its site still loads).
+- **Read every candidate.** OSM matches by name and distance, so it often picks the business next door (the Camberwell Arms for Camberwell College, a dentist for the Royal Arsenal). Wikidata can be stale or wrong (St Paul's Deptford pointed at St Paul's Cathedral; St Luke's Charlton's domain had expired and was for sale). Accept a URL only when the page title shows it is this place.
+- **Prefer, in order:** the venue's own site; the operator's page for this venue (a pub group's page for the pub, English Heritage or the National Trust for a property, Royal Museums Greenwich for the Cutty Sark); the council's page for a park or library; A Church Near You for a church with no site of its own. Not Wikipedia, Atlas Obscura, Art UK, review or listings sites, or the owner's generic homepage (a hospital trust, a brand like Heinz or Guinness).
+- **Use the address it ends up at** (the URL after redirects), and only one that loaded. A 403 or a dead link may just be a bot block — leave the field blank and list it in your report for the person to check, rather than guessing.
+- **The script never writes.** Write accepted websites to Notion yourself (only where Website is empty), then export.
+
+## One photo per stop
+
+Each stop needs a photo no other stop uses. On Honor Oak's page, one street view of the Honor Oak Park shops was reused for five stops (a church, a gun emplacement, two plaques and Walter's Way) and again for Babur — the page looked broken, and none of those photos showed the subject.
+
+- **Check every proposed photo before writing:** `python3 scripts/check_images.py --url <image url>` (matches the Commons file at any size). If it's taken, find another.
+- **Street or site photos are a last resort, used once.** Before falling back, search Commons more widely: the exact address and the street name, the building's other names, geograph.org.uk uploads (titles like "<Street>, <Area> - geograph.org.uk"), the Flickr-sourced sets, other angles or eras of the same building, and photos of the plaque itself for plaque stops. Two stops on the same street need two different photos of that street.
+- **Related stops still need different photos.** One Tree Hill and the One Tree Hill enclosure protest can show the hill and the oak, or the view and the summit — not the same file.
+- **If nothing unique exists, leave Image URL blank** and list the stop in your report for the person to photograph, rather than reusing a photo. (The site requires an image, so a blank one is a visible to-do, not a silent fudge.)
+- **A shared photo can mean a duplicate stop.** "dyson-plaque" and "sir-frank-watson-dyson", or "paragon" and "the-paragon-blackheath", share photos because they're the same subject entered twice — check before "fixing" the photo.
+- After writing, `python3 scripts/check_images.py --area "<Area>"` should list nothing involving the new stops.
+- **Find photos by location, not only by name.** Commons' geosearch lists every photo taken near a point: `action=query&list=geosearch&gscoord=<lat>|<lon>&gsradius=60&gsnamespace=6`. Name searches missed the Rockhills gate piers; a 60 m geosearch found them.
+- **Pace Commons requests.** The API returns HTTP 429 after about a dozen quick searches. Leave about 4 seconds between requests, and wait about 20 seconds before retrying after a 429.
+
+## Writing
+
+Match the existing entries — they're read on a walking tour (and aloud by the narration), not skimmed as a spec sheet.
+
+- **Description: 3–5 sentences.** Lead with what it is, then why it's notable, then any twist, correction, or genuine connection to another stop (same architect, same street, one building replacing another).
+- **State ambiguity plainly** rather than picking a side ("Despite the strong local association, Milligan is actually recorded as having lived in neighbouring Honor Oak…"). Never upgrade a disputed claim to a confident one.
+- **Don't invent** an address, coordinate or date — leave it blank or describe the location loosely ("Doggett Road area").
+- **Don't refer to the site itself** ("already covered on WalkieTalkies", "elsewhere in this dataset").
+- House style: plain Unicode in Notion (curly quotes ’ “ ”, en/em dashes) — the export converts them; British spelling; dry, factual, curious, no marketing fluff.
+
+**Short description:** up to 40 words (aim for 20–35), one or two sentences — what it is plus the single most interesting fact, using only facts in the Description. It must stand alone, and shouldn't just repeat the Era, which already leads the card ("Built 1935." then "Built in 1935…"). If the Description is already 40 words or fewer, reuse it.
+
+## Scaling to further areas
+
+- Reuse the exact category list; don't invent area-specific variants. A genuinely new category follows the pattern above (propose → add the option → add its key in the site code → write).
+- Neighbouring areas share sweep results (the East Dulwich extent covers much of Dulwich, Herne Hill and Peckham Rye). File a find under the area it's actually in, by postcode and street, and mention it so the neighbouring area's research doesn't duplicate it.
+- Flag people or landmarks credited broadly ("Lewisham") rather than to a specific area as boundary cases rather than filing them confidently.

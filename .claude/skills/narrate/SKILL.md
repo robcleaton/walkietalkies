@@ -1,0 +1,95 @@
+---
+name: narrate
+description: Narrate WalkieTalkies stops that have no audio clip yet, using the local Kokoro text-to-speech setup in scripts/kokoro. Use whenever the user says "narrate", "make the audio", "add narration", "missing narration/clips", or after pulling new stops from Notion that need Listen buttons. Also covers redoing clips for particular stops, an area, or a word after a text or pronunciation change.
+---
+
+# Narrate missing stops (Kokoro)
+
+Narration is made **only** with Kokoro, run locally from `scripts/kokoro/`
+(no API, no cost). Never use ElevenLabs or any other service. The full setup
+and pronunciation notes are in `scripts/kokoro/README.md`.
+
+Clips go to `assets/audio/kokoro/<area>/<stop-id>.mp3`, and
+`assets/audio/manifest.json` points each stop at its clip. The site's Listen
+button plays whatever the manifest names.
+
+## 1. Check the data is current
+
+Narration reads the text in `data.js`, so pull from Notion first if the user
+hasn't just done it: `npm run export`. A clip made from stale text has to be
+remade later.
+
+## 2. Check the setup
+
+```sh
+test -x scripts/kokoro/venv/bin/python && ls scripts/kokoro/models
+```
+
+The models folder should hold `kokoro-v1.0.onnx` and `voices-v1.0.bin`. If
+either is missing, stop and point the user at the Setup section of
+`scripts/kokoro/README.md`. Don't install anything without asking.
+
+## 3. Plan
+
+```sh
+node scripts/kokoro/plan.js
+```
+
+With no flags it plans every stop that has no clip in the manifest. It
+prints how many stops it planned in each area folder, or "Nothing to do."
+If there's nothing to do, say so and stop.
+
+Before narrating, skim the planned scripts in `scripts/kokoro/work/<area>/`
+(each one is the name, then the description, one sentence per line). Flag
+any stop with empty or very short text: the text is probably still missing
+in Notion and the clip would be just the name.
+
+Look for names Kokoro may get wrong (SE London places, Welsh, foreign or
+unusual names). Check one with:
+
+```sh
+scripts/kokoro/venv/bin/python scripts/kokoro/phonemes.py <Word> <Respelling>
+```
+
+and add a fix to `PRONOUNCE` in `scripts/kokoro/narrate.py` if needed.
+
+## 4. Narrate
+
+```sh
+scripts/kokoro/run.sh
+```
+
+It takes about 15–20 seconds a clip, so run it in the background when there
+are more than a handful. It skips clips that already exist, so an
+interrupted run can just be started again. It updates the manifest after
+each area.
+
+## 5. Check and report
+
+- `git status --short assets/audio` should show the new MP3s and a modified
+  `manifest.json`, with an entry for each planned stop.
+- Play one clip, or check its length with
+  `ffprobe -v error -show_entries format=duration -of csv=p=0 <file>`. It
+  should be roughly the stop's text at a calm reading pace, not a second or two.
+- Watch the size: `du -sh assets/audio`. The site is close to the 1 GB
+  GitHub Pages limit (audio is planned to move to Cloudflare R2), so tell
+  the user how much the new clips added and the new total.
+
+Tell the user which stops were narrated, any you flagged in step 3, and the
+size. Don't commit or push unless the user asks.
+
+## Redoing clips
+
+After a text or pronunciation change, plan the stops to remake, then use
+`--force`:
+
+```sh
+node scripts/kokoro/plan.js --only=horniman,balamii   # particular stops
+node scripts/kokoro/plan.js --area=penge              # a whole area
+node scripts/kokoro/plan.js --match=Croydon           # stops mentioning a word
+node scripts/kokoro/plan.js --areas                   # every area intro
+scripts/kokoro/run.sh --force
+```
+
+`run.sh --force` remakes everything in `work/`, and `plan.js` clears `work/`
+on every run, so only what was just planned gets remade.
