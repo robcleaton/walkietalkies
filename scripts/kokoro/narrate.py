@@ -108,6 +108,8 @@ PRONOUNCE = {
     "Gipsy Moth IV": "Gipsy Moth Four",
     "Highpoint I": "Highpoint One",
     "Equivalent VIII": "Equivalent Eight",
+    "Balamii": "Bala-mee",  # BAH-la-mee, the Peckham radio station (not -mee-eye)
+    "Nu:Tone": "New Tone",  # the drum and bass producer; don't read the colon
 }
 
 # Regnal numbers: Henry VIII → Henry the Eighth, John Paul II → John Paul
