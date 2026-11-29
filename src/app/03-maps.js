@@ -104,7 +104,7 @@
     routeMapLayer.clearLayers();
 
     var latlngs = onMap.map(function (id) { return [byId[id].lat, byId[id].lon]; });
-    L.polyline(latlngs, { color: '#171717', weight: 3, opacity: .55, dashArray: '1 8', lineCap: 'round' }).addTo(routeMapLayer);
+    L.polyline(latlngs, { className: 'map-line', color: '#171717', weight: 3, opacity: .55, dashArray: '1 8', lineCap: 'round' }).addTo(routeMapLayer);
     onMap.forEach(function (id) {
       var s = byId[id];
       var icon = L.divIcon({
@@ -213,7 +213,7 @@
     var latlngs = mapped.map(function (s) { return [s.lat, s.lon]; });
     if (latlngs.length >= 3) {
       L.polygon(convexHull(latlngs), {
-        color: '#171717', weight: 2, opacity: .55, dashArray: '6 6',
+        className: 'map-line', color: '#171717', weight: 2, opacity: .55, dashArray: '6 6',
         fill: true, fillColor: '#171717', fillOpacity: .06
       }).addTo(areaMapLayer);
     }

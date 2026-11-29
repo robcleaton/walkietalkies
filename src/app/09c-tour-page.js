@@ -76,7 +76,7 @@
       attribution: '&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>'
     }).addTo(tourMap);
     var latlngs = stops.map(function (s) { return [s.lat, s.lon]; });
-    L.polyline(latlngs, { color: '#171717', weight: 3, opacity: .55, dashArray: '1 8', lineCap: 'round' }).addTo(tourMap);
+    L.polyline(latlngs, { className: 'map-line', color: '#171717', weight: 3, opacity: .55, dashArray: '1 8', lineCap: 'round' }).addTo(tourMap);
     stops.forEach(function (s) {
       var n = tour.stops.indexOf(s.id) + 1;
       var icon = L.divIcon({

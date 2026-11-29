@@ -883,3 +883,22 @@ a.hero-chip:hover{ transform:scale(.96); }
 /* Tour pages (html.tour-page, src/app/09c-tour-page.js): the tour takes
    the place of the category chips and stop lists, as a stop page does. */
 html.tour-page #chipsSection, html.tour-page #stopsCol{ display:none; }
+
+/* Dark maps: in the dark theme (the default) the OpenStreetMap tiles are
+   inverted and hue-rotated back, so water stays blue and parks green but
+   the ground goes near-black. Only the tile layers are filtered, so pins,
+   pop-ups and lines keep their real colours. The light theme is untouched. */
+:root:not([data-theme="light"]) .leaflet-tile-pane,
+:root:not([data-theme="light"]) .area-map-thumb__tiles{
+  filter:invert(1) hue-rotate(180deg) brightness(.95) contrast(.85) saturate(.5);
+}
+:root:not([data-theme="light"]) .area-map-thumb{ background:var(--raised); }
+:root:not([data-theme="light"]) .leaflet-container{ background:var(--surface); }
+/* Route and area outlines are drawn in near-black; flip to the ink colour
+   so they show on the dark tiles. */
+:root:not([data-theme="light"]) .leaflet-container path.map-line{ stroke:var(--ink); fill:var(--ink); }
+:root:not([data-theme="light"]) .leaflet-container .leaflet-bar a{ background:var(--raised); color:var(--ink); border-bottom-color:var(--rule); }
+:root:not([data-theme="light"]) .leaflet-container .leaflet-bar a:hover{ background:var(--surface); }
+:root:not([data-theme="light"]) .leaflet-container .leaflet-bar{ border-color:var(--rule); }
+:root:not([data-theme="light"]) .leaflet-container .leaflet-control-attribution{ background:rgba(10,10,11,.7); color:var(--muted); }
+:root:not([data-theme="light"]) .leaflet-container .leaflet-control-attribution a{ color:var(--ink); }
