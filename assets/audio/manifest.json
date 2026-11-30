@@ -2196,7 +2196,7 @@
   },
   "richard-jefferies": {
     "file": "kokoro/eltham/richard-jefferies.mp3",
-    "fileHash": "802aba0216c87855",
+    "fileHash": "d73dca78889c29a9",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "st-barnabas-eltham": {
@@ -3496,7 +3496,7 @@
   },
   "richard-jefferies-plaque": {
     "file": "kokoro/sydenham/richard-jefferies-plaque.mp3",
-    "fileHash": "1511de360479a5b3",
+    "fileHash": "ed189b8029194ad1",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "shackleton": {
@@ -5112,6 +5112,11 @@
   "newfoundland-canary-wharf": {
     "file": "kokoro/canary-wharf/newfoundland-canary-wharf.mp3",
     "fileHash": "4421777e31c096b3",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "perry-hill-catford": {
+    "file": "kokoro/catford/perry-hill-catford.mp3",
+    "fileHash": "9b5bc01982a913b0",
     "fileVoice": "kokoro-v1.0/bf_alice"
   }
 }
