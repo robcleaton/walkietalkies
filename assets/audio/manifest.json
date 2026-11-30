@@ -966,7 +966,7 @@
   },
   "sun-in-the-sands": {
     "file": "kokoro/blackheath/sun-in-the-sands.mp3",
-    "fileHash": "a9bcf36d1ad1809d",
+    "fileHash": "f093eaf824fc361a",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "the-cator-estate": {
@@ -1301,7 +1301,7 @@
   },
   "black-horse-harrow": {
     "file": "kokoro/catford/black-horse-harrow.mp3",
-    "fileHash": "f0dcab27de5d9e6d",
+    "fileHash": "3d26144651456e2e",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "brian-willsher": {
@@ -1416,7 +1416,7 @@
   },
   "london-and-rye-catford": {
     "file": "kokoro/catford/london-and-rye-catford.mp3",
-    "fileHash": "012348f0a4096e95",
+    "fileHash": "0abda8d778871f6c",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "louis-theroux": {
@@ -3471,7 +3471,7 @@
   },
   "greyhound-sydenham": {
     "file": "kokoro/sydenham/greyhound-sydenham.mp3",
-    "fileHash": "fe117758acda99ce",
+    "fileHash": "d37b5e78dcdbeb85",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "john-logie-baird-sydenham": {
@@ -3536,7 +3536,7 @@
   },
   "the-golden-lion": {
     "file": "kokoro/sydenham/the-golden-lion.mp3",
-    "fileHash": "77995c4cc776c0f4",
+    "fileHash": "8c0eafcd5a64dc7d",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "arments-pie-and-mash": {
@@ -4381,7 +4381,7 @@
   },
   "white-hart-new-cross": {
     "file": "kokoro/new-cross/white-hart-new-cross.mp3",
-    "fileHash": "b4f7fdd35fe519ec",
+    "fileHash": "30716714ba481f97",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "man-of-kent-nunhead": {
@@ -4711,7 +4711,7 @@
   },
   "elephant-and-castle-pub": {
     "file": "kokoro/elephant-and-castle/elephant-and-castle-pub.mp3",
-    "fileHash": "86ec4faeb716d05a",
+    "fileHash": "f4db98a671e88e84",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "elephant-and-castle-statue": {
@@ -5102,6 +5102,16 @@
   "area:canary-wharf": {
     "file": "kokoro/areas/canary-wharf.mp3",
     "fileHash": "f7d5d4375d5340b3",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "10-upper-bank-street": {
+    "file": "kokoro/canary-wharf/10-upper-bank-street.mp3",
+    "fileHash": "8bc3a689593a7886",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "newfoundland-canary-wharf": {
+    "file": "kokoro/canary-wharf/newfoundland-canary-wharf.mp3",
+    "fileHash": "4421777e31c096b3",
     "fileVoice": "kokoro-v1.0/bf_alice"
   }
 }

@@ -6,7 +6,7 @@ Pubs with real history: old coaching inns, listed or National Inventory interior
 
 Most historic pubs are **not listed buildings** and have **no Wikipedia article**, so the three main sweeps (geosearch, category sweep, `nhle_listings.py`) never find them. Crystal Palace had been researched, yet none of its four Triangle pubs were on the site. Search pubs separately for every area:
 
-1. **Search CAMRA's pub pages** under each of the area's names (see "Areas with another name" in SKILL.md): `site:camra.org.uk "<Area>"` and `"<Other name>"`. Crystal Palace's pubs are filed under "Upper Norwood". Each pub page (`camra.org.uk/pubs/<name>-<locality>-<id>`) can be fetched as plain HTML. Read these parts:
+1. **Search CAMRA's pub directory** (https://camra.org.uk/pubs, "Search for pubs or places") under each of the area's names (see "Areas with another name" in SKILL.md). Also run a web search: `site:camra.org.uk "<Area>"` and `"<Other name>"`. Crystal Palace's pubs are filed under "Upper Norwood". Each pub page (`camra.org.uk/pubs/<name>-<locality>-<id>`) can be fetched as plain HTML. Read these parts:
    - **Historic Interest:** build and rebuild dates, and the architect (for example, the White Hart: "original pub built in 1824. Rebuilt in 1876 to a design by Sextus Dyball").
    - **Previous Names:** earlier names, for example "Westow House" was the White Swan and the Bluebottle.
    - **Closure notices:** "This Pub is Temporarily Closed" or "Permanently Closed".
