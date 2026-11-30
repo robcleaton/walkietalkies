@@ -41,6 +41,13 @@ const html = fs.readFileSync(path.join(ROOT, 'index.html'), 'utf8');
 for (const m of html.matchAll(/data-area="([^"]+)"[^>]*>([^<]+)</g)) {
   if (!areas.has(m[1])) areas.set(m[1], m[2].replace(/&amp;/g, '&').trim());
 }
+// Then the search-only areas (src/app/00-shared.js UNLISTED_AREAS), which
+// have no homepage chip but do have a page.
+const shared = fs.readFileSync(path.join(ROOT, 'src', 'app', '00-shared.js'), 'utf8');
+const unlisted = /var UNLISTED_AREAS = \{([^}]*)\}/.exec(shared);
+for (const m of unlisted ? unlisted[1].matchAll(/'([^']+)'\s*:/g) : []) {
+  if (!areas.has(m[1])) areas.set(m[1], m[1].replace(/\b\w/g, (c) => c.toUpperCase()));
+}
 // Mirrors src/app AREA_SLUGS.
 const AREA_SLUGS = { elephant: 'elephant-and-castle' };
 const slugOf = (key) => AREA_SLUGS[key] || key.replace(/\s+/g, '-');
