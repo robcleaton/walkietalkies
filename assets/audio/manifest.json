@@ -446,7 +446,7 @@
   },
   "tate-modern": {
     "file": "kokoro/bankside/tate-modern.mp3",
-    "fileHash": "c2f6d0161c922b51",
+    "fileHash": "6ea651a26336e2fe",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "the-bankside-beargarden": {
@@ -4841,7 +4841,7 @@
   },
   "laban-building": {
     "file": "kokoro/deptford/laban-building.mp3",
-    "fileHash": "a414ac7cb80d22f0",
+    "fileHash": "6b4f162c79521ab2",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "dulwich-telephone-exchange": {
@@ -5002,6 +5002,106 @@
   "balamii": {
     "file": "kokoro/peckham/balamii.mp3",
     "fileHash": "2d0e3d9d91a2417d",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "25-bank-street-lehman-brothers": {
+    "file": "kokoro/canary-wharf/25-bank-street-lehman-brothers.mp3",
+    "fileHash": "42440bc90a1e2740",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "billingsgate-fish-market": {
+    "file": "kokoro/canary-wharf/billingsgate-fish-market.mp3",
+    "fileHash": "85e8dc7127c39b01",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "cascades-isle-of-dogs": {
+    "file": "kokoro/canary-wharf/cascades-isle-of-dogs.mp3",
+    "fileHash": "8ccd66395aca1715",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "citi-tower-25-canada-square": {
+    "file": "kokoro/canary-wharf/citi-tower-25-canada-square.mp3",
+    "fileHash": "c119fade43e8f20e",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "crossrail-place-roof-garden": {
+    "file": "kokoro/canary-wharf/crossrail-place-roof-garden.mp3",
+    "fileHash": "85214883f8acf69d",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "docklands-bombing-1996": {
+    "file": "kokoro/canary-wharf/docklands-bombing-1996.mp3",
+    "fileHash": "0990456104c87b0c",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "hsbc-tower-8-canada-square": {
+    "file": "kokoro/canary-wharf/hsbc-tower-8-canada-square.mp3",
+    "fileHash": "403c09b14cdaa177",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "landmark-pinnacle": {
+    "file": "kokoro/canary-wharf/landmark-pinnacle.mp3",
+    "fileHash": "5c35c80ab6261585",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "limehouse-studios": {
+    "file": "kokoro/canary-wharf/limehouse-studios.mp3",
+    "fileHash": "802a760ac39bf908",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "london-museum-docklands": {
+    "file": "kokoro/canary-wharf/london-museum-docklands.mp3",
+    "fileHash": "21857342ccae65fe",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "one-canada-square": {
+    "file": "kokoro/canary-wharf/one-canada-square.mp3",
+    "fileHash": "0d7e9807582bcae1",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "one-churchill-place-barclays": {
+    "file": "kokoro/canary-wharf/one-churchill-place-barclays.mp3",
+    "fileHash": "66e298c9b47ac850",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "one-park-drive": {
+    "file": "kokoro/canary-wharf/one-park-drive.mp3",
+    "fileHash": "7019a6d29ce218c4",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "statue-of-robert-milligan": {
+    "file": "kokoro/canary-wharf/statue-of-robert-milligan.mp3",
+    "fileHash": "b725a74ef05878bf",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "traffic-light-tree": {
+    "file": "kokoro/canary-wharf/traffic-light-tree.mp3",
+    "fileHash": "3056fb5daf27cbb7",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "west-india-docks": {
+    "file": "kokoro/canary-wharf/west-india-docks.mp3",
+    "fileHash": "238d1e5749477e10",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "devonshire-road-toilets": {
+    "file": "kokoro/forest-hill/devonshire-road-toilets.mp3",
+    "fileHash": "36fd8e1cabcd8cb9",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "the-signal-forest-hill": {
+    "file": "kokoro/forest-hill/the-signal-forest-hill.mp3",
+    "fileHash": "bf5985a8dcfc55fb",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "canary-wharf-pier": {
+    "file": "kokoro/rotherhithe/canary-wharf-pier.mp3",
+    "fileHash": "de86664846a3a0dc",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "area:canary-wharf": {
+    "file": "kokoro/areas/canary-wharf.mp3",
+    "fileHash": "f7d5d4375d5340b3",
     "fileVoice": "kokoro-v1.0/bf_alice"
   }
 }

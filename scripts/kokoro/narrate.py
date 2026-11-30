@@ -100,6 +100,9 @@ PRONOUNCE = {
     "Fani-Kayode": "Fanny Ka-yoh-day",  # Rotimi Fani-Kayode, the photographer
     "Feibusch": "Fybush",  # FY-bush, Hans Feibusch the muralist
     "Herzog": "Hertsog",  # HERT-sog, Herzog & de Meuron
+    "Meuron": "Mur-ron",  # mur-ON, not MYOO-ron
+    "Inam": "Inahm",  # in-AHM, Inam Bashir (Docklands bombing)
+    "Bashir": "Basheer",  # ba-SHEER
     "Mæ": "My",  # the architects of the John Morden Centre
     # The Firkin pubs' Latin motto: left out of the audio, which keeps
     # the translation that follows it ("drink until you die").
