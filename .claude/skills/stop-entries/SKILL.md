@@ -74,6 +74,11 @@ id, img, name, area, pc, cat, year, era, lat, lon, addr, text
   `https://guide.michelin.com/gb/en/greater-london/london/restaurant/trivet`
   for Trivet — not a guide list page or a press round-up. Open it to check
   it's this restaurant and use the URL it ends up at.
+  **If the place is a pub** (open, closed or converted), look it up in
+  CAMRA's pub directory (https://camra.org.uk/pubs) and include its own pub
+  page (`https://camra.org.uk/pubs/<name>-<locality>-<id>`), not the search
+  page. Its Historic Interest and Previous Names sections are useful for
+  `text`, and a "Temporarily/Permanently Closed" notice tells you to say so.
 - `web` / `ig` — Notion's Website and Instagram: the place's own official
   site (and Instagram), shown as "Visit" links on the stop page. Only for
   somewhere you can visit today (pub, restaurant, brewery, museum, gallery,
