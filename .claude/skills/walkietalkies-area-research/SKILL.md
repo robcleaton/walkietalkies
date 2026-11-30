@@ -18,18 +18,20 @@ This file holds the workflow and the rules shared by every category. Each catego
 | `references/art.md` | Art & artists — murals, street art, public sculpture |
 | `references/food-and-drink.md` | Food & drink — breweries, Michelin-starred and historic places to eat |
 | `references/pubs.md` | Historic pub |
-| `references/places.md` | River & sea, Park & burial ground, Industry & invention, Museum & gallery |
+| `references/places.md` | River & sea, Park & burial ground, Industry & invention, Museum & gallery, Sport & leisure |
 
 | Script (`python3 scripts/<name> --help`) | Finds |
 |---|---|
 | `geosearch.py --area "<Area>"` (`--km 0.8` for a small central area) | every Wikipedia article with coordinates across the area's extent — catches orphan articles nothing links to |
 | `category_sweep.py --area "<Area>" --also "<Parent>"` | members of `Category:<Area>`, `People from <Area>`, buildings/houses categories; `--borough <X> --listed` for listed-building categories |
-| `nhle_listings.py --area "<Area>"` | everything on Historic England's National Heritage List for the area — listed buildings, scheduled monuments, registered parks and gardens, battlefields, protected wrecks, World Heritage Sites — each with its postcode, and marked `[on site: <id>]` when an existing stop is within 50 m (`--new-only` hides those; `--types` to narrow; hides minor street furniture unless `--minor`; `--grade II*` for the top grades) |
+| `nhle_listings.py --area "<Area>"` | everything on Historic England's National Heritage List for the area — listed buildings, scheduled monuments, registered parks and gardens, battlefields, protected wrecks, World Heritage Sites — each with its postcode, and marked `[on site: <id>]` when an existing stop is within 50 m, or `[on site?]` when no stop is that close but an existing stop's name matches the listing's name (a weak hint, often a namesake elsewhere — check it), or `[names stop: <id>]` (see "Listed buildings across every area") (`--new-only` hides both `[on site…]` kinds, so an `[on site?]` namesake can hide a real gap; skim the hidden count; `--types` to narrow; hides minor street furniture unless `--minor`; `--grade II*` for the top grades) |
 | `nhle_listings.py --all-areas --new-only --out <dir>` | the same for **every area page on the site** at once (areas read from `app.js`), each entry filed under its nearest area and kept only if its postcode is one the site covers; prints a summary table and writes `<dir>/<area>.txt` |
 | `websites.py --area "<Area>"` (or `--all`, `--id <id>`, `--name … --lat … --lon … --wiki …`) | official-website candidates for venue stops with none yet — Wikidata's "official website" via the stop's Wikipedia source, and the website on the matching OpenStreetMap feature within 200 m — each checked live with its page title. A shortlist to read, not answers (see "Websites") |
 | `check_images.py [--area "<Area>"] [--url <image url>…]` | photos used by more than one stop; `--url` checks whether a proposed photo is already taken |
 
 The scripts use only the Python standard library, take the area's extent from OpenStreetMap, and mark anything that looks like an existing stop in the repo's `data.js` (pass `--data` if it isn't found automatically). Run them from this skill's `scripts/` folder.
+
+**Check the box before trusting the results.** Every area script prints the extent it used on its first line (`Box 51.4849–51.5249 N, …`). OSM sometimes returns a ward or district far bigger than the area itself: Canary Wharf, a 0.4 km² estate, came back as a 4.4 × 2.7 km box spanning Limehouse, Poplar, Rotherhithe, Deptford and Greenwich, giving 261 articles and 214 listings, most of them elsewhere, some on the other side of the river. If the box is much wider than about 2 km, or crosses the Thames when the area doesn't, re-run `geosearch.py` with `--km` (0.8 for a compact centre, 1.5 for a suburb). For `nhle_listings.py`, filter the output to the area's own postcodes and streets, and drop anything that belongs to a neighbouring area page.
 
 ## The dataset
 
@@ -45,7 +47,7 @@ The scripts use only the Python standard library, take the area's extent from Op
 | Name | title | Stop name |
 | Category | select | See categories below. Fixed option list. |
 | Area | text | Free text, e.g. "Catford", "Lordship Lane, East Dulwich" |
-| Postcode | select | Fixed list: DA5, DA6, SE1, SE3–SE10, SE12–SE24, SE26, SE27 (no SE2, SE11, SE25 or SE28 yet) |
+| Postcode | select | Fixed option list, which grows over time, so check the current options in Notion before writing. As of 30 Nov 2026, stops use DA5, DA6, SE1–SE27 (including SE2, SE11 and SE25) and one CR0 (Croydon, a boundary case). None use SE28 or any E, N or W postcode. A postcode outside SE/DA is a sign the place may be outside the site's scope (see "Is the area on the site?"). |
 | Address | text | Street address; leave blank rather than invent one. Cards show it under the title. |
 | Description | text | The full text — see "Writing" below. Used for search and read in full by the narration audio. |
 | Short description | text | **Up to 40 words**, shown on the stop cards. Fill it for every new page. |
@@ -60,11 +62,31 @@ The scripts use only the Python standard library, take the area's extent from Op
 
 ### Categories
 
-Blue plaque, Great building, River & sea, Industry & invention, Museum & gallery, Memorial & protest, Park & burial ground, Historic pub, Art & artists, Food & drink, Notable residents.
+Twelve categories, with their site keys: Blue plaque (`plaque`), Great building (`grand`), River & sea (`maritime`), Industry & invention (`works`), Museum & gallery (`culture`), Memorial & protest (`memory`), Park & burial ground (`green`), Historic pub (`pub`), Art & artists (`art`), Food & drink (`food`), Notable residents (`resident`), Sport & leisure (`sport`).
 
+- The list lives in `CATS` in `src/app/01-stops.js` and the matching map in `scripts/export-from-notion.js`. If this list and those files disagree, the code is right: update this list.
 - "Food & drink" replaced "Brewery". The unused "Brewery" option still exists in Notion — don't use it.
 - Each category also has a key in the site code (`app.js` CATS and `scripts/export-from-notion.js`); a new category needs adding there too.
 - **New category or Postcode option:** propose the exact name first. The Notion MCP schema tool (`notion-update-data-source`) often fails with "No approval received" — don't keep retrying; use the Notion API from the repo (`dataSources.update`, adding the option alongside the existing ones) or ask the person to add it in the Notion UI. The API **can't rename** an option (the rename is silently ignored): add the new one, move the pages, and ask the person to delete the old option.
+
+## Is the area on the site?
+
+The site covers South East London, plus a few boundary stops (Bexleyheath and Bexley in DA5/DA6, one in Croydon). Before researching, check that the area has an area page. The list of area pages is the `.area-chip[data-area]` buttons in `index.html`; the `areas/` folder holds the built pages.
+
+- **An existing area page:** carry on with the workflow below.
+- **A new area inside South East London** (an SE or DA postcode with no area page yet, such as Abbey Wood or Thamesmead): say so, and offer to add the area page as well as the stops. See "Adding an area page".
+- **Somewhere outside South East London** (north of the river, such as Canary Wharf in E14, or outer boroughs): stop and ask the person before doing anything. Going north of the river changes what the site is. It needs new Postcode options and a new area page, and the person may prefer research only, with no writes, or a south-bank area instead. Canary Wharf was handled as research only on 30 Nov 2026.
+
+### Adding an area page
+
+An area page needs entries in four places. Find each by searching for an existing area's key, for example `grep -rn "'penge'\|data-area=\"penge\"" index.html areas.js src scripts`:
+
+1. `index.html`: an `.area-chip` button with `data-area="<key>"` and its colour. The site builds its list of areas from these.
+2. `src/app/00-shared.js`: a one-line blurb in `AREA_DESCRIPTIONS`. Add entries to `AREA_TITLES` / `AREA_SLUGS` only if the display name or URL slug differs from the key (as with `elephant` → "Elephant & Castle").
+3. `areas.js`: an `AREA_INFO` entry with `name`, `postcodes`, `overview`, `history` and `image`.
+4. `scripts/prefill-areas.js`: add the postcode → area mapping if the area owns a postcode.
+
+Propose the key, display name, blurb and postcodes first. Then run `npm run build` and check that `areas/<slug>/index.html` exists and lists the area's stops. A stop only appears on the page if the area's name is in its Name or Area text (see "Areas with another name").
 
 ## Workflow for one area
 
@@ -85,14 +107,18 @@ Blue plaque, Great building, River & sea, Industry & invention, Museum & gallery
    python3 scripts/category_sweep.py --area "<Area>" --also "<parent or neighbouring name>"
    python3 scripts/nhle_listings.py --area "<Area>" --new-only
    ```
-   Add `--borough <X> --listed` to the category sweep for the borough's listed-building categories. Also check the **National Trust** (`site:nationaltrust.org.uk "<Area>"`) — rare in SE London, but a hit (Red House, the George Inn) is excellent source material. Wikipedia's categories don't always match the site's areas (549 Lordship Lane is in `Category:Dulwich` but in East Dulwich, SE22): file every stop by its actual street and postcode.
+   Add `--borough <X> --listed` to the category sweep for the borough's listed-building categories.
+
+   **The category sweep guesses category names** from the area name (`Category:<Area>`, `People from <Area>`, …) and reports "no such category (or empty)" when the guess doesn't exist. That isn't proof the area has no category. `Category:Isle of Dogs` doesn't exist; the real categories are under district names such as Millwall, Cubitt Town and Poplar. When a guess comes back empty, find the real names: look at the categories at the foot of the area's Wikipedia page, or search with `action=query&list=search&srnamespace=14&srsearch=<Area>`. Then re-run with `--also "<real name>"`. Also check the **National Trust** (`site:nationaltrust.org.uk "<Area>"`) — rare in SE London, but a hit (Red House, the George Inn) is excellent source material. Wikipedia's categories don't always match the site's areas (549 Lordship Lane is in `Category:Dulwich` but in East Dulwich, SE22): file every stop by its actual street and postcode.
 
    **The sweeps miss three kinds of place, so search for these separately:**
    - **Unlisted pubs.** They are not on the heritage list, and most have no Wikipedia article. Do the CAMRA sweep in `references/pubs.md` for every area. Crystal Palace's four Triangle pubs were all missing for this reason.
    - **Places with no Wikipedia article of their own** (a converted cinema, a chain shopfront, a temperance hall). Geosearch can't see them. Look for them in the area page's landmarks section, its image captions and its bibliography, and on local history sites (archiseek, borough photo archives, Cinema Treasures).
    - **Places the sources file under another name.** Re-run the area-page read and the sweeps under each of the area's other names.
 
-4. **Go through all eleven categories**, reading each category's reference file as you reach it, and asking "what do the area page, the sweeps or a quick search surface here?" Don't skip the less obvious ones.
+4. **Go through all twelve categories**, reading each category's reference file as you reach it, and asking "what do the area page, the sweeps or a quick search surface here?" Don't skip the less obvious ones.
+
+   **An empty category is a valid result.** Check every category, but don't stretch to fill one the area can't support. A business district built since the 1990s has no historic residents or blue plaques, and a post-war estate may have no historic pub. Report the category as empty and say why ("searched People from X and the area page; none"), rather than adding a weak or borderline candidate.
 
 5. **Check for the same thing under two names** — "Catford Constitutional Club" is the existing "Catford House"; a person may already be a Blue plaque. Search existing rows for name variants and nearby addresses. If it's already there, **update** that page (and enrich it) rather than adding a duplicate.
 

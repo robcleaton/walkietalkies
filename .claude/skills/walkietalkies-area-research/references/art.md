@@ -10,6 +10,15 @@ Public sculpture, murals, street art, and unusual "meta" pieces like buildings t
 - **Wikipedia** — artist articles often name specific London walls (Conor Harrington's "Fight Club", Dulwich).
 - **`scripts/geosearch.py`** for sculptures with their own articles (Quantum Cloud, A Slice of Reality).
 
+## Large public art collections and trails
+
+Some places hold far more public art than can become stops: Canary Wharf's art trail has over 100 works, and big regeneration schemes and the South Bank have their own collections. Don't add them one by one. Triage them:
+
+- **Start from the owner's map or list** (the estate's art trail map, the council's public-art register) for titles, artists and locations.
+- **Shortlist up to about five works**: ones with their own Wikipedia article (cross-check `geosearch.py`), works by artists a general reader would know, works with a story (the Traffic Light Tree, which was moved and rebuilt), and site-specific pieces about the area's past (dock history, a local event).
+- **Present the rest as one line** in the proposal ("the trail has ~100 further works; none have their own article"), so the person can ask for more.
+- **Check a corporate work is still there.** Estates move and remove pieces during redevelopment, so confirm with a recent source.
+
 ## Watch for
 
 - **Murals get painted over.** Sources from 2012–2016 may describe walls that are gone. Note the source's date, and say in the description when a piece can't be confirmed as still there.
