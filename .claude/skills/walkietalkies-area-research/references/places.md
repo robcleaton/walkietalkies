@@ -1,4 +1,4 @@
-# River & sea, Park & burial ground, Industry & invention, Museum & gallery
+# River & sea, Park & burial ground, Industry & invention, Museum & gallery, Sport & leisure
 
 ## River & sea
 
@@ -10,11 +10,15 @@ Parks, commons, woods, cemeteries and churchyards — especially with a story: s
 
 ## Industry & invention
 
-Factories, mills, works, depots and inventions tied to the area (Peek Frean's "Biscuit Town", Heinz's first UK factory, the Crossness pumping station), plus sports clubs with historic infrastructure (velodromes, athletic grounds, old stadiums). Also transport firsts (Thomas Tilling's buses). Sources: the area page, `scripts/nhle_listings.py` for listed industrial buildings, local history society pages. Breweries go under **Food & drink**.
+Factories, mills, works, depots and inventions tied to the area (Peek Frean's "Biscuit Town", Heinz's first UK factory, the Crossness pumping station). Also transport firsts (Thomas Tilling's buses). Sources: the area page, `scripts/nhle_listings.py` for listed industrial buildings, local history society pages. Breweries go under **Food & drink**.
 
 ## Museum & gallery
 
 Museums, galleries, artist-run spaces and archives, current or historic (the Horniman, Dulwich Picture Gallery, South London Gallery, Bold Tendencies). Note openings, founders and anything unusual about the building. For closed galleries, say so.
+
+## Sport & leisure
+
+Sports grounds, clubs and leisure places with a history: football grounds old and new (The Den, the Old Den on Cold Blow Lane), velodromes and athletics tracks, lidos and swimming baths, cricket grounds, and the clubs that started in the area. Sources: the area page, the club's own Wikipedia article and history page, `scripts/geosearch.py` (grounds and baths usually have articles), and `scripts/nhle_listings.py` for listed baths, lidos and pavilions. A works team or factory club whose story is really the factory's belongs under Industry & invention instead. Check that the category key `sport` is still in `CATS` in `src/app/01-stops.js` before writing.
 
 ## Image
 

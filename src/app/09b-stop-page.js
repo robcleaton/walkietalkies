@@ -19,8 +19,9 @@
   // An area's chip as a link, in the same colours as its homepage chip.
   function areaLinkChipHTML(area) {
     var src = document.querySelector('#areaChips .area-chip[data-area="' + area + '"]');
+    var style = src ? src.getAttribute('style') : UNLISTED_AREAS[area];
     return '<a class="area-chip area-chip--compact" href="' + areaPath(area) + '" data-area="' + area + '"' +
-      (src ? ' style="' + src.getAttribute('style') + '"' : '') + '>' + areaTitle(area) + '</a>';
+      (style ? ' style="' + style + '"' : '') + '>' + areaTitle(area) + '</a>';
   }
 
   /* Map button: swaps the photo for a map of where the stop is (with its

@@ -42,6 +42,11 @@ for (const m of template.matchAll(/<a class="area-chip" href="[^"]*" style="([^"
   if (!AREA_STYLE[m[2]]) { AREA_STYLE[m[2]] = m[1]; AREAS.push(m[2]); }
 }
 if (!AREAS.length) throw new Error('No area chips found in index.html');
+// Areas reached only through search have no chip; their style comes from
+// UNLISTED_AREAS in 00-shared.js.
+for (const [area, style] of Object.entries(app.UNLISTED_AREAS || {})) {
+  if (!AREA_STYLE[area]) { AREA_STYLE[area] = style; AREAS.push(area); }
+}
 
 // ---- Helpers ----
 const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');

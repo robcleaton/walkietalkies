@@ -19,6 +19,7 @@
     'bexleyheath': 'A Victorian railway suburb that grew up around the Arts and Crafts movement’s founding project, the Red House.',
     'blackheath': 'An open heath with a history of gathering crowds for rebellion and plague burials, and fireworks these days.',
     'brockley': 'Terraced Victorian streets around a cemetery that quietly holds more history than its size suggests.',
+    'canary wharf': 'Across the river from Rotherhithe: the West India Docks of 1802, rebuilt from the 1980s as a forest of towers.',
     'camberwell': 'Art-school grit meets Georgian squares, a few minutes from Peckham and a world from the postcard version of London.',
     'catford': 'Best known for a fibreglass cat the size of a bus, perched over a 1970s shopping centre.',
     'charlton': 'A riverside village swallowed by the docks, still centred on one of London’s oldest Jacobean houses.',
@@ -48,6 +49,15 @@
     'walworth': 'Dense Victorian streets off the Old Kent Road &mdash; working-class London the guidebooks tend to skip.',
     'woolwich': 'The Royal Arsenal turned riverside flats, with a free ferry that’s been crossing the Thames since 1889.'
   };
+  // Areas with a page that's reached only through search: no homepage
+  // chip, hero tile or Discover card. Each value is the chip's style, as
+  // the homepage chips write it.
+  var UNLISTED_AREAS = { 'canary wharf': 'background:var(--verdigris);color:#fff' };
+  function areaListed(area) { return !UNLISTED_AREAS[area]; }
+  // A stop on an unlisted area's page; the homepage hero leaves these out.
+  function inUnlistedArea(s) {
+    return Object.keys(UNLISTED_AREAS).some(function (a) { return stopInArea(s, a); });
+  }
   var AREA_TITLES = { elephant: 'Elephant & Castle' };
   var AREA_SLUGS = { elephant: 'elephant-and-castle' };
   var AREA_SLUGS_REVERSE = {};

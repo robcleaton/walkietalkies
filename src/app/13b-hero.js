@@ -184,10 +184,10 @@
     }
 
     function build() {
-      var pool = shuffle(STOPS.filter(function (s) { return s.img && CATMARK[s.cat]; }));
+      var pool = shuffle(STOPS.filter(function (s) { return s.img && CATMARK[s.cat] && !inUnlistedArea(s); }));
       var next = 0;
       function take() { return pool[next++ % pool.length]; }
-      var areas = shuffle(Object.keys(AREA_COLORS).filter(function (a) { return areaStopCount(a) > 0; }));
+      var areas = shuffle(LISTED_AREAS.filter(function (a) { return areaStopCount(a) > 0; }));
       var nextArea = 0;
 
       var cats = shuffle(Object.keys(CATS));

@@ -90,6 +90,16 @@
     var bg = /background:\s*([^;]+)/.exec(style), fg = /(?:^|;)\s*color:\s*([^;]+)/.exec(style);
     AREA_COLORS[area] = { bg: bg ? bg[1].trim() : 'var(--surface)', fg: fg ? fg[1].trim() : 'var(--ink)' };
   });
+  // Unlisted areas have no homepage chip, so take their colours from
+  // UNLISTED_AREAS. They come last, so search and stop pages know them;
+  // the homepage lists use LISTED_AREAS instead.
+  Object.keys(UNLISTED_AREAS).forEach(function (area) {
+    if (AREA_COLORS[area]) return;
+    var style = UNLISTED_AREAS[area];
+    var bg = /background:\s*([^;]+)/.exec(style), fg = /(?:^|;)\s*color:\s*([^;]+)/.exec(style);
+    AREA_COLORS[area] = { bg: bg ? bg[1].trim() : 'var(--surface)', fg: fg ? fg[1].trim() : 'var(--ink)' };
+  });
+  var LISTED_AREAS = Object.keys(AREA_COLORS).filter(areaListed);
 
   // How many stops belong to an area, via the same stopInArea() test the
   // area page itself filters with — so the count matches what you'd see
@@ -197,7 +207,7 @@
 
   // Every area as a card for the Discover page, in the same order as the
   // homepage's area chips (AREA_COLORS is collected from them in DOM order).
-  document.getElementById('discoverAreas').innerHTML = Object.keys(AREA_COLORS)
+  document.getElementById('discoverAreas').innerHTML = LISTED_AREAS
     .map(areaCardHTML).join('');
 
   var reconnectStickyAreaBar = null; // set by stickyAreaBar() below

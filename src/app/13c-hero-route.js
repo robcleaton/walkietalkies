@@ -16,8 +16,8 @@
   // Two stops a short walk apart: a random stop with a photo, and the
   // nearest other stop with a photo in the same area.
   function heroStopPair() {
-    var withImg = STOPS.filter(function (s) { return s.img && CATMARK[s.cat] && s.lat && s.lon; });
-    var areas = Object.keys(AREA_COLORS).map(function (area) {
+    var withImg = STOPS.filter(function (s) { return s.img && CATMARK[s.cat] && s.lat && s.lon && !inUnlistedArea(s); });
+    var areas = LISTED_AREAS.map(function (area) {
       return withImg.filter(function (s) { return stopInArea(s, area); });
     }).filter(function (list) { return list.length >= 2; });
     if (!areas.length) return null;

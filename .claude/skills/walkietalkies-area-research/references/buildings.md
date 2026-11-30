@@ -37,6 +37,7 @@ These usually only appear through the sweeps, not the area page:
 - **Listed houses with an orphan Wikipedia article.**
 - **Post-war estates and Brutalist civic buildings** with a story (Central Hill, Dawson's Heights).
 - **21st-century landmarks.** Too new for the heritage list, so `nhle_listings.py` never shows them, and easy to dismiss as "just flats" in a geosearch skim. Keep one with a first, a famous award or a controversy. Strata SE1 (2010) was the first building with wind turbines built into its structure, and it won the Carbuncle Cup. It was missing from Elephant & Castle until someone pointed it out.
+- **Clusters of towers.** Some areas have dozens of tower articles (Canary Wharf has about 40, mostly office blocks named by address). Keep the few with a real first, record or controversy: the tallest, the first, the award-winner or the one in a court case. Mention the rest in one line of the proposal ("about 35 further towers with articles but no story beyond height and tenant"), and aim for no more than three to five tower stops in an area.
 
 ## Image
 
