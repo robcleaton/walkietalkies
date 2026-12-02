@@ -117,6 +117,20 @@
     input.addEventListener('keydown', function (e) {
       if (e.key === 'Escape') input.blur();
     });
+
+    // Clear button inside the field, at every size, in place of the native
+    // search "x" (which phone browsers don't draw). styles.css shows it only
+    // while there's text, so it stays right however the value gets changed.
+    var clearBtn = document.getElementById('searchClear');
+    // Keep focus in the field, so the blur handler doesn't collapse the bar.
+    clearBtn.addEventListener('pointerdown', function (e) { e.preventDefault(); });
+    clearBtn.addEventListener('click', function (e) {
+      e.preventDefault();
+      input.value = '';
+      input.dispatchEvent(new Event('input', { bubbles: true }));
+      input.focus();
+    });
+
     mobile.addEventListener('change', function (e) { if (!e.matches) setOpen(false); });
   })();
 

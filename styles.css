@@ -426,6 +426,11 @@ html.narrating header #routeHeaderBtn:hover{
 /* The search field takes the same fill while it's in use. */
 #search{ transition:background-color .2s ease; }
 #search:focus{ background-color:var(--press); }
+/* Our clear button (#searchClear) shows only while the field has text; it
+   replaces the native "x" (which phone browsers don't draw anyway), so
+   that one is hidden everywhere to keep the look the same at every size. */
+#search:placeholder-shown + #searchClear{ display:none; }
+#search::-webkit-search-cancel-button{ -webkit-appearance:none; appearance:none; display:none; }
 /* Outlined buttons (Add to route, the round add, search, theme, Near
    you, Save as GPX…): the same fill while pressed. Not the Listen
    play/pause buttons ([data-listen]), which keep their own colours. */
