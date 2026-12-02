@@ -83,7 +83,13 @@ integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""><
 <label id="searchLabel" class="hidden sm:flex flex-1 sm:flex-initial min-w-0 relative">
 <span class="sr-only">Search stops</span>
 <input id="search" type="search" placeholder="Search a person, place or street&hellip;"
-class="w-full sm:w-[260px] h-10 sm:h-auto bg-raised border border-rule rounded-full px-4 py-0 sm:py-2.5 text-[16px] sm:text-[14px] placeholder:text-faint text-ink">
+class="w-full sm:w-[260px] h-10 sm:h-auto bg-raised border border-rule rounded-full pl-4 pr-10 py-0 sm:py-2.5 text-[16px] sm:text-[14px] placeholder:text-faint text-ink">
+<button id="searchClear" type="button" class="inline-flex absolute right-1.5 top-1/2 -translate-y-1/2 items-center justify-center w-7 h-7 rounded-full text-faint hover:text-muted transition-colors" aria-label="Clear search">
+<svg class="w-5 h-5" viewBox="0 0 24 24" aria-hidden="true">
+<circle cx="12" cy="12" r="10" fill="currentColor" />
+<path d="m15 9-6 6M9 9l6 6" fill="none" stroke="var(--ground)" stroke-width="2" stroke-linecap="round" />
+</svg>
+</button>
 </label>
 <button id="searchToggle" data-tooltip="Search" class="sm:hidden shrink-0 inline-flex items-center justify-center w-10 h-10 rounded-full border border-rule text-muted hover:text-ink hover:border-ink transition-colors" aria-label="Search" aria-expanded="false">
 <span id="searchToggleIcon" class="inline-flex items-center justify-center w-5 h-5">
