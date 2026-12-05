@@ -1140,7 +1140,7 @@
       web:'https://www.goldenhinde.co.uk/' },
 
     { id:'danson-house', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/North_Face_of_Danson_House_%2801%29.jpg/330px-North_Face_of_Danson_House_%2801%29.jpg', name:'Danson House', area:'Danson Park, Bexleyheath', pc:'DA6', cat:'grand', year:1766, era:'Built 1762&ndash;1766',
-      lat:51.455, lon:0.14, addr:'Danson Park, Bexleyheath, DA6 8HL',
+      lat:51.4564, lon:0.1184, addr:'Danson Park, Bexleyheath, DA6 8HL',
       text:'Danson House, a Palladian villa in the middle of Danson Park, near Welling, is one of the finest Georgian houses in south-east London. It was built in the 1760s for Sir John Boyd, a merchant whose fortune came from the sugar trade and from slavery, and designed by Sir Robert Taylor, who later became architect to the Bank of England. It is listed Grade I.\n\nThe Danson estate has a long history. It is first mentioned in an archbishop&rsquo;s survey of 1284, as land at Densynton held by seven tenants. The manor of Bexley passed to Henry VIII, and remained a royal estate until James I sold it. In 1622 it was bought by the historian William Camden, who gave it to Oxford University to pay for a professorship of history. In 1695 the estate was sold into private hands, and from 1699 it was the home of John Styleman, a director of the East India Company, and then of John Selwyn, a royal courtier, who enlarged it, with a mansion, an icehouse, water gardens and an ornamental Chinese temple.\n\nIn 1753 the estate was bought by John Boyd, a wealthy merchant, the son of a sugar planter from St Kitts in the Caribbean. His family&rsquo;s wealth came from plantations worked by enslaved Africans, and he was also involved in the slave trade. He pulled down the old house and commissioned Taylor to design a new villa, built in the 1760s, in an elegant classical style, with a central staircase lit from above and beautiful rooms decorated with paintings and plasterwork celebrating love and marriage, made for his second wife. He also had the park landscaped, with a large lake, by the designer Nathaniel Richmond.\n\nLater owners included the Johnston family, and in the twentieth century the estate was bought by Bexley Council, which opened the park to the public in 1925. During and after the Second World War, the house was used for various purposes, but it fell into decay, and by the 1990s it was a roofless ruin on the list of buildings at risk.\n\nIt was rescued by English Heritage, which restored it carefully, and it reopened in 2005, managed by the Bexley Heritage Trust. Its restored rooms, including the dining room, the library with its organ, and the octagonal salon, show how a wealthy Georgian family lived, while the park around it, with its lake and boating, is one of the most popular in south-east London.',
       short:'A Palladian villa built for a West India sugar merchant, centred on a gilded octagonal salon. Once London&rsquo;s most at-risk significant building, it reopened after restoration in 2005.',
       refs:['https://en.wikipedia.org/wiki/Danson_House', 'https://historicengland.org.uk/listing/the-list/list-entry/1064225'],
@@ -6114,5 +6114,68 @@
       lat:51.4857, lon:0.0996, addr:'282 Plumstead High Street, SE18 1JT',
       text:'The Plume of Feathers is an early 18th-century building on Plumstead High Street, facing [[st-nicholas-plumstead|St Nicholas&rsquo;s church]] at the heart of the old village of Plumstead. It is listed Grade II.\n\nThe listing describes a two-storey house with an attic under a steep, rounded mansard roof and two gabled dormers, with an early 19th-century extension to the left whose upper floor has a bowed oriel window. At the back the roof sweeps down low, and a weatherboarded lean-to shed stands at the side.\n\nInside it is now one room with a raised area at the back and a large south-facing garden. After a long closure it reopened in May 2026 as the Plume Bar &amp; Grill, serving mainly Punjabi food, so check before visiting expecting a traditional pub.',
       short:'A Grade II listed inn of the early 1700s at the heart of old Plumstead village, opposite St Nicholas&rsquo;s church. It reopened in 2026 as the Plume Bar &amp; Grill.',
-      refs:['https://historicengland.org.uk/listing/the-list/list-entry/1358995', 'https://camra.org.uk/pubs/plume-bar-grill-plumstead-158641'] }
+      refs:['https://historicengland.org.uk/listing/the-list/list-entry/1358995', 'https://camra.org.uk/pubs/plume-bar-grill-plumstead-158641'] },
+
+    { id:'danson-stables', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Danson_Stables_%28South_Face_-_01%29.jpg/330px-Danson_Stables_%28South_Face_-_01%29.jpg', name:'Danson Stables', area:'Danson Park, Bexleyheath', pc:'DA6', cat:'pub', year:1760, era:'Built 1760; a pub since 1997',
+      lat:51.4579, lon:0.1177, addr:'Danson Park, DA6 8HL',
+      text:'Danson Stables is the stable block built in 1760 for [[danson-house|Danson House]], the Palladian villa at the heart of Danson Park. The horses have long gone, and in 1997 the building was converted into a pub.\n\nIt sits in parkland just west of the house. In the evening only the Danson Road entrance to the park is open, so it is easiest to reach by day.',
+      short:'The 1760 stable block of the Palladian Danson House, turned into a pub in 1997.',
+      refs:['https://camra.org.uk/pubs/danson-stables-bexleyheath-119896'] },
+
+    { id:'crook-log-bexleyheath', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/The_Crook_Log_-_geograph.org.uk_-_3910570.jpg/330px-The_Crook_Log_-_geograph.org.uk_-_3910570.jpg', name:'The Crook Log, Bexleyheath', area:'Crook Log, Bexleyheath', pc:'DA6', cat:'pub', year:1750, era:'18th century',
+      lat:51.4592, lon:0.1263, addr:'Crook Log, DA6 8AE',
+      text:'The Crook Log is an 18th-century coaching inn, listed Grade II, in the part of Bexleyheath known as Crook Log. It was once called the Fox and Hounds.\n\nHistoric England describes a two-storey building of painted brick with a tiled roof, two canted bay windows on the ground floor, a doorway with a fanlight under a hood on carved brackets, and a weatherboarded outhouse to the east with decorative bargeboards on its gable.\n\nIt is now a Toby Carvery and reopened after a makeover in July 2024.',
+      short:'A Grade II listed 18th-century coaching inn, once called the Fox and Hounds. It is now a Toby Carvery.',
+      refs:['https://historicengland.org.uk/listing/the-list/list-entry/1359408', 'https://camra.org.uk/pubs/crook-log-bexleyheath-119895'] },
+
+    { id:'george-bexley', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/The_George%2C_Bexley_-_geograph.org.uk_-_3919307.jpg/330px-The_George%2C_Bexley_-_geograph.org.uk_-_3919307.jpg', name:'The George, Bexley', area:'Bexley High Street, Bexley', pc:'DA5', cat:'pub', year:1878, era:'18th-century inn, rebuilt 1878',
+      lat:51.4416, lon:0.1503, addr:'74 High Street, Bexley, DA5 1AJ',
+      text:'The George is one of the old inns of Bexley village on the high street. CAMRA records it as an 18th-century pub, rebuilt in 1878.\n\nFrom 1891 it belonged to the brewers Whitbread for about a hundred years, and it later spent time as one of their Hogshead ale houses. Inside it has a U-shaped room with painted wood panelling and bare brick, and it is now run by Greene King.',
+      short:'An 18th-century pub on Bexley village high street, rebuilt in 1878 and run by Whitbread for about a century from 1891.',
+      refs:['https://camra.org.uk/pubs/george-bexley-119872'],
+      web:'https://www.greeneking.co.uk/pubs/kent/george' },
+
+    { id:'great-southern-gipsy-hill', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/Gipsy_Hill_Tavern%2C_Gipsy_Hill_-_geograph.org.uk_-_4607307.jpg/330px-Gipsy_Hill_Tavern%2C_Gipsy_Hill_-_geograph.org.uk_-_4607307.jpg', name:'The Great Southern, Gipsy Hill', area:'Gipsy Hill', pc:'SE19', cat:'pub', year:1850, era:'Built mid-1800s',
+      lat:51.4239, lon:-0.0838, addr:'79 Gipsy Hill, SE19 1QH',
+      text:'This big, imposing building on Gipsy Hill dates from the mid-1800s. For most of its life it was the Gipsy Hill Tavern.\n\nIts interior has since been knocked through into one large room, and it reopened as the Great Southern, a family-friendly pub with food.',
+      short:'An imposing mid-Victorian pub halfway up Gipsy Hill, for most of its life the Gipsy Hill Tavern.',
+      refs:['https://camra.org.uk/pubs/great-southern-gipsy-hill-158678'],
+      web:'https://www.thegreatsouthernpub.co.uk/' },
+
+    { id:'hope-west-norwood', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/The_Hope%2C_West_Norwood_-_geograph.org.uk_-_5663489.jpg/330px-The_Hope%2C_West_Norwood_-_geograph.org.uk_-_5663489.jpg', name:'The Hope, West Norwood', area:'Norwood High Street, West Norwood', pc:'SE27', cat:'pub', year:1840, era:'Dates from 1840',
+      lat:51.4308, lon:-0.1019, addr:'49 Norwood High Street, SE27 9JS',
+      text:'The Hope is an old-style local on Norwood High Street, dating from 1840, and was for many years a Young&rsquo;s pub.\n\nInside, the bar sits in the middle of a single room, refurbished in 2015. Behind is a walled, terraced garden with covered seating, a fish pond and its own function room.',
+      short:'A traditional former Young&rsquo;s pub on Norwood High Street, dating from 1840, with a walled, terraced beer garden and a fish pond.',
+      refs:['https://camra.org.uk/pubs/hope-west-norwood-158736'] },
+
+    { id:'jolly-sailor-south-norwood', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/The_Jolly_Sailor%2C_South_Norwood_-_geograph.org.uk_-_2470531.jpg/330px-The_Jolly_Sailor%2C_South_Norwood_-_geograph.org.uk_-_2470531.jpg', name:'The Jolly Sailor, South Norwood', area:'High Street, South Norwood', pc:'SE25', cat:'pub', year:1810, era:'Inn on this site from 1810',
+      lat:51.3993, lon:-0.0746, addr:'64 High Street, SE25 6EB',
+      text:'The Jolly Sailor stands in the middle of South Norwood&rsquo;s high street, on the site of the Jolly Sailor Inn of 1810. CAMRA records that inn as South Norwood&rsquo;s first public building.\n\nToday&rsquo;s single-bar pub is a later building, with a high ceiling and tall windows that make it light inside. It closed for three years and reopened on 9 February 2023.',
+      short:'A pub on the site of the Jolly Sailor Inn of 1810, which CAMRA records as South Norwood&rsquo;s first public building. It reopened in 2023 after three years closed.',
+      refs:['https://camra.org.uk/pubs/jolly-sailor-south-norwood-141606'],
+      web:'https://www.thejollysailorsouthnorwood.co.uk/' },
+
+    { id:'park-tavern-penge', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/The_Park_Tavern%2C_Penge_-_geograph.org.uk_-_4607402.jpg/330px-The_Park_Tavern%2C_Penge_-_geograph.org.uk_-_4607402.jpg', name:'The Park Tavern, Penge', area:'Station Road, Penge', pc:'SE20', cat:'pub', year:1872, era:'Built early 1870s; closed 2015',
+      lat:51.4191, lon:-0.0549, addr:'1 Station Road, SE20 7BE',
+      text:'The Park Tavern was built in the early 1870s beside what is now Penge East station (called Penge Lane, then just Penge, until 1923), to serve both local people and visitors to the Crystal Palace Park nearby. Its odd wedge shape comes from the railway sidings that served a coal yard behind it, and Station Road was then called Trinity Road, after a mission house that stood opposite.\n\nIn 1877 the pub was used for the first inquest into the death of Harriet Staunton, in nearby Mosslea Road. The Penge murder case that followed became notorious, and its trial was widely criticised.\n\nIn 1982 local young people from the Coal Yard Youth Group and the Orchard Lodge centre painted a mural on the pub showing it in Victorian times, with the Crystal Palace behind; it is still there. The pub was renamed Hollywood East in 2008, after the station, and closed for good at the start of 2015.',
+      short:'A wedge-shaped 1870s pub by Penge East station, where the inquest into the 1877 murder of Harriet Staunton opened. Closed since 2015, it still has a 1982 mural of the Victorian pub and the Crystal Palace.',
+      refs:['https://camra.org.uk/pubs/hollywood-east-penge-128182'] },
+
+    { id:'prince-regent-herne-hill', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/The_Prince_Regent%2C_Herne_Hill_-_geograph.org.uk_-_4607245.jpg/330px-The_Prince_Regent%2C_Herne_Hill_-_geograph.org.uk_-_4607245.jpg', name:'The Prince Regent, Herne Hill', area:'Dulwich Road, Herne Hill', pc:'SE24', cat:'pub', year:1890, era:'Rebuilt 1890',
+      lat:51.4538, lon:-0.1065, addr:'69 Dulwich Road, SE24 0NJ',
+      text:'The Prince Regent stands on the corner of Dulwich Road opposite Brockwell Park, and is named after the future George IV. A watercolour of about 1880 shows the earlier pub with the River Effra running in front of it, crossed by a causeway with wooden railings.\n\nThe present building went up in 1890. Its elaborate front has patterned brickwork, a large painted corner panel and a statue of the Prince Regent himself.\n\nInside, a wood and glass screen divides the bar into two rooms, and a large brewery mirror shows it was once a Truman&rsquo;s pub.',
+      short:'A Victorian corner pub opposite Brockwell Park, rebuilt in 1890, with a statue of the Prince Regent on its front. The River Effra once ran past its door.',
+      refs:['https://camra.org.uk/pubs/prince-regent-herne-hill-158718', 'https://boroughphotos.org/lambeth/?p=37082', 'https://boroughphotos.org/lambeth/?p=39588'] },
+
+    { id:'royal-oak-bexleyheath', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/The_Royal_Oak%2C_Bexleyheath_%28geograph_4640939%29.jpg/330px-The_Royal_Oak%2C_Bexleyheath_%28geograph_4640939%29.jpg', name:'The Royal Oak (Polly Clean Stairs)', area:'Mount Road, Bexleyheath', pc:'DA6', cat:'pub', year:1820, era:'Early 19th century',
+      lat:51.4525, lon:0.1279, addr:'Mount Road, DA6 8HS',
+      text:'The Royal Oak is a small early 19th-century pub on Mount Road, listed Grade II, and known locally by its nickname, Polly Clean Stairs.\n\nHistoric England describes a two-storey building with a weatherboarded front and brick sides, sash windows upstairs and a porch on brackets with a sloping cat-slide roof.\n\nInside there is an L-shaped bar under a beamed ceiling, and a large garden facing south and west.',
+      short:'A weatherboarded, Grade II listed country pub of the early 1800s, known locally as Polly Clean Stairs.',
+      refs:['https://historicengland.org.uk/listing/the-list/list-entry/1064234', 'https://camra.org.uk/pubs/royal-oak-bexleyheath-119897'] },
+
+    { id:'three-blackbirds-bexley', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/The_Three_Blackbirds%2C_Bexley_-_geograph.org.uk_-_4640645.jpg/330px-The_Three_Blackbirds%2C_Bexley_-_geograph.org.uk_-_4640645.jpg', name:'The Three Blackbirds, Blendon', area:'Blendon Road, Bexley', pc:'DA5', cat:'pub', year:1750, era:'18th century',
+      lat:51.4483, lon:0.1214, addr:'118 Blendon Road, DA5 1BX',
+      text:'The Three Blackbirds is an 18th-century pub on Blendon Road. It was originally owned by the owners of Blendon Hall, a country house nearby.\n\nThe pub was extended in the late Victorian years and again in 1983, and the brewers Charrington bought it in 1941. It is now a chain dining pub.',
+      short:'An 18th-century pub at Blendon, first owned by the owners of Blendon Hall, extended in Victorian times and again in 1983.',
+      refs:['https://camra.org.uk/pubs/three-blackbirds-bexley-119873'] }
   ];
