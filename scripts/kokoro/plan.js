@@ -90,7 +90,10 @@ function wanted(stop) {
 
 fs.rmSync(WORK, { recursive: true, force: true });
 const counts = {};
-const sentences = (t) => t.split(/(?<=[.!?])\s+(?=[A-Z‘“"0-9])/).join('\n');
+// Split into one sentence per line, but not after an initial (E. C. Christmas,
+// W. H. Auden, J.R.R. Tolkien): a lone "C." makes Kokoro produce a stray
+// sound. "I" is left out so "James I. A popular…" still ends a sentence.
+const sentences = (t) => t.split(/(?<![\s(.][A-HJ-Z]\.)(?<=[.!?])\s+(?=[A-Z‘“"0-9])/).join('\n');
 
 if (AREAS) {
   // Area intros from areas.js: the name, then the overview and history as
