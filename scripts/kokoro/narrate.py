@@ -216,6 +216,8 @@ def southern(kokoro, sentence):
 # ("Here." came out as "hereee"), so it's said quicker with no stop.
 LINE_OVERRIDE = {
     "Here.": ("hˈiə", 1.4),  # the-line-here, the "Here 24,859" sign
+    # At the normal pace the title's last word came out as "Muse-ee-ent".
+    "Horniman Museum.": ("hˈɔːnɪmən mjuːzˈiəm", 1.2),
 }
 
 
