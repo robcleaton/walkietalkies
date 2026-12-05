@@ -5368,5 +5368,40 @@
     "file": "kokoro/woolwich/ypres-milestone-shooters-hill.mp3",
     "fileHash": "8279c44d197ceeba",
     "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "lee-road-villas": {
+    "file": "kokoro/blackheath/lee-road-villas.mp3",
+    "fileHash": "d4b4cb6142a17995",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "camberwell-new-road-terraces": {
+    "file": "kokoro/camberwell/camberwell-new-road-terraces.mp3",
+    "fileHash": "3f4f6a635327a2f5",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "urlwin-street-camberwell": {
+    "file": "kokoro/camberwell/urlwin-street-camberwell.mp3",
+    "fileHash": "a72cbb1fd02bd96c",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "dulwich-village-street": {
+    "file": "kokoro/dulwich/dulwich-village-street.mp3",
+    "fileHash": "ed727ff6deb7e755",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "hyde-vale-greenwich": {
+    "file": "kokoro/greenwich/hyde-vale-greenwich.mp3",
+    "fileHash": "bce72b38fb798dfb",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "king-george-street-greenwich": {
+    "file": "kokoro/greenwich/king-george-street-greenwich.mp3",
+    "fileHash": "641716dab7954426",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "royal-hill-greenwich": {
+    "file": "kokoro/greenwich/royal-hill-greenwich.mp3",
+    "fileHash": "84278e85554f3fe0",
+    "fileVoice": "kokoro-v1.0/bf_alice"
   }
 }
