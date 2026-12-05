@@ -5198,5 +5198,55 @@
     "file": "kokoro/woolwich/plume-of-feathers-plumstead.mp3",
     "fileHash": "ad0ee06d0c443bb8",
     "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "george-bexley": {
+    "file": "kokoro/bexley/george-bexley.mp3",
+    "fileHash": "aded728d73f04991",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "three-blackbirds-bexley": {
+    "file": "kokoro/bexley/three-blackbirds-bexley.mp3",
+    "fileHash": "b69a6fae2b3958be",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "crook-log-bexleyheath": {
+    "file": "kokoro/bexleyheath/crook-log-bexleyheath.mp3",
+    "fileHash": "5ab9bdf79bf73104",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "danson-stables": {
+    "file": "kokoro/bexleyheath/danson-stables.mp3",
+    "fileHash": "c746d0fab7348f70",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "royal-oak-bexleyheath": {
+    "file": "kokoro/bexleyheath/royal-oak-bexleyheath.mp3",
+    "fileHash": "f4ba3b62b6665864",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "great-southern-gipsy-hill": {
+    "file": "kokoro/gipsy-hill/great-southern-gipsy-hill.mp3",
+    "fileHash": "45913c8d7c2a8956",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "prince-regent-herne-hill": {
+    "file": "kokoro/herne-hill/prince-regent-herne-hill.mp3",
+    "fileHash": "a7da0ab045a4526e",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "park-tavern-penge": {
+    "file": "kokoro/penge/park-tavern-penge.mp3",
+    "fileHash": "cb4349af40bf7757",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "jolly-sailor-south-norwood": {
+    "file": "kokoro/south-norwood/jolly-sailor-south-norwood.mp3",
+    "fileHash": "ee4095662210511a",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "hope-west-norwood": {
+    "file": "kokoro/west-norwood/hope-west-norwood.mp3",
+    "fileHash": "ce68322ecc69a7e7",
+    "fileVoice": "kokoro-v1.0/bf_alice"
   }
 }
