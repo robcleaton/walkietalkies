@@ -674,7 +674,7 @@
 
     { id:'the-line-here', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/Here_24%2C859_-_artwork_%28looking_north%29.jpg/330px-Here_24%2C859_-_artwork_%28looking_north%29.jpg', name:'&ldquo;Here&rdquo;', area:'Olympian Way, Greenwich Peninsula', pc:'SE10', cat:'art', year:2013, era:'Installed 2013',
       lat:51.5031, lon:-0.0014, addr:'Olympian Way, SE10',
-      text:'A standard UK road sign reading &ldquo;Here 24,859&rdquo; &mdash; the number is the distance in miles you&rsquo;d travel straight down through the earth and back up the other side to reach this exact point again.\n\nIt sits almost exactly on the Greenwich Meridian itself, making it one of the few public artworks in London placed right on it.',
+      text:'A standard UK road sign reading &ldquo;Here 24,859&rdquo; &mdash; the number is the distance in miles you&rsquo;d travel all the way round the world to arrive back at this exact point again.\n\nIt sits almost exactly on the Greenwich Meridian itself, making it one of the few public artworks in London placed right on it.',
       short:'A road sign reading &ldquo;Here 24,859&rdquo; &mdash; the distance in miles round the world and back to this exact spot, which sits almost on the Greenwich Meridian itself.',
       refs:['https://en.wikipedia.org/wiki/Here_(sculpture)'] },
 

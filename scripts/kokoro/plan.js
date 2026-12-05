@@ -92,8 +92,9 @@ fs.rmSync(WORK, { recursive: true, force: true });
 const counts = {};
 // Split into one sentence per line, but not after an initial (E. C. Christmas,
 // W. H. Auden, J.R.R. Tolkien): a lone "C." makes Kokoro produce a stray
-// sound. "I" is left out so "James I. A popular…" still ends a sentence.
-const sentences = (t) => t.split(/(?<![\s(.][A-HJ-Z]\.)(?<=[.!?])\s+(?=[A-Z‘“"0-9])/).join('\n');
+// sound. A monarch's numeral still ends a sentence ("James I. A popular…",
+// "George V. The…"), as does any lone "I".
+const sentences = (t) => t.split(/(?<!(?<!(?:George|Henry|Edward|William|Charles|James|Richard|Elizabeth|Mary|Anne)\s?)(?:^|[\s(.])[A-HJ-Z]\.)(?<=[.!?])\s+(?=[A-Z‘“"0-9])/).join('\n');
 
 if (AREAS) {
   // Area intros from areas.js: the name, then the overview and history as
