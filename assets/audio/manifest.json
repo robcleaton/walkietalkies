@@ -5488,5 +5488,30 @@
     "file": "kokoro/woolwich/royal-brass-foundry.mp3",
     "fileHash": "1e476e6b649e1cea",
     "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "clr-james-plaque": {
+    "file": "kokoro/herne-hill/clr-james-plaque.mp3",
+    "fileHash": "d11f51ba4d0f0c92",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "olive-morris-plaque": {
+    "file": "kokoro/herne-hill/olive-morris-plaque.mp3",
+    "fileHash": "fde49a8973ee1cb9",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "sam-king-plaque": {
+    "file": "kokoro/herne-hill/sam-king-plaque.mp3",
+    "fileHash": "9e435f6312ee00c5",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "jah-shaka": {
+    "file": "kokoro/new-cross/jah-shaka.mp3",
+    "fileHash": "c6302d344dc27494",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "celestial-church-peckham": {
+    "file": "kokoro/peckham/celestial-church-peckham.mp3",
+    "fileHash": "c2c9197da92118f3",
+    "fileVoice": "kokoro-v1.0/bf_alice"
   }
 }
