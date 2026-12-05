@@ -4631,7 +4631,7 @@
   },
   "shad-thames": {
     "file": "kokoro/bermondsey/shad-thames.mp3",
-    "fileHash": "9baf905ab6656930",
+    "fileHash": "e091ff9f45eb4c26",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "lant-street": {
@@ -5247,6 +5247,126 @@
   "hope-west-norwood": {
     "file": "kokoro/west-norwood/hope-west-norwood.mp3",
     "fileHash": "ce68322ecc69a7e7",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "clink-cannon-bollard": {
+    "file": "kokoro/bankside/clink-cannon-bollard.mp3",
+    "fileHash": "8454b9d8dae749c6",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "sarsons-vinegar-factory": {
+    "file": "kokoro/bermondsey/sarsons-vinegar-factory.mp3",
+    "fileHash": "0edf7d4a0418dec0",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "coal-tax-post-bexley": {
+    "file": "kokoro/bexley/coal-tax-post-bexley.mp3",
+    "fileHash": "edf0a6a884a6f836",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "st-john-the-evangelist-bexley": {
+    "file": "kokoro/bexley/st-john-the-evangelist-bexley.mp3",
+    "fileHash": "cc2590b5bd3f69e7",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "holland-distillery-deptford": {
+    "file": "kokoro/deptford/holland-distillery-deptford.mp3",
+    "fileHash": "f1f79f61fbc79b48",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "manze-deptford": {
+    "file": "kokoro/deptford/manze-deptford.mp3",
+    "fileHash": "89a2a2288fe8d016",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "liphook-crescent-folly": {
+    "file": "kokoro/forest-hill/liphook-crescent-folly.mp3",
+    "fileHash": "b65f1a7448039088",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "hyde-vale-fountain": {
+    "file": "kokoro/greenwich/hyde-vale-fountain.mp3",
+    "fileHash": "3599bbbdbb0f203f",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "herne-hill-baptist-church": {
+    "file": "kokoro/herne-hill/herne-hill-baptist-church.mp3",
+    "fileHash": "267a583c3eb0bd9e",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "ladywell-water-tower": {
+    "file": "kokoro/lewisham/ladywell-water-tower.mp3",
+    "fileHash": "80c04d7b2cdcab2f",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "rileys-lewisham-billiard-hall": {
+    "file": "kokoro/lewisham/rileys-lewisham-billiard-hall.mp3",
+    "fileHash": "66c066278ae9c72e",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "new-cross-vent-column": {
+    "file": "kokoro/new-cross/new-cross-vent-column.mp3",
+    "fileHash": "fa2ff468086affb6",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "canal-grove-lamp": {
+    "file": "kokoro/peckham/canal-grove-lamp.mp3",
+    "fileHash": "d1764e179ccbfafd",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "penge-cattle-trough": {
+    "file": "kokoro/penge/penge-cattle-trough.mp3",
+    "fileHash": "db37607d6a44d031",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "penge-congregational-church": {
+    "file": "kokoro/penge/penge-congregational-church.mp3",
+    "fileHash": "233dbf53b6c52307",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "st-john-the-evangelist-penge": {
+    "file": "kokoro/penge/st-john-the-evangelist-penge.mp3",
+    "fileHash": "9e20f396de503e0e",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "rotherhithe-deptford-boundary-stone": {
+    "file": "kokoro/rotherhithe/rotherhithe-deptford-boundary-stone.mp3",
+    "fileHash": "c7f9682ce2e94d65",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "rotherhithe-tunnel-air-shaft": {
+    "file": "kokoro/rotherhithe/rotherhithe-tunnel-air-shaft.mp3",
+    "fileHash": "639e6ebc414dc4e6",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "rotherhithe-tunnel": {
+    "file": "kokoro/rotherhithe/rotherhithe-tunnel.mp3",
+    "fileHash": "690872f6da41bfc4",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "kennedys-south-norwood": {
+    "file": "kokoro/south-norwood/kennedys-south-norwood.mp3",
+    "fileHash": "b37d59cd02c02ded",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "st-marks-south-norwood": {
+    "file": "kokoro/south-norwood/st-marks-south-norwood.mp3",
+    "fileHash": "f15ac35d66a34a04",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "west-norwood-congregational-chapel": {
+    "file": "kokoro/west-norwood/west-norwood-congregational-chapel.mp3",
+    "fileHash": "e0e90e5ee9f41e65",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "woolwich-steam-factory": {
+    "file": "kokoro/woolwich/woolwich-steam-factory.mp3",
+    "fileHash": "b9f5ca4f3e2d5353",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "ypres-milestone-shooters-hill": {
+    "file": "kokoro/woolwich/ypres-milestone-shooters-hill.mp3",
+    "fileHash": "8279c44d197ceeba",
     "fileVoice": "kokoro-v1.0/bf_alice"
   }
 }

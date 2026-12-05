@@ -100,6 +100,7 @@ PRONOUNCE = {
     "Fani-Kayode": "Fanny Ka-yoh-day",  # Rotimi Fani-Kayode, the photographer
     # Feibusch: Kokoro's own FAY-buhsh is right, so no respelling.
     "Kossowski": "Kohsoffsky",  # koh-SOFF-skee, Adam Kossowski the ceramicist
+    "Liphook": "Lip-hook",  # LIP-hook, not LIF-ook (Liphook Crescent, Forest Hill)
     "Herzog": "Hertsog",  # HERT-sog, Herzog & de Meuron
     "Meuron": "Mur-ron",  # mur-ON, not MYOO-ron
     "Inam": "Inahm",  # in-AHM, Inam Bashir (Docklands bombing)
