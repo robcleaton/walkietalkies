@@ -3401,12 +3401,7 @@
   },
   "mayflower-departure-1620": {
     "file": "kokoro/rotherhithe/mayflower-departure-1620.mp3",
-    "fileHash": "052d51b46908e409",
-    "fileVoice": "kokoro-v1.0/bf_alice"
-  },
-  "mayflower": {
-    "file": "kokoro/rotherhithe/mayflower.mp3",
-    "fileHash": "982bff57985c22ae",
+    "fileHash": "a6a4a33128d7dfd8",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "nelson-house": {
@@ -3436,7 +3431,7 @@
   },
   "st-marys-rotherhithe": {
     "file": "kokoro/rotherhithe/st-marys-rotherhithe.mp3",
-    "fileHash": "c4587fb54478a9f3",
+    "fileHash": "0d93d1d339404617",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "thomas-coram": {
@@ -5187,6 +5182,21 @@
   "wowow-rye-lane-art-squat": {
     "file": "kokoro/peckham/wowow-rye-lane-art-squat.mp3",
     "fileHash": "679d4d0c90c0d25f",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "crown-blackheath": {
+    "file": "kokoro/blackheath/crown-blackheath.mp3",
+    "fileHash": "a531c468d466cb2f",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "mayflower-pub-rotherhithe": {
+    "file": "kokoro/rotherhithe/mayflower-pub-rotherhithe.mp3",
+    "fileHash": "b71422079c1d220e",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "plume-of-feathers-plumstead": {
+    "file": "kokoro/woolwich/plume-of-feathers-plumstead.mp3",
+    "fileHash": "ad0ee06d0c443bb8",
     "fileVoice": "kokoro-v1.0/bf_alice"
   }
 }
