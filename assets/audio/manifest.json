@@ -5483,5 +5483,10 @@
     "file": "kokoro/woolwich/woolwich-equitable.mp3",
     "fileHash": "6a5737b9739b4445",
     "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "royal-brass-foundry": {
+    "file": "kokoro/woolwich/royal-brass-foundry.mp3",
+    "fileHash": "1e476e6b649e1cea",
+    "fileVoice": "kokoro-v1.0/bf_alice"
   }
 }
