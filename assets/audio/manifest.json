@@ -5403,5 +5403,85 @@
     "file": "kokoro/greenwich/royal-hill-greenwich.mp3",
     "fileHash": "84278e85554f3fe0",
     "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "george-canning-camberwell": {
+    "file": "kokoro/camberwell/george-canning-camberwell.mp3",
+    "fileHash": "954aee10a83a9c53",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "nags-head-camberwell": {
+    "file": "kokoro/camberwell/nags-head-camberwell.mp3",
+    "fileHash": "1ff9a179e7aa6adc",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "bugle-horn-charlton": {
+    "file": "kokoro/charlton/bugle-horn-charlton.mp3",
+    "fileHash": "c5dda62918cf193b",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "wolfs-tavern-deptford": {
+    "file": "kokoro/deptford/wolfs-tavern-deptford.mp3",
+    "fileHash": "fa2a486478560821",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "admiral-hardy-greenwich": {
+    "file": "kokoro/greenwich/admiral-hardy-greenwich.mp3",
+    "fileHash": "15f60b0c5bb8b7ef",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "morden-arms-greenwich": {
+    "file": "kokoro/greenwich/morden-arms-greenwich.mp3",
+    "fileHash": "46d8e93703ddb4ec",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "olde-rose-crown-greenwich": {
+    "file": "kokoro/greenwich/olde-rose-crown-greenwich.mp3",
+    "fileHash": "1404c96d78754898",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "pelton-arms-greenwich": {
+    "file": "kokoro/greenwich/pelton-arms-greenwich.mp3",
+    "fileHash": "d9422b35247bb3a6",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "watsons-general-telegraph": {
+    "file": "kokoro/honor-oak/watsons-general-telegraph.mp3",
+    "fileHash": "83176a1262e246af",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "baring-hall-hotel": {
+    "file": "kokoro/lee/baring-hall-hotel.mp3",
+    "fileHash": "b9981ed107204a50",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "ship-whale-rotherhithe": {
+    "file": "kokoro/rotherhithe/ship-whale-rotherhithe.mp3",
+    "fileHash": "4f64b037c8ff1af9",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "red-lion-walworth": {
+    "file": "kokoro/walworth/red-lion-walworth.mp3",
+    "fileHash": "2423778b5b5446e9",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "dial-arch-woolwich": {
+    "file": "kokoro/woolwich/dial-arch-woolwich.mp3",
+    "fileHash": "dac46d2995d077d1",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "guard-house-woolwich": {
+    "file": "kokoro/woolwich/guard-house-woolwich.mp3",
+    "fileHash": "448189aea8c844c9",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "volunteer-plumstead": {
+    "file": "kokoro/woolwich/volunteer-plumstead.mp3",
+    "fileHash": "7509e7314817a5a8",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "woolwich-equitable": {
+    "file": "kokoro/woolwich/woolwich-equitable.mp3",
+    "fileHash": "6a5737b9739b4445",
+    "fileVoice": "kokoro-v1.0/bf_alice"
   }
 }
