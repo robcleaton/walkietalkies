@@ -6398,7 +6398,8 @@
       lat:51.4681, lon:-0.0861, addr:'123 Grove Lane, SE5 8BG',
       text:'The George Canning on Grove Lane is a 19th-century pub named after George Canning, Foreign Secretary and, in 1827, Prime Minister for only 119 days before he died in office.\n\nIt was comprehensively refurbished in 2023 and has a covered seating area at the front.',
       short:'A 19th-century pub named after George Canning, the Foreign Secretary who became Prime Minister for just 119 days before his death in 1827.',
-      refs:['https://camra.org.uk/pubs/george-canning-camberwell-158772'] },
+      refs:['https://camra.org.uk/pubs/george-canning-camberwell-158772'],
+      web:'https://www.craftunionpubs.com/pubs/george-canning-camberwell' },
 
     { id:'guard-house-woolwich', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/London-Woolwich%2C_Royal_Arsenal%2C_Main_Guard_House_01.jpg/330px-London-Woolwich%2C_Royal_Arsenal%2C_Main_Guard_House_01.jpg', name:'The Guard House, Royal Arsenal', area:'Royal Arsenal, Woolwich', pc:'SE18', cat:'pub', year:1788, era:'Built 1788',
       lat:51.492, lon:0.0692, addr:'No. 1 Street, Royal Arsenal, SE18 6GH',
