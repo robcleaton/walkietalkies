@@ -219,6 +219,7 @@ LINE_OVERRIDE = {
     # At the normal pace the title's last word came out as "Muse-ee-ent".
     "Horniman Museum.": ("hˈɔːnɪmən mjuːzˈiəm", 1.2),
 }
+TITLE_FAST = 1.2  # speed for titles ending in "Museum." (see render)
 
 
 def sections(path):
@@ -247,6 +248,10 @@ def render(kokoro, script, out):
     for i, sec in enumerate(sections(script)):
         for j, sentence in enumerate(sec):
             ph, speed = LINE_OVERRIDE.get(sentence) or (southern(kokoro, sentence), SPEED)
+            # A title ending in "Museum." at the normal pace comes out as
+            # "Muse-ee-ent"; quicker and with no full stop it ends "-um".
+            if i == 0 and j == 0 and sentence.endswith("Museum.") and sentence not in LINE_OVERRIDE:
+                ph, speed = ph.rstrip(". "), TITLE_FAST
             samples, rate = kokoro.create(ph, voice=VOICE, speed=speed,
                                           lang=LANG, is_phonemes=True)
             if sr is None:
