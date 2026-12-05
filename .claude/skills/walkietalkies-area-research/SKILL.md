@@ -36,7 +36,7 @@ The scripts use only the Python standard library, take the area's extent from Op
 ## The dataset
 
 - Notion database: **WalkieTalkies Stops**, parent page "WalkieTalkies". Data source ID: `01900b20-4657-4f8f-bd14-9fceaa29ec67` (`collection://01900b20-4657-4f8f-bd14-9fceaa29ec67`). If the person hands you a Notion link, fetch it once to confirm the ID hasn't changed.
-- In the project repo (`walkieTalkies`), `.env` holds `NOTION_TOKEN` / `NOTION_DATABASE_ID`, so the Notion API (`@notionhq/client`, already in `node_modules`) is a reliable alternative to the Notion MCP tools — especially for bulk writes and schema changes. Never print the token.
+- In the project repo (`walkieTalkies`), `.env` holds `NOTION_TOKEN` / `NOTION_DATABASE_ID`, so the Notion API (`@notionhq/client`, already in `node_modules`) is a reliable alternative to the Notion MCP tools — especially for bulk writes and schema changes. Never print the token. A write script kept in the scratchpad can't find the package on its own: run it from the repo root with `NODE_PATH=$PWD/node_modules node <script>`, and read `.env` yourself (`dotenv` isn't installed).
 - The site reads `data.js`, regenerated from Notion by `node scripts/export-from-notion.js`. Only commit/push when the person asks.
 - The repo's **stop-entries** skill (`.claude/skills/stop-entries`) is the detailed reference for a single stop's fields, the Wikimedia Commons image workflow and the verification checks — follow it when writing each page.
 
@@ -99,6 +99,10 @@ Propose the key, display name, blurb and postcodes first. Then run `npm run buil
 
    Also query under the area's **other names** (see "Areas with another name" below). Existing stops tagged only "Upper Norwood" never appeared on the Crystal Palace page.
 
+   **Count the existing stops by category before judging coverage.** A healthy total can hide a lopsided mix. Peckham had 64 stops, more than most areas, but 13 were art, film and TV entries, 8 were residents, 4 were pubs and **none were churches**, and its Grade II station was missing. List the counts per category and flag any category that is empty or thin for an area of that age and size. Report this to the person alongside the gaps.
+
+   **Check that existing pins match their addresses.** A wrong pin hides real gaps: "Peckham Rye Park & Common" was pinned at Peckham Rye station, about 1 km north of the park, so `nhle_listings.py` marked the listed station `[on site]` and it was missed. For each existing stop, compare the pin with its address (or OSM Nominatim) and propose a fix when they are more than about 200 m apart.
+
 2. **Read the area's own Wikipedia page end to end** — before any borough-wide list, which is consistently less complete (Brockley's own page named 40+ residents the Lewisham list omits). Go through the History section (a separate pass — see `references/history-events.md`), any landmarks/notable buildings section, the "Notable people" section (`references/people.md`), image captions, and footnote titles.
 
 3. **Run the three sweeps** — they find what the area page never mentions. The listed-buildings search (`nhle_listings.py`) is **required for every area**, including areas that already have stops — it's how 549 Lordship Lane, the Grade II Concrete House, was found missing after East Dulwich had been "done":
@@ -156,6 +160,7 @@ More than one Claude session may be working on the WalkieTalkies database at onc
 
 - **Look for other sessions first.** At the start, and before writing, run `ListAgents`. If another walkietalkies session is busy, message it with the area you're working on and agree who covers what.
 - **Agree duplicates before removing anything.** If you find a duplicate of another session's stop, message that session and agree which one stays before trashing or moving either page. Both sessions once removed their own copy of the RNVR stop at the same moment, leaving neither on the site.
+- **Narration uses one shared folder.** `plan.js` empties `scripts/kokoro/work/` every time it runs, so a second session planning its own clips stops yours partway (on 5 Dec 2026 a 54-clip run lost 40 clips this way). Message the other sessions before `run.sh`, and tell them when it's finished.
 - **Leave other sessions' work alone.** Don't commit, rebuild or regenerate audio for their stops without saying so. If a pronunciation fix makes you re-narrate one of their stops, tell them.
 
 ## Listed buildings across every area
@@ -164,7 +169,7 @@ Historic England's list is the one source that covers every area evenly, so chec
 
 - **When asked to check listed buildings, heritage or "what's missing" without a single area named**, or when starting research on any area, run `python3 scripts/nhle_listings.py --all-areas --new-only --out <scratch dir>/nhle` first. The summary table shows how many designations in each area have no stop near them; the per-area files list them with grade, postcode and Historic England link.
 - **Triage, don't bulk-add.** A busy area can show 100+ Grade II entries, mostly terraces. Shortlist every Grade I and II* entry, every scheduled monument, registered park and World Heritage Site, and Grade II entries with a story (their own Wikipedia article — cross-check `geosearch.py` — an early building method, a famous architect, a first of its kind, a pub or war memorial). Read the Historic England entry before writing; its "Reasons for designation" and "History" sections are good Sources.
-- **"Already on site" is a heuristic.** A stop within 50 m counts, so a plaque on the same corner can hide a different building; skim the hidden count when a famous building seems to be missing. Equally, a listed entry may match a stop by a different name (“NUMBER 549 AND GATE PIERS” is the Concrete House) — check before proposing a duplicate.
+- **"Already on site" is a heuristic.** A stop within 50 m counts, so a plaque on the same corner can hide a different building; skim the hidden count when a famous building seems to be missing. Read the `[on site: <id>]` ids in the full output (without `--new-only`): if the matched stop is about something else (Peckham Rye station matched `peckham-rye-park-common`), the listing is a gap and the stop's pin may be wrong. Equally, a listed entry may match a stop by a different name (“NUMBER 549 AND GATE PIERS” is the Concrete House) — check before proposing a duplicate.
 - **`[names stop: <id>]` is not "done".** It means a nearby stop's name sits inside the listing's name. Sometimes the stop covers it; often the listing is the bigger thing. Denmark Hill station was skipped because the Phoenix pub, its old booking hall, was already a stop; it got its own entry later. Ask whether the listing has a story the stop doesn't tell.
 - Use the postcode the script prints for the Postcode field, and the list entry URL in Sources. This applies to every stop that is on the list, including existing stops you edit: if a listed stop's Sources has no Historic England entry, add it.
 - **"Locally listed" is not "listed".** Council local lists, such as Anerley Town Hall's, aren't on the National Heritage List. Don't call those buildings Grade II, and don't expect `nhle_listings.py` to find them.
@@ -190,6 +195,7 @@ Each stop needs a photo no other stop uses. On Honor Oak's page, one street view
 - **If nothing unique exists, leave Image URL blank** and list the stop in your report for the person to photograph, rather than reusing a photo. (The site requires an image, so a blank one is a visible to-do, not a silent fudge.)
 - **A shared photo can mean a duplicate stop.** "dyson-plaque" and "sir-frank-watson-dyson", or "paragon" and "the-paragon-blackheath", share photos because they're the same subject entered twice — check before "fixing" the photo.
 - After writing, `python3 scripts/check_images.py --area "<Area>"` should list nothing involving the new stops.
+- **Look at the photo before using it.** A file named after the place is often of something else there: the first "Peckham Rye station" results were platforms and a passing train, and "Our Lady of Sorrows" was a memorial plaque inside. Download the 330px thumbnail and view it, and check its description, before writing it.
 - **Find photos by location, not only by name.** Commons' geosearch lists every photo taken near a point: `action=query&list=geosearch&gscoord=<lat>|<lon>&gsradius=60&gsnamespace=6`. Name searches missed the Rockhills gate piers; a 60 m geosearch found them.
 - **Pace Commons requests.** The API returns HTTP 429 after about a dozen quick searches. Leave about 4 seconds between requests, and wait about 20 seconds before retrying after a 429.
 
