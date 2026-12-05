@@ -197,7 +197,7 @@ node -e "
 const fs = require('fs');
 const src = fs.readFileSync('data.js', 'utf8');
 try { new Function(src); console.log('data.js OK'); } catch (e) { console.log('ERROR', e.message); }
-const STOPS = eval(src.match(/var STOPS = (\[[\s\S]*?\]);/)[1]);
+const STOPS = new Function(src + '; return STOPS;')();  // a regex on the array breaks on [[stop-links]] in text
 const REQUIRED = ['id','img','name','area','pc','cat','year','era','lat','lon','addr','text'];
 let bad = 0;
 STOPS.forEach(s => REQUIRED.forEach(f => { if (s[f]===undefined||s[f]===null||s[f]==='') { bad++; console.log('missing', f, 'on', s.id); } }));

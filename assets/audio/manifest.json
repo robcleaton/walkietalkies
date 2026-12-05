@@ -4946,7 +4946,7 @@
   },
   "st-johns-waterloo": {
     "file": "kokoro/south-bank/st-johns-waterloo.mp3",
-    "fileHash": "6568e5e66ebb8dfe",
+    "fileHash": "6125a29bc54b5695",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "citizens-house": {
@@ -5117,6 +5117,76 @@
   "perry-hill-catford": {
     "file": "kokoro/catford/perry-hill-catford.mp3",
     "fileHash": "9b5bc01982a913b0",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "flat-time-house": {
+    "file": "kokoro/peckham/flat-time-house.mp3",
+    "fileHash": "9064fadd438d248e",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "gasholder-no-13-old-kent-road": {
+    "file": "kokoro/peckham/gasholder-no-13-old-kent-road.mp3",
+    "fileHash": "67f3c8c3684ea01a",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "history-of-the-old-kent-road-mural": {
+    "file": "kokoro/peckham/history-of-the-old-kent-road-mural.mp3",
+    "fileHash": "fb7dcb44afc079bc",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "kentish-drovers-old-kent-road": {
+    "file": "kokoro/peckham/kentish-drovers-old-kent-road.mp3",
+    "fileHash": "86b8c8af0ea833fc",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "our-lady-of-sorrows-peckham": {
+    "file": "kokoro/peckham/our-lady-of-sorrows-peckham.mp3",
+    "fileHash": "926b8870ac6d686e",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "peckham-rye-station": {
+    "file": "kokoro/peckham/peckham-rye-station.mp3",
+    "fileHash": "5700258557c92850",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "sassoon-house-peckham": {
+    "file": "kokoro/peckham/sassoon-house-peckham.mp3",
+    "fileHash": "373d6498525a8704",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "white-horse-peckham-rye": {
+    "file": "kokoro/peckham/white-horse-peckham-rye.mp3",
+    "fileHash": "963e4bcd6eb61d13",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "theatre-peckham": {
+    "file": "kokoro/camberwell/theatre-peckham.mp3",
+    "fileHash": "53f4532305fa7460",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "desmonds-sitcom": {
+    "file": "kokoro/peckham/desmonds-sitcom.mp3",
+    "fileHash": "47c67cc0aeeecab8",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "peckham-1908-by-election": {
+    "file": "kokoro/peckham/peckham-1908-by-election.mp3",
+    "fileHash": "d79da0437fd929cc",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "peckham-rock-banksy": {
+    "file": "kokoro/peckham/peckham-rock-banksy.mp3",
+    "fileHash": "df1e06a812ba1b0f",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "spike-surplus-scheme": {
+    "file": "kokoro/peckham/spike-surplus-scheme.mp3",
+    "fileHash": "6a533286096b9588",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "wowow-rye-lane-art-squat": {
+    "file": "kokoro/peckham/wowow-rye-lane-art-squat.mp3",
+    "fileHash": "679d4d0c90c0d25f",
     "fileVoice": "kokoro-v1.0/bf_alice"
   }
 }

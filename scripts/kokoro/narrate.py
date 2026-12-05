@@ -98,7 +98,8 @@ PRONOUNCE = {
     "Lifschutz": "Lifshoots",  # LIF-shoots, Lifschutz Davidson Sandilands
     "Hawkins\\Brown": "Hawkins Brown",  # the architects; don't read the backslash
     "Fani-Kayode": "Fanny Ka-yoh-day",  # Rotimi Fani-Kayode, the photographer
-    "Feibusch": "Fybush",  # FY-bush, Hans Feibusch the muralist
+    # Feibusch: Kokoro's own FAY-buhsh is right, so no respelling.
+    "Kossowski": "Kohsoffsky",  # koh-SOFF-skee, Adam Kossowski the ceramicist
     "Herzog": "Hertsog",  # HERT-sog, Herzog & de Meuron
     "Meuron": "Mur-ron",  # mur-ON, not MYOO-ron
     "Inam": "Inahm",  # in-AHM, Inam Bashir (Docklands bombing)
@@ -146,6 +147,8 @@ def speakable(line):
             return year_words(y, decade=True) if y % 10 == 0 else m.group(0)
         return year_words(y)
     line = PRONOUNCE_RE.sub(lambda m: PRONOUNCE[m.group(1)], line)
+    # The Peckham art collective: its "!" marks would be read as exclamations.
+    line = line.replace("!Wowow!", "Wow-wow")
     line = REGNAL_RE.sub(lambda m: f"{m.group(1)} the {ORDINAL[ROMAN[m.group(2)]]}", line)
     line = GRADE_RE.sub(lambda m: "Grade " + ("one" if m.group(1) == "I" else "two") + ("-star" if m.group(2) else ""), line)
     line = YEAR_RE.sub(repl, line)
