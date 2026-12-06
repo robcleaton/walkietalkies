@@ -67,4 +67,10 @@ then add it to `PRONOUNCE` and regenerate with `plan.js --match=<word>`.
 - `plan.js` — writes scripts from `data.js` into `work/`.
 - `run.sh` — narrates `work/` and updates the manifest per area.
 - `update-manifest.js` — points manifest entries at the clips in `assets/audio/kokoro/`.
+- `upload.sh` — uploads the MP3s to the Cloudflare Pages project `walkietalkies-audio`
+  (https://walkietalkies-audio.pages.dev/), which the site plays them from. `run.sh`
+  calls it at the end. The MP3s aren't in git; only `manifest.json` is. Needs a
+  one-off `npx wrangler@3 login`.
+- `pages-functions/` — a Pages Function deployed with the audio so Range requests
+  (seeking, and Safari playback) get 206 Partial Content.
 - `phonemes.py` — shows how a word will be pronounced.

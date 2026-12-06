@@ -27,3 +27,7 @@ for d in "$HERE"/work/*/; do
   node "$HERE/update-manifest.js" "$ROOT"
 done
 echo "Done $(date +%H:%M)"
+
+# Send the clips to Cloudflare Pages, where the site plays them from.
+# A failed upload doesn't undo the narration: run upload.sh again later.
+"$HERE/upload.sh" || echo "!! Upload to Cloudflare failed: run scripts/kokoro/upload.sh"
