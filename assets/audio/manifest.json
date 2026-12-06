@@ -5963,5 +5963,10 @@
     "file": "kokoro/peckham/copeland-park.mp3",
     "fileHash": "68a0b3ce170e9204",
     "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "peckham-soul": {
+    "file": "kokoro/peckham/peckham-soul.mp3",
+    "fileHash": "af357fabe17920f7",
+    "fileVoice": "kokoro-v1.0/bf_alice"
   }
 }
