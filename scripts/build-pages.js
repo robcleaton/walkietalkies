@@ -261,12 +261,27 @@ function tourPage(tour) {
   return { path: pagePath, html };
 }
 
-// ---- 404: the homepage, not indexed ----
+// ---- 404: a small standalone page, not indexed ----
+// The site's head (fonts, styles, analytics) and logo, then "404" in the
+// middle and one link home. No app, data or map, so it loads at once.
 function notFoundPage() {
   html = template;
   replaceRe(/<title>[^<]*<\/title>/, '<title>Page not found | ' + SITE_NAME + '</title>');
   replaceRe(/<link rel="canonical" href="[^"]*">\n/, '<meta name="robots" content="noindex">\n');
-  return html;
+  replaceRe(/<link rel="stylesheet" href="https:\/\/unpkg\.com\/leaflet[^>]*>\n?/, '');
+  replaceRe(/<script defer src="https:\/\/unpkg\.com\/leaflet[^>]*><\/script>\n?/, '');
+  const head = html.slice(0, html.indexOf('</head>'));
+  const logo = /<a id="logoLink"[\s\S]*?<\/a>/.exec(html)[0].replace(/<h1 id="logoText"([^>]*)>([\s\S]*?)<\/h1>/, '<span id="logoText"$1>$2</span>');
+  // The header is fixed (styles.css), so the body's top padding goes and
+  // the content is centred in the whole viewport, with no scrolling.
+  return head + '</head>\n<body style="padding-top:0">\n' +
+    '<div class="h-[100dvh] overflow-hidden flex flex-col">\n' +
+    '<header class="border-b border-rule"><div class="mx-auto max-w-[1280px] px-5 sm:px-8 py-5 flex items-center">' + logo + '</div></header>\n' +
+    '<main id="main" class="flex-1 flex flex-col items-center justify-center text-center px-5">\n' +
+    '<h1 class="font-display tracking-[-0.02em] text-[120px] sm:text-[200px] leading-none">404</h1>\n' +
+    '<p class="font-serif text-[18px] sm:text-[20px] text-muted mt-4">Page not found</p>\n' +
+    '<a href="./" class="mt-8 inline-flex items-center text-[14px] font-semibold px-6 py-3 rounded-full bg-ink text-ground hover:opacity-90 transition-opacity">Back to the homepage</a>\n' +
+    '</main>\n</div>\n</body>\n</html>\n';
 }
 
 // Generated pages drop index.html's developer comments and indentation
