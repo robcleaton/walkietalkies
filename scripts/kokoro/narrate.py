@@ -65,6 +65,7 @@ PRONOUNCE = {
     "Croydon": "Croydn",  # Kroy-dn, not Kroy-don
     "Adshead": "Adz-hed",  # AD-z-hed
     "Goupil": "Goo-peel",  # goo-PEEL
+    "Iguanodon": "Ig-wah-no-don",  # ig-WAH-no-don
     "Cresy": "Creesy",  # CREE-see
     "László": "Lasslo",  # LASS-lo
     "Towneley": "Townlee",  # TOWN-lee
