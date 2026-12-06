@@ -6543,5 +6543,125 @@
     "file": "kokoro/rotherhithe/swedish-seamens-mission.mp3",
     "fileHash": "24efd686c56564b9",
     "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "andrew-gibb-shelter": {
+    "file": "kokoro/blackheath/andrew-gibb-shelter.mp3",
+    "fileHash": "2383f0e8c48f85ed",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "blackheath-jubilee-fountain": {
+    "file": "kokoro/blackheath/blackheath-jubilee-fountain.mp3",
+    "fileHash": "5e9d805c907ceb07",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "clarendon-hotel-blackheath": {
+    "file": "kokoro/blackheath/clarendon-hotel-blackheath.mp3",
+    "fileHash": "2cb49f7a34dabd6c",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "jack-cades-cavern": {
+    "file": "kokoro/blackheath/jack-cades-cavern.mp3",
+    "fileHash": "6e78742eec2c71cb",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "london-marathon-start": {
+    "file": "kokoro/blackheath/london-marathon-start.mp3",
+    "fileHash": "cde2b6993f698053",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "aged-pilgrims-home": {
+    "file": "kokoro/camberwell/aged-pilgrims-home.mp3",
+    "fileHash": "9ae5ac3eaf42d2e6",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "brunswick-park": {
+    "file": "kokoro/camberwell/brunswick-park.mp3",
+    "fileHash": "6dca00e36007b81e",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "burgess-park": {
+    "file": "kokoro/camberwell/burgess-park.mp3",
+    "fileHash": "2fb8781aaa8f10bf",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "camberwell-public-baths": {
+    "file": "kokoro/camberwell/camberwell-public-baths.mp3",
+    "fileHash": "f6e99b01c45c2bcd",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "cambridge-house-camberwell": {
+    "file": "kokoro/camberwell/cambridge-house-camberwell.mp3",
+    "fileHash": "b4efdfdbf5a343a9",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "champion-lodge": {
+    "file": "kokoro/camberwell/champion-lodge.mp3",
+    "fileHash": "1549f3ba6bd65e77",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "chumleigh-gardens": {
+    "file": "kokoro/camberwell/chumleigh-gardens.mp3",
+    "fileHash": "f486772a328e3036",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "mary-datchelor-school": {
+    "file": "kokoro/camberwell/mary-datchelor-school.mp3",
+    "fileHash": "0829f84b610b77dc",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "st-georges-wells-way-war-memorial": {
+    "file": "kokoro/camberwell/st-georges-wells-way-war-memorial.mp3",
+    "fileHash": "ed44ae8ddd40b32a",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "st-giles-circular-ward": {
+    "file": "kokoro/camberwell/st-giles-circular-ward.mp3",
+    "fileHash": "912521ce12a45a4a",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "all-saints-upper-norwood": {
+    "file": "kokoro/crystal-palace/all-saints-upper-norwood.mp3",
+    "fileHash": "983d830b239581f7",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "crystal-palace-high-level-station": {
+    "file": "kokoro/crystal-palace/crystal-palace-high-level-station.mp3",
+    "fileHash": "c2a6c8785752e1a5",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "festival-of-empire": {
+    "file": "kokoro/crystal-palace/festival-of-empire.mp3",
+    "fileHash": "9586bab82cc5ff0c",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "boyfield-street-estate": {
+    "file": "kokoro/elephant-and-castle/boyfield-street-estate.mp3",
+    "fileHash": "5523181c93c9d4af",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "elephant-castle-tube-station": {
+    "file": "kokoro/elephant-and-castle/elephant-castle-tube-station.mp3",
+    "fileHash": "5fcc062aaa94676b",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "london-college-of-communication": {
+    "file": "kokoro/elephant-and-castle/london-college-of-communication.mp3",
+    "fileHash": "5a193bfa13e0fb31",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "webber-row-estate": {
+    "file": "kokoro/elephant-and-castle/webber-row-estate.mp3",
+    "fileHash": "d3576e425c80898d",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "coombe-cliffe-conservatory": {
+    "file": "kokoro/forest-hill/coombe-cliffe-conservatory.mp3",
+    "fileHash": "89c12374a137bb55",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "stanstead-lodge": {
+    "file": "kokoro/forest-hill/stanstead-lodge.mp3",
+    "fileHash": "8fe215aac993b80d",
+    "fileVoice": "kokoro-v1.0/bf_alice"
   }
 }
