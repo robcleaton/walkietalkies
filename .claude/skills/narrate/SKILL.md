@@ -13,6 +13,14 @@ Clips go to `assets/audio/kokoro/<area>/<stop-id>.mp3`, and
 `assets/audio/manifest.json` points each stop at its clip. The site's Listen
 button plays whatever the manifest names.
 
+The MP3s are **not in git**. They are served from the Cloudflare Pages
+project `walkietalkies-audio` (https://walkietalkies-audio.pages.dev/, the
+`AUDIO_BASE` in `src/app/15-narration.js`). `run.sh` uploads them at the end
+with `scripts/kokoro/upload.sh`, which sends only new or changed files and
+deploys a small Pages Function (`scripts/kokoro/pages-functions/`) that makes
+seeking work. Only `manifest.json` is committed. Uploading needs a one-off
+`npx wrangler@3 login` (wrangler 4 needs Node 20; this machine has Node 18).
+
 ## 1. Check the data is current
 
 Narration reads the text in `data.js`, so pull from Notion first if the user
@@ -66,17 +74,19 @@ each area.
 
 ## 5. Check and report
 
-- `git status --short assets/audio` should show the new MP3s and a modified
+- `run.sh` should end with wrangler's "Deployment complete". If the upload
+  failed, run `scripts/kokoro/upload.sh` again; new clips won't play on the
+  site until it succeeds.
+- `git status --short assets/audio` should show only a modified
   `manifest.json`, with an entry for each planned stop.
 - Play one clip, or check its length with
   `ffprobe -v error -show_entries format=duration -of csv=p=0 <file>`. It
   should be roughly the stop's text at a calm reading pace, not a second or two.
-- Watch the size: `du -sh assets/audio`. The site is close to the 1 GB
-  GitHub Pages limit (audio is planned to move to Cloudflare R2), so tell
-  the user how much the new clips added and the new total.
+- Check a new clip is live: `curl -sI https://walkietalkies-audio.pages.dev/kokoro/<area>/<id>.mp3`
+  should return 200.
 
-Tell the user which stops were narrated, any you flagged in step 3, and the
-size. Don't commit or push unless the user asks.
+Tell the user which stops were narrated, any you flagged in step 3, and
+whether the upload succeeded. Don't commit or push unless the user asks.
 
 ## Redoing clips
 

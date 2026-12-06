@@ -10,3 +10,7 @@ scripts/kokoro/work/
 __pycache__/
 
 .claude/settings.local.json
+
+# Narration MP3s are served from Cloudflare Pages (scripts/kokoro/upload.sh),
+# not this site; only assets/audio/manifest.json is tracked.
+assets/audio/kokoro/

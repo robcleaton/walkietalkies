@@ -154,11 +154,14 @@
   var SIGNATURE_SRC = 'assets/signature.mp3?v=3'; // bump v when the file changes
   var inSignature = false; // narrationAudio is playing the signature, the clip comes next
 
+  var AUDIO_BASE = 'https://walkietalkies-audio.pages.dev/';
+
   function narrationSrc(id) {
     var f = narrationFiles[id];
-    // file is the clip's path under assets/audio (kokoro/<area>/<id>.mp3);
+    // file is the clip's path (kokoro/<area>/<id>.mp3). The MP3s are served
+    // from Cloudflare Pages (scripts/kokoro/upload.sh), not this site;
     // fileHash, a hash of the file itself, busts the cache when it changes.
-    return 'assets/audio/' + f.file + '?v=' + (f.fileHash || '');
+    return AUDIO_BASE + f.file + '?v=' + (f.fileHash || '');
   }
 
   function playNarration() {
