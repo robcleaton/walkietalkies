@@ -5513,5 +5513,185 @@
     "file": "kokoro/peckham/celestial-church-peckham.mp3",
     "fileHash": "c2c9197da92118f3",
     "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "artslav-kennington-cross": {
+    "file": "kokoro/kennington/artslav-kennington-cross.mp3",
+    "fileHash": "6e072fb1f639965a",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "city-guilds-art-school": {
+    "file": "kokoro/kennington/city-guilds-art-school.mp3",
+    "fileHash": "30418d1bf45cbdaa",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "cleaver-square": {
+    "file": "kokoro/kennington/cleaver-square.mp3",
+    "fileHash": "a5e2332f3b531fdc",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "durning-library": {
+    "file": "kokoro/kennington/durning-library.mp3",
+    "fileHash": "a3df662753d98c81",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "following-the-leader-vauxhall": {
+    "file": "kokoro/kennington/following-the-leader-vauxhall.mp3",
+    "fileHash": "d0d8a4595e7a1a2b",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "hanover-arms-kennington": {
+    "file": "kokoro/kennington/hanover-arms-kennington.mp3",
+    "fileHash": "3233007e5bf5ab29",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "imperial-court-kennington": {
+    "file": "kokoro/kennington/imperial-court-kennington.mp3",
+    "fileHash": "2112603a60c43d9e",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "kennington-common": {
+    "file": "kokoro/kennington/kennington-common.mp3",
+    "fileHash": "df64064a3c5157f1",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "kennington-park-shelter-1940": {
+    "file": "kokoro/kennington/kennington-park-shelter-1940.mp3",
+    "fileHash": "9dcc2dc60c0ee13c",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "kennington-park": {
+    "file": "kokoro/kennington/kennington-park.mp3",
+    "fileHash": "163bc04a74819b58",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "kennington-war-memorial": {
+    "file": "kokoro/kennington/kennington-war-memorial.mp3",
+    "fileHash": "49e48d79cdab399e",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "lambeth-magistrates-court": {
+    "file": "kokoro/kennington/lambeth-magistrates-court.mp3",
+    "fileHash": "dfad1b4c0306d98a",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "mc-and-sons-kennington": {
+    "file": "kokoro/kennington/mc-and-sons-kennington.mp3",
+    "fileHash": "f9f5bf87d063f26e",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "old-fire-station-kennington": {
+    "file": "kokoro/kennington/old-fire-station-kennington.mp3",
+    "fileHash": "796a12eacc300a1f",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "old-red-lion-kennington": {
+    "file": "kokoro/kennington/old-red-lion-kennington.mp3",
+    "fileHash": "9b4fc047fa95c887",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "oval-gasholders": {
+    "file": "kokoro/kennington/oval-gasholders.mp3",
+    "fileHash": "01972e43f7994ae8",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "prince-albert-model-cottages": {
+    "file": "kokoro/kennington/prince-albert-model-cottages.mp3",
+    "fileHash": "e995f79b5a44c79b",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "prince-of-wales-kennington": {
+    "file": "kokoro/kennington/prince-of-wales-kennington.mp3",
+    "fileHash": "97f13604ae829ba3",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "royal-vauxhall-tavern": {
+    "file": "kokoro/kennington/royal-vauxhall-tavern.mp3",
+    "fileHash": "6408b1fca659c6d0",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "st-anselms-kennington": {
+    "file": "kokoro/kennington/st-anselms-kennington.mp3",
+    "fileHash": "47abdafa589dc1e5",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "st-marks-kennington": {
+    "file": "kokoro/kennington/st-marks-kennington.mp3",
+    "fileHash": "8cbbb956e1424fe1",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "st-peters-vauxhall": {
+    "file": "kokoro/kennington/st-peters-vauxhall.mp3",
+    "fileHash": "48d344d58b793790",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "the-oval": {
+    "file": "kokoro/kennington/the-oval.mp3",
+    "fileHash": "4d3f57800cea6a1a",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "white-bear-kennington": {
+    "file": "kokoro/kennington/white-bear-kennington.mp3",
+    "fileHash": "10aaf18109e592aa",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "woodstock-court-kennington": {
+    "file": "kokoro/kennington/woodstock-court-kennington.mp3",
+    "fileHash": "b4e396a4c68976bb",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "abbey-arms-abbey-wood": {
+    "file": "kokoro/abbey-wood/abbey-arms-abbey-wood.mp3",
+    "fileHash": "bfbebf1231c2ec9d",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "bostall-estate": {
+    "file": "kokoro/abbey-wood/bostall-estate.mp3",
+    "fileHash": "95a5f58e7d845ba3",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "delight-sculpture-abbey-wood": {
+    "file": "kokoro/abbey-wood/delight-sculpture-abbey-wood.mp3",
+    "fileHash": "f24d817442f469aa",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "lesnes-abbey-woods": {
+    "file": "kokoro/abbey-wood/lesnes-abbey-woods.mp3",
+    "fileHash": "5daac0308250da57",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "lesnes-abbey": {
+    "file": "kokoro/abbey-wood/lesnes-abbey.mp3",
+    "fileHash": "3a4df81157b143f3",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "royal-arsenal-canal-lock": {
+    "file": "kokoro/thamesmead/royal-arsenal-canal-lock.mp3",
+    "fileHash": "e24c39db7145e616",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "southmere-lake": {
+    "file": "kokoro/thamesmead/southmere-lake.mp3",
+    "fileHash": "e4a04f17a76712f5",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "thamesmead-estate": {
+    "file": "kokoro/thamesmead/thamesmead-estate.mp3",
+    "fileHash": "ce86ffb76631e9c6",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "area:abbey-wood": {
+    "file": "kokoro/areas/abbey-wood.mp3",
+    "fileHash": "c9cca770c73c5c8f",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "area:kennington": {
+    "file": "kokoro/areas/kennington.mp3",
+    "fileHash": "d604b0ff11f89211",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "area:thamesmead": {
+    "file": "kokoro/areas/thamesmead.mp3",
+    "fileHash": "72b714606cbd592b",
+    "fileVoice": "kokoro-v1.0/bf_alice"
   }
 }

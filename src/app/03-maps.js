@@ -193,6 +193,57 @@
     });
   }
 
+  // Homepage map: every stop with coordinates, across all areas, as small
+  // dots coloured by category. Over a thousand pins, so they're drawn on a
+  // canvas (circleMarkers) rather than as DOM icons, and the map is only
+  // built once it scrolls near the viewport.
+  var homeMapEl = document.getElementById('homeMap');
+  var homeMap = null, homeMapWaiting = false;
+  function cssColor(c) {
+    var m = /^var\((--[\w-]+)\)$/.exec(c || '');
+    return m ? (getComputedStyle(document.documentElement).getPropertyValue(m[1]).trim() || '#888') : (c || '#888');
+  }
+  function buildHomeMap() {
+    if (homeMap || typeof L === 'undefined') return;
+    var mapped = STOPS.filter(function (s) {
+      return s.lat !== null && s.lat !== undefined && s.lon !== null && s.lon !== undefined;
+    });
+    if (!mapped.length) return;
+    homeMap = L.map(homeMapEl, { scrollWheelZoom: false, preferCanvas: true });
+    L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+      maxZoom: 19,
+      attribution: '&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>'
+    }).addTo(homeMap);
+    var colors = {};
+    mapped.forEach(function (s) {
+      if (!(s.cat in colors)) colors[s.cat] = cssColor((CATMARK[s.cat] || {}).color);
+      L.circleMarker([s.lat, s.lon], {
+        radius: 6, weight: 1.5, color: '#fff', fillColor: colors[s.cat], fillOpacity: 1
+      }).addTo(homeMap).bindPopup(function () { return stopPopHTML(s); }, { closeButton: false, className: 'map-pop-wrap' });
+    });
+    homeMap.fitBounds(mapped.map(function (s) { return [s.lat, s.lon]; }), { padding: [16, 16] });
+  }
+  function renderHomeMap(show) {
+    if (!homeMapEl) return;
+    homeMapEl.classList.toggle('hidden', !show);
+    if (!show) return;
+    if (homeMap) { homeMap.invalidateSize(); return; }
+    if (homeMapWaiting) return;
+    homeMapWaiting = true;
+    var start = function () {
+      // Leaflet's script is deferred; wait for it if the app got here first.
+      if (typeof L === 'undefined') { window.addEventListener('load', buildHomeMap, { once: true }); return; }
+      buildHomeMap();
+    };
+    if (!('IntersectionObserver' in window)) { start(); return; }
+    var io = new IntersectionObserver(function (entries) {
+      if (!entries.some(function (e) { return e.isIntersecting; })) return;
+      io.disconnect();
+      start();
+    }, { rootMargin: '300px' });
+    io.observe(homeMapEl);
+  }
+
   function renderAreaMap(stops) {
     var mapped = stops.filter(function (s) {
       return s.lat !== null && s.lat !== undefined && s.lon !== null && s.lon !== undefined;
