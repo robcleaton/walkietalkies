@@ -1041,7 +1041,7 @@
   },
   "david-rocastle": {
     "file": "kokoro/brockley/david-rocastle.mp3",
-    "fileHash": "3eef054b0ea6ef94",
+    "fileHash": "0c5de3049ce8af6c",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "gabrielle": {
@@ -2646,7 +2646,7 @@
   },
   "ian-wright": {
     "file": "kokoro/lewisham/ian-wright.mp3",
-    "fileHash": "02ab7c28bea95b5b",
+    "fileHash": "9a7852a20208c612",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "jude-law": {
@@ -5777,6 +5777,181 @@
   "thamesmead-on-screen": {
     "file": "kokoro/thamesmead/thamesmead-on-screen.mp3",
     "fileHash": "484a6ecb5950550a",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "rosendale-west-dulwich": {
+    "file": "kokoro/dulwich/rosendale-west-dulwich.mp3",
+    "fileHash": "ff78e03287313bc9",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "sungazer": {
+    "file": "kokoro/dulwich/sungazer.mp3",
+    "fileHash": "fcdf733d9d9191d4",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "norwood-gypsies": {
+    "file": "kokoro/gipsy-hill/norwood-gypsies.mp3",
+    "fileHash": "3c31a6a6895dd059",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "pear-tree-house": {
+    "file": "kokoro/gipsy-hill/pear-tree-house.mp3",
+    "fileHash": "13f3564d4a93a2a5",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "camberwell-new-cemetery": {
+    "file": "kokoro/honor-oak/camberwell-new-cemetery.mp3",
+    "fileHash": "d77dcc9566bf5a41",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "honor-oak-pumping-station": {
+    "file": "kokoro/honor-oak/honor-oak-pumping-station.mp3",
+    "fileHash": "b3b0629c4a29cb1a",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "honor-oak-reservoir": {
+    "file": "kokoro/honor-oak/honor-oak-reservoir.mp3",
+    "fileHash": "d04949f0cd391a89",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "walter-de-la-mare": {
+    "file": "kokoro/honor-oak/walter-de-la-mare.mp3",
+    "fileHash": "2eedd9499f22c1be",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "william-mitchell-honor-oak-bridge": {
+    "file": "kokoro/honor-oak/william-mitchell-honor-oak-bridge.mp3",
+    "fileHash": "50a4c4641cc07fcd",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "georg-hackenschmidt": {
+    "file": "kokoro/south-norwood/georg-hackenschmidt.mp3",
+    "fileHash": "7fa1022b15f37203",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "lionel-atwill": {
+    "file": "kokoro/south-norwood/lionel-atwill.mp3",
+    "fileHash": "8e7651e8e8799754",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "norwood-junction-flyover": {
+    "file": "kokoro/south-norwood/norwood-junction-flyover.mp3",
+    "fileHash": "8953ed750d045522",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "norwood-junction-rail-crash": {
+    "file": "kokoro/south-norwood/norwood-junction-rail-crash.mp3",
+    "fileHash": "1e4ec31b80beae7c",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "peter-grant": {
+    "file": "kokoro/south-norwood/peter-grant.mp3",
+    "fileHash": "d64b12d7f22ab9bf",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "selhurst-war-memorial": {
+    "file": "kokoro/south-norwood/selhurst-war-memorial.mp3",
+    "fileHash": "011ab0b16e1ad50a",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "south-norwood-clock-tower": {
+    "file": "kokoro/south-norwood/south-norwood-clock-tower.mp3",
+    "fileHash": "2cb94bc5d8ab3a2d",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "south-norwood-country-park": {
+    "file": "kokoro/south-norwood/south-norwood-country-park.mp3",
+    "fileHash": "f551af4546446af7",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "south-norwood-lake": {
+    "file": "kokoro/south-norwood/south-norwood-lake.mp3",
+    "fileHash": "6cf81874de403c18",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "stanley-halls": {
+    "file": "kokoro/south-norwood/stanley-halls.mp3",
+    "fileHash": "b284c915fde12d1e",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "stella-rimington": {
+    "file": "kokoro/south-norwood/stella-rimington.mp3",
+    "fileHash": "cb2758e8fd1c70e5",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "stormzy": {
+    "file": "kokoro/south-norwood/stormzy.mp3",
+    "fileHash": "2da1aff7bcbe51b5",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "william-stanley-plaque": {
+    "file": "kokoro/south-norwood/william-stanley-plaque.mp3",
+    "fileHash": "9313ec969ca4ab20",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "william-walker-diver": {
+    "file": "kokoro/south-norwood/william-walker-diver.mp3",
+    "fileHash": "707e8715d9437bf2",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "bessemer-tomb": {
+    "file": "kokoro/west-norwood/bessemer-tomb.mp3",
+    "fileHash": "a5447cd2e9b5fc92",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "burges-tomb": {
+    "file": "kokoro/west-norwood/burges-tomb.mp3",
+    "fileHash": "688d2e9fb2f70de0",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "doulton-mausoleum": {
+    "file": "kokoro/west-norwood/doulton-mausoleum.mp3",
+    "fileHash": "5850346a7f8cd3bf",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "hiram-maxim": {
+    "file": "kokoro/west-norwood/hiram-maxim.mp3",
+    "fileHash": "e88ab04ccec653cf",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "horace-jones-tomb": {
+    "file": "kokoro/west-norwood/horace-jones-tomb.mp3",
+    "fileHash": "938ea963686cc41f",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "mantell-tomb": {
+    "file": "kokoro/west-norwood/mantell-tomb.mp3",
+    "fileHash": "f571cf59aa8ebebe",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "marsden-tomb": {
+    "file": "kokoro/west-norwood/marsden-tomb.mp3",
+    "fileHash": "698e85049545e9c9",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "nettlefold-clockwork-orange": {
+    "file": "kokoro/west-norwood/nettlefold-clockwork-orange.mp3",
+    "fileHash": "4817c7ba4b67ea0a",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "reuter-tomb": {
+    "file": "kokoro/west-norwood/reuter-tomb.mp3",
+    "fileHash": "031adecfe05b8eae",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "the-clockworks": {
+    "file": "kokoro/west-norwood/the-clockworks.mp3",
+    "fileHash": "fb2f552890745e79",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "west-norwood-fire-station": {
+    "file": "kokoro/west-norwood/west-norwood-fire-station.mp3",
+    "fileHash": "7358834b1fe553d7",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "west-norwood-old-library": {
+    "file": "kokoro/west-norwood/west-norwood-old-library.mp3",
+    "fileHash": "2507559ebeeefae6",
     "fileVoice": "kokoro-v1.0/bf_alice"
   }
 }
