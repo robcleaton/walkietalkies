@@ -66,6 +66,9 @@ PRONOUNCE = {
     "Adshead": "Adz-hed",  # AD-z-hed
     "Goupil": "Goo-peel",  # goo-PEEL
     "Iguanodon": "Ig-wah-no-don",  # ig-WAH-no-don
+    "Adedipe": "Ah-deh-dee-peh",  # ah-deh-DEE-peh
+    "Chinakwe": "Chee-nah-kweh",  # chee-NAH-kweh
+    "Eko": "Ekko",  # EH-ko
     "Cresy": "Creesy",  # CREE-see
     "László": "Lasslo",  # LASS-lo
     "Towneley": "Townlee",  # TOWN-lee

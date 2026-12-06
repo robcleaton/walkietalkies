@@ -5953,5 +5953,15 @@
     "file": "kokoro/west-norwood/west-norwood-old-library.mp3",
     "fileHash": "2507559ebeeefae6",
     "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "eko-brewery": {
+    "file": "kokoro/peckham/eko-brewery.mp3",
+    "fileHash": "413a7c00e5d27513",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "copeland-park": {
+    "file": "kokoro/peckham/copeland-park.mp3",
+    "fileHash": "68a0b3ce170e9204",
+    "fileVoice": "kokoro-v1.0/bf_alice"
   }
 }
