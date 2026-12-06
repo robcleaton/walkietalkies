@@ -66,6 +66,8 @@ PRONOUNCE = {
     "Adshead": "Adz-hed",  # AD-z-hed
     "Goupil": "Goo-peel",  # goo-PEEL
     "Iguanodon": "Ig-wah-no-don",  # ig-WAH-no-don
+    "Scheemakers": "Skay-makers",  # SKAY-mah-kers
+    "Castlereagh": "Cassel-ray",  # KASS-el-ray
     "Adedipe": "Ah-deh-dee-peh",  # ah-deh-DEE-peh
     "Chinakwe": "Chee-nah-kweh",  # chee-NAH-kweh
     "Eko": "Ekko",  # EH-ko
