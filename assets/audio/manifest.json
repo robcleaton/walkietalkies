@@ -6193,5 +6193,355 @@
     "file": "kokoro/south-bank/young-vic.mp3",
     "fileHash": "aa793c2ddb6a6238",
     "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "bexley-hospital": {
+    "file": "kokoro/bexley/bexley-hospital.mp3",
+    "fileHash": "356e80c405cb0e2f",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "wye-lodge": {
+    "file": "kokoro/bexleyheath/wye-lodge.mp3",
+    "fileHash": "02cee33fc1618625",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "10-dorchester-drive": {
+    "file": "kokoro/herne-hill/10-dorchester-drive.mp3",
+    "fileHash": "e7e6583d607ca757",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "dorchester-court": {
+    "file": "kokoro/herne-hill/dorchester-court.mp3",
+    "fileHash": "95d86a0d75eb2d81",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "herne-hill-station": {
+    "file": "kokoro/herne-hill/herne-hill-station.mp3",
+    "fileHash": "6c7cc9c5b3ab651b",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "railton-road": {
+    "file": "kokoro/herne-hill/railton-road.mp3",
+    "fileHash": "8f92fe7f4dfb43fe",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "baring-road-cattle-trough": {
+    "file": "kokoro/lee/baring-road-cattle-trough.mp3",
+    "fileHash": "0d9d4d139a8df414",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "lee-station": {
+    "file": "kokoro/lee/lee-station.mp3",
+    "fileHash": "05262bb241304e9d",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "river-quaggy": {
+    "file": "kokoro/lee/river-quaggy.mp3",
+    "fileHash": "4a785d10c158480d",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "st-peters-war-memorial-lee": {
+    "file": "kokoro/lee/st-peters-war-memorial-lee.mp3",
+    "fileHash": "08c6a615228599a4",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "sutcliffe-park": {
+    "file": "kokoro/lee/sutcliffe-park.mp3",
+    "fileHash": "ddb265d7ccc9dd8c",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "fordham-park": {
+    "file": "kokoro/new-cross/fordham-park.mp3",
+    "fileHash": "20b3bcb641f5a980",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "lewisham-arthouse": {
+    "file": "kokoro/new-cross/lewisham-arthouse.mp3",
+    "fileHash": "300fffb4e6c45e3a",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "new-cross-station": {
+    "file": "kokoro/new-cross/new-cross-station.mp3",
+    "fileHash": "6e576cc25bb57bad",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "all-saints-sydenham": {
+    "file": "kokoro/sydenham/all-saints-sydenham.mp3",
+    "fileHash": "c86b90df256b30d4",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "jews-walk": {
+    "file": "kokoro/sydenham/jews-walk.mp3",
+    "fileHash": "0e9f619442d2bc5e",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "mayow-park": {
+    "file": "kokoro/sydenham/mayow-park.mp3",
+    "fileHash": "cc9523459468e15e",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "old-cedars": {
+    "file": "kokoro/sydenham/old-cedars.mp3",
+    "fileHash": "306cf4687124299e",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "bunch-of-grapes-borough": {
+    "file": "kokoro/borough/bunch-of-grapes-borough.mp3",
+    "fileHash": "9f5cb048f0f9097a",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "globe-borough": {
+    "file": "kokoro/borough/globe-borough.mp3",
+    "fileHash": "f2c080c9b6b6fee3",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "old-kings-head-borough": {
+    "file": "kokoro/borough/old-kings-head-borough.mp3",
+    "fileHash": "0254e7393a00294f",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "trinity-church-square": {
+    "file": "kokoro/borough/trinity-church-square.mp3",
+    "fileHash": "2b40a550a8c62137",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "charlton-park": {
+    "file": "kokoro/charlton/charlton-park.mp3",
+    "fileHash": "30812e6dd5cbe189",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "gilberts-pit": {
+    "file": "kokoro/charlton/gilberts-pit.mp3",
+    "fileHash": "4fb0b7476939dbee",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "hanging-wood": {
+    "file": "kokoro/charlton/hanging-wood.mp3",
+    "fileHash": "5f6db8b4c62e1475",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "eltham-library": {
+    "file": "kokoro/eltham/eltham-library.mp3",
+    "fileHash": "83e5fe15bdb80962",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "mottingham-war-memorial": {
+    "file": "kokoro/eltham/mottingham-war-memorial.mp3",
+    "fileHash": "6c64993cc50d00ea",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "southend-house": {
+    "file": "kokoro/eltham/southend-house.mp3",
+    "fileHash": "4d1dd45887bbe7e3",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "st-lukes-eltham": {
+    "file": "kokoro/eltham/st-lukes-eltham.mp3",
+    "fileHash": "27ece448114baede",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "st-saviours-eltham": {
+    "file": "kokoro/eltham/st-saviours-eltham.mp3",
+    "fileHash": "16ce8d2351de246e",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "the-tarn": {
+    "file": "kokoro/eltham/the-tarn.mp3",
+    "fileHash": "292ae1c5807aeb1e",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "kennington-station": {
+    "file": "kokoro/kennington/kennington-station.mp3",
+    "fileHash": "19cb2a90109177a1",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "merchant-taylors-almshouses": {
+    "file": "kokoro/lee/merchant-taylors-almshouses.mp3",
+    "fileHash": "2ea038148f934c77",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "ladywell-baths": {
+    "file": "kokoro/lewisham/ladywell-baths.mp3",
+    "fileHash": "5d0fe9c625d56e4a",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "ladywell-station": {
+    "file": "kokoro/lewisham/ladywell-station.mp3",
+    "fileHash": "debc02672f2d84fe",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "lewisham-library": {
+    "file": "kokoro/lewisham/lewisham-library.mp3",
+    "fileHash": "92905e212c8d5faa",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "prudential-building-lewisham": {
+    "file": "kokoro/lewisham/prudential-building-lewisham.mp3",
+    "fileHash": "ebbc7b3656cf54bd",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "st-saviours-lewisham": {
+    "file": "kokoro/lewisham/st-saviours-lewisham.mp3",
+    "fileHash": "e1a1226457604d18",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "st-swithun-hither-green": {
+    "file": "kokoro/lewisham/st-swithun-hither-green.mp3",
+    "fileHash": "2d1e072d501f4ef5",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "harkers-studio": {
+    "file": "kokoro/walworth/harkers-studio.mp3",
+    "fileHash": "8d08a4712cc270ec",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "lady-margaret-church": {
+    "file": "kokoro/walworth/lady-margaret-church.mp3",
+    "fileHash": "949ea20bad319118",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "surrey-square": {
+    "file": "kokoro/walworth/surrey-square.mp3",
+    "fileHash": "261a5f28793d140e",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "blackfriars-bridge": {
+    "file": "kokoro/bankside/blackfriars-bridge.mp3",
+    "fileHash": "c7a807cd8d62014a",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "clays-printing-works": {
+    "file": "kokoro/bankside/clays-printing-works.mp3",
+    "fileHash": "37ce7a8a9c44cc53",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "ferrymans-seat": {
+    "file": "kokoro/bankside/ferrymans-seat.mp3",
+    "fileHash": "6f9ab97b4c9ca041",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "hollands-leaguer": {
+    "file": "kokoro/bankside/hollands-leaguer.mp3",
+    "fileHash": "2e1e40d4f1f3779b",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "millennium-bridge": {
+    "file": "kokoro/bankside/millennium-bridge.mp3",
+    "fileHash": "614d1d6b0fc7fac6",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "peabody-estate-blackfriars": {
+    "file": "kokoro/bankside/peabody-estate-blackfriars.mp3",
+    "fileHash": "bd274606bd0036b1",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "sam-wanamaker-playhouse": {
+    "file": "kokoro/bankside/sam-wanamaker-playhouse.mp3",
+    "fileHash": "09425a2f2863c67a",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "unitarian-chapel-portico": {
+    "file": "kokoro/bankside/unitarian-chapel-portico.mp3",
+    "fileHash": "6a6d77d537664073",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "crofton-park-war-memorial": {
+    "file": "kokoro/brockley/crofton-park-war-memorial.mp3",
+    "fileHash": "ada9dfbf9f2253c3",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "st-hilda-crofton-park": {
+    "file": "kokoro/brockley/st-hilda-crofton-park.mp3",
+    "fileHash": "6ae6e22b51370d5e",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "creekside-discovery-centre": {
+    "file": "kokoro/deptford/creekside-discovery-centre.mp3",
+    "fileHash": "60292fdf30aeb7bc",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "deptford-fire-station": {
+    "file": "kokoro/deptford/deptford-fire-station.mp3",
+    "fileHash": "86688d935197d036",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "royal-victoria-yard": {
+    "file": "kokoro/deptford/royal-victoria-yard.mp3",
+    "fileHash": "6d070b5bfd9c0743",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "st-john-deptford": {
+    "file": "kokoro/deptford/st-john-deptford.mp3",
+    "fileHash": "bb0bc5c6fbe91462",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "dulwich-community-hospital": {
+    "file": "kokoro/dulwich/dulwich-community-hospital.mp3",
+    "fileHash": "4eb2ecfe2fc63f54",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "east-dulwich-station": {
+    "file": "kokoro/dulwich/east-dulwich-station.mp3",
+    "fileHash": "dbf2cdbc8d954e68",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "house-of-dreams": {
+    "file": "kokoro/dulwich/house-of-dreams.mp3",
+    "fileHash": "c8a7e10d2293dd18",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "london-greenwich-railway-viaduct": {
+    "file": "kokoro/greenwich/london-greenwich-railway-viaduct.mp3",
+    "fileHash": "f1fa66acbc5451c0",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "clare-college-mission": {
+    "file": "kokoro/rotherhithe/clare-college-mission.mp3",
+    "fileHash": "5606f37abb7398cc",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "greenland-lock-buildings": {
+    "file": "kokoro/rotherhithe/greenland-lock-buildings.mp3",
+    "fileHash": "ddae1390228dc184",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "hydraulic-pumping-station-rotherhithe": {
+    "file": "kokoro/rotherhithe/hydraulic-pumping-station-rotherhithe.mp3",
+    "fileHash": "ab6aed90ce455da8",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "printworks-london": {
+    "file": "kokoro/rotherhithe/printworks-london.mp3",
+    "fileHash": "f11add34390d9c42",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "rotherhithe-dock-offices": {
+    "file": "kokoro/rotherhithe/rotherhithe-dock-offices.mp3",
+    "fileHash": "59f5df18fdb9fb3f",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "rotherhithe-wharves": {
+    "file": "kokoro/rotherhithe/rotherhithe-wharves.mp3",
+    "fileHash": "479a8c135deb0945",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "russia-dock-woodland": {
+    "file": "kokoro/rotherhithe/russia-dock-woodland.mp3",
+    "fileHash": "1893f1567a99269b",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "surrey-commercial-docks": {
+    "file": "kokoro/rotherhithe/surrey-commercial-docks.mp3",
+    "fileHash": "882d1d19273f5eb4",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "surrey-docks-farm": {
+    "file": "kokoro/rotherhithe/surrey-docks-farm.mp3",
+    "fileHash": "659d4ed0f4458213",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "swedish-seamens-mission": {
+    "file": "kokoro/rotherhithe/swedish-seamens-mission.mp3",
+    "fileHash": "24efd686c56564b9",
+    "fileVoice": "kokoro-v1.0/bf_alice"
   }
 }
