@@ -5626,7 +5626,7 @@
   },
   "the-oval": {
     "file": "kokoro/kennington/the-oval.mp3",
-    "fileHash": "4d3f57800cea6a1a",
+    "fileHash": "f9f22598f7ad6f22",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "white-bear-kennington": {
@@ -5671,7 +5671,7 @@
   },
   "southmere-lake": {
     "file": "kokoro/thamesmead/southmere-lake.mp3",
-    "fileHash": "e4a04f17a76712f5",
+    "fileHash": "adb42edea6c99794",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "thamesmead-estate": {
@@ -5692,6 +5692,91 @@
   "area:thamesmead": {
     "file": "kokoro/areas/thamesmead.mp3",
     "fileHash": "72b714606cbd592b",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "charles-tilston-bright": {
+    "file": "kokoro/abbey-wood/charles-tilston-bright.mp3",
+    "fileHash": "22067b2dd3f65b83",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "steve-davis": {
+    "file": "kokoro/abbey-wood/steve-davis.mp3",
+    "fileHash": "c19eae40988ca836",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "william-morris-abbey-wood": {
+    "file": "kokoro/abbey-wood/william-morris-abbey-wood.mp3",
+    "fileHash": "23a5ccb61f96dbe7",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "chaplin-kennington-road": {
+    "file": "kokoro/kennington/chaplin-kennington-road.mp3",
+    "fileHash": "f5a7c53138638ae2",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "edward-whymper": {
+    "file": "kokoro/kennington/edward-whymper.mp3",
+    "fileHash": "3af5166c9d7a3834",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "felix-slade": {
+    "file": "kokoro/kennington/felix-slade.mp3",
+    "fileHash": "d8b9884e1c3fbcd9",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "george-robey": {
+    "file": "kokoro/kennington/george-robey.mp3",
+    "fileHash": "7c4bd1d9ea2c42be",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "hablot-knight-browne": {
+    "file": "kokoro/kennington/hablot-knight-browne.mp3",
+    "fileHash": "c90a432e3e8f2562",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "montgomery-plaque": {
+    "file": "kokoro/kennington/montgomery-plaque.mp3",
+    "fileHash": "46715a26d624ed84",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "ray-ellington": {
+    "file": "kokoro/kennington/ray-ellington.mp3",
+    "fileHash": "23d03658e60698e1",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "roy-redgrave": {
+    "file": "kokoro/kennington/roy-redgrave.mp3",
+    "fileHash": "81d022d0f8d39c5e",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "st-agnes-place": {
+    "file": "kokoro/kennington/st-agnes-place.mp3",
+    "fileHash": "e2d12371d1381cc0",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "van-gogh-kennington": {
+    "file": "kokoro/kennington/van-gogh-kennington.mp3",
+    "fileHash": "c884fc876d0f350a",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "william-booth-kennington": {
+    "file": "kokoro/kennington/william-booth-kennington.mp3",
+    "fileHash": "4c7f1893b5ffaac2",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "kate-herron": {
+    "file": "kokoro/thamesmead/kate-herron.mp3",
+    "fileHash": "7bf0ef284ce625c7",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "shantell-martin": {
+    "file": "kokoro/thamesmead/shantell-martin.mp3",
+    "fileHash": "410233ae0d59276e",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "thamesmead-on-screen": {
+    "file": "kokoro/thamesmead/thamesmead-on-screen.mp3",
+    "fileHash": "484a6ecb5950550a",
     "fileVoice": "kokoro-v1.0/bf_alice"
   }
 }
