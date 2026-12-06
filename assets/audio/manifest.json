@@ -6663,5 +6663,155 @@
     "file": "kokoro/forest-hill/stanstead-lodge.mp3",
     "fileHash": "8fe215aac993b80d",
     "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "bermondsey-settlement": {
+    "file": "kokoro/bermondsey/bermondsey-settlement.mp3",
+    "fileHash": "3c05a267b87c3321",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "eveline-lowe-school": {
+    "file": "kokoro/bermondsey/eveline-lowe-school.mp3",
+    "fileHash": "d0d3d42ceb56c727",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "kings-stairs-gardens": {
+    "file": "kokoro/bermondsey/kings-stairs-gardens.mp3",
+    "fileHash": "de0f83f5ca6ccb58",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "spa-road-station": {
+    "file": "kokoro/bermondsey/spa-road-station.mp3",
+    "fileHash": "537310c8301a7b1c",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "st-crispin-bermondsey": {
+    "file": "kokoro/bermondsey/st-crispin-bermondsey.mp3",
+    "fileHash": "fcf6750e44a4a582",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "st-saviours-dock": {
+    "file": "kokoro/bermondsey/st-saviours-dock.mp3",
+    "fileHash": "80577eb9e72bb042",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "beckenham-place-park": {
+    "file": "kokoro/catford/beckenham-place-park.mp3",
+    "fileHash": "41d7f20c5fdb58dc",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "river-pool": {
+    "file": "kokoro/catford/river-pool.mp3",
+    "fileHash": "9b8f2e0f2b49e51d",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "st-dunstans-college": {
+    "file": "kokoro/catford/st-dunstans-college.mp3",
+    "fileHash": "7f41d586a19ce7d6",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "thackerays-almshouses": {
+    "file": "kokoro/catford/thackerays-almshouses.mp3",
+    "fileHash": "0ef51d3a864b8f55",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "north-dulwich-station": {
+    "file": "kokoro/dulwich/north-dulwich-station.mp3",
+    "fileHash": "177c78a43904f1d9",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "old-blew-house": {
+    "file": "kokoro/dulwich/old-blew-house.mp3",
+    "fileHash": "b88fafbd86a71ed4",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "pond-cottages": {
+    "file": "kokoro/dulwich/pond-cottages.mp3",
+    "fileHash": "6f5b47629fe0da6a",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "st-barnabas-hall-dulwich": {
+    "file": "kokoro/dulwich/st-barnabas-hall-dulwich.mp3",
+    "fileHash": "d17ba6358c1a1618",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "baltic-exchange-glass": {
+    "file": "kokoro/greenwich/baltic-exchange-glass.mp3",
+    "fileHash": "a762fc67d93db478",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "devonport-house": {
+    "file": "kokoro/greenwich/devonport-house.mp3",
+    "fileHash": "8ce6e99b35b7c36d",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "dreadnought-seamens-hospital": {
+    "file": "kokoro/greenwich/dreadnought-seamens-hospital.mp3",
+    "fileHash": "1262273457cdc624",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "east-greenwich-fire-station": {
+    "file": "kokoro/greenwich/east-greenwich-fire-station.mp3",
+    "fileHash": "778c565cf3183692",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "east-greenwich-library": {
+    "file": "kokoro/greenwich/east-greenwich-library.mp3",
+    "fileHash": "d6811696f881ff47",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "gas-works-war-memorial": {
+    "file": "kokoro/greenwich/gas-works-war-memorial.mp3",
+    "fileHash": "1d6d044949ba5152",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "jason-reactor": {
+    "file": "kokoro/greenwich/jason-reactor.mp3",
+    "fileHash": "b9f836155388b7c6",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "nelsons-ship-in-a-bottle": {
+    "file": "kokoro/greenwich/nelsons-ship-in-a-bottle.mp3",
+    "fileHash": "9bf8f2f3d0d33512",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "prince-fredericks-barge": {
+    "file": "kokoro/greenwich/prince-fredericks-barge.mp3",
+    "fileHash": "e191ddfb3abd2eea",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "cambridge-barracks-gate": {
+    "file": "kokoro/woolwich/cambridge-barracks-gate.mp3",
+    "fileHash": "e7c01ca3083c5af6",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "connaught-barracks": {
+    "file": "kokoro/woolwich/connaught-barracks.mp3",
+    "fileHash": "39805136af627fcf",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "dockyard-police-station": {
+    "file": "kokoro/woolwich/dockyard-police-station.mp3",
+    "fileHash": "dc91f9f1d9ca560d",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "government-house-woolwich": {
+    "file": "kokoro/woolwich/government-house-woolwich.mp3",
+    "fileHash": "91d5b676737be1a3",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "green-hill-garrison-school": {
+    "file": "kokoro/woolwich/green-hill-garrison-school.mp3",
+    "fileHash": "b4a4f7be3008a464",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "mallets-mortar": {
+    "file": "kokoro/woolwich/mallets-mortar.mp3",
+    "fileHash": "ca55cce1a7bcbbde",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "woolwich-old-fire-station": {
+    "file": "kokoro/woolwich/woolwich-old-fire-station.mp3",
+    "fileHash": "1bf236bf81e20410",
+    "fileVoice": "kokoro-v1.0/bf_alice"
   }
 }
