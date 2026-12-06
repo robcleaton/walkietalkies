@@ -32,6 +32,7 @@
     listEl.classList.toggle('hidden', isHome);
     homeListEl.classList.toggle('hidden', !isHome);
     document.getElementById('homeListTitle').classList.toggle('hidden', !isHome);
+    renderHomeMap(isHome);
     renderHomeTours(isHome);
     renderNearYou(isHome);
     // Only area pages fill the per-category rows (and CSS only shows them

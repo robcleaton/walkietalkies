@@ -11,6 +11,7 @@
   <url><loc>https://walkietalkies.warface.co.uk/areas/woolwich/</loc></url>
   <url><loc>https://walkietalkies.warface.co.uk/areas/sydenham/</loc></url>
   <url><loc>https://walkietalkies.warface.co.uk/areas/herne-hill/</loc></url>
+  <url><loc>https://walkietalkies.warface.co.uk/areas/kennington/</loc></url>
   <url><loc>https://walkietalkies.warface.co.uk/areas/forest-hill/</loc></url>
   <url><loc>https://walkietalkies.warface.co.uk/areas/crystal-palace/</loc></url>
   <url><loc>https://walkietalkies.warface.co.uk/areas/camberwell/</loc></url>
@@ -21,6 +22,8 @@
   <url><loc>https://walkietalkies.warface.co.uk/areas/dulwich/</loc></url>
   <url><loc>https://walkietalkies.warface.co.uk/areas/bexley/</loc></url>
   <url><loc>https://walkietalkies.warface.co.uk/areas/penge/</loc></url>
+  <url><loc>https://walkietalkies.warface.co.uk/areas/abbey-wood/</loc></url>
+  <url><loc>https://walkietalkies.warface.co.uk/areas/thamesmead/</loc></url>
   <url><loc>https://walkietalkies.warface.co.uk/areas/brockley/</loc></url>
   <url><loc>https://walkietalkies.warface.co.uk/areas/bankside/</loc></url>
   <url><loc>https://walkietalkies.warface.co.uk/areas/catford/</loc></url>
@@ -1104,5 +1107,38 @@
   <url><loc>https://walkietalkies.warface.co.uk/stops/jah-shaka/</loc></url>
   <url><loc>https://walkietalkies.warface.co.uk/stops/olive-morris-plaque/</loc></url>
   <url><loc>https://walkietalkies.warface.co.uk/stops/sam-king-plaque/</loc></url>
+  <url><loc>https://walkietalkies.warface.co.uk/stops/artslav-kennington-cross/</loc></url>
+  <url><loc>https://walkietalkies.warface.co.uk/stops/city-guilds-art-school/</loc></url>
+  <url><loc>https://walkietalkies.warface.co.uk/stops/cleaver-square/</loc></url>
+  <url><loc>https://walkietalkies.warface.co.uk/stops/durning-library/</loc></url>
+  <url><loc>https://walkietalkies.warface.co.uk/stops/following-the-leader-vauxhall/</loc></url>
+  <url><loc>https://walkietalkies.warface.co.uk/stops/imperial-court-kennington/</loc></url>
+  <url><loc>https://walkietalkies.warface.co.uk/stops/kennington-common/</loc></url>
+  <url><loc>https://walkietalkies.warface.co.uk/stops/kennington-park/</loc></url>
+  <url><loc>https://walkietalkies.warface.co.uk/stops/kennington-park-shelter-1940/</loc></url>
+  <url><loc>https://walkietalkies.warface.co.uk/stops/kennington-war-memorial/</loc></url>
+  <url><loc>https://walkietalkies.warface.co.uk/stops/lambeth-magistrates-court/</loc></url>
+  <url><loc>https://walkietalkies.warface.co.uk/stops/mc-and-sons-kennington/</loc></url>
+  <url><loc>https://walkietalkies.warface.co.uk/stops/old-fire-station-kennington/</loc></url>
+  <url><loc>https://walkietalkies.warface.co.uk/stops/prince-albert-model-cottages/</loc></url>
+  <url><loc>https://walkietalkies.warface.co.uk/stops/st-anselms-kennington/</loc></url>
+  <url><loc>https://walkietalkies.warface.co.uk/stops/st-marks-kennington/</loc></url>
+  <url><loc>https://walkietalkies.warface.co.uk/stops/st-peters-vauxhall/</loc></url>
+  <url><loc>https://walkietalkies.warface.co.uk/stops/hanover-arms-kennington/</loc></url>
+  <url><loc>https://walkietalkies.warface.co.uk/stops/old-red-lion-kennington/</loc></url>
+  <url><loc>https://walkietalkies.warface.co.uk/stops/the-oval/</loc></url>
+  <url><loc>https://walkietalkies.warface.co.uk/stops/oval-gasholders/</loc></url>
+  <url><loc>https://walkietalkies.warface.co.uk/stops/prince-of-wales-kennington/</loc></url>
+  <url><loc>https://walkietalkies.warface.co.uk/stops/royal-vauxhall-tavern/</loc></url>
+  <url><loc>https://walkietalkies.warface.co.uk/stops/white-bear-kennington/</loc></url>
+  <url><loc>https://walkietalkies.warface.co.uk/stops/woodstock-court-kennington/</loc></url>
+  <url><loc>https://walkietalkies.warface.co.uk/stops/delight-sculpture-abbey-wood/</loc></url>
+  <url><loc>https://walkietalkies.warface.co.uk/stops/lesnes-abbey/</loc></url>
+  <url><loc>https://walkietalkies.warface.co.uk/stops/lesnes-abbey-woods/</loc></url>
+  <url><loc>https://walkietalkies.warface.co.uk/stops/royal-arsenal-canal-lock/</loc></url>
+  <url><loc>https://walkietalkies.warface.co.uk/stops/southmere-lake/</loc></url>
+  <url><loc>https://walkietalkies.warface.co.uk/stops/thamesmead-estate/</loc></url>
+  <url><loc>https://walkietalkies.warface.co.uk/stops/abbey-arms-abbey-wood/</loc></url>
+  <url><loc>https://walkietalkies.warface.co.uk/stops/bostall-estate/</loc></url>
   <url><loc>https://walkietalkies.warface.co.uk/tours/beer-mile/</loc></url>
 </urlset>

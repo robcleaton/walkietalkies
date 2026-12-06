@@ -63,6 +63,10 @@ YEAR_RE = re.compile(r"(?<![\d,.£$])(1\d{3}|20\d{2})(s?)(?![\d,]\d|\d)")
 # Whole words only; add more as they turn up.
 PRONOUNCE = {
     "Croydon": "Croydn",  # Kroy-dn, not Kroy-don
+    "Adshead": "Adz-hed",  # AD-z-hed
+    "Cresy": "Creesy",  # CREE-see
+    "László": "Lasslo",  # LASS-lo
+    "Towneley": "Townlee",  # TOWN-lee
     "Glasgow": "Glahsgo",  # Glars-go, not Glaz-go
     "Sydenham": "Sidnum",  # SID-num, not SY-den-ham
     "Dadabhai": "Dahdahbye",  # DAH-dah-bye
