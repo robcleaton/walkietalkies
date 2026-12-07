@@ -57,6 +57,34 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
 header{ position:fixed; top:0; left:0; right:0; z-index:30; background:var(--ground); transition:background-color .45s ease; }
 body{ padding-top:var(--header-h, 84px); }
 
+/* Header logo: hovering draws the wordmark's "a" (from WALKIE) as one pen
+   line, as in assets/alphabet/A-draw.svg: a dot at the foot of the left
+   stroke, then up and over the arch, down the right side, round the bowl,
+   up the diagonal and out through the flick into the L. The A and L are one
+   path (#wmAL in index.html): the L shows throughout via its own mask, the
+   A through a thick round-capped centreline (#wmALine). The diagonal and the
+   flick cross other strokes, so they're revealed only by the line's last
+   part (after the bowl's bottom, 0.6629 of its length). The plain shape is
+   swapped back in at the end. Keyframes sampled from one eased curve.
+   It waits .75s first (the plain logo shows meanwhile), so passing
+   the pointer over the logo doesn't set it off. */
+.wm-a__anim { visibility: hidden; }
+.wm-a__line { stroke-width: 0; stroke-dasharray: 0.0001 2; }
+.wm-a__line--late { stroke-dasharray: 0 1 0 2; }
+.wm-a__dot { transform-box: fill-box; transform-origin: center; transform: scale(0); }
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  #logoLink:hover .wm-a__anim { visibility: visible; }
+  #logoLink:hover .wm-a__static { animation: wm-a-hide 1.15s linear .75s forwards; }
+  #logoLink:hover .wm-a__dot { animation: wm-a-dot .2s cubic-bezier(.3,1.4,.5,1) .75s both; }
+  #logoLink:hover .wm-a__line { animation: wm-a-draw 1s linear .87s forwards, wm-a-widen .15s ease-out .87s forwards; }
+  #logoLink:hover .wm-a__line--late { animation-name: wm-a-draw-late, wm-a-widen; }
+}
+@keyframes wm-a-dot { from { transform: scale(0); } to { transform: scale(1); } }
+@keyframes wm-a-widen { to { stroke-width: 17; } }
+@keyframes wm-a-hide { 0%, 99.9% { opacity: 0; } 100% { opacity: 1; } }
+@keyframes wm-a-draw{0%{stroke-dasharray:0.0001 2}2.5%{stroke-dasharray:0.052 2}5%{stroke-dasharray:0.1075 2}7.5%{stroke-dasharray:0.1656 2}10%{stroke-dasharray:0.2251 2}12.5%{stroke-dasharray:0.2847 2}15%{stroke-dasharray:0.343 2}17.5%{stroke-dasharray:0.3992 2}20%{stroke-dasharray:0.4525 2}22.5%{stroke-dasharray:0.5024 2}25%{stroke-dasharray:0.5489 2}27.5%{stroke-dasharray:0.5918 2}30%{stroke-dasharray:0.6314 2}32.5%{stroke-dasharray:0.6678 2}35%{stroke-dasharray:0.7012 2}37.5%{stroke-dasharray:0.7318 2}40%{stroke-dasharray:0.7598 2}42.5%{stroke-dasharray:0.7854 2}45%{stroke-dasharray:0.8089 2}47.5%{stroke-dasharray:0.8304 2}50%{stroke-dasharray:0.85 2}52.5%{stroke-dasharray:0.8679 2}55%{stroke-dasharray:0.8843 2}57.5%{stroke-dasharray:0.8991 2}60%{stroke-dasharray:0.9126 2}62.5%{stroke-dasharray:0.9249 2}65%{stroke-dasharray:0.9359 2}67.5%{stroke-dasharray:0.9459 2}70%{stroke-dasharray:0.9548 2}72.5%{stroke-dasharray:0.9628 2}75%{stroke-dasharray:0.9698 2}77.5%{stroke-dasharray:0.976 2}80%{stroke-dasharray:0.9814 2}82.5%{stroke-dasharray:0.986 2}85%{stroke-dasharray:0.9899 2}87.5%{stroke-dasharray:0.9931 2}90%{stroke-dasharray:0.9957 2}92.5%{stroke-dasharray:0.9976 2}95%{stroke-dasharray:0.9989 2}97.5%{stroke-dasharray:0.9997 2}100%{stroke-dasharray:1 2}}
+@keyframes wm-a-draw-late{0%{stroke-dasharray:0 0.6629 0 2}2.5%{stroke-dasharray:0 0.6629 0 2}5%{stroke-dasharray:0 0.6629 0 2}7.5%{stroke-dasharray:0 0.6629 0 2}10%{stroke-dasharray:0 0.6629 0 2}12.5%{stroke-dasharray:0 0.6629 0 2}15%{stroke-dasharray:0 0.6629 0 2}17.5%{stroke-dasharray:0 0.6629 0 2}20%{stroke-dasharray:0 0.6629 0 2}22.5%{stroke-dasharray:0 0.6629 0 2}25%{stroke-dasharray:0 0.6629 0 2}27.5%{stroke-dasharray:0 0.6629 0 2}30%{stroke-dasharray:0 0.6629 0 2}32.5%{stroke-dasharray:0 0.6629 0.0049 2}35%{stroke-dasharray:0 0.6629 0.0383 2}37.5%{stroke-dasharray:0 0.6629 0.0689 2}40%{stroke-dasharray:0 0.6629 0.0969 2}42.5%{stroke-dasharray:0 0.6629 0.1225 2}45%{stroke-dasharray:0 0.6629 0.146 2}47.5%{stroke-dasharray:0 0.6629 0.1675 2}50%{stroke-dasharray:0 0.6629 0.1871 2}52.5%{stroke-dasharray:0 0.6629 0.205 2}55%{stroke-dasharray:0 0.6629 0.2214 2}57.5%{stroke-dasharray:0 0.6629 0.2362 2}60%{stroke-dasharray:0 0.6629 0.2497 2}62.5%{stroke-dasharray:0 0.6629 0.262 2}65%{stroke-dasharray:0 0.6629 0.273 2}67.5%{stroke-dasharray:0 0.6629 0.283 2}70%{stroke-dasharray:0 0.6629 0.2919 2}72.5%{stroke-dasharray:0 0.6629 0.2999 2}75%{stroke-dasharray:0 0.6629 0.3069 2}77.5%{stroke-dasharray:0 0.6629 0.3131 2}80%{stroke-dasharray:0 0.6629 0.3185 2}82.5%{stroke-dasharray:0 0.6629 0.3231 2}85%{stroke-dasharray:0 0.6629 0.327 2}87.5%{stroke-dasharray:0 0.6629 0.3302 2}90%{stroke-dasharray:0 0.6629 0.3328 2}92.5%{stroke-dasharray:0 0.6629 0.3347 2}95%{stroke-dasharray:0 0.6629 0.336 2}97.5%{stroke-dasharray:0 0.6629 0.3368 2}100%{stroke-dasharray:0 0.6629 0.3371 2}}
+
 /* Leaflet's own CSS gives its panes/controls z-index values up to 1000,
    which only stay below the sticky header (z-index:30) if the map
    container itself establishes a stacking context — otherwise they
