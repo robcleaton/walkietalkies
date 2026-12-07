@@ -251,6 +251,8 @@
        o.areaChipHTML  area → its chip link
        o.actionsHTML   Listen / Add to route (app only)
        o.nearbyHTML    the nearby stops block
+       o.nearbyMap     true for a map of the stop and its nearby stops above
+                       that block (app only: 09b-stop-page.js fills it in)
   --------------------------------------------------------------- */
   // A stop's Sources (data.js refs) as a list of links. Wikipedia and
   // Historic England links read as the article or list entry; anything
@@ -350,6 +352,8 @@
       (o.nearbyHTML ?
         '<section class="mt-12" aria-labelledby="nearbyTitle">' +
           '<h2 id="nearbyTitle" class="font-display text-[28px] leading-none mb-5">Nearby</h2>' +
+          (o.nearbyMap ?
+            '<div data-nearby-map role="region" aria-label="Map of ' + name + ' and the stops near it" class="w-full h-[280px] sm:h-[380px] rounded-[18px] border border-rule overflow-hidden mb-6"></div>' : '') +
           o.nearbyHTML +
         '</section>' : '');
   }
