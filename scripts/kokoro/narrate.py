@@ -126,6 +126,19 @@ PRONOUNCE = {
     "Equivalent VIII": "Equivalent Eight",
     "Balamii": "Bala-mee",  # BAH-la-mee, the Peckham radio station (not -mee-eye)
     "Nu:Tone": "New Tone",  # the drum and bass producer; don't read the colon
+    "Buccleuch": "Buh-kloo",  # buh-KLOO, the Dukes of Buccleuch (The Pagoda)
+    "O’Riordain": "Oh-reer-dawn",  # oh-REER-dawn, Evin O'Riordain of The Kernel
+    "Bellot": "Bel-loh",  # bel-LOH, Joseph René Bellot, French
+    "chinoiserie": "sheen-wahz-ree",  # sheen-WAHZ-ree
+    "Havre": "Ahv",  # Le Havre: luh AHV
+    "M’Naghten": "Mac-nawten",  # mak-NAW-tn, Daniel M'Naghten and the M'Naghten Rules
+    "Stjernstedt": "Shairn-stet",  # Rosemary Stjernstedt, architect of Central Hill
+    "clerestory": "clear-story",
+    "Mæ": "My",  # the architecture practice behind the John Morden Centre
+    "dell’Orologio": "dell-orro-loh-joh",  # Torre dell'Orologio, Venice
+    "Bomee Ki": "Boh-mee Kee",  # chef at Sollip
+    "Masham": "Mass-um",  # North Yorkshire brewing town
+    "Anspach": "Anspack",  # Anspach & Hobday
 }
 
 # Regnal numbers: Henry VIII → Henry the Eighth, John Paul II → John Paul

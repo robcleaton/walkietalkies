@@ -88,6 +88,14 @@ id, img, name, area, pc, cat, year, era, lat, lon, addr, text
   council park page); open it and check the page is this place before
   saving, and use the address it redirects to. The area-research skill's
   `scripts/websites.py` finds candidates from Wikidata and OpenStreetMap.
+  **Every open brewery (and taproom) gets its Instagram too**, as
+  `https://www.instagram.com/<handle>/`. Take the handle from the
+  brewery's own website (the social icons in its header or footer, or the
+  venue page for a taproom run by a bigger group), not from a guess or a
+  search snippet; a CAMRA pub page that names the handle will do if the
+  site has none. If a site lists two handles (brewery and taproom), use the
+  one for the place the stop is about. If no source gives one, leave `ig`
+  empty and say so rather than guessing.
 
 House style: smart quotes/dashes as HTML entities (`&rsquo;`, `&ldquo;`,
 `&rdquo;`, `&mdash;`, `&ndash;`) since strings are single-quoted JS — never a
