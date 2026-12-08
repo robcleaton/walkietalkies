@@ -139,6 +139,12 @@ PRONOUNCE = {
     "Bomee Ki": "Boh-mee Kee",  # chef at Sollip
     "Masham": "Mass-um",  # North Yorkshire brewing town
     "Anspach": "Anspack",  # Anspach & Hobday
+    "Manze": "Man-zee",
+    "Kagyu Samye Dzong": "Kag-yoo Sam-yay Zong",
+    "Capel-y-Boro": "Cappel uh Borro",
+    "Mouchel": "Moo-shell",
+    "Cheylesmore": "Chailz-more",
+    "Sieveking": "Seeve-king",
 }
 
 # Regnal numbers: Henry VIII → Henry the Eighth, John Paul II → John Paul
