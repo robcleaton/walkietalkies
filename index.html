@@ -92,10 +92,11 @@
                 <mask id="wmLate" maskUnits="userSpaceOnUse" x="60" y="-10" width="100" height="100"><g fill="#fff" stroke="#fff" stroke-width=".6" stroke-linejoin="round"><path d="M128.6,2 L130.9,11.4 L134.9,27.7 L136.5,42 L150,42 L150,2 Z"/><path d="M113.5,13.5 L120.05,19.06 C120.9,21.3 121.8,28 121.81,34 L112,52 L95.5,52 L97.5,38 Z"/></g></mask>
                 <mask id="wmEarly" maskUnits="userSpaceOnUse" x="60" y="-10" width="100" height="100"><circle class="wm-a__dot" cx="81.3" cy="61" r="8.5" fill="#fff"/><use class="wm-a__line" href="#wmALine"/><g fill="#000"><path d="M128.6,2 L130.9,11.4 L134.9,27.7 L136.5,42 L150,42 L150,2 Z"/><path d="M113.5,13.5 L120.05,19.06 C120.9,21.3 121.8,28 121.81,34 L112,52 L95.5,52 L97.5,38 Z"/></g></mask>
                 <mask id="wmLateLine" maskUnits="userSpaceOnUse" x="60" y="-10" width="100" height="100"><g mask="url(#wmLate)"><use class="wm-a__line wm-a__line--late" href="#wmALine"/></g></mask>
+                <mask id="wmL" maskUnits="userSpaceOnUse" x="140.908" y="-10" width="40" height="100"><rect x="140.908" y="-10" width="40" height="100" fill="#fff"/></mask>
               </defs>
               <use class="wm-a__static" href="#wmAL" fill="currentColor"/>
               <g class="wm-a__anim" fill="currentColor">
-                <path class="wm-a__l" d="M140.908 10.0277V7.29333C140.908 5.72505 141.738 4.89392 143.306 4.89392H161.572C163.14 4.89392 163.97 5.72505 163.97 7.29333V51.0199H173.565C175.133 51.02 175.963 51.8504 175.963 53.4183V67.0717C175.963 68.6399 175.133 69.471 173.565 69.4711H143.306C141.738 69.4711 140.908 68.6399 140.908 67.0717V22.6263Z"/>
+                <use href="#wmAL" mask="url(#wmL)"/>
                 <use href="#wmAL" mask="url(#wmEarly)"/>
                 <use href="#wmAL" mask="url(#wmLateLine)"/>
               </g>
