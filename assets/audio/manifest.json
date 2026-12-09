@@ -2311,7 +2311,7 @@
   },
   "greenwich-market": {
     "file": "kokoro/greenwich/greenwich-market.mp3",
-    "fileHash": "d105ce77c4b3f6a8",
+    "fileHash": "5c2e1e066c416169",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "greenwich-park-anglo-saxon-cemetery": {
@@ -2371,7 +2371,7 @@
   },
   "mitre-pub-greenwich": {
     "file": "kokoro/greenwich/mitre-pub-greenwich.mp3",
-    "fileHash": "2d739e6280d6efae",
+    "fileHash": "a2bbc43d92f44e89",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "national-maritime-museum": {
@@ -2446,7 +2446,7 @@
   },
   "the-john-penn-and-widow-smith-almshouses": {
     "file": "kokoro/greenwich/the-john-penn-and-widow-smith-almshouses.mp3",
-    "fileHash": "9da64d7e1cc62c71",
+    "fileHash": "55e05239186fc576",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "the-line-here": {
@@ -2851,7 +2851,7 @@
   },
   "the-old-nun-s-head": {
     "file": "kokoro/nunhead/the-old-nun-s-head.mp3",
-    "fileHash": "1ffced080da628a3",
+    "fileHash": "9242bc34a5b61d63",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "the-pyrotechnists-arms": {
@@ -2991,7 +2991,7 @@
   },
   "painted-hall": {
     "file": "kokoro/other/painted-hall.mp3",
-    "fileHash": "71220477b5ce6f33",
+    "fileHash": "2184637605261b62",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "palace-of-placentia": {
@@ -4381,7 +4381,7 @@
   },
   "man-of-kent-nunhead": {
     "file": "kokoro/nunhead/man-of-kent-nunhead.mp3",
-    "fileHash": "7d9c783f25abf3a1",
+    "fileHash": "7b93b57fb75c2cfc",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "asylum-tavern-peckham": {
@@ -4871,7 +4871,7 @@
   },
   "design-district-c1-d1": {
     "file": "kokoro/greenwich/design-district-c1-d1.mp3",
-    "fileHash": "e538e8b24cffe2e7",
+    "fileHash": "4ab53a3ec42139f8",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "greenwich-telephone-exchange": {
@@ -4881,7 +4881,7 @@
   },
   "stockwell-street-building": {
     "file": "kokoro/greenwich/stockwell-street-building.mp3",
-    "fileHash": "21ef7986e186d786",
+    "fileHash": "fd835443dbd46a44",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "198-cal": {
@@ -5436,7 +5436,7 @@
   },
   "olde-rose-crown-greenwich": {
     "file": "kokoro/greenwich/olde-rose-crown-greenwich.mp3",
-    "fileHash": "39bb1b8cf59aa913",
+    "fileHash": "a96e793aa590590a",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "pelton-arms-greenwich": {
@@ -6021,7 +6021,7 @@
   },
   "scottish-martyrs-memorial": {
     "file": "kokoro/nunhead/scottish-martyrs-memorial.mp3",
-    "fileHash": "316a002b662e67f3",
+    "fileHash": "48a42ef636c1b73d",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "stearns-mausoleum": {
@@ -6827,6 +6827,36 @@
   "the-ridgeway-thamesmead": {
     "file": "kokoro/thamesmead/the-ridgeway-thamesmead.mp3",
     "fileHash": "331e2f43ae02422c",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "frederick-abel-grave": {
+    "file": "kokoro/nunhead/frederick-abel-grave.mp3",
+    "fileHash": "2ea05e40618ef87a",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "jenny-hill-grave": {
+    "file": "kokoro/nunhead/jenny-hill-grave.mp3",
+    "fileHash": "033aaf30c1cb8f3c",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "leysdown-scouts-memorial": {
+    "file": "kokoro/nunhead/leysdown-scouts-memorial.mp3",
+    "fileHash": "fd82f03b8a3e08cc",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "charles-alcock-grave": {
+    "file": "kokoro/west-norwood/charles-alcock-grave.mp3",
+    "fileHash": "22e1e183e35cfadb",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "john-britton-tomb": {
+    "file": "kokoro/west-norwood/john-britton-tomb.mp3",
+    "fileHash": "db19f15a23498a72",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "mrs-beeton-grave": {
+    "file": "kokoro/west-norwood/mrs-beeton-grave.mp3",
+    "fileHash": "164ea7db11ceef4d",
     "fileVoice": "kokoro-v1.0/bf_alice"
   }
 }
