@@ -66,22 +66,22 @@
   },
   "jon-robyns": {
     "file": "kokoro/forest-hill/jon-robyns.mp3",
-    "fileHash": "f60823d37afef45d",
+    "fileHash": "8b57dc58ff482b01",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "michael-gambon-forest-hill": {
     "file": "kokoro/forest-hill/michael-gambon-forest-hill.mp3",
-    "fileHash": "b029086bf6df4c18",
+    "fileHash": "2640444cb067ec53",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "rachael-wooding": {
     "file": "kokoro/forest-hill/rachael-wooding.mp3",
-    "fileHash": "3d944a2a9b1bb72b",
+    "fileHash": "c265557172aa671e",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "raymond-chandler": {
     "file": "kokoro/forest-hill/raymond-chandler.mp3",
-    "fileHash": "705b4306c1cfbd82",
+    "fileHash": "8693fc9f35ee4717",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "blythe-hill-fields": {
@@ -121,12 +121,12 @@
   },
   "don-letts": {
     "file": "kokoro/forest-hill/don-letts.mp3",
-    "fileHash": "6cdc0184641d64b8",
+    "fileHash": "31b2c2707c9479fe",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "doris-stokes": {
     "file": "kokoro/forest-hill/doris-stokes.mp3",
-    "fileHash": "1116d8dcd1ac9275",
+    "fileHash": "b6e54f678dcc6788",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "francis-rossi": {
@@ -151,7 +151,7 @@
   },
   "iwan-rheon": {
     "file": "kokoro/forest-hill/iwan-rheon.mp3",
-    "fileHash": "1878ed9a6c691c39",
+    "fileHash": "fdb3c44fa65def49",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "lionel-jeffries": {
@@ -161,7 +161,7 @@
   },
   "luke-pritchard": {
     "file": "kokoro/forest-hill/luke-pritchard.mp3",
-    "fileHash": "5d704be18fc46ca8",
+    "fileHash": "ac651a0af509b3ed",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "mica-paris": {
@@ -191,7 +191,7 @@
   },
   "desmond-dekker": {
     "file": "kokoro/honor-oak/desmond-dekker.mp3",
-    "fileHash": "d46ac37f9bc84a9a",
+    "fileHash": "a827f40b2179e685",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "jim-connell-plaque": {
@@ -311,7 +311,7 @@
   },
   "andrew-bonar-law-penge": {
     "file": "kokoro/penge/andrew-bonar-law-penge.mp3",
-    "fileHash": "e81babe749abf6a8",
+    "fileHash": "57b30cdd847efaf2",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "crooked-billet-penge": {
@@ -326,7 +326,7 @@
   },
   "helena-normanton": {
     "file": "kokoro/penge/helena-normanton.mp3",
-    "fileHash": "99fb5f62db65b1bf",
+    "fileHash": "0dbdfe54fdab7b13",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "southey-brewing": {
@@ -751,7 +751,7 @@
   },
   "family-outing-statue": {
     "file": "kokoro/bexleyheath/family-outing-statue.mp3",
-    "fileHash": "0668dc119d5826c0",
+    "fileHash": "7c33983b8989b568",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "kate-bush": {
@@ -1046,7 +1046,7 @@
   },
   "gabrielle": {
     "file": "kokoro/brockley/gabrielle.mp3",
-    "fileHash": "a2dd2b3f02002b49",
+    "fileHash": "c682124a2f530cea",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "harry-price": {
@@ -1156,7 +1156,7 @@
   },
   "chiwetel-ejiofor": {
     "file": "kokoro/camberwell/chiwetel-ejiofor.mp3",
-    "fileHash": "8cc99cedd2c0ec34",
+    "fileHash": "0cb584aa78ce7132",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "claude-rains": {
@@ -1186,7 +1186,7 @@
   },
   "karl-marx": {
     "file": "kokoro/camberwell/karl-marx.mp3",
-    "fileHash": "142607da27f0bf35",
+    "fileHash": "9a775a4afc189ef0",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "kerfield-arms": {
@@ -1256,7 +1256,7 @@
   },
   "thomas-hood-camberwell": {
     "file": "kokoro/camberwell/thomas-hood-camberwell.mp3",
-    "fileHash": "8a06ebab7635ab7b",
+    "fileHash": "92632940a66d3ecc",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "una-marson": {
@@ -1286,7 +1286,7 @@
   },
   "archbishop-desmond-tutu": {
     "file": "kokoro/catford/archbishop-desmond-tutu.mp3",
-    "fileHash": "f97bb648d2b60bf0",
+    "fileHash": "477dc2989ac127dc",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "ben-elton": {
@@ -1446,7 +1446,7 @@
   },
   "pensive-girl-catford": {
     "file": "kokoro/catford/pensive-girl-catford.mp3",
-    "fileHash": "47752a61bd4c4413",
+    "fileHash": "fb2b7ca61e21376e",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "ray-blk": {
@@ -1726,7 +1726,7 @@
   },
   "villages-brewery": {
     "file": "kokoro/deptford/villages-brewery.mp3",
-    "fileHash": "b1ae8c9ac0394cdc",
+    "fileHash": "ce84c4433dc14172",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "alan-bush": {
@@ -2236,17 +2236,17 @@
   },
   "daniel-kitson-gipsy-hill": {
     "file": "kokoro/gipsy-hill/daniel-kitson-gipsy-hill.mp3",
-    "fileHash": "90b7a053f8016e8b",
+    "fileHash": "5c35d02e370a2c6d",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "errol-brown": {
     "file": "kokoro/gipsy-hill/errol-brown.mp3",
-    "fileHash": "9318fe8ef20204f4",
+    "fileHash": "8018367285179609",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "kate-thornton-gipsy-hill": {
     "file": "kokoro/gipsy-hill/kate-thornton-gipsy-hill.mp3",
-    "fileHash": "221a29a79e792c48",
+    "fileHash": "6b6014f699cd8bff",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "krept-and-konan": {
@@ -2806,7 +2806,7 @@
   },
   "beestons-gift-almshouses": {
     "file": "kokoro/nunhead/beestons-gift-almshouses.mp3",
-    "fileHash": "a43f69c9d153be34",
+    "fileHash": "b203bbf17495be45",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "charles-dickens-and-ellen-ternan-in-nunhead": {
@@ -3181,7 +3181,7 @@
   },
   "friends-meeting-house-peckham": {
     "file": "kokoro/peckham/friends-meeting-house-peckham.mp3",
-    "fileHash": "a3ac0cd0d7a208ed",
+    "fileHash": "86a69ed2bb005118",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "giggs": {
@@ -4926,7 +4926,7 @@
   },
   "rotherhithe-primary-school": {
     "file": "kokoro/rotherhithe/rotherhithe-primary-school.mp3",
-    "fileHash": "38ab6db3cae4e7cd",
+    "fileHash": "c7a0cadd37205188",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "bfi-riverfront": {
@@ -6225,7 +6225,7 @@
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "harland-road-cattle-trough": {
-    "file": "kokoro/lee/baring-road-cattle-trough.mp3",
+    "file": "kokoro/lee/harland-road-cattle-trough.mp3",
     "fileHash": "0d9d4d139a8df414",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
