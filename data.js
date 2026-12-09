@@ -15,9 +15,9 @@
 
     { id:'painted-hall', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/Painted_Hall%2C_Greenwich_Hospital_1.jpg/330px-Painted_Hall%2C_Greenwich_Hospital_1.jpg', name:'The Painted Hall', area:'Old Royal Naval College, Greenwich', pc:'SE10', cat:'culture', year:1707, era:'Painted 1707&ndash;1726',
       lat:51.4834, lon:-0.0075, addr:'Old Royal Naval College, SE10 9NN',
-      text:'The Royal Hospital for Seamen at Greenwich was founded in 1692 under Mary II, and Sir Christopher Wren designed its buildings, built from 1696. The Painted Hall was meant as a dining room for the naval pensioners, and Sir James Thornhill spent from 1707 to 1726 covering its ceiling and walls.\n\nA conservation project announced in 2014 cleaned and repaired 3,700 square metres of painting in the Lower Hall, and the hall reopened to the public in March 2019. It is part of the Grade I listed [[old-royal-naval-college-domes|Old Royal Naval College]].',
-      short:'Sir James Thornhill&rsquo;s great painted dining hall for naval pensioners, painted 1707&ndash;26 and restored in 2019.',
-      refs:['https://en.wikipedia.org/wiki/Old_Royal_Naval_College'],
+      text:'The Royal Hospital for Seamen at Greenwich was founded in 1692 under Mary II, and Sir Christopher Wren designed its buildings, built from 1696. The Painted Hall was meant as a dining room for the naval pensioners, and Sir James Thornhill spent from 1707 to 1726 covering its ceiling and walls.\n\nA conservation project announced in 2014 cleaned and repaired 3,700 square metres of painting in the Lower Hall, and the hall reopened to the public in March 2019. It is part of the Grade I listed [[old-royal-naval-college-domes|Old Royal Naval College]].\n\nThornhill painted around 200 figures. He was paid by the yard, &amp;pound;1 a yard for the walls and &amp;pound;3 for the ceiling, &amp;pound;6,685 in all, and in 1720 George I knighted him, the first English artist to be knighted. In 1806 the body of Admiral Lord Nelson lay in state in the hall before his funeral at St Paul&amp;rsquo;s. The hall was open free from 2002; it is now ticketed, with children under 17 admitted free.',
+      short:'Sir James Thornhill&amp;rsquo;s great painted dining hall for naval pensioners, painted 1707&amp;ndash;26 and restored in 2019.',
+      refs:['https://en.wikipedia.org/wiki/Old_Royal_Naval_College', 'https://ornc.org/explore-whats-here/painted-hall/', 'https://ornc.org/our-history/royal-hospital/'],
       web:'https://ornc.org',
       ig:'https://www.instagram.com/oldroyalnavalcollege/' },
 
@@ -676,9 +676,9 @@
 
     { id:'liberty-grip', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Greenwich_Thames_Path%2C_Liberty_Grip%2C_Gary_Hume_%281%29.jpg/330px-Greenwich_Thames_Path%2C_Liberty_Grip%2C_Gary_Hume_%281%29.jpg', name:'Liberty Grip', area:'Olympian Way, Greenwich Peninsula', pc:'SE10', cat:'art', year:2008, era:'Made 2008',
       lat:51.501, lon:0.0048, addr:'Olympian Way, east side of The O2, SE10',
-      text:'Gary Hume made this bronze in 2008, in three separate sections, each modelled on a mannequin&rsquo;s arm bent at the elbow. It was shown at [[white-cube-bermondsey|White Cube Bermondsey]] in 2013 and now stands on the east side of The O2 on the Greenwich Peninsula, as part of The Line, the art trail that opened in 2015.',
-      short:'Gary Hume&rsquo;s 2008 bronze of three mannequin arms, now beside The O2 on The Line art trail.',
-      refs:['https://en.wikipedia.org/wiki/Liberty_Grip'] },
+      text:'Gary Hume made this bronze in 2008, in three separate sections, each modelled on a mannequin&amp;rsquo;s arm bent at the elbow. It was shown at [[white-cube-bermondsey|White Cube Bermondsey]] in 2013 and now stands on the east side of The O2 on the Greenwich Peninsula, as part of The Line, the art trail that opened in 2015.\n\nEach limb ends in a flash of candy-pink paint, and the three pieces rest on railway sleepers; the whole work is about five and a half metres long. Hume, born in Kent in 1962, was nominated for the Turner Prize in 1996, and was elected to the Royal Academy in 2001.',
+      short:'Gary Hume&amp;rsquo;s 2008 bronze of three mannequin arms, now beside The O2 on The Line art trail.',
+      refs:['https://en.wikipedia.org/wiki/Liberty_Grip', 'https://the-line.org/artist/gary-hume/'] },
 
     { id:'slice-of-reality', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/London_MMB_%C2%BB004_Thames_Path.jpg/330px-London_MMB_%C2%BB004_Thames_Path.jpg', name:'A Slice of Reality', area:'Greenwich Peninsula foreshore', pc:'SE10', cat:'art', year:1999, era:'Installed for the Millennium, 1999',
       lat:51.5027, lon:-0.0033, addr:'Thames foreshore, north-west of The O2, SE10',
@@ -805,11 +805,11 @@
       short:'Rysbrack&rsquo;s 1735 statue of George II in Roman armour, carved from marble seized from a French ship.',
       refs:['https://en.wikipedia.org/wiki/Statue_of_George_II,_Greenwich', 'https://historicengland.org.uk/listing/the-list/list-entry/1211382'] },
 
-    { id:'william-iv-statue', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/King_William_IV_statue_%288844765795%29.jpg/330px-King_William_IV_statue_%288844765795%29.jpg', name:'William IV statue', area:'Greenwich Park', pc:'SE10', cat:'memory', year:1844, era:'Moved here 1935',
+    { id:'william-iv-statue', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/King_William_IV_statue_%288844765795%29.jpg/330px-King_William_IV_statue_%288844765795%29.jpg', name:'William IV statue', area:'Greenwich Park', pc:'SE10', cat:'memory', year:1844, era:'Made 1844; here since 1936',
       lat:51.4785, lon:-0.0089, addr:'King William Walk, SE10 8QY',
-      text:'Samuel Nixon&rsquo;s statue of William IV first stood in King William Street in the City of London. It was moved to Greenwich in 1935, to the top of King William Walk, on the site of St Mary&rsquo;s Church, built by George Basevi in 1823 and demolished in 1935.',
-      short:'Samuel Nixon&rsquo;s statue of William IV, moved here from the City in 1935, on the site of a demolished church.',
-      refs:['https://en.wikipedia.org/wiki/King_William_Walk'] },
+      text:'Samuel Nixon&amp;rsquo;s statue of William IV was paid for by the Corporation of the City of London in memory of the king, who reigned from 1830 to 1837, and was put up in 1844 in King William Street in the City, raised on a high plinth on the site of the old Boar&amp;rsquo;s Head Inn in Eastcheap. It shows William in admiral&amp;rsquo;s uniform, in acknowledgement of his years in the Royal Navy, and was one of the first statues to be carved in granite.\n\nBy the 1930s it was holding up motor traffic, and the City wanted the site for redevelopment. In 1936 it was moved to Greenwich and set up at the top of King William Walk, on the site of St Mary&amp;rsquo;s Church, built by George Basevi in 1823 and recently demolished. It has been listed Grade II since 1973.',
+      short:'Samuel Nixon&amp;rsquo;s granite William IV in admiral&amp;rsquo;s uniform, put up in the City in 1844 and moved to Greenwich in 1936 to make way for traffic.',
+      refs:['https://en.wikipedia.org/wiki/Statue_of_William_IV', 'https://en.wikipedia.org/wiki/King_William_Walk', 'https://historicengland.org.uk/listing/the-list/list-entry/1078997'] },
 
     { id:'nelson-statue-greenwich', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Statue_of_Nelson%2C_Trafalgar_Tavern%2C_Greenwich_-_geograph.org.uk_-_1701462.jpg/330px-Statue_of_Nelson%2C_Trafalgar_Tavern%2C_Greenwich_-_geograph.org.uk_-_1701462.jpg', name:'Lord Nelson statue', area:'Trafalgar Tavern, Greenwich', pc:'SE10', cat:'maritime', year:2005, era:'Unveiled 2005',
       lat:51.485, lon:-0.0068, addr:'Park Row, SE10 9NW',
@@ -1195,9 +1195,9 @@
 
     { id:'greenwich-market', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/312SFEC_LONDON-20070917.JPG/330px-312SFEC_LONDON-20070917.JPG', name:'Greenwich Market', area:'Greenwich', pc:'SE10', cat:'works', year:1700, era:'Chartered 1700, opened 1737',
       lat:51.4816, lon:-0.0097, addr:'Greenwich Market, SE10 9HZ',
-      text:'A Royal Charter of 1700 granted the Commissioners of Greenwich Hospital the right to hold a market here for a thousand years; the market itself opened for trade in 1737, originally selling meat, fish, fruit and vegetables to a naval town.\n\nIt is still owned today by Greenwich Hospital, the Royal Navy&rsquo;s oldest charity &mdash; the same institution the [[painted-hall|Painted Hall]] a few streets away was originally built to feed.',
-      short:'Chartered in 1700 for a thousand years and opened in 1737, it is still owned by Greenwich Hospital, the Royal Navy&rsquo;s oldest charity.',
-      refs:['https://en.wikipedia.org/wiki/Greenwich'],
+      text:'A Royal Charter of 1700 granted the Commissioners of Greenwich Hospital the right to hold a market here for a thousand years; the market itself opened for trade in 1737, originally selling meat, fish, fruit and vegetables to a naval town.\n\nIt is still owned today by Greenwich Hospital, the Royal Navy&amp;rsquo;s oldest charity &amp;mdash; the same institution the [[painted-hall|Painted Hall]] a few streets away was originally built to feed.\n\nToday the market is open every day, with more than 120 shops and stalls across the covered market hall and the lanes around it, and a street food market in Cutty Sark Gardens.',
+      short:'Chartered in 1700 for a thousand years and opened in 1737, it is still owned by Greenwich Hospital, the Royal Navy&amp;rsquo;s oldest charity.',
+      refs:['https://en.wikipedia.org/wiki/Greenwich', 'https://www.greenwichmarket.london/'],
       web:'https://greenwichmarket.london/' },
 
     { id:'royal-military-academy-woolwich', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/2017-Woolwich%2C_RMA_-_3.jpg/330px-2017-Woolwich%2C_RMA_-_3.jpg', name:'The Royal Military Academy', area:'Woolwich Common', pc:'SE18', cat:'grand', year:1741, era:'Founded 1741, this building 1796&ndash;1806',
@@ -1263,9 +1263,9 @@
 
     { id:'cutty-sark-tavern', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/The_Cutty_Sark_Tavern%2C_Greenwich_-_geograph.org.uk_-_1469975.jpg/330px-The_Cutty_Sark_Tavern%2C_Greenwich_-_geograph.org.uk_-_1469975.jpg', name:'Cutty Sark Tavern', area:'Ballast Quay, Greenwich', pc:'SE10', cat:'pub', year:1804, era:'Early 19th century',
       lat:51.487, lon:0.0005, addr:'Ballast Quay, SE10 9PD',
-      text:'This Georgian pub on Ballast Quay was built in the early 19th century, three storeys high, when the riverside lane here was known as Union Wharf. It was formerly called the Union Tavern, and later took the name of the [[cutty-sark|Cutty Sark]], the tea clipper preserved a short walk upriver. The building is Grade II listed together with its neighbour, No. 7.',
+      text:'This Georgian pub on Ballast Quay was built in the early 19th century, three storeys high, when the riverside lane here was known as Union Wharf. It was formerly called the Union Tavern, and later took the name of the [[cutty-sark|Cutty Sark]], the tea clipper preserved a short walk upriver. The building is Grade II listed together with its neighbour, No. 7.\n\nIt replaced an earlier pub on the site, the Green Man, and took its present name in 1951, the year the tea clipper arrived in Greenwich to be preserved. Its widely spaced Georgian bow windows look straight out over the Thames, and from its three floors and riverside tables there are views across to Canary Wharf and The O2. It is run by Young&amp;rsquo;s.',
       short:'An early 19th-century riverside pub on Ballast Quay, formerly the Union Tavern, now named after the tea clipper upriver.',
-      refs:['https://camra.org.uk/pubs/cutty-sark-greenwich-158507', 'https://historicengland.org.uk/listing/the-list/list-entry/1358923'],
+      refs:['https://camra.org.uk/pubs/cutty-sark-greenwich-158507', 'https://historicengland.org.uk/listing/the-list/list-entry/1358923', 'https://en.wikipedia.org/wiki/Cutty_Sark,_Greenwich'],
       web:'https://www.cuttysarkse10.co.uk/' },
 
     { id:'coach-and-horses-greenwich', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Soho_coach_and_horses_1.jpg/330px-Soho_coach_and_horses_1.jpg', name:'Coach and Horses', area:'Greenwich Market', pc:'SE10', cat:'pub', year:1780, era:'Inside Greenwich Market',
@@ -1459,9 +1459,9 @@
 
     { id:'mitre-pub-greenwich', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/The_Mitre_Hotel%2C_Greenwich_High_Road.jpg/330px-The_Mitre_Hotel%2C_Greenwich_High_Road.jpg', name:'The Mitre', area:'Greenwich High Road', pc:'SE10', cat:'pub', year:1830, era:'Coffee house 1700s, rebuilt 1830&ndash;31',
       lat:51.4801, lon:-0.0097, addr:'291 Greenwich High Road, SE10',
-      text:'Started life as an eighteenth-century coffee shop before burning down in 1829 and being rebuilt as a pub in 1830&ndash;31, then further damaged during the Second World War.\n\nA plaque on the building sets out this whole sequence of fire, rebuild and bomb damage in one short read &mdash; a pub that has effectively been rebuilt twice and is still pouring.',
-      short:'An eighteenth-century coffee shop that burned down in 1829, was rebuilt as a pub and was damaged again in the war &mdash; rebuilt twice and still pouring.',
-      refs:['https://camra.org.uk/pubs/mitre-greenwich-158483'] },
+      text:'Started life as an eighteenth-century coffee shop before burning down in 1829 and being rebuilt as a pub in 1830&amp;ndash;31, then further damaged during the Second World War.\n\nA plaque on the building sets out this whole sequence of fire, rebuild and bomb damage in one short read &amp;mdash; a pub that has effectively been rebuilt twice and is still pouring.\n\nThe present building dates from around 1840 and has been listed Grade II since 1973. Today it is run as the Mitre Hotel, a large pub with 24 en-suite bedrooms above, live music on Saturday evenings and a Sunday quiz.',
+      short:'An eighteenth-century coffee shop that burned down in 1829, was rebuilt as a pub and was damaged again in the war &amp;mdash; rebuilt twice and still pouring.',
+      refs:['https://camra.org.uk/pubs/mitre-greenwich-158483', 'https://en.wikipedia.org/wiki/The_Mitre,_Greenwich'] },
 
     { id:'dulwich-library-blitz-memorial', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Dulwichlibraryfront.jpg/330px-Dulwichlibraryfront.jpg', name:'1940 Blitz memorial', area:'Dulwich Library', pc:'SE22', cat:'memory', year:1940, era:'24 September 1940, plaque placed 2013',
       lat:51.452, lon:-0.073, addr:'Dulwich Library, Eynella Road, SE22',
@@ -1515,8 +1515,8 @@
 
     { id:'spanish-galleon', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/The_Spanish_Galleon_Tavern_-_geograph.org.uk_-_1292987.jpg/330px-The_Spanish_Galleon_Tavern_-_geograph.org.uk_-_1292987.jpg', name:'Spanish Galleon', area:'Greenwich', pc:'SE10', cat:'pub', year:1836, era:'Built 1836, listed',
       lat:51.4816, lon:-0.0093, addr:'1 College Approach, SE10 9HW',
-      text:'Built in 1836 as part of Joseph Kay&rsquo;s redevelopment of central Greenwich, on a site where a Galleon inn was recorded two hundred years earlier. It was named for the paintings of British naval victories over Spain that once hung nearby in Greenwich Hospital. The brewers Courage bought it in 1950, and it is now run under Shepherd Neame. It was listed Grade II in 1973.\n\nA full sailor&rsquo;s uniform turned up in the cellar during renovations in 1985, and now hangs behind the bar.',
-      short:'A pub of 1836 from Joseph Kay&rsquo;s rebuilding of central Greenwich, where a sailor&rsquo;s uniform was found in the cellar.',
+      text:'Built in 1836 as part of Joseph Kay&amp;rsquo;s redevelopment of central Greenwich, on a site where a Galleon inn was recorded two hundred years earlier. It was named for the paintings of British naval victories over Spain that once hung nearby in Greenwich Hospital. The brewers Courage bought it in 1950, and it is now run under Shepherd Neame. It was listed Grade II in 1973.\n\nA full sailor&amp;rsquo;s uniform turned up in the cellar during renovations in 1985, and now hangs behind the bar.\n\nInside, two bars are divided by a food counter, with a conservatory at the back and a Shepherd Neame mirror above the fireplace; CAMRA notes bar fittings from between the wars and after. The freehold still belongs to Greenwich Hospital.',
+      short:'A pub of 1836 from Joseph Kay&amp;rsquo;s rebuilding of central Greenwich, where a sailor&amp;rsquo;s uniform was found in the cellar.',
       refs:['https://en.wikipedia.org/wiki/Spanish_Galleon,_Greenwich', 'https://historicengland.org.uk/listing/the-list/list-entry/1079029', 'https://camra.org.uk/pubs/spanish-galleon-greenwich-158495'],
       web:'https://www.spanishgalleon.co.uk/' },
 
@@ -1739,8 +1739,8 @@
 
     { id:'up-the-creek-microbrewery', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Up_the_Creek_comedy_club%2C_London_SE10.jpg/330px-Up_the_Creek_comedy_club%2C_London_SE10.jpg', name:'Up the Creek microbrewery', area:'Greenwich', pc:'SE10', cat:'food', year:2018, era:'Brewing since 2018',
       lat:51.4813, lon:-0.0116, addr:'302 Creek Road, SE10 9SW',
-      text:'The comedian and promoter Malcolm Hardee ran the Tunnel Club in Greenwich until 1988. In 1991 he opened Up the Creek in an old church hall on Creek Road, and was often its master of ceremonies. It became one of the best-known comedy clubs in London. Hardee sold his stake in 2001 and died in 2005.\n\nThe club won the first Chortle Award for best large venue in 2002, and the panel show No Such Thing as the News was filmed here. It also has a small brewery of its own, making beers sold at the bar.',
-      short:'Malcolm Hardee&rsquo;s comedy club, opened in an old church hall in 1991, which also brews its own beer for the bar.',
+      text:'The comedian and promoter Malcolm Hardee ran the Tunnel Club in Greenwich until 1988. In 1991 he opened Up the Creek in an old church hall on Creek Road, and was often its master of ceremonies. It became one of the best-known comedy clubs in London. Hardee sold his stake in 2001 and died in 2005.\n\nThe club won the first Chortle Award for best large venue in 2002, and the panel show No Such Thing as the News was filmed here. It also has a small brewery of its own, making beers sold at the bar.\n\nThe club holds about 275 people. Upstairs, a mural parodying the Last Supper showed Hardee as Christ and Ben Elton as Judas.',
+      short:'Malcolm Hardee&amp;rsquo;s comedy club, opened in an old church hall in 1991, which also brews its own beer for the bar.',
       refs:['https://en.wikipedia.org/wiki/Up_the_Creek_(comedy_club)', 'https://up-the-creek.com/about.php'],
       web:'https://up-the-creek.com/',
       ig:'https://www.instagram.com/upthecreekvenue/' },
@@ -2426,8 +2426,8 @@
 
     { id:'the-old-nun-s-head', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/The_Old_Nun%27s_Head%2C_Nunhead_Green%2C_SE15_-_geograph.org.uk_-_6110680.jpg/330px-The_Old_Nun%27s_Head%2C_Nunhead_Green%2C_SE15_-_geograph.org.uk_-_6110680.jpg', name:'The Old Nun\'s Head', area:'Nunhead', pc:'SE15', cat:'pub', year:1905, era:'First recorded 1583; rebuilt 1905',
       lat:51.4653, lon:-0.0595, addr:'15 Nunhead Green, SE15',
-      text:'A pub on Nunhead Green whose name may be the origin of the area\'s own name &mdash; first recorded as "Nunn-Head" in 1583. Local legend holds that it commemorates a nun beheaded here during the Dissolution of the Monasteries under Henry VIII, a story the pub itself commemorates with a sign, though it may equally derive simply from an old inn called the Nun\'s Head. The current building dates from a 1905 rebuild.',
-      short:'Recorded as &ldquo;Nunn-Head&rdquo; in 1583, this pub may have given Nunhead its name. Legend says it recalls a nun beheaded at the Dissolution.',
+      text:'A pub on Nunhead Green whose name may be the origin of the area\'s own name &amp;mdash; first recorded as "Nunn-Head" in 1583. Local legend holds that it commemorates a nun beheaded here during the Dissolution of the Monasteries under Henry VIII, a story the pub itself commemorates with a sign, though it may equally derive simply from an old inn called the Nun\'s Head. The current building dates from a 1905 rebuild.\n\nWikipedia notes that there is no evidence for the beheaded nun. CAMRA describes the present pub as a large mock-Tudor building, with a wood-panelled interior and a courtyard at the back.',
+      short:'Recorded as &amp;ldquo;Nunn-Head&amp;rdquo; in 1583, this pub may have given Nunhead its name. Legend says it recalls a nun beheaded at the Dissolution.',
       refs:['https://en.wikipedia.org/wiki/Nunhead', 'https://camra.org.uk/pubs/old-nuns-head-nunhead-158582'] },
 
     { id:'the-one-tree-hill-enclosure-protest', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Honor_Oak_Park%2C_city_view_from_One_Tree_Hill_-_geograph.org.uk_-_1331516.jpg/330px-Honor_Oak_Park%2C_city_view_from_One_Tree_Hill_-_geograph.org.uk_-_1331516.jpg', name:'The One Tree Hill enclosure protest', area:'Honor Oak', pc:'SE23', cat:'memory', year:1897, era:'Protest 1897; land secured for public use 1905',
@@ -2437,7 +2437,7 @@
 
     { id:'the-pyrotechnists-arms', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/Pyrotechnists_Arms%2C_Nunhead%2C_SE15_%286295068995%29.jpg/330px-Pyrotechnists_Arms%2C_Nunhead%2C_SE15_%286295068995%29.jpg', name:'The Pyrotechnists Arms', area:'Nunhead', pc:'SE15', cat:'pub', year:1874, era:'Built c.1874',
       lat:51.4661, lon:-0.0581, addr:'39 Nunhead Green, SE15',
-      text:'A two-storey pub on Nunhead Green, built around 1874 and refitted in the 1930s. Its name comes from its regulars: workers at a fireworks factory nearby. It reopened in July 2025.',
+      text:'A two-storey pub on Nunhead Green, built around 1874 and refitted in the 1930s. Its name comes from its regulars: workers at a fireworks factory nearby. It reopened in July 2025.\n\nThe factory was Brock&amp;rsquo;s, the fireworks makers, who opened a works near here in 1868; the pub took its name from them. The building is of brick, with a rendered ground floor, and its interior still has fittings from its 1930s refit by the brewers Courage.',
       short:'A Victorian pub on Nunhead Green, named after the fireworks-factory workers who drank here.',
       refs:['https://camra.org.uk/pubs/pyrotechnists-arms-nunhead-158581', 'https://en.wikipedia.org/wiki/Nunhead'] },
 
@@ -3700,7 +3700,7 @@
       refs:['https://en.wikipedia.org/wiki/Siouxsie_Sioux'] },
 
     { id:'sir-daniel-day-lewis', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Daniel_Day-Lewis_cropped.jpg/330px-Daniel_Day-Lewis_cropped.jpg', name:'Sir Daniel Day-Lewis', area:'Greenwich', pc:'SE10', cat:'resident', year:null, era:'',
-      lat:null, lon:null, addr:'Crooms Hill, Greenwich, SE10',
+      lat:51.4766, lon:-0.0053, addr:'Crooms Hill, Greenwich, SE10',
       text:'Daniel Day-Lewis was born in 1957 in London, the son of the poet Cecil Day-Lewis, later Poet Laureate, and the actress Jill Balcon. When he was small the family moved to a house on Crooms Hill in Greenwich, overlooking Greenwich Park, and he went to local primary schools.\n\nHe became one of the most admired actors of his time, famous for living as his characters for months on end. He is the only actor to have won three Oscars for best actor, for My Left Foot (1989), There Will Be Blood (2007) and Lincoln (2012), and was knighted in 2014.',
       short:'The only actor with three best-actor Oscars, who grew up on Crooms Hill in Greenwich, the son of the poet Cecil Day-Lewis.',
       refs:['https://en.wikipedia.org/wiki/Daniel_Day-Lewis'] },
@@ -3749,9 +3749,9 @@
 
     { id:'the-fan-museum', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/The_Fan_Museum_%283400819225%29.jpg/330px-The_Fan_Museum_%283400819225%29.jpg', name:'The Fan Museum', area:'Greenwich', pc:'SE10', cat:'culture', year:1991, era:'Founded 1991',
       lat:51.4791, lon:-0.0081, addr:'12 Crooms Hill, SE10 8ER',
-      text:'The Fan Museum opened in 1991, the world&rsquo;s first museum devoted to hand fans. It is housed in a pair of Grade II*-listed houses on Crooms Hill, built in 1721, within the Maritime Greenwich World Heritage Site.\n\nIts collection numbers more than 6,000 fans, the oldest from the 11th century. Behind the houses are an orangery with painted murals and a Japanese-style garden with a fan-shaped parterre. The museum receives no public funding.',
-      short:'The world&rsquo;s first museum of hand fans, opened in 1991 in two houses of 1721 on Crooms Hill.',
-      refs:['https://en.wikipedia.org/wiki/Fan_Museum'],
+      text:'The Fan Museum opened in 1991, the world&amp;rsquo;s first museum devoted to hand fans. It is housed in a pair of Grade II*-listed houses on Crooms Hill, built in 1721, within the Maritime Greenwich World Heritage Site.\n\nIts collection numbers more than 6,000 fans, the oldest from the 11th century. Behind the houses are an orangery with painted murals and a Japanese-style garden with a fan-shaped parterre. The museum receives no public funding.\n\nFor conservation reasons only part of the collection is on show at any time, and the displays change with each exhibition. The museum is accredited by Arts Council England.',
+      short:'The world&amp;rsquo;s first museum of hand fans, opened in 1991 in two houses of 1721 on Crooms Hill.',
+      refs:['https://en.wikipedia.org/wiki/Fan_Museum', 'https://www.thefanmuseum.org.uk'],
       web:'https://www.thefanmuseum.org.uk',
       ig:'https://www.instagram.com/thefanmuseum/' },
 
@@ -3762,8 +3762,9 @@
 
     { id:'the-john-penn-and-widow-smith-almshouses', img:'', name:'The John Penn and Widow Smith Almshouses', area:'Greenwich', pc:'SE10', cat:'grand', year:1884, era:'Built 1884',
       lat:51.4816, lon:-0.009, addr:'SE10',
-      text:'A row of redbrick almshouses built in 1884 by Ellen Penn in memory of her late husband, John Penn, a marine engine engineer whose firm had built engines for Royal Navy and merchant ships. Grouped around a grass court, the almshouses stand as a quiet, personal act of remembrance built into brick and mortar &mdash; a Victorian counterpart to Ted Christmas\'s later, playful family tributes in Forest Hill.',
-      short:'Redbrick almshouses built in 1884 by Ellen Penn in memory of her husband John, whose firm made engines for Royal Navy and merchant ships.' },
+      text:'A row of redbrick almshouses built in 1884 by Ellen Penn in memory of her late husband, John Penn, a marine engine engineer whose firm had built engines for Royal Navy and merchant ships. Grouped around a grass court, the almshouses stand as a quiet, personal act of remembrance built into brick and mortar &amp;mdash; a Victorian counterpart to Ted Christmas\'s later, playful family tributes in Forest Hill.\n\nThe almshouses are on South Street. John Penn the younger, the engineer they commemorate, was born in Greenwich in 1805 and died in 1878.',
+      short:'Redbrick almshouses built in 1884 by Ellen Penn in memory of her husband John, whose firm made engines for Royal Navy and merchant ships.',
+      refs:['https://en.wikipedia.org/wiki/John_Penn_(engineer)'] },
 
     { id:'the-king-s-head-inn', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/The_King%27s_Head%2C_Bexley.jpg/330px-The_King%27s_Head%2C_Bexley.jpg', name:'The King\'s Head Inn', area:'Bexley', pc:'DA5', cat:'pub', year:1600, era:'Built 16th or early 17th century; a pub since 1710',
       lat:51.4419, lon:0.1499, addr:'65 High Street, Bexley DA5 1AA',
@@ -4927,9 +4928,9 @@
 
     { id:'greek-necropolis-west-norwood', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Augustus_Ralli_Mortury_Chapel.jpg/330px-Augustus_Ralli_Mortury_Chapel.jpg', name:'Greek Necropolis, West Norwood', area:'West Norwood Cemetery, West Norwood', pc:'SE27', cat:'green', year:1872, era:'Mausoleums 1860s&ndash;70s',
       lat:51.4338, lon:-0.0966, addr:'West Norwood Cemetery, Norwood Road, SE27',
-      text:'West Norwood Cemetery&rsquo;s Greek Orthodox burial ground, used by London&rsquo;s wealthy Greek merchant families and crowded with grand monuments. Its centrepiece is the mortuary chapel to Augustus Ralli, of about 1872 and attributed to John Oldrid Scott: a small Doric temple with porticos at both ends, and sculptures modelled on the Parthenon. Nearby is the Gothic mausoleum of J. P. Ralli, of about 1863 by G. E. Street, in banded granite and marble under a curved roof carved to look like fish-scale tiles. Both are listed at Grade II*.',
-      short:'The Greek merchants&rsquo; burial ground at West Norwood, with a Doric temple modelled on the Parthenon and a Gothic mausoleum by G. E. Street.',
-      refs:['https://historicengland.org.uk/listing/the-list/list-entry/1064989'] },
+      text:'West Norwood Cemetery&amp;rsquo;s Greek Orthodox burial ground, used by London&amp;rsquo;s wealthy Greek merchant families and crowded with grand monuments. Its centrepiece is the mortuary chapel to Augustus Ralli, of about 1872 and attributed to John Oldrid Scott: a small Doric temple with porticos at both ends, and sculptures modelled on the Parthenon. Nearby is the Gothic mausoleum of J. P. Ralli, of about 1863 by G. E. Street, in banded granite and marble under a curved roof carved to look like fish-scale tiles. Both are listed at Grade II*.\n\nThe cemetery set the Greek section aside in 1842. The Ralli chapel, dedicated to St Stephen, was built by Stephen and Marietta Ralli in memory of their son Augustus, who died at Eton in March 1872 aged sixteen. The Friends of West Norwood Cemetery name its architect as James Thomas Knowles. Its rear portico was added in 1952 after bomb damage in the war, a restoration in 1974 was paid for by John Pateras, and its ceiling was restored in 2024. Two Greek civilians who died in the sinking of the Lusitania are buried here.',
+      short:'The Greek merchants&amp;rsquo; burial ground at West Norwood, with a Doric temple modelled on the Parthenon and a Gothic mausoleum by G. E. Street.',
+      refs:['https://historicengland.org.uk/listing/the-list/list-entry/1064989', 'https://www.fownc.org.uk/monuments/st-stephens-chapel/', 'https://en.wikipedia.org/wiki/West_Norwood_Cemetery'] },
 
     { id:'greenland-dock', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Greenland_Dock%2C_October_2021_-_01.jpg/330px-Greenland_Dock%2C_October_2021_-_01.jpg', name:'Greenland Dock', area:'Surrey Quays, Rotherhithe', pc:'SE16', cat:'maritime', year:1699, era:'Dug 1696&ndash;99',
       lat:51.4944, lon:-0.0402, addr:'Greenland Dock, SE16',
@@ -5271,8 +5272,8 @@
 
     { id:'man-of-kent-nunhead', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/Man_of_Kent%2C_Nunhead%2C_SE15_%281443190207%29.jpg/330px-Man_of_Kent%2C_Nunhead%2C_SE15_%281443190207%29.jpg', name:'The Man of Kent', area:'Nunhead Green, Nunhead', pc:'SE15', cat:'pub', year:null, era:'Rebuilt between the wars',
       lat:51.4654, lon:-0.0583, addr:'2&ndash;4 Nunhead Green, SE15 3QF',
-      text:'A basic local on Nunhead Green, one of many pubs rebuilt between the wars by the London brewer Truman&rsquo;s. It seems to date from the 1930s, in a loose Neo-Georgian style. A 2014 refurbishment removed some of the panelling, but CAMRA still rates the interior as of regional historic importance.',
-      short:'A 1930s Truman&rsquo;s pub on Nunhead Green with an interior of regional historic importance.',
+      text:'A basic local on Nunhead Green, one of many pubs rebuilt between the wars by the London brewer Truman&amp;rsquo;s. It seems to date from the 1930s, in a loose Neo-Georgian style. A 2014 refurbishment removed some of the panelling, but CAMRA still rates the interior as of regional historic importance.\n\nIts front is faced in fa&amp;iuml;ence, with an eagle emblem high up on the building, and it faces the green alongside two other pubs, the [[the-pyrotechnists-arms|Pyrotechnists Arms]] and the [[the-old-nun-s-head|Old Nun&amp;rsquo;s Head]].',
+      short:'A 1930s Truman&amp;rsquo;s pub on Nunhead Green with an interior of regional historic importance.',
       refs:['https://camra.org.uk/pubs/man-of-kent-nunhead-158580'] },
 
     { id:'manor-house-crooms-hill', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/Manor_House%2C_Crooms_Hill_-_geograph.org.uk_-_8005206.jpg/330px-Manor_House%2C_Crooms_Hill_-_geograph.org.uk_-_8005206.jpg', name:'The Manor House, Croom&rsquo;s Hill', area:'Croom&rsquo;s Hill, Greenwich', pc:'SE10', cat:'grand', year:1695, era:'Built 1695',
@@ -5806,8 +5807,8 @@
 
     { id:'design-district-c1-d1', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Greenwich_Peninsula_%2C_Design_District_buildings_-_geograph.org.uk_-_7798950.jpg/330px-Greenwich_Peninsula_%2C_Design_District_buildings_-_geograph.org.uk_-_7798950.jpg', name:'Design District C1 and D1', area:'Greenwich Peninsula, Greenwich', pc:'SE10', cat:'grand', year:2021, era:'RIBA London Award 2025',
       lat:51.4999, lon:0.0059, addr:'Soames Walk, Greenwich Peninsula, SE10',
-      text:'The Design District on Greenwich Peninsula is a cluster of low-rent studios and workspaces for creative businesses, made up of 16 buildings by eight emerging architecture practices, for the developer Knight Dragon. Buildings C1 and D1 are by Architecture00: C1 is a series of studios and D1 a co-working space, with mesh balconies and a games area on the top floor open to the public. They won a RIBA London Award in 2025.',
-      short:'Studios and co-working space by Architecture00 in Greenwich Peninsula&rsquo;s Design District, winner of a 2025 RIBA London Award.',
+      text:'The Design District on Greenwich Peninsula is a cluster of low-rent studios and workspaces for creative businesses, made up of 16 buildings by eight emerging architecture practices, for the developer Knight Dragon. Buildings C1 and D1 are by Architecture00: C1 is a series of studios and D1 a co-working space, with mesh balconies and a games area on the top floor open to the public. They won a RIBA London Award in 2025.\n\nThe brief asked for natural ventilation, daylit interiors and low running costs, and the buildings use solar-control glass, with wire mesh in place of solid balcony fronts. The builder was Ardmore. The RIBA jury called them &amp;ldquo;an iconic set of buildings that turn the idea of inward-focused, rentable commercial space on its head&amp;rdquo;.',
+      short:'Studios and co-working space by Architecture00 in Greenwich Peninsula&amp;rsquo;s Design District, winner of a 2025 RIBA London Award.',
       refs:['https://www.riba.org/explore/awards/uk-awards/regional-awards/2025/london-awards/design-district-c1-and-d1/'] },
 
     { id:'elephant-park', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/ElephantPark2.jpg/330px-ElephantPark2.jpg', name:'Elephant Park', area:'Elephant Park, Elephant and Castle', pc:'SE17', cat:'grand', year:2021, era:'On the Heygate site; RIBA London Awards 2021&ndash;23',
@@ -5861,9 +5862,9 @@
 
     { id:'stockwell-street-building', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/University_buildings%2C_Stockwell_Street_%281%29_-_geograph.org.uk_-_4276944.jpg/330px-University_buildings%2C_Stockwell_Street_%281%29_-_geograph.org.uk_-_4276944.jpg', name:'Stockwell Street Building', area:'Stockwell Street, Greenwich', pc:'SE10', cat:'grand', year:2014, era:'Opened 2014; Stirling Prize shortlist 2015',
       lat:51.4799, lon:-0.0087, addr:'10 Stockwell Street, SE10 9BD',
-      text:'The University of Greenwich&rsquo;s building for its library and its schools of architecture and design, by the Irish practice Heneghan Peng, opened in 2014 inside the Maritime Greenwich World Heritage Site.\n\nIts roofs are laid out as gardens, used in teaching landscape architecture.\n\nIt was shortlisted for the Stirling Prize in 2015.',
-      short:'The University of Greenwich&rsquo;s library and architecture school by Heneghan Peng, in the middle of Maritime Greenwich. Shortlisted for the 2015 Stirling Prize.',
-      refs:['https://en.wikipedia.org/wiki/University_of_Greenwich', 'https://en.wikipedia.org/wiki/Stirling_Prize'] },
+      text:'The University of Greenwich&amp;rsquo;s building for its library and its schools of architecture and design, by the Irish practice Heneghan Peng, opened in 2014 inside the Maritime Greenwich World Heritage Site.\n\nIts roofs are laid out as gardens, used in teaching landscape architecture.\n\nIt was shortlisted for the Stirling Prize in 2015.\n\nThe design won a two-stage competition held by the university for a new main library and teaching building. It received planning consent in 2011, building began in 2012, and it opened in September 2014, with 16,200 square metres of space in concrete, steel and stone. It rises highest along Stockwell Street, opposite Hawksmoor&amp;rsquo;s [[st-alfege-greenwich|St Alfege]], and steps down behind. Besides the library it houses the architecture and landscape departments and film and television studios. In 2026 the University of Greenwich merged with the University of Kent, and it now trades as a division of the combined university.',
+      short:'The University of Greenwich&amp;rsquo;s library and architecture school by Heneghan Peng, in the middle of Maritime Greenwich. Shortlisted for the 2015 Stirling Prize.',
+      refs:['https://en.wikipedia.org/wiki/University_of_Greenwich', 'https://en.wikipedia.org/wiki/Stirling_Prize', 'https://www.hparc.com/work/university-of-greenwich-library-school-of-architecture-and-construction'] },
 
     { id:'hoxton-southwark', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Office_block_on_Blackfriars_Road_-_geograph.org.uk_-_5488234.jpg/330px-Office_block_on_Blackfriars_Road_-_geograph.org.uk_-_5488234.jpg', name:'The Hoxton, Southwark', area:'Blackfriars Road, Bankside', pc:'SE1', cat:'grand', year:2021, era:'Opened 2021; RIBA London Award 2022',
       lat:51.5058, lon:-0.1048, addr:'40 Blackfriars Road, SE1',
@@ -5898,7 +5899,7 @@
       refs:['https://en.wikipedia.org/wiki/John_Lawson_Johnston', 'https://londonremembers.com/memorials/john-lawson-johnston', 'https://sites.google.com/view/friendsofkingswoodhouse/past-ownerslease-holders/john-lawson-johnston', 'https://historicengland.org.uk/listing/the-list/list-entry/1385883'] },
 
     { id:'balamii', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/Peckham_Rye_station-_between_the_viaducts_%28geograph_2439332%29.jpg/330px-Peckham_Rye_station-_between_the_viaducts_%28geograph_2439332%29.jpg', name:'Balamii', area:'Rye Lane, Peckham', pc:'SE15', cat:'art', year:2015, era:'Live radio from 15 September 2015',
-      lat:null, lon:null, addr:'Holdrons Arcade, 135A Rye Lane, SE15 4ST',
+      lat:51.4696, lon:-0.0678, addr:'Holdrons Arcade, 135A Rye Lane, SE15 4ST',
       text:'Balamii is the internet-age descendant of south London\'s pirate stations. It was started by James Browning, a South Londoner who grew up on pirate radio, first as an app of mixes he recorded on his laptop at Peckham nights such as Bussey, Rye Wax and Peckham Springs. In 2015 it moved into a tiny hand-built studio in an arcade off Rye Lane, next door to YAM Records, and began live broadcasting on 15 September that year. Most of its shows came from local DJs, and early guests included the grime MC Novelist (see his entry) and Riz La Teef. Its tagline is &ldquo;From south London to the world&rdquo;, and it later broadcast from New York too. Sources disagree on whether the app launched in 2014 or early 2015.',
       short:'Peckham\'s online radio station, broadcasting since 2015 from a tiny studio in Holdrons Arcade off Rye Lane: the pirate-radio spirit for the internet age.',
       refs:['https://www.theransomnote.com/music/interviews/balamii-talks/', 'https://theransomnote.com/?p=14559', 'https://www.dazeddigital.com/music/article/66190/1/balamii-pirate-radio-station-the-hub-south-london-creative-talent', 'https://www.timeout.com/london/shopping/holdrons-arcade', 'https://i-d.co/article/the-best-of-the-balamii-radio-crew-share-28-epic-tracks'],
@@ -6101,7 +6102,7 @@
       web:'https://whitehorsepeckham.co.uk/' },
 
     { id:'wowow-rye-lane-art-squat', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Rsz_Gareth_pugh_london.jpg/330px-Rsz_Gareth_pugh_london.jpg', name:'!Wowow! and the Rye Lane art squat', area:'Rye Lane, Peckham', pc:'SE15', cat:'art', year:2004, era:'Rye Lane squat 2004&ndash;06',
-      lat:null, lon:null, addr:'251 Rye Lane, SE15',
+      lat:51.468, lon:-0.0671, addr:'251 Rye Lane, SE15',
       text:'!Wowow! began in 2003 as a performance night in the back of the Joiners Arms in Camberwell, run by Hanna Hanra and the artist Matthew Stone. In 2004 the collective squatted the old Co-op building at 251 Rye Lane, gutted it and made it an artist-run space; the fashion designer Gareth Pugh and the performance artist Millie Brown were among its members.\n\nTheir December 2004 show of recent Slade graduates opened with shamanistic chanting, a shopping-trolley Mardi Gras and a troupe re-enacting Michael Jackson&rsquo;s Thriller video. Their warehouse parties drew up to 2,000 people, once including Lauren Bush, niece of President George W. Bush, with her bodyguards; a week-long festival in 2005, with the Peckham-raised performance artist Mark McGowan, ended with a party for 1,500 and thirteen bands.\n\n&ldquo;It was an opportunity to invest in what we believed in, rather than chipping off bits of our soul working as unpaid interns,&rdquo; Stone said. The group left the building in 2006; by then Time Out was writing about the &ldquo;Peckham art squats&rdquo;.',
       short:'An art collective that squatted the old Co-op building at 251 Rye Lane in 2004 and turned it into a gallery and party venue. Its members included the fashion designer Gareth Pugh and the artist Matthew Stone.',
       refs:['https://en.wikipedia.org/wiki/!Wowow!'] },
@@ -6463,7 +6464,7 @@
 
     { id:'olde-rose-crown-greenwich', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/Ye_Old_Rose_and_Crown_and_Greenwich_Theatre%2C_Crooms_Hill%2C_London_SE10.jpg/330px-Ye_Old_Rose_and_Crown_and_Greenwich_Theatre%2C_Crooms_Hill%2C_London_SE10.jpg', name:'The Olde Rose &amp; Crown, Greenwich', area:'Crooms Hill, Greenwich', pc:'SE10', cat:'pub', year:1888, era:'Rebuilt 1888',
       lat:51.4794, lon:-0.0079, addr:'1 Crooms Hill, SE10 8ER',
-      text:'The Olde Rose &amp; Crown stands at the bottom of Crooms Hill, next door to [[greenwich-theatre|Greenwich Theatre]]. It was rebuilt in 1888 and has an L-shaped bar, and it is known for its drag nights.',
+      text:'The Olde Rose &amp;amp; Crown stands at the bottom of Crooms Hill, next door to [[greenwich-theatre|Greenwich Theatre]]. It was rebuilt in 1888 and has an L-shaped bar, and it is known for its drag nights.\n\nInside, a dark painted ceiling hangs over the traditional bar. It is run by Greene King and is known as an LGBTQ+ friendly pub.',
       short:'A pub rebuilt in 1888 at the foot of Crooms Hill, next door to Greenwich Theatre.',
       refs:['https://camra.org.uk/pubs/olde-rose-crown-greenwich-158478'],
       web:'https://www.greeneking.co.uk/pubs/greater-london/ye-olde-rose-and-crown' },
@@ -7215,9 +7216,9 @@
 
     { id:'nunhead-cemetery-chapel', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Anglican_Chapel%2C_Nunhead_Cemetery_-_geograph.org.uk_-_2613988.jpg/330px-Anglican_Chapel%2C_Nunhead_Cemetery_-_geograph.org.uk_-_2613988.jpg', name:'Nunhead Cemetery chapel', area:'Nunhead Cemetery, Nunhead', pc:'SE15', cat:'grand', year:1844, era:'Built 1844',
       lat:51.464, lon:-0.0521, addr:'Nunhead Cemetery, Linden Grove, SE15 3BS',
-      text:'The Anglican chapel of [[nunhead|Nunhead Cemetery]] was designed by Thomas Little and built in 1844, a few years after the cemetery was consecrated in 1840. It is of rock-faced stone in the Decorated Gothic style, entered through an impressive square porte-cochère with a ribbed vault and four very tall, slender pinnacles, leading into a hexagonal chapel.\n\nBy the middle of the 20th century the cemetery was nearly full, and in 1969 its owners abandoned it. The chapel, now deconsecrated, was later restored along with fifty memorials. It is listed Grade II.',
-      short:'Thomas Little&rsquo;s Gothic Anglican chapel of 1844 at the heart of Nunhead Cemetery, with a soaring vaulted porch. It was restored after the cemetery&rsquo;s years of abandonment.',
-      refs:['https://historicengland.org.uk/listing/the-list/list-entry/1385646', 'https://en.wikipedia.org/wiki/Nunhead_Cemetery'] },
+      text:'The Anglican chapel of [[nunhead|Nunhead Cemetery]] was designed by Thomas Little and built in 1844, a few years after the cemetery was consecrated in 1840. It is of rock-faced stone in the Decorated Gothic style, entered through an impressive square porte-cochère with a ribbed vault and four very tall, slender pinnacles, leading into a hexagonal chapel.\n\nBy the middle of the 20th century the cemetery was nearly full, and in 1969 its owners abandoned it. The chapel, now deconsecrated, was later restored along with fifty memorials. It is listed Grade II.\n\nSouthwark Council bought the abandoned cemetery in 1975, and after a restoration funded by the Heritage Lottery Fund it reopened in May 2001. The chapel survives as a stabilised ruin; its Dissenters&amp;rsquo; counterpart was bombed in the Second World War and demolished in the 1950s. The cemetery&amp;rsquo;s lodges and curving paths were laid out by James Bunstone Bunning, and the whole landscape is registered Grade II*.',
+      short:'Thomas Little&amp;rsquo;s Gothic Anglican chapel of 1844 at the heart of Nunhead Cemetery, with a soaring vaulted porch. It was restored after the cemetery&amp;rsquo;s years of abandonment.',
+      refs:['https://historicengland.org.uk/listing/the-list/list-entry/1385646', 'https://en.wikipedia.org/wiki/Nunhead_Cemetery', 'https://www.nunheadcemetery.org.uk/explore/category/architecture'] },
 
     { id:'nunhead-station', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/Nunhead_Station_-_geograph.org.uk_-_1970842.jpg/330px-Nunhead_Station_-_geograph.org.uk_-_1970842.jpg', name:'Nunhead station', area:'Gibbon Road, Nunhead', pc:'SE15', cat:'works', year:1925, era:'New station 1925',
       lat:51.4669, lon:-0.0525, addr:'Gibbon Road, SE15',
@@ -7344,8 +7345,8 @@
 
     { id:'scottish-martyrs-memorial', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Nunhead_cem_2020_Scottish_martyrs.jpg/330px-Nunhead_cem_2020_Scottish_martyrs.jpg', name:'The Scottish Martyrs&rsquo; Memorial', area:'Nunhead Cemetery, Nunhead', pc:'SE15', cat:'memory', year:1851, era:'Erected 1851',
       lat:51.4637, lon:-0.0532, addr:'Nunhead Cemetery, Linden Grove, SE15 3LR',
-      text:'In 1793&ndash;94 five campaigners for parliamentary reform, Thomas Muir, Thomas Palmer, Joseph Gerrald, William Skirving and Maurice Margarot, leaders of the Friends of the People, were sentenced to transportation for sedition. They became known as the Scottish Martyrs.\n\nAfter a public meeting in 1837, the Radical MP Joseph Hume raised money for memorials to them. One was put up on Calton Hill in Edinburgh; this one, a granite obelisk 10 metres high inside low railings of twisted iron, was erected in [[nunhead|Nunhead Cemetery]] in 1851. It is listed Grade II.',
-      short:'A 10-metre granite obelisk to five reformers transported for sedition in 1793&ndash;94, paid for by a public fund raised by the Radical MP Joseph Hume.',
+      text:'In 1793&amp;ndash;94 five campaigners for parliamentary reform, Thomas Muir, Thomas Palmer, Joseph Gerrald, William Skirving and Maurice Margarot, leaders of the Friends of the People, were sentenced to transportation for sedition. They became known as the Scottish Martyrs.\n\nAfter a public meeting in 1837, the Radical MP Joseph Hume raised money for memorials to them. One was put up on Calton Hill in Edinburgh; this one, a granite obelisk 10 metres high inside low railings of twisted iron, was erected in [[nunhead|Nunhead Cemetery]] in 1851. It is listed Grade II.\n\nIt was the second monument to the martyrs, after Edinburgh&amp;rsquo;s, and stands beside Dissenters Road, on the right as you come in by the north gate. Nearby is a memorial to nine Sea Scouts drowned off Sheppey in 1912, its 1914 original by Giles Gilbert Scott replaced in 1992 after vandalism.',
+      short:'A 10-metre granite obelisk to five reformers transported for sedition in 1793&amp;ndash;94, paid for by a public fund raised by the Radical MP Joseph Hume.',
       refs:['https://historicengland.org.uk/listing/the-list/list-entry/1385658', 'https://en.wikipedia.org/wiki/Nunhead_Cemetery'] },
 
     { id:'topolski-memoir', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Topolski%2C_Waterloo%2C_SE1.jpg/330px-Topolski%2C_Waterloo%2C_SE1.jpg', name:'Topolski&rsquo;s Memoir of the Century', area:'Hungerford Bridge arches, South Bank', pc:'SE1', cat:'art', year:1975, era:'Painted 1975&ndash;89',
@@ -8115,5 +8116,23 @@
       lat:51.4433, lon:0.0154, addr:'Harland Road, Lee, SE12 0PS',
       text:'This granite trough was erected by public subscription in 1888 by the Metropolitan Drinking Fountain and Cattle Trough Association, which built free water supplies at a time when London&rsquo;s water was scarce and often contaminated. A long trough for horses or cattle rests on two blocks, with a shallow trough for dogs at ground level and, at one end, a drinking bowl for people under the words &ldquo;A cup of cold water in his name&rdquo;.\n\nHarland Road was not laid out until 1930, so the trough must have been moved here from its first position, probably nearer the old centre of Lee. It is listed Grade II.',
       short:'A granite drinking trough for horses, cattle, dogs and people, put up by public subscription in 1888 and later moved here. Listed Grade II.',
-      refs:['https://historicengland.org.uk/listing/the-list/list-entry/1410037'] }
+      refs:['https://historicengland.org.uk/listing/the-list/list-entry/1410037'] },
+
+    { id:'bostall-heath-and-woods', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Bostall_Woods_-_geograph.org.uk_-_3852788.jpg/330px-Bostall_Woods_-_geograph.org.uk_-_3852788.jpg', name:'Bostall Heath and Woods', area:'Bostall Heath, Abbey Wood', pc:'SE2', cat:'green', year:1988, era:'Co-operative Woods given 1988',
+      lat:51.4819, lon:0.1129, addr:'Bostall Hill, Abbey Wood, SE2',
+      text:'Bostall Heath and Woods cover 159 hectares of woodland and heath on the hill above Abbey Wood, straddling the border of Greenwich and Bexley. The main road up Bostall Hill divides them: the open heath lies to the north and the woods to the south. To the east they run into [[lesnes-abbey-woods|Lesnes Abbey Woods]].\n\nThe heath has a bowling green, cricket nets and space for a kickabout, and the Green Chain Walk crosses it on its way through the woods. In the north-east corner are the Co-operative Woods, which belonged to the Royal Arsenal Co-operative Society, founded in 1872. In 1988 the society gave them to the newly founded Greenwich and Bexley Community Hospice. The rest is looked after by the Royal Borough of Greenwich, with a Friends group.',
+      short:'159 hectares of heath and woodland on Bostall Hill, including woods given by the Royal Arsenal Co-operative Society to the local hospice in 1988.',
+      refs:['https://en.wikipedia.org/wiki/Bostall_Heath_and_Woods'] },
+
+    { id:'crossness-nature-reserve', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Crossness_Nature_Reserve_7.JPG/330px-Crossness_Nature_Reserve_7.JPG', name:'Crossness Nature Reserve', area:'Crossness, Thamesmead', pc:'SE2', cat:'green', year:1994, era:'Created 1994',
+      lat:51.501, lon:0.148, addr:'Crossness, Belvedere Road, SE2',
+      text:'Crossness Nature Reserve is 25 hectares of grazing marsh, reedbed and ponds beside the Thames, one of the last surviving pieces of the Erith Marshes, which once stretched from Woolwich to Erith and have almost all been built over. It was created in 1994 under a planning agreement and is owned and run by Thames Water, whose sewage works forms its western boundary.\n\nIt has the largest reedbeds in Bexley, and 130 species of birds have been recorded there. It is an important site for water voles, and for the shrill carder bee, one of the rarest bumblebees in Britain.\n\nIn the early 2020s the waste company Cory, whose plant stands on its northern edge, planned a carbon capture plant on land that included about an eighth of the reserve. Local people formed the Save Crossness Nature Reserve campaign in 2023, but the government approved the plan in November 2025.',
+      short:'Twenty-five hectares of reedbed and marsh by the Thames, a last fragment of the Erith Marshes, home to water voles and the rare shrill carder bee.',
+      refs:['https://en.wikipedia.org/wiki/Crossness_Nature_Reserve', 'https://en.wikipedia.org/wiki/Erith_Marshes'] },
+
+    { id:'the-ridgeway-thamesmead', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Ridgeway_meets_Thames_Path_-_2020-09-05.jpg/330px-Ridgeway_meets_Thames_Path_-_2020-09-05.jpg', name:'The Ridgeway', area:'The Ridgeway, Thamesmead', pc:'SE28', cat:'green', year:1865, era:'Sewer opened 1865',
+      lat:51.4967, lon:0.1079, addr:'The Ridgeway, from Plumstead to Crossness, SE28',
+      text:'The Ridgeway is a raised path about three and a half miles long, running from Plumstead to Crossness along the southern edge of Thamesmead. It is not a natural ridge: it is the grassed-over embankment of the Southern Outfall Sewer, one of the great sewers Joseph Bazalgette designed after the cholera outbreak of 1853 and the Great Stink of 1858. Work on the southern outfall began in 1860, and the Prince of Wales opened it on 4 April 1865, the same day as the [[crossness-pumping-station|Crossness Pumping Station]] at its far end.\n\nThe embankment belongs to Thames Water, and the path on top is open to walkers, with cyclists allowed but walkers given priority. The western two-thirds is in Greenwich and the eastern third in Bexley. The two halves were refurbished in 2010 and 2017, and the whole route has been a Site of Importance for Nature Conservation since 2016. Planting along it is part of the Thamesmead Pollinator Corridor, where the rare brown-banded carder bee has been recorded.\n\nIn 2018 the American artist Duke Riley staged Fly By Night at the far end, sending 1,500 pigeons fitted with small lights over the Thames.',
+      short:'A three-and-a-half-mile path along the top of Bazalgette&rsquo;s Southern Outfall Sewer, opened in 1865, running from Plumstead to Crossness.',
+      refs:['https://en.wikipedia.org/wiki/Ridgeway_(London)', 'https://en.wikipedia.org/wiki/Southern_Outfall_Sewer'] }
   ];
