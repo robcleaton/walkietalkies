@@ -252,6 +252,8 @@ LINE_OVERRIDE = {
     "Here.": ("hˈiə", 1.4),  # the-line-here, the "Here 24,859" sign
     # At the normal pace the title's last word came out as "Muse-ee-ent".
     "Horniman Museum.": ("hˈɔːnɪmən mjuːzˈiəm", 1.2),
+    # At the normal pace with the full stop the title came out as "Michael Caines".
+    "Michael Caine.": ("mˈaɪkəl kˈeɪn", 1.2),
 }
 TITLE_FAST = 1.2  # speed for titles ending in "Museum." (see render)
 
