@@ -709,8 +709,9 @@
 
     { id:'pensive-girl-catford', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Pensive_Girl%2C_by_Gerda_Rubinstein.jpg/330px-Pensive_Girl%2C_by_Gerda_Rubinstein.jpg', name:'Pensive Girl', area:'Outside the Old Town Hall, Catford', pc:'SE6', cat:'art', year:1992, era:'Installed 1992',
       lat:51.4453, lon:-0.0213, addr:'Rushey Green, outside the Old Town Hall, SE6 4RU',
-      text:'Also by Gerda Rubinstein: a seated bronze woman, life-sized, looking down in thought on the lawn outside Lewisham&rsquo;s Edwardian Old Town Hall.\n\nIt is one of two Rubinstein bronzes in the borough &mdash; a rare case of one sculptor given two separate public commissions streets apart.',
-      short:'A life-sized seated bronze woman, lost in thought outside Lewisham&rsquo;s Old Town Hall &mdash; one of two Gerda Rubinstein public sculptures in the borough.' },
+      text:'Pensive Girl is a seated figure of a young woman, looking down in thought, by the sculptor Gerda Rubinstein. It was made for Lewisham in 1992 in bronze resin.\n\nRubinstein was born in Berlin in 1931 and trained in Amsterdam at the Rijksakademie and in Paris under Ossip Zadkine. In 1959 she married the architect Christopher Stevens and moved to Blackheath, where she joined the Blackheath Art Society. From 1967 to 1996 she taught sculpture at adult education institutes in Lewisham and Greenwich, and she made several public works for the area, including Picnic, a large relief for the Tesco in Lewisham in 1988, and Three Girls at St Saviour&rsquo;s and St Olave&rsquo;s School in 2003. She died in 2022.',
+      short:'A thoughtful seated girl by the Blackheath sculptor Gerda Rubinstein, made for Lewisham in 1992.',
+      refs:['https://en.wikipedia.org/wiki/Gerda_Rubinstein'] },
 
     { id:'camberwell-college', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Camberwell_Art_School.jpg/330px-Camberwell_Art_School.jpg', name:'Camberwell College of Arts', area:'Peckham Road, Camberwell', pc:'SE5', cat:'art', year:1898, era:'Founded 1898',
       lat:51.4743, lon:-0.0802, addr:'45&ndash;65 Peckham Road, SE5 8UF',
@@ -1051,8 +1052,9 @@
 
     { id:'friends-meeting-house-peckham', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/Former_Friends_Meeting_House_%288667814307%29.jpg/330px-Former_Friends_Meeting_House_%288667814307%29.jpg', name:'Friends Meeting House', area:'Peckham', pc:'SE15', cat:'plaque', year:1826, era:'Blue plaque',
       lat:51.4715, lon:-0.0714, addr:'2 Highshore Road, SE15 5AA',
-      text:'Peckham&rsquo;s Quaker meeting house has counted the chocolate manufacturer and philanthropist Elizabeth Cadbury among its historic congregation.\n\nAstrophysicist Arthur Eddington was a lifelong Quaker who worshipped at meeting houses like this one throughout his life.',
-      short:'Peckham&rsquo;s Quaker meeting house, whose historic congregation included the chocolate manufacturer and philanthropist Elizabeth Cadbury.' },
+      text:'This meeting house on Highshore Road is the home of Peckham&rsquo;s Quakers.\n\nThe best-known Peckham Quaker was Elizabeth Cadbury, born in Peckham Rye in 1858 and raised in the faith; her father was a Quaker company director. As a young woman she taught the Sunday school of her Quaker meeting and took a class of forty boys from a poor district of south London. On 19 June 1888 she married the chocolate maker George Cadbury in Peckham Rye, and went with him to Birmingham. She died at Northfield, Birmingham, in 1951.',
+      short:'The home of Peckham&rsquo;s Quakers; the best-known Peckham Quaker was Elizabeth Cadbury, born in Peckham Rye in 1858.',
+      refs:['https://en.wikipedia.org/wiki/Elizabeth_Cadbury'] },
 
     { id:'hanover-chapel-peckham', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/William_Bengo_Collyer.jpg/330px-William_Bengo_Collyer.jpg', name:'Hanover Chapel', area:'Peckham', pc:'SE15', cat:'plaque', year:1657, era:'Founded 1657, demolished early 20th century',
       lat:51.4732, lon:-0.0699, addr:'1&ndash;2 Central Buildings, Rye Lane, SE15 5DW',
@@ -1743,10 +1745,11 @@
       web:'https://up-the-creek.com/',
       ig:'https://www.instagram.com/upthecreekvenue/' },
 
-    { id:'villages-brewery', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/Villages_Brewery_Tap_Room%2C_Deptford%2C_SE8.jpg/330px-Villages_Brewery_Tap_Room%2C_Deptford%2C_SE8.jpg', name:'Villages Brewery', area:'Deptford', pc:'SE8', cat:'food', year:2016, era:'Founded 2016 by brothers Archie and Louis Village',
+    { id:'villages-brewery', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/Villages_Brewery_Tap_Room%2C_Deptford%2C_SE8.jpg/330px-Villages_Brewery_Tap_Room%2C_Deptford%2C_SE8.jpg', name:'Villages Brewery', area:'Deptford', pc:'SE8', cat:'food', year:2016, era:'Founded 2016',
       lat:51.4785, lon:-0.0245, addr:'21-22 Resolution Way, SE8 4NT',
-      text:'An under-the-arches taproom brewing unfiltered lager, pale ale, fruited sours and porters, founded by brothers Archie and Louis Village.',
-      short:'An under-the-arches taproom brewing unfiltered lager, pale ale, fruited sours and porters, founded by brothers Archie and Louis Village.',
+      text:'Villages Brewery was founded in 2016 and brews in historic railway arches on Resolution Way, in the middle of Deptford. The arches hold both the brewery and a taproom, open from Thursday to Sunday.\n\nThe beers include unfiltered lager, pale ale, fruited sours and porters.',
+      short:'A Deptford brewery founded in 2016, brewing lager, pale ale, sours and porters under the railway arches on Resolution Way.',
+      refs:['https://www.villagesbrewery.com/'],
       web:'https://villagesbrewery.com/',
       ig:'https://www.instagram.com/villagesbrewery/' },
 
@@ -1760,8 +1763,9 @@
 
     { id:'family-outing-statue', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/%22Family_Outing%22_Sculpture_in_Bexleyheath.jpg/330px-%22Family_Outing%22_Sculpture_in_Bexleyheath.jpg', name:'"Family Outing" statue', area:'Bexleyheath', pc:'DA6', cat:'art', year:1985, era:'Unveiled 1985',
       lat:51.4558, lon:0.146, addr:'Broadway Shopping Centre, Broadway, Bexleyheath DA6 7JN',
-      text:'A bronze statue by local artist John Ravera, commissioned by Norwich Union and unveiled in 1985 outside the Broadway Shopping Centre. It depicts an ordinary family on an outing, a gentle, human counterpoint to the area\'s civic clock tower nearby.',
-      short:'A bronze statue by local artist John Ravera, commissioned by Norwich Union and unveiled in 1985 outside the Broadway Shopping Centre. It depicts an ordinary family on an outing, a gentle, human counterpoint to the area\'s civic clock tower nearby.' },
+      text:'Family Outing is a bronze group by the sculptor John Ravera, commissioned by the insurance company Norwich Union and unveiled outside the Broadway Shopping Centre in 1985. It shows an ordinary family out for the day.\n\nRavera was born in Surrey in 1941 and worked from a studio in Bexleyheath, which made this a commission for a local artist in his own town centre. He died in 2006.',
+      short:'A bronze family out for the day, by Bexleyheath sculptor John Ravera, unveiled outside the Broadway Shopping Centre in 1985.',
+      refs:['https://en.wikipedia.org/wiki/Bexleyheath', 'https://en.wikipedia.org/wiki/John_Ravera'] },
 
     { id:'nothing-without-industry-sign', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/16_Brownhill_Road%2C_Catford%2C_LB_Lewisham_1.11.2021.jpg/330px-16_Brownhill_Road%2C_Catford%2C_LB_Lewisham_1.11.2021.jpg', name:'"Nothing Without Industry" sign', area:'Catford', pc:'SE6', cat:'art', year:null, era:'',
       lat:51.4457, lon:-0.017, addr:'16 Brownhill Road',
@@ -2106,9 +2110,9 @@
 
     { id:'karl-marx', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/Karl_Marx_by_John_Jabez_Edwin_Mayall_1875_-_Restored.png/330px-Karl_Marx_by_John_Jabez_Edwin_Mayall_1875_-_Restored.png', name:'Karl Marx', area:'Camberwell', pc:'SE5', cat:'resident', year:1849, era:'Settled in Camberwell 1849',
       lat:null, lon:null, addr:'',
-      text:'Karl Marx settled with his family in Camberwell when they first moved to London in 1849, in the early years of an exile that would eventually produce Das Kapital &mdash; a formative, little-known London chapter for one of history\'s most consequential political thinkers.',
-      short:'Marx settled with his family in Camberwell when they first arrived in London in 1849 &mdash; a little-known early chapter of the exile that produced Das Kapital.',
-      refs:['https://en.wikipedia.org/wiki/Karl_Marx'] },
+      text:'Karl Marx was born in Trier, in Prussia, in 1818, and took a doctorate at Jena in 1841. He married Jenny von Westphalen in 1843, and in 1848 he and Friedrich Engels wrote The Communist Manifesto. After the revolutions of that year he was expelled from Paris in August 1849 and came to London, where he would live for the rest of his life.\n\nAccording to his biographer Otto Rühle, the family first settled in Camberwell when they arrived in 1849. It was a short stay. By 1851 they were living at 28 Dean Street in Soho, where they stayed until 1856 and where a blue plaque now marks the house, and they later moved north to Haverstock Hill. The first volume of Das Kapital appeared in 1867, with the later volumes published after his death. Marx died in London in 1883 and is buried in Highgate Cemetery.',
+      short:'The author of The Communist Manifesto first settled with his family in Camberwell on arriving in London in 1849, before moving to Dean Street in Soho.',
+      refs:['https://en.wikipedia.org/wiki/Karl_Marx', 'https://en.wikipedia.org/wiki/Camberwell'] },
 
     { id:'kate-bush', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Kate_Bush_Hounds_of_Love_%281985_EMI_publicity_photo%29_02_%28cropped%29.jpg/330px-Kate_Bush_Hounds_of_Love_%281985_EMI_publicity_photo%29_02_%28cropped%29.jpg', name:'Kate Bush', area:'Bexleyheath', pc:'DA6', cat:'resident', year:1958, era:'Born 1958',
       lat:null, lon:null, addr:'',
@@ -2479,10 +2483,10 @@
       refs:['https://en.wikipedia.org/wiki/Croydon_Canal', 'https://en.wikipedia.org/wiki/Forest_Hill,_London'] },
 
     { id:'desmond-dekker', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Desmond_Dekker_in_2005.jpg/330px-Desmond_Dekker_in_2005.jpg', name:'Desmond Dekker', area:'Honor Oak', pc:'SE23', cat:'resident', year:1963, era:'Lived here',
-      lat:51.4482, lon:-0.0478, addr:'Devonshire Road, Honor Oak',
-      text:'Ska and reggae musician Desmond Dekker lived on this stretch of Devonshire Road, towards Honor Oak.',
-      short:'Ska and reggae musician Desmond Dekker lived on this stretch of Devonshire Road, towards Honor Oak.',
-      refs:['https://en.wikipedia.org/wiki/Desmond_Dekker'] },
+      lat:51.4482, lon:-0.0478, addr:'Dunoon Gardens, Devonshire Road, SE23',
+      text:'Desmond Dekker was born Desmond Dacres in Jamaica in 1941. He auditioned for Coxsone Dodd and Duke Reid before signing with Leslie Kong&rsquo;s Beverley&rsquo;s label, and had his first Jamaican hit with Honour Your Mother and Father in 1963. 007 (Shanty Town) reached the UK top 15 in 1967, and Israelites went to number one in Britain in April 1969 and reached the American top ten that June. You Can Get It If You Really Want reached number two in 1970.\n\nHe settled in Britain in 1969. In the 1980s and 1990s he lived in a flat at Dunoon Gardens on Devonshire Road, towards Honor Oak. They were not easy years: he was declared bankrupt in 1984. A Maxell television advert revived Israelites in 1990, and in 1993 he recorded King of Kings with The Specials. He died at his home in Thornton Heath in 2006 and is buried in Streatham Park Cemetery.',
+      short:'The ska singer whose Israelites topped the UK chart in 1969 lived in a flat on Devonshire Road towards Honor Oak in the 1980s and 1990s.',
+      refs:['https://en.wikipedia.org/wiki/Desmond_Dekker', 'https://en.wikipedia.org/wiki/Honor_Oak', 'https://en.wikipedia.org/wiki/Forest_Hill,_London'] },
 
     { id:'e-w-swanton', img:'', name:'E. W. Swanton', area:'Forest Hill', pc:'SE23', cat:'resident', year:1907, era:'Born here 11 February 1907',
       lat:null, lon:null, addr:'',
@@ -2504,21 +2508,21 @@
 
     { id:'jon-robyns', img:'', name:'Jon Robyns', area:'Forest Hill', pc:'SE23', cat:'resident', year:2002, era:'Lived here early 2000s',
       lat:51.4348, lon:-0.0556, addr:'Albion Villas Road, Forest Hill',
-      text:'Musical theatre actor Jon Robyns lived on Albion Villas Road in the early 2000s.',
-      short:'Musical theatre actor Jon Robyns lived on Albion Villas Road in the early 2000s.',
+      text:'Jon Robyns was born in Manchester in 1982 and grew up in Liverpool, Bristol and Cardiff. In 2001 he came to London to train at Mountview Academy of Theatre Arts, and in the early 2000s he lived on Albion Villas Road in Forest Hill.\n\nHis first professional jobs were a UK tour of Miss Saigon in 2004 and Rent in Frankfurt in 2005. From 2006 to 2007 he played Princeton and Rod in the West End production of Avenue Q, and in 2008 he was Marius in Les Mis&eacute;rables. He went on to play King George III in Hamilton in 2018 and 2019, and returned to Les Mis&eacute;rables as Jean Valjean from December 2019. He later played the Phantom in The Phantom of the Opera, Tom Buchanan in The Great Gatsby, and Miss Trunchbull in Matilda.',
+      short:'The West End&rsquo;s Jean Valjean and Phantom lived on Albion Villas Road in the early 2000s, while he was training at Mountview.',
       refs:['https://en.wikipedia.org/wiki/Jon_Robyns', 'https://en.wikipedia.org/wiki/Forest_Hill,_London'] },
 
     { id:'luke-pritchard', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/The_Kooks_2026.jpg/330px-The_Kooks_2026.jpg', name:'Luke Pritchard', area:'Forest Hill', pc:'SE23', cat:'resident', year:2006, era:'The Kooks&rsquo; breakout album, 2006',
       lat:null, lon:null, addr:'',
-      text:'Luke Pritchard, lead singer of the band The Kooks, was born in Forest Hill.',
-      short:'Luke Pritchard, lead singer of the band The Kooks, was born in Forest Hill.',
-      refs:['https://en.wikipedia.org/wiki/Forest_Hill,_London'] },
+      text:'Luke Pritchard, lead singer and songwriter of The Kooks, was born in Forest Hill. He met his future bandmates Hugh Harris and Peter Garred at the BRIT School in Croydon, and the band formed in Brighton in 2004 while they were studying at the Brighton Institute of Modern Music.\n\nThey signed to Virgin Records after playing the Free Butt festival in Brighton in 2005. Their first album, Inside In/Inside Out, came out in 2006 and won them Best UK and Ireland Act at the MTV Europe Music Awards that year, and She Moves in Her Own Way was nominated for a Brit Award. The second album, Konk, went straight to number one in the UK in 2008. The band have gone on to release Junk of the Heart in 2011, Listen in 2014 and Never/Know in 2025, which reached number five.',
+      short:'The lead singer of The Kooks, who had a number one album with Konk in 2008, was born in Forest Hill.',
+      refs:['https://en.wikipedia.org/wiki/The_Kooks', 'https://en.wikipedia.org/wiki/Forest_Hill,_London'] },
 
     { id:'michael-gambon-forest-hill', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Michael_Gambon_cropped.jpg/330px-Michael_Gambon_cropped.jpg', name:'Michael Gambon', area:'Forest Hill', pc:'SE23', cat:'resident', year:1960, era:'Lived here early&ndash;mid 1960s',
       lat:51.4382, lon:-0.0601, addr:'Forest Croft, Forest Hill',
-      text:'Actor Michael Gambon lived at this art deco mansion block in the early to mid-1960s, decades before he took on the role of Albus Dumbledore in the Harry Potter films.',
-      short:'Actor Michael Gambon lived at this art deco mansion block in the early to mid-1960s, decades before he took on the role of Albus Dumbledore in the Harry Potter films.',
-      refs:['https://en.wikipedia.org/wiki/Michael_Gambon'] },
+      text:'Michael Gambon was born in Cabra, Dublin, in 1940. His family moved to Mornington Crescent in London when he was six, and later to North End in Kent, near Crayford, where he went to Crayford Secondary School and left at fifteen. At sixteen he began an apprenticeship as a toolmaker at Vickers-Armstrongs.\n\nHe made his professional debut in Othello at the Gate Theatre in Dublin in 1962, and in 1963 joined Laurence Olivier&rsquo;s new National Theatre company. In the early to mid 1960s, in those first years as an actor, he lived at Forest Croft, an art deco block of flats in Forest Hill.\n\nHe won a BAFTA for The Singing Detective in 1986, three Olivier Awards and a Tony nomination for Skylight on Broadway in 1997, and was knighted in 1998. From 2004 to 2011 he played Albus Dumbledore in the Harry Potter films. He died in 2023.',
+      short:'In his first years as an actor, the future Dumbledore lived in this art deco block of flats in the early to mid 1960s.',
+      refs:['https://en.wikipedia.org/wiki/Michael_Gambon', 'https://en.wikipedia.org/wiki/Forest_Hill,_London'] },
 
     { id:'millie-my-boy-lollipop', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Millie_Small_%281964%29.jpg/330px-Millie_Small_%281964%29.jpg', name:'Millie', area:'Forest Hill', pc:'SE23', cat:'resident', year:1964, era:'Living here 1964',
       lat:null, lon:null, addr:'',
@@ -2528,15 +2532,15 @@
 
     { id:'rachael-wooding', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Rachael_Wooding_as_Rose_in_Standing_at_the_Skys_Edge.jpg/330px-Rachael_Wooding_as_Rose_in_Standing_at_the_Skys_Edge.jpg', name:'Rachael Wooding', area:'Forest Hill', pc:'SE23', cat:'resident', year:2002, era:'Lived here early 2000s',
       lat:51.4348, lon:-0.0556, addr:'Albion Villas Road, Forest Hill',
-      text:'Musical theatre performer Rachael Wooding lived on Albion Villas Road in the early 2000s.',
-      short:'Musical theatre performer Rachael Wooding lived on Albion Villas Road in the early 2000s.',
+      text:'Rachael Wooding was born in Doncaster in 1978 and trained at Bird College, starting her career in Germany in Cats and Starlight Express. In the early 2000s she lived on Albion Villas Road in Forest Hill.\n\nIn the West End she played Annette in Saturday Night Fever, Serena in Fame and Amber Von Tussle in Hairspray, which she left in 2008. She toured the UK in the title role of Evita, played Mary Delgado in Jersey Boys from 2011, and Scaramouche in We Will Rock You from 2012. She appeared in Coronation Street in 2008 and 2011, and reached the semi-finals of Britain&rsquo;s Got Talent in 2016.',
+      short:'The musical theatre performer, star of Hairspray, Jersey Boys and We Will Rock You, lived on Albion Villas Road in the early 2000s.',
       refs:['https://en.wikipedia.org/wiki/Rachael_Wooding', 'https://en.wikipedia.org/wiki/Forest_Hill,_London'] },
 
     { id:'raymond-chandler', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Raymond_Chandler_%28Lady_in_the_Lake_portrait%2C_1943%29.jpg/330px-Raymond_Chandler_%28Lady_in_the_Lake_portrait%2C_1943%29.jpg', name:'Raymond Chandler', area:'Forest Hill', pc:'SE23', cat:'resident', year:1909, era:'Lived here 1909&ndash;1912',
       lat:51.4394, lon:-0.0537, addr:'138 Devonshire Road, SE23',
-      text:'Mystery writer Raymond Chandler lived here with his mother from 1909 until 1912, when he returned to America. He would not publish his first novel, The Big Sleep, for another twenty-seven years.',
-      short:'Mystery writer Raymond Chandler lived here with his mother from 1909 until 1912, when he returned to America. He would not publish his first novel, The Big Sleep, for another twenty-seven years.',
-      refs:['https://en.wikipedia.org/wiki/Raymond_Chandler'] },
+      text:'Raymond Chandler was born in Chicago in 1888. His mother brought him to England, and from 1900 they lived in Upper Norwood with her sister and mother. He was given a classical education at Dulwich College.\n\nIn 1907 he became a naturalised British subject and took a job at the Admiralty, which he left after just over a year to work as a reporter for the Daily Express. He probably lived with his mother at what was then 148, now 138, Devonshire Road in Forest Hill from 1909 until he went back to America in 1912.\n\nHe served with the Canadian army in France in the First World War and went into the oil business in California, rising to vice-president of the Dabney Oil Syndicate by 1931. Only in his forties did he begin to write: his first story, Blackmailers Don&rsquo;t Shoot, appeared in Black Mask magazine in 1933, and his first novel, The Big Sleep, in 1939, introducing the Los Angeles private detective Philip Marlowe. He co-wrote the screenplay of Double Indemnity with Billy Wilder in 1944. He died in La Jolla, California, in 1959.',
+      short:'The creator of Philip Marlowe, schooled at Dulwich College, probably lived here with his mother from 1909 until he returned to America in 1912.',
+      refs:['https://en.wikipedia.org/wiki/Raymond_Chandler', 'https://en.wikipedia.org/wiki/Forest_Hill,_London'] },
 
     { id:'timothy-spall', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Timothy_Spall_World_Premiere_The_Party_Berlinale_2017_02.jpg/330px-Timothy_Spall_World_Premiere_The_Party_Berlinale_2017_02.jpg', name:'Timothy Spall', area:'Forest Hill', pc:'SE23', cat:'resident', year:1957, era:'Lives in Forest Hill',
       lat:null, lon:null, addr:'',
@@ -2703,8 +2707,8 @@
 
     { id:'beestons-gift-almshouses', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Beeston%27s_Gift_Almshouses%2C_Consort_Road_-_geograph.org.uk_-_6890344.jpg/330px-Beeston%27s_Gift_Almshouses%2C_Consort_Road_-_geograph.org.uk_-_6890344.jpg', name:'Beeston\'s Gift Almshouses', area:'Nunhead', pc:'SE15', cat:'grand', year:1834, era:'Founded 1834',
       lat:51.4684, lon:-0.0623, addr:'Consort Road, SE15',
-      text:'Beeston\'s Gift Almshouses on Consort Road were founded in 1834 by the Worshipful Company of Girdlers. The terrace of seven Tudor-style cottages still stands behind its railinged garden.',
-      short:'Beeston\'s Gift Almshouses on Consort Road were founded in 1834 by the Worshipful Company of Girdlers. The terrace of seven Tudor-style cottages still stands behind its railinged garden.',
+      text:'In 1834 the Girdlers&rsquo; Company, one of the City of London&rsquo;s livery companies, built the Beeston&rsquo;s Gift Almshouses on Consort Road, to house elderly people of limited means under a charitable bequest.\n\nThe almshouses are a terrace of seven cottages in the Tudor style, a look then popular for charitable housing, and they still stand behind a railed front garden. The garden is recorded in the London Gardens Trust&rsquo;s inventory of historic green spaces.',
+      short:'A terrace of seven Tudor-style almshouses built by the Girdlers&rsquo; Company in 1834, still standing behind their railed garden.',
       refs:['https://en.wikipedia.org/wiki/Nunhead'] },
 
     { id:'bermondsey-abbey', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Abbey_Street%2C_Bermondsey_-_geograph.org.uk_-_4385676.jpg/330px-Abbey_Street%2C_Bermondsey_-_geograph.org.uk_-_4385676.jpg', name:'Bermondsey Abbey', area:'Bermondsey', pc:'SE1', cat:'grand', year:1082, era:'Founded 1082, dissolved 1538',
@@ -2891,9 +2895,9 @@
 
     { id:'thomas-hood-camberwell', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/Thomas_Hood_from_NPG.jpg/330px-Thomas_Hood_from_NPG.jpg', name:'Thomas Hood', area:'Camberwell', pc:'SE5', cat:'resident', year:1840, era:'Lived here 1840&ndash;1841',
       lat:51.4746, lon:-0.0925, addr:'Camberwell, SE5',
-      text:'The poet and humorist Thomas Hood, best remembered for his protest poem \'The Song of the Shirt\', lived in Camberwell from 1840 to 1841, part of a peripatetic career spent largely one step ahead of his creditors.',
-      short:'The poet and humorist Thomas Hood, best remembered for his protest poem \'The Song of the Shirt\', lived in Camberwell from 1840 to 1841, part of a peripatetic career spent largely one step ahead of his creditors.',
-      refs:['https://en.wikipedia.org/wiki/Thomas_Hood'] },
+      text:'Thomas Hood was born in 1799 above his father&rsquo;s bookshop in Poultry, in the City of London. He became sub-editor of The London Magazine in the 1820s, published Odes and Addresses in 1825, and from 1830 to 1842 brought out The Comic Annual, full of the puns and comic verse that made his name.\n\nHe moved house often: Robert Street in the Adelphi, Winchmore Hill around 1830, and Lake House in Wanstead from 1832. In 1840 he came to Camberwell and lived there for about two years.\n\nHis best-known poem was not comic at all. The Song of the Shirt, about a poor seamstress sewing &ldquo;in poverty, hunger and dirt&rdquo;, appeared anonymously in Punch in 1843. Through Robert Peel he was granted a civil list pension, and in 1844 he started Hood&rsquo;s Magazine. He died in 1845 at 28 Finchley Road, St John&rsquo;s Wood, where there is now a blue plaque, and is buried at Kensal Green Cemetery.',
+      short:'The comic poet behind The Song of the Shirt, one of the great Victorian protest poems, lived in Camberwell for about two years from 1840.',
+      refs:['https://en.wikipedia.org/wiki/Thomas_Hood', 'https://en.wikipedia.org/wiki/Camberwell', 'http://openplaques.org/plaques/468'] },
 
     { id:'william-booth-memorial-college', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/William_Booth_Memorial_Training_College%2C_Champion_Park_SE5_-_geograph.org.uk_-_1312917.jpg/330px-William_Booth_Memorial_Training_College%2C_Champion_Park_SE5_-_geograph.org.uk_-_1312917.jpg', name:'William Booth Memorial Training College', area:'Camberwell', pc:'SE5', cat:'grand', year:1929, era:'Opened 1929; completed 1932',
       lat:51.4675, lon:-0.0878, addr:'Champion Park, SE5',
@@ -2904,9 +2908,9 @@
 
     { id:'andrew-bonar-law-penge', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Bonar_Law_1923_portrait_by_Walter_Stoneman_%283x4_cropped%29.jpg/330px-Bonar_Law_1923_portrait_by_Walter_Stoneman_%283x4_cropped%29.jpg', name:'Andrew Bonar Law', area:'Penge', pc:'SE20', cat:'resident', year:1858, era:'Lived on Oakfield Road',
       lat:51.415, lon:-0.0612, addr:'Oakfield Road, SE20',
-      text:'Andrew Bonar Law, who served as Prime Minister for just over seven months in 1922&ndash;23, the shortest premiership of the 20th century, lived on Oakfield Road in Penge earlier in his career.',
-      short:'Andrew Bonar Law, who served as Prime Minister for just over seven months in 1922&ndash;23, the shortest premiership of the 20th century, lived on Oakfield Road in Penge earlier in his career.',
-      refs:['https://en.wikipedia.org/wiki/Bonar_Law'] },
+      text:'Andrew Bonar Law was born in New Brunswick, Canada, in 1858, and moved to Scotland at the age of twelve. He went to the High School of Glasgow and entered Parliament for Glasgow Blackfriars and Hutchesontown in 1900.\n\nHe lost that seat in January 1906 and in May was elected instead for Dulwich, which he represented until 1910. The member for Dulwich lived on Oakfield Road in Penge. His wife Annie, whom he had married in 1891, died in 1909.\n\nHe became leader of the Conservative Party in 1911, served as Colonial Secretary from 1915 and as Chancellor of the Exchequer from 1916 to 1919 in Lloyd George&rsquo;s coalition. In October 1922 he became Prime Minister, the first born outside Britain or Ireland. He resigned in May 1923 after 211 days, one of the shortest terms of any prime minister. He died that October and is buried in Westminster Abbey.',
+      short:'The Canadian-born Prime Minister of 1922&ndash;23, MP for Dulwich from 1906 to 1910, lived on Oakfield Road in Penge.',
+      refs:['https://en.wikipedia.org/wiki/Bonar_Law', 'https://en.wikipedia.org/wiki/Penge'] },
 
     { id:'central-hill-estate', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Central_Hill_estate_%E2%80%93_estate_plan_-_geograph.org.uk_-_7224911.jpg/330px-Central_Hill_estate_%E2%80%93_estate_plan_-_geograph.org.uk_-_7224911.jpg', name:'Central Hill Estate', area:'Gipsy Hill', pc:'SE19', cat:'grand', year:1974, era:'Built 1967&ndash;74',
       lat:51.421, lon:-0.0886, addr:'Central Hill, SE19',
@@ -2941,15 +2945,15 @@
 
     { id:'errol-brown', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Plaque_to_Errol_Brown_lead_singer_of_Hot_Chocolate_-_geograph.org.uk_-_7650697.jpg/330px-Plaque_to_Errol_Brown_lead_singer_of_Hot_Chocolate_-_geograph.org.uk_-_7650697.jpg', name:'Errol Brown', area:'Gipsy Hill', pc:'SE19', cat:'resident', year:1970, era:'Lived on Alexandra Drive',
       lat:51.4238, lon:-0.0867, addr:'Alexandra Drive, SE19',
-      text:'Errol Brown, lead singer and co-founder of Hot Chocolate, lived on Alexandra Drive in Gipsy Hill. The band\'s run of hits through the 1970s and 80s, including \'You Sexy Thing\', made them one of the most consistently successful British acts of the era.',
-      short:'The Hot Chocolate singer behind &ldquo;You Sexy Thing&rdquo; lived on Alexandra Drive in Gipsy Hill.',
-      refs:['https://en.wikipedia.org/wiki/Errol_Brown'] },
+      text:'Errol Brown was born in Kingston, Jamaica, in 1943, and came to Britain as a child, settling in Streatham at the age of eleven. In 1969 he recorded a reggae version of John Lennon&rsquo;s Give Peace a Chance, which Apple released with Lennon&rsquo;s approval under the name the Hot Chocolate Band.\n\nWith Tony Wilson he wrote many of Hot Chocolate&rsquo;s hits, including Love Is Life, Brother Louie and You Sexy Thing, and the band had at least one hit single in the UK every year from 1970 to 1984. They played at the reception for the royal wedding in 1981. Brown, who lived on Alexandra Drive in Gipsy Hill, left the band in 1985 to go solo. He was made an MBE in 2003, received an Ivor Novello Award for his contribution to music in 2004, and moved to the Bahamas, where he died in 2015.',
+      short:'The voice of Hot Chocolate, singer of You Sexy Thing and Brother Louie, lived on Alexandra Drive in Gipsy Hill.',
+      refs:['https://en.wikipedia.org/wiki/Errol_Brown', 'https://en.wikipedia.org/wiki/Gipsy_Hill'] },
 
     { id:'helena-normanton', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/Photograph_of_Helena_Normanton_c._1930_%2822770439042%29.jpg/330px-Photograph_of_Helena_Normanton_c._1930_%2822770439042%29.jpg', name:'Helena Normanton', area:'Penge', pc:'SE20', cat:'resident', year:1922, era:'First woman barrister in the UK, called to the bar 1922',
       lat:51.4138, lon:-0.0517, addr:'Penge, SE20',
-      text:'Helena Normanton, who in 1922 became the first woman to practise as a barrister in England, and later the first female King\'s Counsel, grew up in Penge.',
-      short:'Helena Normanton, who in 1922 became the first woman to practise as a barrister in England, and later the first female King\'s Counsel, grew up in Penge.',
-      refs:['https://en.wikipedia.org/wiki/Helena_Normanton'] },
+      text:'Helena Normanton was born in east London in 1882. Her family let rooms in their home in Woolwich to the wives of army officers, before they moved to Brighton, where Helena spent her teens in the 1890s.\n\nOn 24 December 1919, the day after the Sex Disqualification (Removal) Act came into force, she was admitted to Middle Temple. She was called to the Bar in 1922, the second woman after Ivy Williams, and became the first to practise as a barrister in England. In 1924 she became the first married woman in Britain to hold a passport in her maiden name, and in 1949 she and Rose Heilbron became the first women King&rsquo;s Counsel. She died in Sydenham in 1957. A blue plaque marks her home at 22 Mecklenburgh Square in Bloomsbury.',
+      short:'The first woman to practise as a barrister in England, and one of the first two women KCs, spent her early childhood in Woolwich and died in Sydenham.',
+      refs:['https://en.wikipedia.org/wiki/Helena_Normanton', 'https://www.english-heritage.org.uk/about-us/search-news/helena-normanton-blue-plaque/'] },
 
     { id:'ira-aldridge', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Ira_Aldridge_%281807-1867%29%2C_in_the_character_of_Othello%2C_Attributed_to_James_Northcote_%281746-1831%29.jpg/330px-Ira_Aldridge_%281807-1867%29%2C_in_the_character_of_Othello%2C_Attributed_to_James_Northcote_%281746-1831%29.jpg', name:'Ira Aldridge', area:'Crystal Palace', pc:'SE19', cat:'resident', year:1867, era:'Lived on Hamlet Road',
       lat:51.415, lon:-0.0745, addr:'Hamlet Road, SE19',
@@ -3120,15 +3124,15 @@
 
     { id:'daniel-kitson-gipsy-hill', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Daniel_Kitson.jpg/330px-Daniel_Kitson.jpg', name:'Daniel Kitson', area:'Gipsy Hill', pc:'SE19', cat:'resident', year:2001, era:'Phoenix Nights, 2001&ndash;02',
       lat:null, lon:null, addr:'Gipsy Hill, SE19',
-      text:'The comedian and storyteller Daniel Kitson, known to television audiences for playing Spencer in Peter Kay\'s Phoenix Nights (2001&ndash;02) and to live audiences for his acclaimed one-man shows, is a Gipsy Hill resident.',
-      short:'The comedian and storyteller Daniel Kitson, known to television audiences for playing Spencer in Peter Kay\'s Phoenix Nights (2001&ndash;02) and to live audiences for his acclaimed one-man shows, is a Gipsy Hill resident.',
-      refs:['https://en.wikipedia.org/wiki/Daniel_Kitson'] },
+      text:'Daniel Kitson was born in Denby Dale in Yorkshire in 1977 and studied drama at the Roehampton Institute. Television audiences know him as Spencer in Peter Kay&rsquo;s Phoenix Nights, but most of his work has been on stage, in stand-up and in long, carefully written storytelling shows. He lives in Gipsy Hill.\n\nHe was nominated for the Perrier Comedy Award in 2001 and won it in 2002 with Something. Stories for the Wobbly-Hearted won a Fringe First in Edinburgh in 2005, and C-90 won another in 2006, along with The Stage award for best solo show. It&rsquo;s the Fireworks Talking won the Barry Award in Melbourne in 2007. In 2019 he performed Keep at Battersea Arts Centre, reading aloud from a catalogue of the 20,000 objects in his home.',
+      short:'The Perrier-winning comedian and storyteller, Spencer in Phoenix Nights, lives in Gipsy Hill.',
+      refs:['https://en.wikipedia.org/wiki/Daniel_Kitson', 'https://en.wikipedia.org/wiki/Gipsy_Hill'] },
 
-    { id:'kate-thornton-gipsy-hill', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Presenter_Kate_Thornton_Image1_%281%29.jpg/330px-Presenter_Kate_Thornton_Image1_%281%29.jpg', name:'Kate Thornton', area:'Gipsy Hill', pc:'SE19', cat:'resident', year:2004, era:'Presented The X Factor, 2004&ndash;07',
+    { id:'kate-thornton-gipsy-hill', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Presenter_Kate_Thornton_Image1_%281%29.jpg/330px-Presenter_Kate_Thornton_Image1_%281%29.jpg', name:'Kate Thornton', area:'Gipsy Hill', pc:'SE19', cat:'resident', year:2004, era:'Presented The X Factor, 2004&amp;ndash;06',
       lat:null, lon:null, addr:'Gipsy Hill, SE19',
-      text:'The broadcaster Kate Thornton, who presented The X Factor from its first series in 2004 until 2007 and later fronted the National Television Awards, is a Gipsy Hill resident.',
-      short:'The broadcaster Kate Thornton, who presented The X Factor from its first series in 2004 until 2007 and later fronted the National Television Awards, is a Gipsy Hill resident.',
-      refs:['https://en.wikipedia.org/wiki/Kate_Thornton'] },
+      text:'Kate Thornton was born in Cheltenham in 1973. At 21 she became the youngest-ever editor of Smash Hits, and went on to be features editor of the Sunday Times from 1997 to 2001. Her first television presenting job was ITV&rsquo;s Straight Up in 1997.\n\nShe was the first presenter of The X Factor, from its first series in 2004 until 2006, when Dermot O&rsquo;Leary took over. She was a regular on Loose Women from 2009 to 2011 and a relief presenter on This Morning, presented Paper Cuts on BBC Radio 2 from 2013 to 2016, and joined Greatest Hits Radio in 2022. She lives in Gipsy Hill.',
+      short:'The first presenter of The X Factor, and at 21 the youngest editor of Smash Hits, lives in Gipsy Hill.',
+      refs:['https://en.wikipedia.org/wiki/Kate_Thornton', 'https://en.wikipedia.org/wiki/Gipsy_Hill'] },
 
     { id:'krept-and-konan', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/Skengdo%2C_AM%2C_Krept%2C_Konan.jpg/330px-Skengdo%2C_AM%2C_Krept%2C_Konan.jpg', name:'Krept &amp; Konan', area:'Gipsy Hill', pc:'SE19', cat:'resident', year:1990, era:'Krept born here, 1990',
       lat:null, lon:null, addr:'Gipsy Hill, SE19',
@@ -3329,11 +3333,11 @@
       short:'Influential economist born in Bermondsey, author of the widely used textbook Principles of Economics (1890), which shaped the study of economics for generations of students.',
       refs:['https://en.wikipedia.org/wiki/Alfred_Marshall'] },
 
-    { id:'archbishop-desmond-tutu', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Archbishop-Tutu-medium.jpg/330px-Archbishop-Tutu-medium.jpg', name:'Archbishop Desmond Tutu', area:'Catford', pc:'SE6', cat:'resident', year:null, era:'',
-      lat:51.4461, lon:-0.0191, addr:'Brownhill Road',
-      text:'Archbishop Desmond Tutu, the South African anti-apartheid leader and Nobel Peace Prize laureate, lived on Brownhill Road in Catford &mdash; a striking, little-known London connection for one of the 20th century\'s most significant global moral voices.',
-      short:'Archbishop Desmond Tutu, the South African anti-apartheid leader and Nobel Peace Prize laureate, lived on Brownhill Road in Catford &mdash; a striking, little-known London connection for one of the 20th century\'s most significant global moral voices.',
-      refs:['https://en.wikipedia.org/wiki/Desmond_Tutu'] },
+    { id:'archbishop-desmond-tutu', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Archbishop-Tutu-medium.jpg/330px-Archbishop-Tutu-medium.jpg', name:'Archbishop Desmond Tutu', area:'Grove Park, Lee', pc:'SE12', cat:'resident', year:1972, era:'Lived here in the 1970s',
+      lat:51.4316, lon:0.023, addr:'29 Chinbrook Road, Grove Park, SE12',
+      text:'Desmond Tutu was born in Klerksdorp, South Africa, in 1931. He trained as a teacher but left the profession in protest at the Bantu Education Act, and was ordained an Anglican priest in 1961. The next year he came to England to study theology at King&rsquo;s College London, living in a curate&rsquo;s flat in Golders Green and then in Bletchingley in Surrey.\n\nIn 1972 he returned to England as Africa director of the Theological Education Fund, which had its headquarters in Bromley. The family settled nearby in Grove Park, at 29 Chinbrook Road, and Tutu became honorary curate of St Augustine&rsquo;s Church.\n\nIn 1975 he went home to become the first black Dean of St Mary&rsquo;s Cathedral in Johannesburg. He was Bishop of Lesotho, led the South African Council of Churches, won the Nobel Peace Prize in 1984 for his opposition to apartheid, and became Archbishop of Cape Town in 1986. After apartheid he chaired the Truth and Reconciliation Commission. He later returned to Grove Park to open a peace garden, and died in Cape Town in 2021.',
+      short:'The anti-apartheid archbishop and Nobel laureate lived at 29 Chinbrook Road in the 1970s, as honorary curate of St Augustine&rsquo;s, Grove Park.',
+      refs:['https://en.wikipedia.org/wiki/Desmond_Tutu', 'https://en.wikipedia.org/wiki/Grove_Park,_Lewisham', 'https://news.bbc.co.uk/2/hi/uk_news/england/london/8149726.stm'] },
 
     { id:'arthur-rhys-davids', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/Arthur_Rhys_Davids_by_William_Orpen.jpg/330px-Arthur_Rhys_Davids_by_William_Orpen.jpg', name:'Arthur Rhys-Davids', area:'Forest Hill', pc:'SE23', cat:'resident', year:1917, era:'Died in combat 1917',
       lat:null, lon:null, addr:'',
@@ -3391,8 +3395,8 @@
 
     { id:'chiwetel-ejiofor', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/Chiwetel_Ejiofor_by_Gage_Skidmore.jpg/330px-Chiwetel_Ejiofor_by_Gage_Skidmore.jpg', name:'Chiwetel Ejiofor', area:'Camberwell', pc:'SE5', cat:'resident', year:null, era:'',
       lat:null, lon:null, addr:'',
-      text:'Acclaimed actor associated with Camberwell, celebrated for his stage work and for his Oscar-nominated role in 12 Years a Slave, among a long list of major film and theatre credits.',
-      short:'Acclaimed actor associated with Camberwell, celebrated for his stage work and for his Oscar-nominated role in 12 Years a Slave, among a long list of major film and theatre credits.',
+      text:'Chiwetel Ejiofor was born in Forest Gate, east London, in 1977. He began acting in school plays at Dulwich Prep and carried on at his senior school, Dulwich College, before joining the National Youth Theatre and the London Academy of Music and Dramatic Art.\n\nAt nineteen he was cast by Steven Spielberg in Amistad. He won a British Independent Film Award for Dirty Pretty Things in 2002, and an Olivier Award in 2008 for playing Othello at the Donmar Warehouse, the year he was appointed OBE. For 12 Years a Slave in 2013 he won the BAFTA for Best Actor and was nominated for an Oscar. He has since played Mordo in Doctor Strange, voiced Scar in The Lion King, and in 2019 directed The Boy Who Harnessed the Wind. He was made a CBE in 2015.',
+      short:'The star of 12 Years a Slave first acted in school plays at Dulwich Prep and Dulwich College.',
       refs:['https://en.wikipedia.org/wiki/Chiwetel_Ejiofor'] },
 
     { id:'chris-tarrant', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Chris_Tarrant_2024_%28cropped%29.png/330px-Chris_Tarrant_2024_%28cropped%29.png', name:'Chris Tarrant', area:'Brockley', pc:'SE4', cat:'resident', year:null, era:'',
@@ -3433,14 +3437,14 @@
 
     { id:'don-letts', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Bad-don-letts-2-np.jpg/330px-Bad-don-letts-2-np.jpg', name:'Don Letts', area:'Forest Hill', pc:'SE23', cat:'resident', year:null, era:'',
       lat:null, lon:null, addr:'',
-      text:'Filmmaker, musician and DJ associated with Forest Hill, a key figure in bridging punk and reggae culture in 1970s Britain through his work with bands like Big Audio Dynamite and his documentary filmmaking on Black British and Jamaican music culture.',
-      short:'Filmmaker, musician and DJ associated with Forest Hill, a key figure in bridging punk and reggae culture in 1970s Britain through his work with bands like Big Audio Dynamite and his documentary filmmaking on Black British and Jamaican music culture.',
-      refs:['https://en.wikipedia.org/wiki/Don_Letts'] },
+      text:'Don Letts was born in London in 1956 and went to Archbishop Tenison&rsquo;s School in Kennington. He is listed among Forest Hill&rsquo;s notable residents. In 1975 he was running the London clothes shop Acme Attractions, at the meeting point of punk and reggae.\n\nHe made The Punk Rock Movie in 1978 and directed many of The Clash&rsquo;s videos, including London Calling and Rock the Casbah. In 1984 he formed Big Audio Dynamite with Mick Jones. He went on to direct Dancehall Queen in Jamaica in 1997 and the documentary The Clash: Westway to the World, which won a Grammy in 2003. Since 2009 he has presented a weekly show on BBC Radio 6 Music.',
+      short:'The film-maker and DJ who bridged punk and reggae, directed The Clash&rsquo;s videos and co-founded Big Audio Dynamite.',
+      refs:['https://en.wikipedia.org/wiki/Don_Letts', 'https://en.wikipedia.org/wiki/Forest_Hill,_London'] },
 
     { id:'doris-stokes', img:'', name:'Doris Stokes', area:'Forest Hill', pc:'SE23', cat:'resident', year:null, era:'',
       lat:null, lon:null, addr:'',
-      text:'One of Britain\'s best-known mediums and psychics, associated with Forest Hill, who became a fixture of British popular culture through television and radio appearances from the 1970s onward.',
-      short:'One of Britain\'s best-known mediums and psychics, associated with Forest Hill, who became a fixture of British popular culture through television and radio appearances from the 1970s onward.',
+      text:'Doris Stokes was born Doris Sutton in Grantham, Lincolnshire, in 1920. She was recognised as a medium by the Spiritualists&rsquo; National Union in 1949, gave it up in 1962 to work as a psychiatric nurse, and in 1975 became resident medium at the Spiritualist Association of Great Britain.\n\nFame came in 1978 with an appearance on Australian television and three sold-out nights at the Sydney Opera House. She became the first medium to appear at the London Palladium, where tickets sold out in two hours, and her first autobiography, Voices in My Ear, came out in 1980. Her books sold more than two million copies. She had her critics: police denied she had helped solve murders, and an expos&eacute; claimed that audience members had been planted. She is listed among Forest Hill&rsquo;s notable residents, and died in Lewisham in 1987.',
+      short:'Britain&rsquo;s best-known medium of the 1970s and 1980s, the first to play the London Palladium, is listed among Forest Hill&rsquo;s residents and died in Lewisham.',
       refs:['https://en.wikipedia.org/wiki/Doris_Stokes', 'https://en.wikipedia.org/wiki/Forest_Hill,_London'] },
 
     { id:'dulwich-library', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Dulwich_Library_-_geograph.org.uk_-_3044631.jpg/330px-Dulwich_Library_-_geograph.org.uk_-_3044631.jpg', name:'Dulwich Library', area:'Dulwich', pc:'SE21', cat:'grand', year:1896, era:'Built 1896&ndash;1897',
@@ -3475,9 +3479,9 @@
 
     { id:'gabrielle', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Gabrielle_performing_in_Birmingham_in_April_2025_%285%29.jpg/330px-Gabrielle_performing_in_Birmingham_in_April_2025_%285%29.jpg', name:'Gabrielle', area:'Brockley', pc:'SE4', cat:'resident', year:null, era:'',
       lat:null, lon:null, addr:'',
-      text:'British singer, associated with Brockley and Honor Oak, best known for her 1993 hit "Dreams," which topped the charts and became one of the defining British soul singles of the decade.',
-      short:'British singer, associated with Brockley and Honor Oak, best known for her 1993 hit "Dreams," which topped the charts and became one of the defining British soul singles of the decade.',
-      refs:['https://en.wikipedia.org/wiki/Josefina_Gabrielle'] },
+      text:'Gabrielle was born Louisa Gabriella Bobb in Hackney in 1969. Her first single, Dreams, went to number one in the UK in June 1993 and stayed there for three weeks. The next year she won the Brit Award for Best British Breakthrough Act.\n\nHer third album, Rise, spent three weeks at number one in 1999, and its title track topped the singles chart in January 2000. Her greatest hits, Dreams Can Come True, followed in 2001, and in 2008 she won an Ivor Novello Award for her songwriting. She has lived in Brockley, and in Honor Oak.',
+      short:'The singer of Dreams, a UK number one in 1993, has lived in Brockley and Honor Oak.',
+      refs:['https://en.wikipedia.org/wiki/Gabrielle_(singer)', 'https://en.wikipedia.org/wiki/Brockley', 'https://en.wikipedia.org/wiki/Honor_Oak'] },
 
     { id:'grange-walk-and-the-bermondsey-abbey-gatehouse', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/5%E2%80%937_Grange_Walk%2C_Bermondsey_%282012%29.jpg/330px-5%E2%80%937_Grange_Walk%2C_Bermondsey_%282012%29.jpg', name:'Grange Walk and the Bermondsey Abbey gatehouse', area:'Bermondsey', pc:'SE1', cat:'grand', year:null, era:'Late 17th century; abbey dissolved mid-16th century',
       lat:51.4968, lon:-0.0762, addr:'5, 6 &amp; 7 Grange Walk',
@@ -3517,9 +3521,9 @@
 
     { id:'iwan-rheon', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Iwan_Rheon_by_Gage_Skidmore.jpg/330px-Iwan_Rheon_by_Gage_Skidmore.jpg', name:'Iwan Rheon', area:'Forest Hill', pc:'SE23', cat:'resident', year:null, era:'',
       lat:null, lon:null, addr:'',
-      text:'Welsh actor and singer-songwriter, best known for playing Ramsay Bolton in Game of Thrones, formerly of the E4 series Misfits. A contemporary addition to Forest Hill\'s long line of screen actors.',
-      short:'Welsh actor and singer-songwriter, best known for playing Ramsay Bolton in Game of Thrones, formerly of the E4 series Misfits. A contemporary addition to Forest Hill\'s long line of screen actors.',
-      refs:['https://en.wikipedia.org/wiki/Iwan_Rheon'] },
+      text:'Iwan Rheon was born in Carmarthen in 1985 and grew up in Cardiff. At seventeen he joined the Welsh soap opera Pobol y Cwm, then trained at the London Academy of Music and Dramatic Art.\n\nHe won an Olivier Award in 2010 for playing Moritz in the musical Spring Awakening. From 2009 to 2011 he played Simon Bellamy in E4&rsquo;s Misfits, and from 2013 to 2016 Ramsay Bolton in Game of Thrones, while also playing Ash in the ITV sitcom Vicious. He played Mick Mars in The Dirt in 2019. He is also a singer-songwriter, with albums including Dinard in 2015. He is listed among Forest Hill&rsquo;s notable residents.',
+      short:'The Welsh actor and singer who played Ramsay Bolton in Game of Thrones and Simon in Misfits.',
+      refs:['https://en.wikipedia.org/wiki/Iwan_Rheon', 'https://en.wikipedia.org/wiki/Forest_Hill,_London'] },
 
     { id:'james-callaghan', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/James_Callaghan_%281975%29.jpg/330px-James_Callaghan_%281975%29.jpg', name:'James Callaghan', area:'Blackheath', pc:'SE3', cat:'resident', year:1976, era:'PM 1976&ndash;1979',
       lat:null, lon:null, addr:'',
@@ -5839,8 +5843,8 @@
 
     { id:'rotherhithe-primary-school', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Rotherhithe_New_Road_-_geograph.org.uk_-_2145194.jpg/330px-Rotherhithe_New_Road_-_geograph.org.uk_-_2145194.jpg', name:'Rotherhithe Primary School', area:'Rotherhithe New Road, Rotherhithe', pc:'SE16', cat:'grand', year:2024, era:'RIBA London Award 2024',
       lat:51.4917, lon:-0.0495, addr:'Rotherhithe New Road, SE16',
-      text:'A new building for an existing primary school, designed by Feilden Clegg Bradley Studios around the idea of &ldquo;a school in a garden&rdquo;, close to Southwark Park.\n\nIt won a RIBA London Award in 2024. The photo shows Rotherhithe New Road.',
-      short:'A replacement primary school by Feilden Clegg Bradley Studios, designed as a school in a garden. It won a RIBA London Award in 2024.',
+      text:'Rotherhithe Primary School&rsquo;s new building was designed by Feilden Clegg Bradley Studios for Southwark Council, close to Southwark Park. It replaced a box-like building of 1971 that had only ever been meant as a temporary solution.\n\nThe architects designed it around the idea of &ldquo;a school in a garden&rdquo;. The building has a floor area of about 3,520 square metres and was built by Farrans Construction.\n\nIt won a RIBA London Award in 2024, one of the year&rsquo;s best new buildings in the capital. The photo shows Rotherhithe New Road.',
+      short:'Feilden Clegg Bradley Studios&rsquo; &ldquo;school in a garden&rdquo;, which replaced a temporary 1971 building and won a RIBA London Award in 2024.',
       refs:['https://www.riba.org/explore/awards/uk-awards/regional-awards/2024/london-award-winners/rotherhithe-primary-school/'] },
 
     { id:'rcog-union-street', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/RCOG_atrium.jpg/330px-RCOG_atrium.jpg', name:'Royal College of Obstetricians and Gynaecologists', area:'Union Street, Borough', pc:'SE1', cat:'grand', year:2019, era:'Moved here 2019; RIBA London Award 2025',
