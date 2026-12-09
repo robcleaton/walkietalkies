@@ -31,7 +31,7 @@
   },
   "the-capitol-forest-hill": {
     "file": "kokoro/forest-hill/the-capitol-forest-hill.mp3",
-    "fileHash": "5a39fa5b5d6e239e",
+    "fileHash": "3625cb4e034555fe",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "louise-house": {
@@ -41,12 +41,12 @@
   },
   "forest-hill-pools": {
     "file": "kokoro/forest-hill/forest-hill-pools.mp3",
-    "fileHash": "eaedbdd5bb7aa6f9",
+    "fileHash": "047e71acb7433168",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "forest-hill-library": {
     "file": "kokoro/forest-hill/forest-hill-library.mp3",
-    "fileHash": "c32dfb1d2a99394f",
+    "fileHash": "8ac2112329f64517",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "havelock-walk": {
@@ -211,12 +211,12 @@
   },
   "one-tree-hill": {
     "file": "kokoro/honor-oak/one-tree-hill.mp3",
-    "fileHash": "ae681d160e6cb897",
+    "fileHash": "1697c97b7b591ac0",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "st-augustine-honor-oak": {
     "file": "kokoro/honor-oak/st-augustine-honor-oak.mp3",
-    "fileHash": "6c8181afe539306f",
+    "fileHash": "5b5671d0275a4329",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "the-one-tree-hill-enclosure-protest": {
@@ -351,7 +351,7 @@
   },
   "bankside-gallery": {
     "file": "kokoro/bankside/bankside-gallery.mp3",
-    "fileHash": "5efdaaecc8165e46",
+    "fileHash": "387689cf1b37fc9d",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "globe-fire-1613": {
@@ -466,7 +466,7 @@
   },
   "albert-mckenzie-vc": {
     "file": "kokoro/bermondsey/albert-mckenzie-vc.mp3",
-    "fileHash": "2751144c49920e6d",
+    "fileHash": "50dd7d8d6855f2e4",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "alfred-and-ada-salter": {
@@ -496,7 +496,7 @@
   },
   "bermondsey-horror": {
     "file": "kokoro/bermondsey/bermondsey-horror.mp3",
-    "fileHash": "bc9ecd9516f9d800",
+    "fileHash": "1df7d671d71cd309",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "bianca-road-brewery": {
@@ -546,7 +546,7 @@
   },
   "hays-galleria": {
     "file": "kokoro/bermondsey/hays-galleria.mp3",
-    "fileHash": "1c95b39cad4adcd2",
+    "fileHash": "ed22819c88ef86d3",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "hiver-beers": {
@@ -576,7 +576,7 @@
   },
   "mandela-way-tank": {
     "file": "kokoro/bermondsey/mandela-way-tank.mp3",
-    "fileHash": "70dbc81e8f210911",
+    "fileHash": "cd1783d7f828b1b8",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "manze-pie-shop": {
@@ -631,7 +631,7 @@
   },
   "st-james-bermondsey": {
     "file": "kokoro/bermondsey/st-james-bermondsey.mp3",
-    "fileHash": "feec60cdacfff748",
+    "fileHash": "3a86facd587468a0",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "st-olaf-house": {
@@ -706,7 +706,7 @@
   },
   "st-mary-the-virgin-church-bexley": {
     "file": "kokoro/bexley/st-mary-the-virgin-church-bexley.mp3",
-    "fileHash": "e68315f82a658013",
+    "fileHash": "009f105047dc9865",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "the-king-s-head-inn": {
@@ -726,7 +726,7 @@
   },
   "bexleyheath-clock-tower": {
     "file": "kokoro/bexleyheath/bexleyheath-clock-tower.mp3",
-    "fileHash": "3a2fa7c32a3532d7",
+    "fileHash": "939519c5317b72fd",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "charles-tupper": {
@@ -791,7 +791,7 @@
   },
   "all-saints-blackheath": {
     "file": "kokoro/blackheath/all-saints-blackheath.mp3",
-    "fileHash": "d03014743259e6ea",
+    "fileHash": "894aa1d4d98253cf",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "axel-scheffler": {
@@ -821,7 +821,7 @@
   },
   "blackheath": {
     "file": "kokoro/blackheath/blackheath.mp3",
-    "fileHash": "857109197e9b0ffb",
+    "fileHash": "48d19a80c967fd8a",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "cornish-rebellion-blackheath": {
@@ -926,7 +926,7 @@
   },
   "paragon": {
     "file": "kokoro/blackheath/paragon.mp3",
-    "fileHash": "40f601ceb6d7e711",
+    "fileHash": "3ed604955e5b2957",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "rangers-house": {
@@ -1001,12 +1001,12 @@
   },
   "brockley-cemeteries": {
     "file": "kokoro/brockley/brockley-cemeteries.mp3",
-    "fileHash": "71865fb3dc69674f",
+    "fileHash": "23793e31aa592306",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "brockley-jack": {
     "file": "kokoro/brockley/brockley-jack.mp3",
-    "fileHash": "b39d99395eab97f7",
+    "fileHash": "6d3d57c271aeb3ba",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "brockley-school-murals": {
@@ -1106,7 +1106,7 @@
   },
   "st-peters-brockley": {
     "file": "kokoro/brockley/st-peters-brockley.mp3",
-    "fileHash": "32de93f88c2aaf21",
+    "fileHash": "3e64b8eaaa0fd534",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "stanhope-brockley-mural": {
@@ -1216,7 +1216,7 @@
   },
   "myatts-fields": {
     "file": "kokoro/camberwell/myatts-fields.mp3",
-    "fileHash": "2e6d8f6606980988",
+    "fileHash": "c9ecdc8fc09be0a5",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "operation-countryman": {
@@ -1311,7 +1311,7 @@
   },
   "broadway-theatre": {
     "file": "kokoro/catford/broadway-theatre.mp3",
-    "fileHash": "7980bf776a1f4eab",
+    "fileHash": "ab8fb254f9f944a2",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "captain-william-colbeck": {
@@ -1346,7 +1346,7 @@
   },
   "eros-house": {
     "file": "kokoro/catford/eros-house.mp3",
-    "fileHash": "dc27faa8bd10e185",
+    "fileHash": "403d11f0cd06b766",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "ethel-le-neve": {
@@ -1436,7 +1436,7 @@
   },
   "mountsfield-park": {
     "file": "kokoro/catford/mountsfield-park.mp3",
-    "fileHash": "ff3d1fe6bff80d15",
+    "fileHash": "41e4b4097e38ca61",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "nothing-without-industry-sign": {
@@ -1526,7 +1526,7 @@
   },
   "charlton-assembly-rooms": {
     "file": "kokoro/charlton/charlton-assembly-rooms.mp3",
-    "fileHash": "9bad39c330fa0c2d",
+    "fileHash": "86d98d0ef052df36",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "charlton-house": {
@@ -1536,7 +1536,7 @@
   },
   "charlton-war-memorial": {
     "file": "kokoro/charlton/charlton-war-memorial.mp3",
-    "fileHash": "24770ec6b29c65a6",
+    "fileHash": "a587d52f8b84a733",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "doveton-sturdee-charlton": {
@@ -1606,7 +1606,7 @@
   },
   "the-woodlands-charlton": {
     "file": "kokoro/charlton/the-woodlands-charlton.mp3",
-    "fileHash": "4560180bda3b01cb",
+    "fileHash": "b58ef8090a26cb6c",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "white-swan-charlton": {
@@ -1686,7 +1686,7 @@
   },
   "peter-the-great-deptford": {
     "file": "kokoro/deptford/peter-the-great-deptford.mp3",
-    "fileHash": "2e951d24492453a2",
+    "fileHash": "c860a126b48aff45",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "sayes-court": {
@@ -1696,12 +1696,12 @@
   },
   "st-nicholas-deptford": {
     "file": "kokoro/deptford/st-nicholas-deptford.mp3",
-    "fileHash": "6ae35e5abb815c55",
+    "fileHash": "1ba2f5620a1014cc",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "st-pauls-deptford": {
     "file": "kokoro/deptford/st-pauls-deptford.mp3",
-    "fileHash": "dd5aa6997ba9fdd8",
+    "fileHash": "f9e081749e6494a2",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "steve-harley": {
@@ -1761,7 +1761,7 @@
   },
   "belair-house": {
     "file": "kokoro/dulwich/belair-house.mp3",
-    "fileHash": "60b0a29ab7149a51",
+    "fileHash": "9e5a8ce92ab54994",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "bell-house-dulwich": {
@@ -1806,7 +1806,7 @@
   },
   "david-greig-lordship-lane": {
     "file": "kokoro/dulwich/david-greig-lordship-lane.mp3",
-    "fileHash": "1903e7476f662c28",
+    "fileHash": "08940feabab5499a",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "dawsons-heights": {
@@ -1836,7 +1836,7 @@
   },
   "dulwich-library": {
     "file": "kokoro/dulwich/dulwich-library.mp3",
-    "fileHash": "61c7aa21748e2934",
+    "fileHash": "60205919f62614cb",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "dulwich-lock-up-stone": {
@@ -1851,7 +1851,7 @@
   },
   "dulwich-outdoor-gallery": {
     "file": "kokoro/dulwich/dulwich-outdoor-gallery.mp3",
-    "fileHash": "09cc4b8c1fa0c1d6",
+    "fileHash": "2c653872dd165dcf",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "dulwich-park": {
@@ -1861,7 +1861,7 @@
   },
   "dulwich-public-baths": {
     "file": "kokoro/dulwich/dulwich-public-baths.mp3",
-    "fileHash": "b4741a52be895635",
+    "fileHash": "fd61e7fef8c14efe",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "dulwich-s-great-plague-burials": {
@@ -2016,7 +2016,7 @@
   },
   "samuel-silkin": {
     "file": "kokoro/dulwich/samuel-silkin.mp3",
-    "fileHash": "8bf3e6aa2a472f26",
+    "fileHash": "1ba8782c6e850f13",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "southwark-military-hospital-memorial": {
@@ -2081,7 +2081,7 @@
   },
   "elephant-castle-shopping-centre": {
     "file": "kokoro/elephant-and-castle/elephant-castle-shopping-centre.mp3",
-    "fileHash": "13ff505ad04eae6e",
+    "fileHash": "3a1990f44920fad7",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "faraday": {
@@ -2096,7 +2096,7 @@
   },
   "john-newlands": {
     "file": "kokoro/elephant-and-castle/john-newlands.mp3",
-    "fileHash": "fe042e99e2092849",
+    "fileHash": "6a29c668935fc221",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "k2-telephone-kiosk": {
@@ -2111,7 +2111,7 @@
   },
   "metropolitan-tabernacle": {
     "file": "kokoro/elephant-and-castle/metropolitan-tabernacle.mp3",
-    "fileHash": "fc1891a45b314fbe",
+    "fileHash": "2bd83ddc0583ba25",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "michael-caine": {
@@ -2206,12 +2206,12 @@
   },
   "the-eltham-well-hall-rail-crash": {
     "file": "kokoro/eltham/the-eltham-well-hall-rail-crash.mp3",
-    "fileHash": "5c0257661b066c5d",
+    "fileHash": "18a47d833023f2b5",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "the-murder-of-stephen-lawrence": {
     "file": "kokoro/eltham/the-murder-of-stephen-lawrence.mp3",
-    "fileHash": "b1e0298ec296408c",
+    "fileHash": "8a0c3d34243aec06",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "well-hall": {
@@ -2266,7 +2266,7 @@
   },
   "coach-and-horses-greenwich": {
     "file": "kokoro/greenwich/coach-and-horses-greenwich.mp3",
-    "fileHash": "3641e3455850a32c",
+    "fileHash": "863a2ef29f53ceee",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "cutty-sark-tavern": {
@@ -2286,7 +2286,7 @@
   },
   "deptford-pumping-station": {
     "file": "kokoro/greenwich/deptford-pumping-station.mp3",
-    "fileHash": "b7fec70af7bf748c",
+    "fileHash": "3a54481dce71955a",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "enderbys-wharf-cable-hauler": {
@@ -2316,7 +2316,7 @@
   },
   "greenwich-park-anglo-saxon-cemetery": {
     "file": "kokoro/greenwich/greenwich-park-anglo-saxon-cemetery.mp3",
-    "fileHash": "7736e9e4403ad2e0",
+    "fileHash": "cbfd7e3ad727e24f",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "greenwich-power-station": {
@@ -2326,7 +2326,7 @@
   },
   "greenwich-town-hall": {
     "file": "kokoro/greenwich/greenwich-town-hall.mp3",
-    "fileHash": "576b06fb4dcf78f8",
+    "fileHash": "5dda79ec5f744288",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "henry-kelsey": {
@@ -2391,12 +2391,12 @@
   },
   "pilot-inn-greenwich": {
     "file": "kokoro/greenwich/pilot-inn-greenwich.mp3",
-    "fileHash": "9cd4649911113725",
+    "fileHash": "908067eb1d63ecff",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "quantum-cloud": {
     "file": "kokoro/greenwich/quantum-cloud.mp3",
-    "fileHash": "96e4d59021b2daff",
+    "fileHash": "4124724249455f2a",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "queens-house": {
@@ -2431,7 +2431,7 @@
   },
   "spanish-galleon": {
     "file": "kokoro/greenwich/spanish-galleon.mp3",
-    "fileHash": "23ef11bcd1dd6353",
+    "fileHash": "38c6fa5584f53e47",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "st-alfege-greenwich": {
@@ -2441,7 +2441,7 @@
   },
   "the-fan-museum": {
     "file": "kokoro/greenwich/the-fan-museum.mp3",
-    "fileHash": "e14c5773d0de326d",
+    "fileHash": "036713af2534159b",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "the-john-penn-and-widow-smith-almshouses": {
@@ -2581,7 +2581,7 @@
   },
   "manor-house-gardens": {
     "file": "kokoro/lee/manor-house-gardens.mp3",
-    "fileHash": "1fe1eee1c7d28f3a",
+    "fileHash": "09b2395ecbe703ec",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "manor-house-lee": {
@@ -2676,7 +2676,7 @@
   },
   "lewisham-war-memorial": {
     "file": "kokoro/lewisham/lewisham-war-memorial.mp3",
-    "fileHash": "2b32bef4257b1232",
+    "fileHash": "cb062b3b4e04ff62",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "maxi-priest": {
@@ -2721,7 +2721,7 @@
   },
   "amersham-arms": {
     "file": "kokoro/new-cross/amersham-arms.mp3",
-    "fileHash": "840d5b54f8dde15d",
+    "fileHash": "1255b56eae7a332c",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "battle-of-lewisham": {
@@ -2731,7 +2731,7 @@
   },
   "deptford-town-hall": {
     "file": "kokoro/new-cross/deptford-town-hall.mp3",
-    "fileHash": "aac45eeb6f790ee5",
+    "fileHash": "83c7bb69856e74ad",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "gary-oldman": {
@@ -2801,7 +2801,7 @@
   },
   "woolworths-v2": {
     "file": "kokoro/new-cross/woolworths-v2.mp3",
-    "fileHash": "12501cc83bae9ed6",
+    "fileHash": "9929397c54877173",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "beestons-gift-almshouses": {
@@ -2831,7 +2831,7 @@
   },
   "nunhead-f-c": {
     "file": "kokoro/nunhead/nunhead-f-c.mp3",
-    "fileHash": "e400222f25c9de5c",
+    "fileHash": "52420b8cffae633c",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "nunhead": {
@@ -2901,7 +2901,7 @@
   },
   "fellowship-inn-bellingham": {
     "file": "kokoro/other/fellowship-inn-bellingham.mp3",
-    "fileHash": "6eefb0ae89d06c75",
+    "fileHash": "a29e8738bf7ed17a",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "francis-baring": {
@@ -2921,7 +2921,7 @@
   },
   "george-inn": {
     "file": "kokoro/other/george-inn.mp3",
-    "fileHash": "ff5379691ac69c4d",
+    "fileHash": "9415c73502ec73ed",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "george-livesey-plaque": {
@@ -3026,7 +3026,7 @@
   },
   "severndroog": {
     "file": "kokoro/other/severndroog.mp3",
-    "fileHash": "108773795680fc9a",
+    "fileHash": "d81a9d3751adfadc",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "sollip": {
@@ -3041,7 +3041,7 @@
   },
   "st-saviours-war-memorial": {
     "file": "kokoro/other/st-saviours-war-memorial.mp3",
-    "fileHash": "b889740498c9985c",
+    "fileHash": "5d1c24f926683501",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "stephen-lawrence": {
@@ -3051,7 +3051,7 @@
   },
   "tabard-chaucer": {
     "file": "kokoro/other/tabard-chaucer.mp3",
-    "fileHash": "4556ec76537a7030",
+    "fileHash": "a7186799f945d456",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "the-bull-shooters-hill": {
@@ -3081,7 +3081,7 @@
   },
   "white-hart-southwark": {
     "file": "kokoro/other/white-hart-southwark.mp3",
-    "fileHash": "be162c581a7b9eab",
+    "fileHash": "69a683a6b35c4ae4",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "wolfe-macartney": {
@@ -3146,7 +3146,7 @@
   },
   "caroline-gardens": {
     "file": "kokoro/peckham/caroline-gardens.mp3",
-    "fileHash": "1e8f0170d9d7da23",
+    "fileHash": "80c54d55ae0da60a",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "chris-eubank": {
@@ -3251,7 +3251,7 @@
   },
   "peckham-library": {
     "file": "kokoro/peckham/peckham-library.mp3",
-    "fileHash": "d8dfe375f6b6896d",
+    "fileHash": "c898374cb37636a8",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "peckham-manor-house": {
@@ -3271,7 +3271,7 @@
   },
   "peckham-rye-park-common": {
     "file": "kokoro/peckham/peckham-rye-park-common.mp3",
-    "fileHash": "d79ff101eceafac5",
+    "fileHash": "f372e928fca0dbfd",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "peckhamplex": {
@@ -3296,7 +3296,7 @@
   },
   "south-london-gallery": {
     "file": "kokoro/peckham/south-london-gallery.mp3",
-    "fileHash": "88d1c3c14a7c1b41",
+    "fileHash": "92de5c14acce4f6b",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "supacell-netflix-series": {
@@ -3376,7 +3376,7 @@
   },
   "cuckold-s-point": {
     "file": "kokoro/rotherhithe/cuckold-s-point.mp3",
-    "fileHash": "480528f06df99c71",
+    "fileHash": "6b642ca7ab493225",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "dilston-grove": {
@@ -3416,7 +3416,7 @@
   },
   "prince-lee-boo": {
     "file": "kokoro/rotherhithe/prince-lee-boo.mp3",
-    "fileHash": "e2c243e0d0ba3736",
+    "fileHash": "c49217bd9941f9bc",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "sands-films-studio": {
@@ -3591,7 +3591,7 @@
   },
   "walworth-town-hall": {
     "file": "kokoro/walworth/walworth-town-hall.mp3",
-    "fileHash": "1e5c5c568b7ce927",
+    "fileHash": "0af1fa61d84e9cd4",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "burial-mound-winns-common": {
@@ -3616,7 +3616,7 @@
   },
   "great-harry-woolwich": {
     "file": "kokoro/woolwich/great-harry-woolwich.mp3",
-    "fileHash": "1ed848f31c1e3ced",
+    "fileHash": "8d97c101edce07af",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "hop-stuff-woolwich": {
@@ -3696,7 +3696,7 @@
   },
   "woolwich-old-town-hall": {
     "file": "kokoro/woolwich/woolwich-old-town-hall.mp3",
-    "fileHash": "a954530b80a43c2c",
+    "fileHash": "c963d3daa9b4e9f8",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "woolwich-pub-bombing": {
@@ -3706,12 +3706,12 @@
   },
   "woolwich-town-hall-windows": {
     "file": "kokoro/woolwich/woolwich-town-hall-windows.mp3",
-    "fileHash": "87f19bcd3dfd2761",
+    "fileHash": "734fa96623345f73",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "woolwich-town-hall": {
     "file": "kokoro/woolwich/woolwich-town-hall.mp3",
-    "fileHash": "f3ad95c0153aede5",
+    "fileHash": "47bf0c2d1b4536d7",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "area:bankside": {
@@ -3926,7 +3926,7 @@
   },
   "pickles-world-cup": {
     "file": "kokoro/crystal-palace/pickles-world-cup.mp3",
-    "fileHash": "155cec9e462a774f",
+    "fileHash": "8b5ac0f1f5ea0ae9",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "champion-hill": {
@@ -3961,7 +3961,7 @@
   },
   "everyman-crystal-palace": {
     "file": "kokoro/crystal-palace/everyman-crystal-palace.mp3",
-    "fileHash": "d5a375f841cbbc22",
+    "fileHash": "3bd641af52916128",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "foresters-hall-westow-street": {
@@ -3976,7 +3976,7 @@
   },
   "kennedy-shop-westow-hill": {
     "file": "kokoro/crystal-palace/kennedy-shop-westow-hill.mp3",
-    "fileHash": "8611df162f9d8723",
+    "fileHash": "1094bde39ca51629",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "queens-hotel-upper-norwood": {
@@ -3986,7 +3986,7 @@
   },
   "rnvr-trophy-memorial": {
     "file": "kokoro/crystal-palace/rnvr-trophy-memorial.mp3",
-    "fileHash": "c261bddf434c6ea3",
+    "fileHash": "cebdb125490f5a3d",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "rockhills-gate-piers": {
@@ -4041,12 +4041,12 @@
   },
   "sydenham-lecture-hall": {
     "file": "kokoro/sydenham/sydenham-lecture-hall.mp3",
-    "fileHash": "20c2f55951c1760d",
+    "fileHash": "a54fd126870fd4ff",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "christ-church-southwark": {
     "file": "kokoro/bankside/christ-church-southwark.mp3",
-    "fileHash": "c62bea356c1de31f",
+    "fileHash": "200f6f7794da38d1",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "well-hall-pleasaunce": {
@@ -4066,7 +4066,7 @@
   },
   "woolwich-cemetery": {
     "file": "kokoro/woolwich/woolwich-cemetery.mp3",
-    "fileHash": "53b3ea3e38d268f1",
+    "fileHash": "2260a623a2c3178f",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "beehive-new-eltham": {
@@ -4086,7 +4086,7 @@
   },
   "holy-trinity-eltham": {
     "file": "kokoro/eltham/holy-trinity-eltham.mp3",
-    "fileHash": "47839ecfd4ab44bf",
+    "fileHash": "bf648d1092911ab0",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "st-john-the-baptist-eltham": {
@@ -4121,7 +4121,7 @@
   },
   "anchor-brewhouse": {
     "file": "kokoro/bermondsey/anchor-brewhouse.mp3",
-    "fileHash": "356ee6a7f564848b",
+    "fileHash": "051a5a6ab7f4afac",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "anchor-tap-bermondsey": {
@@ -4131,7 +4131,7 @@
   },
   "bermondsey-market": {
     "file": "kokoro/bermondsey/bermondsey-market.mp3",
-    "fileHash": "0f6d5869fe8f676b",
+    "fileHash": "3b987c161623e315",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "bridge-theatre": {
@@ -4151,12 +4151,12 @@
   },
   "old-justice-bermondsey": {
     "file": "kokoro/bermondsey/old-justice-bermondsey.mp3",
-    "fileHash": "6941b2b46e656df6",
+    "fileHash": "51e45c5100240b73",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "shipwrights-arms-tooley-street": {
     "file": "kokoro/bermondsey/shipwrights-arms-tooley-street.mp3",
-    "fileHash": "3da5d8dd671d7714",
+    "fileHash": "663ab8182d81cb99",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "st-augustine-bermondsey": {
@@ -4176,7 +4176,7 @@
   },
   "church-of-the-ascension-blackheath": {
     "file": "kokoro/blackheath/church-of-the-ascension-blackheath.mp3",
-    "fileHash": "f97f37ec3c5f1b63",
+    "fileHash": "ad213091985388f3",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "colonnade-house-blackheath": {
@@ -4201,7 +4201,7 @@
   },
   "camberwell-grove": {
     "file": "kokoro/camberwell/camberwell-grove.mp3",
-    "fileHash": "0a6c56f372421b82",
+    "fileHash": "2b4ba44f23084d66",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "joiners-camberwell": {
@@ -4216,7 +4216,7 @@
   },
   "forster-memorial-park": {
     "file": "kokoro/catford/forster-memorial-park.mp3",
-    "fileHash": "45c0c5a33499134f",
+    "fileHash": "b97210e0c82ffeea",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "hither-green-cemetery": {
@@ -4231,7 +4231,7 @@
   },
   "angerstein-wharf": {
     "file": "kokoro/charlton/angerstein-wharf.mp3",
-    "fileHash": "c3c569b388fb8d76",
+    "fileHash": "b25171ce36d24a7b",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "charlton-cemetery": {
@@ -4241,7 +4241,7 @@
   },
   "charlton-lido": {
     "file": "kokoro/charlton/charlton-lido.mp3",
-    "fileHash": "45c8fcfd31905fc4",
+    "fileHash": "6c6cd09230aabd48",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "our-lady-of-grace-charlton": {
@@ -4256,7 +4256,7 @@
   },
   "albany-deptford": {
     "file": "kokoro/deptford/albany-deptford.mp3",
-    "fileHash": "3b8b0d692fc71db7",
+    "fileHash": "1cbbde9f14495950",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "foreign-cattle-market": {
@@ -4291,7 +4291,7 @@
   },
   "greenwich-cemetery": {
     "file": "kokoro/greenwich/greenwich-cemetery.mp3",
-    "fileHash": "41ebf34a99afcc9d",
+    "fileHash": "82453a59c39f6654",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "greenwich-theatre": {
@@ -4321,7 +4321,7 @@
   },
   "walter-raleigh-statue": {
     "file": "kokoro/greenwich/walter-raleigh-statue.mp3",
-    "fileHash": "6a478ae92b5c6247",
+    "fileHash": "7da002eb9e7c65f0",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "commercial-herne-hill": {
@@ -4331,7 +4331,7 @@
   },
   "chandos-honor-oak": {
     "file": "kokoro/honor-oak/chandos-honor-oak.mp3",
-    "fileHash": "39d22231bbf8b5a0",
+    "fileHash": "e72ee794ac1cf5bc",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "dacre-arms-lee": {
@@ -4351,7 +4351,7 @@
   },
   "ladywell-fields": {
     "file": "kokoro/lewisham/ladywell-fields.mp3",
-    "fileHash": "64078c58f596c06c",
+    "fileHash": "4358f665c676c869",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "st-marys-vicarage-lewisham": {
@@ -4361,7 +4361,7 @@
   },
   "goldsmiths-tavern": {
     "file": "kokoro/new-cross/goldsmiths-tavern.mp3",
-    "fileHash": "b2c70d0ffa2ff4fd",
+    "fileHash": "2fc8a0d2062102dc",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "marquis-of-granby-new-cross": {
@@ -4396,7 +4396,7 @@
   },
   "red-bull-peckham": {
     "file": "kokoro/peckham/red-bull-peckham.mp3",
-    "fileHash": "2f972f3b5948a693",
+    "fileHash": "23aef53080ecbc86",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "blacksmiths-arms-rotherhithe": {
@@ -4426,7 +4426,7 @@
   },
   "kings-arms-roupell-street": {
     "file": "kokoro/south-bank/kings-arms-roupell-street.mp3",
-    "fileHash": "9d6de65b495f6e63",
+    "fileHash": "50d13f809e4fdb9f",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "lambeth-palace": {
@@ -4456,7 +4456,7 @@
   },
   "south-bank-lion": {
     "file": "kokoro/south-bank/south-bank-lion.mp3",
-    "fileHash": "7e4b090cfbd805ff",
+    "fileHash": "7f7896396568abec",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "westminster-bridge": {
@@ -4486,7 +4486,7 @@
   },
   "brandon-estate": {
     "file": "kokoro/walworth/brandon-estate.mp3",
-    "fileHash": "7821b4f02820a220",
+    "fileHash": "23303341e462e345",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "bricklayers-arms": {
@@ -4496,7 +4496,7 @@
   },
   "browning-hall-walworth": {
     "file": "kokoro/walworth/browning-hall-walworth.mp3",
-    "fileHash": "8f3e4ec20c4bb918",
+    "fileHash": "52a405bf3891a0a8",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "east-street-market": {
@@ -4571,7 +4571,7 @@
   },
   "st-nicholas-plumstead": {
     "file": "kokoro/woolwich/st-nicholas-plumstead.mp3",
-    "fileHash": "19975169cdca0cc4",
+    "fileHash": "62bed05ef300134a",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "poured-lines": {
@@ -4626,7 +4626,7 @@
   },
   "clink-street": {
     "file": "kokoro/bankside/clink-street.mp3",
-    "fileHash": "67fe4d94535228c4",
+    "fileHash": "5ff237a8a06908b2",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "shad-thames": {
@@ -4676,12 +4676,12 @@
   },
   "charlie-drake": {
     "file": "kokoro/elephant-and-castle/charlie-drake.mp3",
-    "fileHash": "edd0ea17e6b473f8",
+    "fileHash": "1962954e4bbf05a4",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "cinema-museum": {
     "file": "kokoro/elephant-and-castle/cinema-museum.mp3",
-    "fileHash": "3a9ea9041056f137",
+    "fileHash": "6402b664bd2d89f2",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "corsica-studios": {
@@ -4721,7 +4721,7 @@
   },
   "imperial-war-museum": {
     "file": "kokoro/elephant-and-castle/imperial-war-museum.mp3",
-    "fileHash": "f44e2725518e2bd2",
+    "fileHash": "7bc00c293f934ce7",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "inner-london-sessions-house": {
@@ -4741,7 +4741,7 @@
   },
   "massacre-of-st-georges-fields": {
     "file": "kokoro/elephant-and-castle/massacre-of-st-georges-fields.mp3",
-    "fileHash": "79cd3d90c3cbc39e",
+    "fileHash": "f380f69d6e5ef43b",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "mercato-metropolitano": {
@@ -4766,7 +4766,7 @@
   },
   "st-mary-newington": {
     "file": "kokoro/elephant-and-castle/st-mary-newington.mp3",
-    "fileHash": "b5bdbecacc6d8a7c",
+    "fileHash": "5a4756b86f3f5f9c",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "stanley-kubrick-archive": {
@@ -4776,7 +4776,7 @@
   },
   "trocadero-elephant-and-castle": {
     "file": "kokoro/elephant-and-castle/trocadero-elephant-and-castle.mp3",
-    "fileHash": "afe7c61a26ab127e",
+    "fileHash": "6cf625f9f532cd59",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "kennedys-sausages-walworth": {
@@ -4966,7 +4966,7 @@
   },
   "officers-house-royal-arsenal": {
     "file": "kokoro/woolwich/officers-house-royal-arsenal.mp3",
-    "fileHash": "214396f4392e1217",
+    "fileHash": "fc2db58a1635970b",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "plumstead-centre": {
@@ -4981,7 +4981,7 @@
   },
   "woolwich-works": {
     "file": "kokoro/woolwich/woolwich-works.mp3",
-    "fileHash": "66534b5792d15335",
+    "fileHash": "c1752f8c67d5ebc6",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "john-lawson-johnston": {
@@ -5026,7 +5026,7 @@
   },
   "docklands-bombing-1996": {
     "file": "kokoro/canary-wharf/docklands-bombing-1996.mp3",
-    "fileHash": "0990456104c87b0c",
+    "fileHash": "3a65aa6b658e6236",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "hsbc-tower-8-canada-square": {
@@ -5216,7 +5216,7 @@
   },
   "danson-stables": {
     "file": "kokoro/bexleyheath/danson-stables.mp3",
-    "fileHash": "c746d0fab7348f70",
+    "fileHash": "f840d0e47f67cd3d",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "royal-oak-bexleyheath": {
@@ -5276,7 +5276,7 @@
   },
   "manze-deptford": {
     "file": "kokoro/deptford/manze-deptford.mp3",
-    "fileHash": "89a2a2288fe8d016",
+    "fileHash": "3e3ea1061882f5b7",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "liphook-crescent-folly": {
@@ -5286,7 +5286,7 @@
   },
   "hyde-vale-fountain": {
     "file": "kokoro/greenwich/hyde-vale-fountain.mp3",
-    "fileHash": "3599bbbdbb0f203f",
+    "fileHash": "dfa6c5b3fe03e730",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "herne-hill-baptist-church": {
@@ -5336,12 +5336,12 @@
   },
   "rotherhithe-tunnel-air-shaft": {
     "file": "kokoro/rotherhithe/rotherhithe-tunnel-air-shaft.mp3",
-    "fileHash": "639e6ebc414dc4e6",
+    "fileHash": "af15c3b80e7fcee3",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "rotherhithe-tunnel": {
     "file": "kokoro/rotherhithe/rotherhithe-tunnel.mp3",
-    "fileHash": "690872f6da41bfc4",
+    "fileHash": "7921b141b8ba3b51",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "kennedys-south-norwood": {
@@ -5446,7 +5446,7 @@
   },
   "watsons-general-telegraph": {
     "file": "kokoro/honor-oak/watsons-general-telegraph.mp3",
-    "fileHash": "83176a1262e246af",
+    "fileHash": "c7144e820a7b92c4",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "baring-hall-hotel": {
@@ -5506,7 +5506,7 @@
   },
   "jah-shaka": {
     "file": "kokoro/new-cross/jah-shaka.mp3",
-    "fileHash": "c6302d344dc27494",
+    "fileHash": "b9f312c9a898a2b1",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "celestial-church-peckham": {
@@ -5521,7 +5521,7 @@
   },
   "city-guilds-art-school": {
     "file": "kokoro/kennington/city-guilds-art-school.mp3",
-    "fileHash": "30418d1bf45cbdaa",
+    "fileHash": "6b4157179ddb43e7",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "cleaver-square": {
@@ -5561,12 +5561,12 @@
   },
   "kennington-park": {
     "file": "kokoro/kennington/kennington-park.mp3",
-    "fileHash": "163bc04a74819b58",
+    "fileHash": "2fcf818c5286e10a",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "kennington-war-memorial": {
     "file": "kokoro/kennington/kennington-war-memorial.mp3",
-    "fileHash": "49e48d79cdab399e",
+    "fileHash": "24e557f8abc58138",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "lambeth-magistrates-court": {
@@ -5576,7 +5576,7 @@
   },
   "mc-and-sons-kennington": {
     "file": "kokoro/kennington/mc-and-sons-kennington.mp3",
-    "fileHash": "f9f5bf87d063f26e",
+    "fileHash": "8cdcac3898fb6eb9",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "old-fire-station-kennington": {
@@ -5591,7 +5591,7 @@
   },
   "oval-gasholders": {
     "file": "kokoro/kennington/oval-gasholders.mp3",
-    "fileHash": "01972e43f7994ae8",
+    "fileHash": "681e19cd8954c4e6",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "prince-albert-model-cottages": {
@@ -5606,7 +5606,7 @@
   },
   "royal-vauxhall-tavern": {
     "file": "kokoro/kennington/royal-vauxhall-tavern.mp3",
-    "fileHash": "6408b1fca659c6d0",
+    "fileHash": "cda88d18ad0aba1d",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "st-anselms-kennington": {
@@ -5626,7 +5626,7 @@
   },
   "the-oval": {
     "file": "kokoro/kennington/the-oval.mp3",
-    "fileHash": "f9f22598f7ad6f22",
+    "fileHash": "79b6b6e9970aba7c",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "white-bear-kennington": {
@@ -5696,12 +5696,12 @@
   },
   "charles-tilston-bright": {
     "file": "kokoro/abbey-wood/charles-tilston-bright.mp3",
-    "fileHash": "22067b2dd3f65b83",
+    "fileHash": "bf7ce68f7957a2fd",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "steve-davis": {
     "file": "kokoro/abbey-wood/steve-davis.mp3",
-    "fileHash": "c19eae40988ca836",
+    "fileHash": "ec0a6b3b4aace573",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "william-morris-abbey-wood": {
@@ -5726,7 +5726,7 @@
   },
   "george-robey": {
     "file": "kokoro/kennington/george-robey.mp3",
-    "fileHash": "7c4bd1d9ea2c42be",
+    "fileHash": "149aed65f21f6780",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "hablot-knight-browne": {
@@ -5751,7 +5751,7 @@
   },
   "st-agnes-place": {
     "file": "kokoro/kennington/st-agnes-place.mp3",
-    "fileHash": "e2d12371d1381cc0",
+    "fileHash": "69819f6914810c55",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "van-gogh-kennington": {
@@ -5801,7 +5801,7 @@
   },
   "camberwell-new-cemetery": {
     "file": "kokoro/honor-oak/camberwell-new-cemetery.mp3",
-    "fileHash": "d77dcc9566bf5a41",
+    "fileHash": "5b28e1f2f632d146",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "honor-oak-pumping-station": {
@@ -5816,7 +5816,7 @@
   },
   "walter-de-la-mare": {
     "file": "kokoro/honor-oak/walter-de-la-mare.mp3",
-    "fileHash": "2eedd9499f22c1be",
+    "fileHash": "580039c321d6a95b",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "william-mitchell-honor-oak-bridge": {
@@ -5831,7 +5831,7 @@
   },
   "lionel-atwill": {
     "file": "kokoro/south-norwood/lionel-atwill.mp3",
-    "fileHash": "8e7651e8e8799754",
+    "fileHash": "1b9eea31bfc4b9bf",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "norwood-junction-flyover": {
@@ -5851,7 +5851,7 @@
   },
   "selhurst-war-memorial": {
     "file": "kokoro/south-norwood/selhurst-war-memorial.mp3",
-    "fileHash": "011ab0b16e1ad50a",
+    "fileHash": "fa9e5d1736d5429f",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "south-norwood-clock-tower": {
@@ -5861,12 +5861,12 @@
   },
   "south-norwood-country-park": {
     "file": "kokoro/south-norwood/south-norwood-country-park.mp3",
-    "fileHash": "f551af4546446af7",
+    "fileHash": "1ebe246307fc50bb",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "south-norwood-lake": {
     "file": "kokoro/south-norwood/south-norwood-lake.mp3",
-    "fileHash": "6cf81874de403c18",
+    "fileHash": "d14cb227fceddb22",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "stanley-halls": {
@@ -5886,7 +5886,7 @@
   },
   "william-stanley-plaque": {
     "file": "kokoro/south-norwood/william-stanley-plaque.mp3",
-    "fileHash": "9313ec969ca4ab20",
+    "fileHash": "c38b4b5cb577dabd",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "william-walker-diver": {
@@ -5896,12 +5896,12 @@
   },
   "bessemer-tomb": {
     "file": "kokoro/west-norwood/bessemer-tomb.mp3",
-    "fileHash": "a5447cd2e9b5fc92",
+    "fileHash": "566daeb5c07b6f71",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "burges-tomb": {
     "file": "kokoro/west-norwood/burges-tomb.mp3",
-    "fileHash": "688d2e9fb2f70de0",
+    "fileHash": "e4808a9bc5428daf",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "doulton-mausoleum": {
@@ -5911,22 +5911,22 @@
   },
   "hiram-maxim": {
     "file": "kokoro/west-norwood/hiram-maxim.mp3",
-    "fileHash": "e88ab04ccec653cf",
+    "fileHash": "af0aaba4025a7042",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "horace-jones-tomb": {
     "file": "kokoro/west-norwood/horace-jones-tomb.mp3",
-    "fileHash": "938ea963686cc41f",
+    "fileHash": "6293f5dc05a08e09",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "mantell-tomb": {
     "file": "kokoro/west-norwood/mantell-tomb.mp3",
-    "fileHash": "f571cf59aa8ebebe",
+    "fileHash": "20f8ff0db4e96152",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "marsden-tomb": {
     "file": "kokoro/west-norwood/marsden-tomb.mp3",
-    "fileHash": "698e85049545e9c9",
+    "fileHash": "b6b7b4add582cd42",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "nettlefold-clockwork-orange": {
@@ -5936,7 +5936,7 @@
   },
   "reuter-tomb": {
     "file": "kokoro/west-norwood/reuter-tomb.mp3",
-    "fileHash": "031adecfe05b8eae",
+    "fileHash": "74431cc6bab8e7ea",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "the-clockworks": {
@@ -6016,7 +6016,7 @@
   },
   "nunhead-station": {
     "file": "kokoro/nunhead/nunhead-station.mp3",
-    "fileHash": "e50e359519b153cd",
+    "fileHash": "2fab7b78b94a03e3",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "scottish-martyrs-memorial": {
@@ -6031,17 +6031,17 @@
   },
   "croydon-canal-betts-park": {
     "file": "kokoro/penge/croydon-canal-betts-park.mp3",
-    "fileHash": "76c87f5b9cb6ba6f",
+    "fileHash": "405c84e5cf84d55f",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "harriet-staunton": {
     "file": "kokoro/penge/harriet-staunton.mp3",
-    "fileHash": "fe4af1431bd7e945",
+    "fileHash": "3a3005901c08ea95",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "holy-trinity-penge-war-memorial": {
     "file": "kokoro/penge/holy-trinity-penge-war-memorial.mp3",
-    "fileHash": "73ef3f026366e9c1",
+    "fileHash": "5da8f127aa8ef94b",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "penge-police-station": {
@@ -6051,12 +6051,12 @@
   },
   "penge-war-memorial": {
     "file": "kokoro/penge/penge-war-memorial.mp3",
-    "fileHash": "fb8147a54539bb59",
+    "fileHash": "3bec55649316af62",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "rutland-barrington": {
     "file": "kokoro/penge/rutland-barrington.mp3",
-    "fileHash": "dd1d09fa9a87f519",
+    "fileHash": "2ce62f3ff1fff17b",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "st-johns-cottages-penge": {
@@ -6091,27 +6091,27 @@
   },
   "general-lying-in-hospital": {
     "file": "kokoro/south-bank/general-lying-in-hospital.mp3",
-    "fileHash": "88ea873ca8aca172",
+    "fileHash": "0f4264ce77d07321",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "hayward-gallery": {
     "file": "kokoro/south-bank/hayward-gallery.mp3",
-    "fileHash": "731c4030d70b557e",
+    "fileHash": "4d2b263acf3596d9",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "hungerford-golden-jubilee-bridges": {
     "file": "kokoro/south-bank/hungerford-golden-jubilee-bridges.mp3",
-    "fileHash": "f8c73eb91dcc1d9a",
+    "fileHash": "311986e7b31a75ee",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "ibm-building-south-bank": {
     "file": "kokoro/south-bank/ibm-building-south-bank.mp3",
-    "fileHash": "972df61036e17971",
+    "fileHash": "760d17e8feba1123",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "jubilee-gardens": {
     "file": "kokoro/south-bank/jubilee-gardens.mp3",
-    "fileHash": "5b103ea52db59baa",
+    "fileHash": "fb54b88a8c90d69d",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "lambeth-shot-tower": {
@@ -6141,7 +6141,7 @@
   },
   "national-windrush-monument": {
     "file": "kokoro/south-bank/national-windrush-monument.mp3",
-    "fileHash": "1a618b7db26d4745",
+    "fileHash": "01b6514f5d9356f0",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "revolving-torsion": {
@@ -6166,7 +6166,7 @@
   },
   "st-thomas-hospital": {
     "file": "kokoro/south-bank/st-thomas-hospital.mp3",
-    "fileHash": "ff725b52f6f9a52d",
+    "fileHash": "26ef957f216b99e1",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "topolski-memoir": {
@@ -6176,7 +6176,7 @@
   },
   "waterloo-bridge": {
     "file": "kokoro/south-bank/waterloo-bridge.mp3",
-    "fileHash": "24e630de9c487cf8",
+    "fileHash": "912ad58979ff84c7",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "waterloo-road-fire-station": {
@@ -6191,7 +6191,7 @@
   },
   "young-vic": {
     "file": "kokoro/south-bank/young-vic.mp3",
-    "fileHash": "aa793c2ddb6a6238",
+    "fileHash": "aacf058b2d3897d5",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "bexley-hospital": {
@@ -6216,7 +6216,7 @@
   },
   "herne-hill-station": {
     "file": "kokoro/herne-hill/herne-hill-station.mp3",
-    "fileHash": "6c7cc9c5b3ab651b",
+    "fileHash": "f2e3ddb0871d14ff",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "railton-road": {
@@ -6224,14 +6224,14 @@
     "fileHash": "8f92fe7f4dfb43fe",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
-  "baring-road-cattle-trough": {
+  "harland-road-cattle-trough": {
     "file": "kokoro/lee/baring-road-cattle-trough.mp3",
     "fileHash": "0d9d4d139a8df414",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "lee-station": {
     "file": "kokoro/lee/lee-station.mp3",
-    "fileHash": "05262bb241304e9d",
+    "fileHash": "749f1362609c9bd6",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "river-quaggy": {
@@ -6241,7 +6241,7 @@
   },
   "st-peters-war-memorial-lee": {
     "file": "kokoro/lee/st-peters-war-memorial-lee.mp3",
-    "fileHash": "08c6a615228599a4",
+    "fileHash": "ccc16495d4321e49",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "sutcliffe-park": {
@@ -6256,7 +6256,7 @@
   },
   "lewisham-arthouse": {
     "file": "kokoro/new-cross/lewisham-arthouse.mp3",
-    "fileHash": "300fffb4e6c45e3a",
+    "fileHash": "450929262eb10d5a",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "new-cross-station": {
@@ -6266,7 +6266,7 @@
   },
   "all-saints-sydenham": {
     "file": "kokoro/sydenham/all-saints-sydenham.mp3",
-    "fileHash": "c86b90df256b30d4",
+    "fileHash": "7e9f4e5e035afd53",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "jews-walk": {
@@ -6276,7 +6276,7 @@
   },
   "mayow-park": {
     "file": "kokoro/sydenham/mayow-park.mp3",
-    "fileHash": "cc9523459468e15e",
+    "fileHash": "194f43154cb5af03",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "old-cedars": {
@@ -6321,12 +6321,12 @@
   },
   "eltham-library": {
     "file": "kokoro/eltham/eltham-library.mp3",
-    "fileHash": "83e5fe15bdb80962",
+    "fileHash": "7cd230b2fb4beb5f",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "mottingham-war-memorial": {
     "file": "kokoro/eltham/mottingham-war-memorial.mp3",
-    "fileHash": "6c64993cc50d00ea",
+    "fileHash": "7752f3a8c518675b",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "southend-house": {
@@ -6336,7 +6336,7 @@
   },
   "st-lukes-eltham": {
     "file": "kokoro/eltham/st-lukes-eltham.mp3",
-    "fileHash": "27ece448114baede",
+    "fileHash": "265ac1857de903fd",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "st-saviours-eltham": {
@@ -6361,7 +6361,7 @@
   },
   "ladywell-baths": {
     "file": "kokoro/lewisham/ladywell-baths.mp3",
-    "fileHash": "5d0fe9c625d56e4a",
+    "fileHash": "3f61aedfac6449f3",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "ladywell-station": {
@@ -6386,7 +6386,7 @@
   },
   "st-swithun-hither-green": {
     "file": "kokoro/lewisham/st-swithun-hither-green.mp3",
-    "fileHash": "2d1e072d501f4ef5",
+    "fileHash": "dc6424af1e534f9f",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "harkers-studio": {
@@ -6406,7 +6406,7 @@
   },
   "blackfriars-bridge": {
     "file": "kokoro/bankside/blackfriars-bridge.mp3",
-    "fileHash": "c7a807cd8d62014a",
+    "fileHash": "4a5c63d43711d55e",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "clays-printing-works": {
@@ -6421,12 +6421,12 @@
   },
   "hollands-leaguer": {
     "file": "kokoro/bankside/hollands-leaguer.mp3",
-    "fileHash": "2e1e40d4f1f3779b",
+    "fileHash": "02ada312bff969b5",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "millennium-bridge": {
     "file": "kokoro/bankside/millennium-bridge.mp3",
-    "fileHash": "614d1d6b0fc7fac6",
+    "fileHash": "1bfc3dae8011218a",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "peabody-estate-blackfriars": {
@@ -6436,7 +6436,7 @@
   },
   "sam-wanamaker-playhouse": {
     "file": "kokoro/bankside/sam-wanamaker-playhouse.mp3",
-    "fileHash": "09425a2f2863c67a",
+    "fileHash": "53b0d55b809bb706",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "unitarian-chapel-portico": {
@@ -6446,12 +6446,12 @@
   },
   "crofton-park-war-memorial": {
     "file": "kokoro/brockley/crofton-park-war-memorial.mp3",
-    "fileHash": "ada9dfbf9f2253c3",
+    "fileHash": "64f248b793ed670e",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "st-hilda-crofton-park": {
     "file": "kokoro/brockley/st-hilda-crofton-park.mp3",
-    "fileHash": "6ae6e22b51370d5e",
+    "fileHash": "b83e0128957c8a7c",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "creekside-discovery-centre": {
@@ -6466,17 +6466,17 @@
   },
   "royal-victoria-yard": {
     "file": "kokoro/deptford/royal-victoria-yard.mp3",
-    "fileHash": "6d070b5bfd9c0743",
+    "fileHash": "e3d7bb93b25e7f17",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "st-john-deptford": {
     "file": "kokoro/deptford/st-john-deptford.mp3",
-    "fileHash": "bb0bc5c6fbe91462",
+    "fileHash": "5d83723cc7f369ee",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "dulwich-community-hospital": {
     "file": "kokoro/dulwich/dulwich-community-hospital.mp3",
-    "fileHash": "4eb2ecfe2fc63f54",
+    "fileHash": "5f5422cbe3d9eabc",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "east-dulwich-station": {
@@ -6506,7 +6506,7 @@
   },
   "hydraulic-pumping-station-rotherhithe": {
     "file": "kokoro/rotherhithe/hydraulic-pumping-station-rotherhithe.mp3",
-    "fileHash": "ab6aed90ce455da8",
+    "fileHash": "062f4d82cff0077c",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "printworks-london": {
@@ -6516,7 +6516,7 @@
   },
   "rotherhithe-dock-offices": {
     "file": "kokoro/rotherhithe/rotherhithe-dock-offices.mp3",
-    "fileHash": "59f5df18fdb9fb3f",
+    "fileHash": "2140faa9c0beb837",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "rotherhithe-wharves": {
@@ -6526,22 +6526,22 @@
   },
   "russia-dock-woodland": {
     "file": "kokoro/rotherhithe/russia-dock-woodland.mp3",
-    "fileHash": "1893f1567a99269b",
+    "fileHash": "584ac1f643bd977c",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "surrey-commercial-docks": {
     "file": "kokoro/rotherhithe/surrey-commercial-docks.mp3",
-    "fileHash": "882d1d19273f5eb4",
+    "fileHash": "709776fa69dcc386",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "surrey-docks-farm": {
     "file": "kokoro/rotherhithe/surrey-docks-farm.mp3",
-    "fileHash": "659d4ed0f4458213",
+    "fileHash": "4ea2b3f5e11f2d34",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "swedish-seamens-mission": {
     "file": "kokoro/rotherhithe/swedish-seamens-mission.mp3",
-    "fileHash": "24efd686c56564b9",
+    "fileHash": "2a28d5b12e7a61cd",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "andrew-gibb-shelter": {
@@ -6566,7 +6566,7 @@
   },
   "london-marathon-start": {
     "file": "kokoro/blackheath/london-marathon-start.mp3",
-    "fileHash": "cde2b6993f698053",
+    "fileHash": "589a256cbd14aa5d",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "aged-pilgrims-home": {
@@ -6576,7 +6576,7 @@
   },
   "brunswick-park": {
     "file": "kokoro/camberwell/brunswick-park.mp3",
-    "fileHash": "6dca00e36007b81e",
+    "fileHash": "c7021a93ec20015e",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "burgess-park": {
@@ -6586,7 +6586,7 @@
   },
   "camberwell-public-baths": {
     "file": "kokoro/camberwell/camberwell-public-baths.mp3",
-    "fileHash": "f6e99b01c45c2bcd",
+    "fileHash": "b6b6e04ef4418c5c",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "cambridge-house-camberwell": {
@@ -6606,12 +6606,12 @@
   },
   "mary-datchelor-school": {
     "file": "kokoro/camberwell/mary-datchelor-school.mp3",
-    "fileHash": "0829f84b610b77dc",
+    "fileHash": "4af27cd46f318675",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "st-georges-wells-way-war-memorial": {
     "file": "kokoro/camberwell/st-georges-wells-way-war-memorial.mp3",
-    "fileHash": "ed44ae8ddd40b32a",
+    "fileHash": "57bfd4e5712d2a69",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "st-giles-circular-ward": {
@@ -6626,12 +6626,12 @@
   },
   "crystal-palace-high-level-station": {
     "file": "kokoro/crystal-palace/crystal-palace-high-level-station.mp3",
-    "fileHash": "c2a6c8785752e1a5",
+    "fileHash": "6d42595b49cac550",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "festival-of-empire": {
     "file": "kokoro/crystal-palace/festival-of-empire.mp3",
-    "fileHash": "9586bab82cc5ff0c",
+    "fileHash": "7a5aad97e1be60a2",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "boyfield-street-estate": {
@@ -6641,12 +6641,12 @@
   },
   "elephant-castle-tube-station": {
     "file": "kokoro/elephant-and-castle/elephant-castle-tube-station.mp3",
-    "fileHash": "5fcc062aaa94676b",
+    "fileHash": "3b53a4359be77525",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "london-college-of-communication": {
     "file": "kokoro/elephant-and-castle/london-college-of-communication.mp3",
-    "fileHash": "5a193bfa13e0fb31",
+    "fileHash": "299802330a0ab13c",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "webber-row-estate": {
@@ -6676,12 +6676,12 @@
   },
   "kings-stairs-gardens": {
     "file": "kokoro/bermondsey/kings-stairs-gardens.mp3",
-    "fileHash": "de0f83f5ca6ccb58",
+    "fileHash": "e43d795767349f54",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "spa-road-station": {
     "file": "kokoro/bermondsey/spa-road-station.mp3",
-    "fileHash": "537310c8301a7b1c",
+    "fileHash": "e081f8423b4dff7d",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "st-crispin-bermondsey": {
@@ -6696,7 +6696,7 @@
   },
   "beckenham-place-park": {
     "file": "kokoro/catford/beckenham-place-park.mp3",
-    "fileHash": "41d7f20c5fdb58dc",
+    "fileHash": "d70960dd42085227",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "river-pool": {
@@ -6706,7 +6706,7 @@
   },
   "st-dunstans-college": {
     "file": "kokoro/catford/st-dunstans-college.mp3",
-    "fileHash": "7f41d586a19ce7d6",
+    "fileHash": "ff2b461a9cdd6b6b",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "thackerays-almshouses": {
@@ -6731,12 +6731,12 @@
   },
   "st-barnabas-hall-dulwich": {
     "file": "kokoro/dulwich/st-barnabas-hall-dulwich.mp3",
-    "fileHash": "d17ba6358c1a1618",
+    "fileHash": "d790cfdf3c0469e8",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "baltic-exchange-glass": {
     "file": "kokoro/greenwich/baltic-exchange-glass.mp3",
-    "fileHash": "a762fc67d93db478",
+    "fileHash": "23624b6121ec9aef",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "devonport-house": {
@@ -6746,7 +6746,7 @@
   },
   "dreadnought-seamens-hospital": {
     "file": "kokoro/greenwich/dreadnought-seamens-hospital.mp3",
-    "fileHash": "1262273457cdc624",
+    "fileHash": "f3c8217852adf4a5",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "east-greenwich-fire-station": {
@@ -6756,7 +6756,7 @@
   },
   "east-greenwich-library": {
     "file": "kokoro/greenwich/east-greenwich-library.mp3",
-    "fileHash": "d6811696f881ff47",
+    "fileHash": "8572c75f72aa048b",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "gas-works-war-memorial": {
@@ -6796,7 +6796,7 @@
   },
   "government-house-woolwich": {
     "file": "kokoro/woolwich/government-house-woolwich.mp3",
-    "fileHash": "91d5b676737be1a3",
+    "fileHash": "33bbb27b9ad1dc14",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "green-hill-garrison-school": {
