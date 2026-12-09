@@ -3895,7 +3895,7 @@
       lat:null, lon:null, addr:'',
       text:'The Old Royal Naval College\'s grand Baroque courtyards have doubled for an extraordinary range of British and international productions over nearly a century of filming. It appears in the much-loved British romantic comedy Four Weddings and a Funeral (1994), in the 2012 film adaptation of Les Mis&eacute;rables, in the Georgian royal drama The Madness of King George (1994), and more recently in Netflix\'s The Crown and Ridley Scott\'s Napoleon (2023) &mdash; a site that has effectively played backdrop to over ninety years of screen history.',
       short:'The college&rsquo;s Baroque courts have played backdrop for over ninety years of film and TV, from Four Weddings and a Funeral to The Crown and Napoleon.',
-      refs:['https://en.wikipedia.org/wiki/Royal_Military_College_of_Canada'] },
+      refs:['https://en.wikipedia.org/wiki/Old_Royal_Naval_College'] },
 
     { id:'the-royal-arsenal-and-woolwich-on-screen', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Royal_Arsenal%2C_Woolwich.jpg/330px-Royal_Arsenal%2C_Woolwich.jpg', name:'The Royal Arsenal and Woolwich on screen', area:'Woolwich', pc:'SE18', cat:'art', year:null, era:'',
       lat:null, lon:null, addr:'Royal Arsenal Riverside',
@@ -7387,12 +7387,6 @@
       short:'A vast asylum for 2,000 patients, opened in 1898 as the Heath Asylum and known as &ldquo;the village on the heath&rdquo;. An early 19th-century villa from the estate survives, listed Grade II.',
       refs:['https://en.wikipedia.org/wiki/Bexley_Hospital', 'https://historicengland.org.uk/listing/the-list/list-entry/1086054'] },
 
-    { id:'baring-road-cattle-trough', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Former_drinking_fountain_and_cattle_trough%2C_Harland_Road_-_geograph.org.uk_-_7097915.jpg/330px-Former_drinking_fountain_and_cattle_trough%2C_Harland_Road_-_geograph.org.uk_-_7097915.jpg', name:'Cattle trough, Harland Road', area:'Harland Road, Lee', pc:'SE12', cat:'memory', year:1888, era:'Erected 1888',
-      lat:51.4433, lon:0.0154, addr:'Harland Road at Baring Road, SE12 0PS',
-      text:'This granite trough was erected by public subscription in 1888 by the Metropolitan Drinking Fountain and Cattle Trough Association, which built free water supplies at a time when London&rsquo;s water was scarce and often contaminated. A long trough for horses or cattle rests on two blocks, with a shallow trough for dogs at ground level and, at one end, a drinking bowl for people under the words &ldquo;A cup of cold water in his name&rdquo;.\n\nHarland Road was not laid out until 1930, so the trough must have been moved here from its first position, probably nearer the old centre of Lee. It is listed Grade II.',
-      short:'A granite drinking trough for horses, cattle, dogs and people, put up by public subscription in 1888 and later moved here. Listed Grade II.',
-      refs:['https://historicengland.org.uk/listing/the-list/list-entry/1410037'] },
-
     { id:'dorchester-court', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Dorchester_Court_%288714206349%29.jpg/330px-Dorchester_Court_%288714206349%29.jpg', name:'Dorchester Court', area:'Herne Hill, SE24', pc:'SE24', cat:'grand', year:1934, era:'Built 1933&ndash;34',
       lat:51.458, lon:-0.0959, addr:'Herne Hill, SE24 9QY',
       text:'Dorchester Court was built in 1933&ndash;34 by Leslie H. Kemp and Frederick E. Tasker for Mr Morrell, a local builder and developer. It is a development of 96 flats in eight four-storey blocks of red brick, arranged around a central landscaped courtyard, in the streamlined Moderne style, with concrete floor slabs projecting as balconies.\n\nIn the middle of the garden is a fountain made of a series of concrete shells in Art Deco style, with six cast-iron lamp posts set symmetrically around it. The flats, the fountain and the lamps are all listed Grade II as one ensemble. The same architects and builders went on to build [[10-dorchester-drive|10 Dorchester Drive]] next door.',
@@ -8111,5 +8105,11 @@
       lat:51.4825, lon:-0.0062, addr:'King William Walk, SE10 9NN',
       text:'JASON was a low-power nuclear research reactor installed by the Ministry of Defence at the Royal Naval College in Greenwich to train military and civilian staff in nuclear submarine propulsion. It was a 10-kilowatt Argonaut reactor designed by the Argonne National Laboratory in the United States, first run at Langley in Slough from 1959.\n\nIt operated at Greenwich from 1962 to 1996, one of very few reactors in a major city and certainly the only one in a 17th-century building. It was fully dismantled by 1999, when some 270 tonnes of radioactive waste were removed. The photo shows a replica of one of its fuel rods.',
       short:'From 1962 to 1996 a small nuclear research reactor ran inside the Old Royal Naval College, training the crews of nuclear submarines: surely the only reactor ever housed in a 17th-century building.',
-      refs:['https://en.wikipedia.org/wiki/JASON_reactor'] }
+      refs:['https://en.wikipedia.org/wiki/JASON_reactor'] },
+
+    { id:'harland-road-cattle-trough', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Former_drinking_fountain_and_cattle_trough%2C_Harland_Road_-_geograph.org.uk_-_7097915.jpg/330px-Former_drinking_fountain_and_cattle_trough%2C_Harland_Road_-_geograph.org.uk_-_7097915.jpg', name:'Cattle trough, Harland Road', area:'Harland Road, Lee', pc:'SE12', cat:'memory', year:1888, era:'Erected 1888',
+      lat:51.4433, lon:0.0154, addr:'Harland Road, Lee, SE12 0PS',
+      text:'This granite trough was erected by public subscription in 1888 by the Metropolitan Drinking Fountain and Cattle Trough Association, which built free water supplies at a time when London&rsquo;s water was scarce and often contaminated. A long trough for horses or cattle rests on two blocks, with a shallow trough for dogs at ground level and, at one end, a drinking bowl for people under the words &ldquo;A cup of cold water in his name&rdquo;.\n\nHarland Road was not laid out until 1930, so the trough must have been moved here from its first position, probably nearer the old centre of Lee. It is listed Grade II.',
+      short:'A granite drinking trough for horses, cattle, dogs and people, put up by public subscription in 1888 and later moved here. Listed Grade II.',
+      refs:['https://historicengland.org.uk/listing/the-list/list-entry/1410037'] }
   ];
