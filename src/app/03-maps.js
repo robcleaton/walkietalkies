@@ -5,24 +5,15 @@
   var routeMapEl = document.getElementById('routeMap');
   var routeMap = null, routeMapLayer = null;
 
-  // Your route shows its stop list or, toggled by the Map buttons by the
-  // panel's chevron (one in the mobile bar, one in the desktop header),
-  // just the route map. An empty route always shows the list (its
-  // empty-state message) and hides the buttons.
+  // Your route shows its stop list or, switched by Show map / Show list in
+  // the route ⋯ menu (11-route-menu.js), just the route map. An empty
+  // route always shows the list (its empty-state message).
   var routeView = 'list';
   var routePanelViewEl = document.getElementById('routePanel');
-  var routeMapToggles = document.querySelectorAll('[data-route-map-toggle]');
 
   function applyRouteView() {
-    var empty = route.length === 0;
-    var view = empty ? 'list' : routeView;
+    var view = route.length === 0 ? 'list' : routeView;
     routePanelViewEl.setAttribute('data-view', view);
-    Array.prototype.forEach.call(routeMapToggles, function (btn) {
-      btn.classList.toggle('hidden', empty);
-      btn.setAttribute('aria-pressed', String(view === 'map'));
-      btn.setAttribute('aria-label', view === 'map' ? 'Show the route list' : 'Show the route map');
-      btn.setAttribute('data-tooltip', view === 'map' ? 'Show list' : 'Show map');
-    });
   }
 
   function setRouteView(view) {
@@ -72,18 +63,18 @@
     routeViewAnimEnd = end;
   }
 
-  Array.prototype.forEach.call(routeMapToggles, function (btn) {
-    btn.addEventListener('click', function () {
-      // From the closed mobile bar, open the sheet straight onto the map.
-      if (!document.documentElement.classList.contains('route-open')) {
-        routeOpenTrigger = btn;
-        setRouteView('map');
-        openSheet(true);
-        return;
-      }
-      setRouteView(routeView === 'map' ? 'list' : 'map');
-    });
-  });
+  // Show map / Show list, from the route ⋯ menu. trigger: that ⋯, for
+  // focus to return to when a sheet opened from the closed bar closes.
+  function toggleRouteView(trigger) {
+    // From the closed mobile bar, open the sheet straight onto the map.
+    if (!document.documentElement.classList.contains('route-open')) {
+      routeOpenTrigger = trigger;
+      setRouteView('map');
+      openSheet(true);
+      return;
+    }
+    setRouteView(routeView === 'map' ? 'list' : 'map');
+  }
 
   function renderRouteMap() {
     // Only stops with a location go on the map; markers keep their number

@@ -6,6 +6,11 @@
   var areaMatchesEl = document.getElementById('areaMatches');
   var resultCountEl = document.getElementById('resultCount');
   var areaRowsEl = document.getElementById('areaRows');
+  var homeRecentEl = document.getElementById('homeRecent');
+  var homeRecentListEl = document.getElementById('homeRecentList');
+  // The homepage's "Recently added" section is hidden for now. Set to
+  // true (and drop its "hidden" class in index.html) to show it.
+  var SHOW_HOME_RECENT = false;
 
   /* Near you (homepage): the 10 closest mapped stops to the viewer.
      Location is only asked for when they tap Use my location — or read

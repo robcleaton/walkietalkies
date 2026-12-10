@@ -34,6 +34,12 @@
     document.getElementById('homeListTitle').classList.toggle('hidden', !isHome);
     renderHomeMap(isHome);
     renderHomeTours(isHome);
+    // "Recently added": already in the static homepage (hidden there for
+    // now, but its links still lead search engines to new stops); generated
+    // pages ship it empty, so fill it the first time the app shows it.
+    var showRecent = SHOW_HOME_RECENT && isHome;
+    homeRecentEl.classList.toggle('hidden', !showRecent);
+    if (showRecent && !homeRecentListEl.firstElementChild) homeRecentListEl.innerHTML = recentStopsHTML(HOME_RECENT_COUNT);
     renderNearYou(isHome);
     // Only area pages fill the per-category rows (and CSS only shows them
     // there, at lg+); everywhere else they're cleared so stale cards from a

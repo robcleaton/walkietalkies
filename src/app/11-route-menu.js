@@ -16,8 +16,21 @@
   var MENU_ICON_DOWN = '<svg class="lucide lucide-arrow-down" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14"/><path d="m19 12-7 7-7-7"/></svg>';
   var MENU_ICON_REMOVE = '<svg class="lucide lucide-x" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18" /><path d="m6 6 12 12" /></svg>';
 
+  /* The route ⋯ (one in the mobile bar, one in the desktop header) opens
+     this same menu for the whole route, as id ROUTE_MENU: Show map / Show
+     list, and Share route. */
+  var ROUTE_MENU = '@route';
+  var MENU_ICON_MAP = '<svg class="lucide lucide-map" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.106 5.553a2 2 0 0 0 1.788 0l3.659-1.83A1 1 0 0 1 21 4.619v12.764a1 1 0 0 1-.553.894l-4.553 2.277a2 2 0 0 1-1.788 0l-4.212-2.106a2 2 0 0 0-1.788 0l-3.659 1.83A1 1 0 0 1 3 19.381V6.618a1 1 0 0 1 .553-.894l4.553-2.277a2 2 0 0 1 1.788 0z"/><path d="M15 5.764v15"/><path d="M9 3.236v15"/></svg>';
+  var MENU_ICON_LIST = '<svg class="lucide lucide-list" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h.01"/><path d="M3 18h.01"/><path d="M3 6h.01"/><path d="M8 12h13"/><path d="M8 18h13"/><path d="M8 6h13"/></svg>';
+  var MENU_ICON_SHARE = '<svg class="lucide lucide-link" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>';
+
+  // The visible trigger: the route-level ⋯ exists twice, one of them
+  // hidden at any screen size.
   function routeMenuTrigger(id) {
-    return id ? document.querySelector('[data-route-menu="' + id + '"]') : null;
+    if (!id) return null;
+    var all = document.querySelectorAll('[data-route-menu="' + id + '"]');
+    for (var i = 0; i < all.length; i++) if (all[i].getClientRects().length) return all[i];
+    return all[0] || null;
   }
 
   function closeRouteMenu(refocus) {
@@ -46,7 +59,13 @@
     var i = route.indexOf(id);
     closeRouteMenu();
     var s = byId[id];
-    routeMenuEl.innerHTML =
+    // Show list only when the map is what's showing (a closed sheet opens
+    // onto the map).
+    var showingMap = routeView === 'map' && root.classList.contains('route-open');
+    routeMenuEl.innerHTML = id === ROUTE_MENU
+      ? '<button type="button" role="menuitem" data-route-view>' + (showingMap ? MENU_ICON_LIST + 'Show list' : MENU_ICON_MAP + 'Show map') + '</button>' +
+        '<button type="button" role="menuitem" data-share-route>' + MENU_ICON_SHARE + 'Share route</button>'
+      :
       // A real link (new tabs work); a plain click opens the page in place
       // via the data-stop-link / data-area handler, and closes the route.
       (s.isArea
@@ -76,6 +95,12 @@
       return;
     }
     var item = e.target.closest('#routeItemMenu [role="menuitem"]');
+    if (item && item.hasAttribute('data-route-view')) {
+      var from = routeMenuTrigger(routeMenuFor);
+      closeRouteMenu(true);
+      toggleRouteView(from);
+      return;
+    }
     if (item) {
       // View stop / View area: the page has already switched (or a new tab
       // opened), so just close the menu, and the route too unless it was a
@@ -133,6 +158,8 @@
     // A remove (×) or move button re-renders #routeList before this runs,
     // so the clicked button is already detached and would look "outside".
     if (!e.target.isConnected) return;
+    // A dialog opened from the route (Share route) sits over it.
+    if (e.target.closest('dialog[open]')) return;
     if (routePanelEl.contains(e.target) || routeHeaderBtn.contains(e.target) || routeMenuEl.contains(e.target)) return;
     openSheet(false);
   });

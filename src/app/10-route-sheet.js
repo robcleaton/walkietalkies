@@ -166,6 +166,8 @@
   document.addEventListener('keydown', function (e) {
     if (e.key !== 'Escape' && e.key !== 'Tab') return;
     if (!root.classList.contains('route-open')) return;
+    // A dialog over the route (Share route) handles its own Escape and Tab.
+    if (document.querySelector('dialog[open]')) return;
     if (e.key === 'Escape') { openSheet(false); return; }
     // Basic focus trap: keep Tab/Shift+Tab cycling inside the open panel.
     var focusables = focusableIn(routePanelEl);
