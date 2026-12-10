@@ -60,6 +60,7 @@
     var mapped = mappedRoute();
     maps.classList.toggle('hidden', mapped.length === 0);
     var actions = document.getElementById('routeActions');
+    renderShare();
     actions.classList.toggle('hidden', n === 0 && document.getElementById('gpxBtn').classList.contains('hidden'));
     if (mapped.length) {
       maps.href = 'https://www.google.com/maps/dir/' +

@@ -132,6 +132,22 @@
       return null;
     }).filter(Boolean);
   }
+  // The tours a stop is on, as links for its stop page ("Bermondsey Beer
+  // Mile · Stop 3 of 7"). They're how search engines reach the tour pages,
+  // which aren't linked from the homepage (09c SHOW_HOME_TOURS).
+  function stopToursHTML(s) {
+    var list = typeof TOURS !== 'undefined' ? TOURS : [];
+    var links = list.filter(function (t) { return t.stops.indexOf(s.id) !== -1; }).map(function (t) {
+      return '<li><a href="' + tourPath(t.id) + '" data-tour-link="' + t.id + '" class="inline-flex items-baseline gap-2 hover:opacity-70">' +
+        '<span class="font-semibold underline decoration-1 underline-offset-2">' + t.name + '</span>' +
+        '<span class="font-mono text-[11px] text-muted num">Stop ' + (t.stops.indexOf(s.id) + 1) + ' of ' + t.stops.length + '</span></a></li>';
+    });
+    return links.length ?
+      '<div class="mt-8">' +
+        '<p class="eyebrow text-faint mb-2">' + (links.length === 1 ? 'Tour' : 'Tours') + '</p>' +
+        '<ul class="flex flex-col gap-1.5">' + links.join('') + '</ul>' +
+      '</div>' : '';
+  }
   // Walking distance between a tour's mapped stops, in order.
   function tourKm(stops) {
     var m = stops.filter(function (s) { return s.lat != null && s.lon != null; }), km = 0;
@@ -243,6 +259,23 @@
       .slice(0, n);
   }
 
+  // Homepage "Recently added": the newest stops, newest first. data.js
+  // keeps stops in the order they were added (the Notion export appends
+  // new ones at the end), so the newest are the last. The same markup is
+  // written into the static homepage (scripts/build-pages.js, so search
+  // engines reach new stop pages from the homepage) and by the app
+  // (07-stop-lists.js) when it comes back to the homepage.
+  var HOME_RECENT_COUNT = 12;
+  function recentStops(n) { return STOPS.slice(-n).reverse(); }
+  function recentStopsHTML(n) {
+    return '<ul class="grid gap-2 sm:grid-cols-2 lg:grid-cols-4">' + recentStops(n).map(function (s) {
+      return '<li><a href="' + stopPath(s.id) + '" data-stop-link="' + s.id + '" class="block h-full bg-surface border border-rule rounded-[16px] px-4 py-3 hover:border-ink">' +
+        '<span class="block font-semibold leading-snug">' + s.name + '</span>' +
+        '<span class="block font-mono text-[11px] text-muted mt-0.5">' + s.area + '</span>' +
+      '</a></li>';
+    }).join('') + '</ul>';
+  }
+
   /* ---------------------------------------------------------------
      Stop page — the one template for /stops/<id>/, used for the static
      page (scripts/build-pages.js, what search engines read) and by the
@@ -345,6 +378,7 @@
               '<p class="eyebrow text-faint mb-2">Area</p>' +
               '<div class="flex flex-wrap gap-2">' + o.areas.map(o.areaChipHTML).join('') + '</div>' +
             '</div>' : '') +
+          stopToursHTML(s) +
           visitHTML(s) +
         '</div>' +
         refsHTML(s) +

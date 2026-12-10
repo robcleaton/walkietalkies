@@ -33,7 +33,22 @@ for (const f of ['data.js', 'areas.js', 'tours.js', 'src/app/00-shared.js', 'src
 const app = new Proxy({}, { get: (_, k) => vm.runInContext(k, ctx) });
 const { STOPS, SITE_URL, SITE_NAME } = { STOPS: app.STOPS, SITE_URL: app.SITE_URL, SITE_NAME: app.SITE_NAME };
 
-const template = read('index.html');
+// ---- The homepage ----
+// The homepage is index.html as served, so its "Recently added" list is
+// written into index.html itself, between the recent:start/end markers
+// (rebuilding with no new stops changes nothing). Every other page is
+// built from index.html with that list left empty (the app fills it when
+// it comes back to the homepage) and the logo's long homepage heading
+// text cut back to the name.
+const RECENT_RE = /(<!-- recent:start -->)[\s\S]*?(<!-- recent:end -->)/;
+const LOGO_SR_RE = /(<h1 id="logoText"[^>]*>\s*<span class="sr-only">)[^<]*(<\/span>)/;
+const indexSrc = read('index.html');
+if (!RECENT_RE.test(indexSrc)) throw new Error('No recent:start/recent:end markers in index.html');
+if (!LOGO_SR_RE.test(indexSrc)) throw new Error('No sr-only text in index.html\'s logo <h1>');
+const homepage = indexSrc.replace(RECENT_RE, (_, a, b) => a + app.recentStopsHTML(app.HOME_RECENT_COUNT) + b);
+if (homepage !== indexSrc) fs.writeFileSync(path.join(ROOT, 'index.html'), homepage);
+
+const template = homepage.replace(RECENT_RE, '$1$2').replace(LOGO_SR_RE, '$1' + SITE_NAME + '$2');
 
 // Areas in the homepage chips' order, with each chip's colours.
 const AREAS = [];
@@ -161,7 +176,8 @@ function areaPage(area) {
       '<span class="block font-mono text-[11px] text-muted mt-1">' + app.cardAddress(s) + '</span>' +
       (s.short ? '<span class="block font-serif text-[17px] leading-[1.55] mt-2">' + s.short + '</span>' : '') +
     '</a>').join(''));
-  return { path: pagePath, html };
+  // What the sitemap's lastmod follows (see below).
+  return { path: pagePath, html, key: JSON.stringify([intro, info, stops.map(s => s.id)]) };
 }
 
 // ---- Stop pages ----
@@ -213,7 +229,7 @@ function stopPage(s) {
           '<span class="block font-mono text-[11px] text-muted mt-0.5">' + app.fmtDist(n.km) + ' &middot; ' + n.s.area + '</span>' +
         '</a></li>').join('') + '</ul>' : ''
   }));
-  return { path: pagePath, html };
+  return { path: pagePath, html, key: JSON.stringify(s) };
 }
 
 // ---- Tour pages ----
@@ -258,7 +274,7 @@ function tourPage(tour) {
         '<span class="block font-mono text-[11px] text-muted mt-1">' + app.cardAddress(s) + '</span>' +
         (s.short ? '<span class="block font-serif text-[17px] leading-[1.55] mt-2">' + s.short + '</span>' : '') +
       '</a></li>').join('') + '</ol>');
-  return { path: pagePath, html };
+  return { path: pagePath, html, key: JSON.stringify([tour, stops.map(s => s.id)]) };
 }
 
 // ---- 404: a small standalone page, not indexed ----
@@ -299,10 +315,32 @@ for (const p of pages) {
 }
 fs.writeFileSync(path.join(ROOT, '404.html'), compact(notFoundPage()));
 
-const urls = [SITE_URL + '/', ...pages.map(p => abs(p.path))];
+// ---- Sitemap, with each page's <lastmod> ----
+// scripts/sitemap-dates.json remembers, per page, a hash of what the page
+// is about (the stop's data; an area's intro and stop list; a tour and its
+// stops; the homepage's recent list) and the date that last changed. A
+// page whose hash changes, or a new page, gets today's date; everything
+// else keeps its date, so rebuilding changes nothing and search engines
+// see which pages are new. (Template-only changes don't count.) An entry
+// with no hash yet (seeded from git history) keeps its date and takes the
+// current hash.
+const DATES_FILE = path.join(ROOT, 'scripts', 'sitemap-dates.json');
+const prevDates = fs.existsSync(DATES_FILE) ? JSON.parse(fs.readFileSync(DATES_FILE, 'utf8')) : {};
+const today = new Date().toISOString().slice(0, 10);
+const hash = s => require('crypto').createHash('sha1').update(s).digest('hex').slice(0, 12);
+const entries = [{ path: '', key: JSON.stringify(app.recentStops(app.HOME_RECENT_COUNT).map(s => s.id)) }, ...pages];
+const dates = {};
+for (const p of entries) {
+  const h = hash(p.key), prev = prevDates[p.path];
+  dates[p.path] = { hash: h, date: prev && (prev.hash === h || prev.hash == null) ? prev.date : today };
+}
+const datesJSON = JSON.stringify(dates, null, 1) + '\n';
+if (!fs.existsSync(DATES_FILE) || fs.readFileSync(DATES_FILE, 'utf8') !== datesJSON) fs.writeFileSync(DATES_FILE, datesJSON);
+
+const urls = entries.map(p => abs(p.path));
 fs.writeFileSync(path.join(ROOT, 'sitemap.xml'),
   '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
-  urls.map(u => '  <url><loc>' + esc(u) + '</loc></url>\n').join('') + '</urlset>\n');
+  entries.map(p => '  <url><loc>' + esc(abs(p.path)) + '</loc><lastmod>' + dates[p.path].date + '</lastmod></url>\n').join('') + '</urlset>\n');
 fs.writeFileSync(path.join(ROOT, 'robots.txt'),
   'User-agent: *\nAllow: /\n\nSitemap: ' + SITE_URL + '/sitemap.xml\n');
 

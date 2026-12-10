@@ -36,6 +36,26 @@
   route = initial.stops;
   seeded = initial.seeded;
 
+  /* A shared route link (?route=id1,id2,…, from Share route) replaces
+     this visitor's route, in the link's order. If they had a route of
+     their own that differs, it's kept in previousRoute so the panel can
+     offer to put it back. sharedImport stays set until the shared route
+     has been written to the claude db too (04-route-data.js), so a stored
+     route arriving late doesn't overwrite it. */
+  var previousRoute = null, sharedImport = false, sharedLoaded = false;
+  (function importSharedRoute() {
+    var raw = new URLSearchParams(location.search).get('route');
+    if (raw === null) return;
+    var shared = clean(raw.split(','));
+    if (!shared.length) return;
+    if (!seeded && route.length && route.join('|') !== shared.join('|')) previousRoute = route.slice();
+    route = shared;
+    seeded = false;
+    sharedImport = true;
+    sharedLoaded = true;
+    saveLocal();
+  })();
+
   /* ---------------------------------------------------------------
      Geography
   --------------------------------------------------------------- */

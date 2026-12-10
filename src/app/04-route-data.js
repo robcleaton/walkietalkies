@@ -15,6 +15,9 @@
       db = ns;
       docRef = db.doc(DOC_PATH);
       docRef.onSnapshot(function (snap) {
+        // Opened from a shared link: the shared route wins over whatever
+        // was stored, so write it rather than adopt the stored one.
+        if (sharedImport) { sharedImport = false; adopted = true; persist(); return; }
         var data = snap.exists ? snap.data() : null;
         if (data && Array.isArray(data.stops)) {
           var next = clean(data.stops);

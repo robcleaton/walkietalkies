@@ -1,0 +1,5498 @@
+{
+ "": {
+  "hash": "112828f0d4b4",
+  "date": "2026-12-10"
+ },
+ "areas/elephant-and-castle/": {
+  "hash": "1efceb35bacc",
+  "date": "2026-12-06"
+ },
+ "areas/honor-oak/": {
+  "hash": "057b3d229be4",
+  "date": "2026-12-06"
+ },
+ "areas/blackheath/": {
+  "hash": "d215ace19627",
+  "date": "2026-12-06"
+ },
+ "areas/charlton/": {
+  "hash": "dff2da200356",
+  "date": "2026-12-06"
+ },
+ "areas/greenwich/": {
+  "hash": "fe0e4df843a7",
+  "date": "2026-12-06"
+ },
+ "areas/new-cross/": {
+  "hash": "1529eaf45701",
+  "date": "2026-12-06"
+ },
+ "areas/rotherhithe/": {
+  "hash": "afd3e4d6c8c9",
+  "date": "2026-12-06"
+ },
+ "areas/woolwich/": {
+  "hash": "a8cb548c6f46",
+  "date": "2026-12-06"
+ },
+ "areas/sydenham/": {
+  "hash": "eef69d9d3fe8",
+  "date": "2026-12-06"
+ },
+ "areas/herne-hill/": {
+  "hash": "0c84ef42997f",
+  "date": "2026-12-06"
+ },
+ "areas/kennington/": {
+  "hash": "b927cd59c813",
+  "date": "2026-12-06"
+ },
+ "areas/forest-hill/": {
+  "hash": "bb72e02b83ee",
+  "date": "2026-12-06"
+ },
+ "areas/crystal-palace/": {
+  "hash": "47d5d5a1aa5f",
+  "date": "2026-12-06"
+ },
+ "areas/camberwell/": {
+  "hash": "9898ae15e6a7",
+  "date": "2026-12-06"
+ },
+ "areas/deptford/": {
+  "hash": "32968b3d1f76",
+  "date": "2026-12-06"
+ },
+ "areas/lee/": {
+  "hash": "5124d5be021f",
+  "date": "2026-12-09"
+ },
+ "areas/peckham/": {
+  "hash": "7b9a52f17a03",
+  "date": "2026-12-06"
+ },
+ "areas/bermondsey/": {
+  "hash": "fbce2f9fd8d4",
+  "date": "2026-12-06"
+ },
+ "areas/dulwich/": {
+  "hash": "9de21ab199d4",
+  "date": "2026-12-06"
+ },
+ "areas/bexley/": {
+  "hash": "6aaf71ce335a",
+  "date": "2026-12-06"
+ },
+ "areas/penge/": {
+  "hash": "29109b151b22",
+  "date": "2026-12-06"
+ },
+ "areas/abbey-wood/": {
+  "hash": "9de8323338bd",
+  "date": "2026-12-09"
+ },
+ "areas/thamesmead/": {
+  "hash": "95da75f17d82",
+  "date": "2026-12-09"
+ },
+ "areas/brockley/": {
+  "hash": "e0c04ccdb7f8",
+  "date": "2026-12-06"
+ },
+ "areas/bankside/": {
+  "hash": "0c39d5adf19a",
+  "date": "2026-12-06"
+ },
+ "areas/catford/": {
+  "hash": "31a75aaff346",
+  "date": "2026-12-06"
+ },
+ "areas/eltham/": {
+  "hash": "3ae782012a39",
+  "date": "2026-12-06"
+ },
+ "areas/lewisham/": {
+  "hash": "11a5fdcc22f6",
+  "date": "2026-12-06"
+ },
+ "areas/nunhead/": {
+  "hash": "e580899b4294",
+  "date": "2026-12-09"
+ },
+ "areas/walworth/": {
+  "hash": "abc3b3458a93",
+  "date": "2026-12-06"
+ },
+ "areas/east-dulwich/": {
+  "hash": "7187995b859b",
+  "date": "2026-12-06"
+ },
+ "areas/bexleyheath/": {
+  "hash": "92c94f2eea01",
+  "date": "2026-12-06"
+ },
+ "areas/gipsy-hill/": {
+  "hash": "39ec50b55638",
+  "date": "2026-12-06"
+ },
+ "areas/south-norwood/": {
+  "hash": "545f1ccbdde7",
+  "date": "2026-12-06"
+ },
+ "areas/south-bank/": {
+  "hash": "3bacc380268f",
+  "date": "2026-12-06"
+ },
+ "areas/west-norwood/": {
+  "hash": "ebd1a5cde4fe",
+  "date": "2026-12-09"
+ },
+ "areas/borough/": {
+  "hash": "89b6defda129",
+  "date": "2026-12-06"
+ },
+ "areas/canary-wharf/": {
+  "hash": "e51740169d73",
+  "date": "2026-11-30"
+ },
+ "stops/royal-observatory/": {
+  "hash": "173956b91cff",
+  "date": "2026-09-11"
+ },
+ "stops/cutty-sark/": {
+  "hash": "40b00749f8cb",
+  "date": "2026-09-11"
+ },
+ "stops/painted-hall/": {
+  "hash": "9357bb5e3de2",
+  "date": "2026-09-11"
+ },
+ "stops/queens-house/": {
+  "hash": "4e55d6c93f7b",
+  "date": "2026-09-11"
+ },
+ "stops/rangers-house/": {
+  "hash": "9351d03c7a1e",
+  "date": "2026-09-11"
+ },
+ "stops/wolfe-macartney/": {
+  "hash": "e41d43aaf1a4",
+  "date": "2026-09-11"
+ },
+ "stops/vanbrugh-castle/": {
+  "hash": "302b0013722d",
+  "date": "2026-09-11"
+ },
+ "stops/marlowe-deptford/": {
+  "hash": "21c3ef3c509d",
+  "date": "2026-09-11"
+ },
+ "stops/sayes-court/": {
+  "hash": "f5710b9e730a",
+  "date": "2026-09-11"
+ },
+ "stops/deptford-dockyard/": {
+  "hash": "b78e4e3ebbac",
+  "date": "2026-09-11"
+ },
+ "stops/charlton-house/": {
+  "hash": "2d630c08441e",
+  "date": "2026-09-11"
+ },
+ "stops/severndroog/": {
+  "hash": "f43184029bf7",
+  "date": "2026-09-11"
+ },
+ "stops/royal-arsenal/": {
+  "hash": "4fabd5c4c837",
+  "date": "2026-09-11"
+ },
+ "stops/woolwich-ferry/": {
+  "hash": "e6274c46a1a7",
+  "date": "2026-09-11"
+ },
+ "stops/eltham-palace/": {
+  "hash": "640e6c305948",
+  "date": "2026-09-11"
+ },
+ "stops/well-hall/": {
+  "hash": "2035df8ff5e1",
+  "date": "2026-09-11"
+ },
+ "stops/stephen-lawrence/": {
+  "hash": "daf3e1c7265b",
+  "date": "2026-09-11"
+ },
+ "stops/barlow-plaque/": {
+  "hash": "ca5d15a03a7b",
+  "date": "2026-09-11"
+ },
+ "stops/day-lewis-plaque/": {
+  "hash": "5d64871fe483",
+  "date": "2026-09-11"
+ },
+ "stops/dyson-plaque/": {
+  "hash": "cd4cbb4e0186",
+  "date": "2026-09-11"
+ },
+ "stops/eddington-plaque/": {
+  "hash": "3974c656a725",
+  "date": "2026-09-11"
+ },
+ "stops/gpo-film-unit-plaque/": {
+  "hash": "182fc2614a6e",
+  "date": "2026-09-11"
+ },
+ "stops/gounod-plaque/": {
+  "hash": "ebac0677c992",
+  "date": "2026-09-11"
+ },
+ "stops/hawthorne-plaque/": {
+  "hash": "aac65d26affd",
+  "date": "2026-09-11"
+ },
+ "stops/lindley-plaque/": {
+  "hash": "77fb7d48ad4c",
+  "date": "2026-09-11"
+ },
+ "stops/morrison-plaque/": {
+  "hash": "f8960312b8b9",
+  "date": "2026-09-11"
+ },
+ "stops/chesterfield-plaque/": {
+  "hash": "68d58ab443d4",
+  "date": "2026-09-11"
+ },
+ "stops/wolseley-plaque/": {
+  "hash": "f7560956c8e2",
+  "date": "2026-09-11"
+ },
+ "stops/svevo-plaque/": {
+  "hash": "af318ff4767f",
+  "date": "2026-09-11"
+ },
+ "stops/waugh-plaque/": {
+  "hash": "faf1aad055f1",
+  "date": "2026-09-11"
+ },
+ "stops/glaisher-plaque/": {
+  "hash": "07fec50a19df",
+  "date": "2026-09-11"
+ },
+ "stops/ross-plaque/": {
+  "hash": "c0d0ddf12534",
+  "date": "2026-09-11"
+ },
+ "stops/mass-observation-plaque/": {
+  "hash": "39b64fec705a",
+  "date": "2026-09-11"
+ },
+ "stops/blackheath/": {
+  "hash": "0cbfe088a3be",
+  "date": "2026-09-11"
+ },
+ "stops/paragon/": {
+  "hash": "a2d3917c3b40",
+  "date": "2026-09-11"
+ },
+ "stops/mcgill/": {
+  "hash": "7f0ea92050ba",
+  "date": "2026-09-11"
+ },
+ "stops/horniman/": {
+  "hash": "c8da7b550032",
+  "date": "2026-09-11"
+ },
+ "stops/shackleton/": {
+  "hash": "962605fbcfb9",
+  "date": "2026-09-11"
+ },
+ "stops/pettit-smith-plaque/": {
+  "hash": "5bb3b6e34f8c",
+  "date": "2026-09-11"
+ },
+ "stops/dinosaurs/": {
+  "hash": "2ab707550c4c",
+  "date": "2026-09-11"
+ },
+ "stops/crystal-palace-terraces/": {
+  "hash": "de16a06fffc2",
+  "date": "2026-09-11"
+ },
+ "stops/besant-plaque/": {
+  "hash": "310f1617270a",
+  "date": "2026-09-11"
+ },
+ "stops/leslie-howard-plaque/": {
+  "hash": "9715edc34f48",
+  "date": "2026-09-11"
+ },
+ "stops/lockwood-plaque/": {
+  "hash": "45d5e9e76ea3",
+  "date": "2026-09-11"
+ },
+ "stops/dulwich-gallery/": {
+  "hash": "4c89943c3795",
+  "date": "2026-09-11"
+ },
+ "stops/dulwich-college/": {
+  "hash": "16a3099b7b59",
+  "date": "2026-09-11"
+ },
+ "stops/joan-clarke-plaque/": {
+  "hash": "31bb4b28b42e",
+  "date": "2026-09-11"
+ },
+ "stops/durrell-plaque/": {
+  "hash": "fc3cfe1fba51",
+  "date": "2026-09-11"
+ },
+ "stops/blyton/": {
+  "hash": "5c7c5dbfb2b3",
+  "date": "2026-09-11"
+ },
+ "stops/forester-plaque/": {
+  "hash": "e07e7b676e25",
+  "date": "2026-09-11"
+ },
+ "stops/cotton-plaque/": {
+  "hash": "c9f42503c15b",
+  "date": "2026-09-11"
+ },
+ "stops/karloff/": {
+  "hash": "e6bc52f1fef3",
+  "date": "2026-09-11"
+ },
+ "stops/nunhead/": {
+  "hash": "d9ec541fa925",
+  "date": "2026-09-11"
+ },
+ "stops/moody/": {
+  "hash": "902a9f297fab",
+  "date": "2026-09-11"
+ },
+ "stops/pioneer-health/": {
+  "hash": "02e00783ed45",
+  "date": "2026-09-11"
+ },
+ "stops/new-cross-fire/": {
+  "hash": "e1c7792c15ab",
+  "date": "2026-09-11"
+ },
+ "stops/battle-of-lewisham/": {
+  "hash": "ff46d0e5f28f",
+  "date": "2026-09-11"
+ },
+ "stops/brunel-tunnel/": {
+  "hash": "0e5cdc93e987",
+  "date": "2026-09-11"
+ },
+ "stops/ada-salter-plaque/": {
+  "hash": "bfcca4ac2fdf",
+  "date": "2026-09-11"
+ },
+ "stops/salter/": {
+  "hash": "0b9386064964",
+  "date": "2026-09-11"
+ },
+ "stops/faraday/": {
+  "hash": "e9f8c2bb13c6",
+  "date": "2026-09-11"
+ },
+ "stops/southwark-cathedral/": {
+  "hash": "0aa7870b388a",
+  "date": "2026-09-11"
+ },
+ "stops/red-house/": {
+  "hash": "7231e5b93e16",
+  "date": "2026-09-11"
+ },
+ "stops/morris-webb-plaque/": {
+  "hash": "debce89873bc",
+  "date": "2026-09-11"
+ },
+ "stops/hall-place/": {
+  "hash": "95350746a465",
+  "date": "2026-09-11"
+ },
+ "stops/tabard-chaucer/": {
+  "hash": "c0f33623bd9e",
+  "date": "2026-09-11"
+ },
+ "stops/marshalsea-wall/": {
+  "hash": "0994aedfb7fb",
+  "date": "2026-09-11"
+ },
+ "stops/cross-bones/": {
+  "hash": "a0150edfa47e",
+  "date": "2026-09-11"
+ },
+ "stops/george-inn/": {
+  "hash": "d5b70b2a3119",
+  "date": "2026-09-11"
+ },
+ "stops/anchor-bankside/": {
+  "hash": "07e933f5e830",
+  "date": "2026-09-11"
+ },
+ "stops/old-thameside-inn/": {
+  "hash": "ab9ad51c770a",
+  "date": "2026-09-11"
+ },
+ "stops/samuel-smiles/": {
+  "hash": "b8dcabd55174",
+  "date": "2026-09-11"
+ },
+ "stops/francis-baring/": {
+  "hash": "4e3a1e286a64",
+  "date": "2026-09-11"
+ },
+ "stops/flecker/": {
+  "hash": "130e50c13256",
+  "date": "2026-09-11"
+ },
+ "stops/stanley-unwin/": {
+  "hash": "74090e08035c",
+  "date": "2026-09-11"
+ },
+ "stops/dowson-greening/": {
+  "hash": "9ce1bba3c1cc",
+  "date": "2026-09-11"
+ },
+ "stops/leland-duncan/": {
+  "hash": "21ccc0765f64",
+  "date": "2026-09-11"
+ },
+ "stops/cecil-hepworth/": {
+  "hash": "98900e5bd799",
+  "date": "2026-09-11"
+ },
+ "stops/mcmillan-sisters/": {
+  "hash": "c61be2852941",
+  "date": "2026-09-11"
+ },
+ "stops/george-grove/": {
+  "hash": "5d678f2d906d",
+  "date": "2026-09-11"
+ },
+ "stops/eleanor-marx/": {
+  "hash": "3c1295f15cb0",
+  "date": "2026-09-11"
+ },
+ "stops/greyhound-sydenham/": {
+  "hash": "6aed4428f19e",
+  "date": "2026-09-11"
+ },
+ "stops/blythe-hill-tavern/": {
+  "hash": "ec5b96e53cc8",
+  "date": "2026-09-11"
+ },
+ "stops/catford-house/": {
+  "hash": "7a4df292c347",
+  "date": "2026-09-11"
+ },
+ "stops/black-horse-harrow/": {
+  "hash": "f7c4574cb50d",
+  "date": "2026-09-11"
+ },
+ "stops/wollstonecraft/": {
+  "hash": "f717e8e36bff",
+  "date": "2026-09-11"
+ },
+ "stops/rose-theatre/": {
+  "hash": "c1f7d37f4f98",
+  "date": "2026-09-11"
+ },
+ "stops/sam-wanamaker/": {
+  "hash": "b63c401715d7",
+  "date": "2026-09-11"
+ },
+ "stops/peter-tatchell/": {
+  "hash": "9a1d8c4f667f",
+  "date": "2026-09-11"
+ },
+ "stops/red-cross-garden/": {
+  "hash": "c3fb6a46d368",
+  "date": "2026-09-11"
+ },
+ "stops/una-marson/": {
+  "hash": "ec9d963d4d45",
+  "date": "2026-09-11"
+ },
+ "stops/peek-frean/": {
+  "hash": "0deecab98ade",
+  "date": "2026-09-11"
+ },
+ "stops/manze-pie-shop/": {
+  "hash": "5616c2fa4fb6",
+  "date": "2026-09-11"
+ },
+ "stops/chaplin-birthplace/": {
+  "hash": "333e9ddf3c92",
+  "date": "2026-09-11"
+ },
+ "stops/drysdale-plaque/": {
+  "hash": "77ef09aebc06",
+  "date": "2026-09-11"
+ },
+ "stops/phyllis-pearsall/": {
+  "hash": "d4e5ee075b86",
+  "date": "2026-09-11"
+ },
+ "stops/tate-modern/": {
+  "hash": "e79aa5f7df83",
+  "date": "2026-09-11"
+ },
+ "stops/south-london-gallery/": {
+  "hash": "4b7b05095598",
+  "date": "2026-09-11"
+ },
+ "stops/bold-tendencies/": {
+  "hash": "d9af9513b45d",
+  "date": "2026-09-11"
+ },
+ "stops/white-cube-bermondsey/": {
+  "hash": "bd2854dca23e",
+  "date": "2026-09-11"
+ },
+ "stops/blake-peckham-rye/": {
+  "hash": "c1ba840bc10e",
+  "date": "2026-09-11"
+ },
+ "stops/dilston-grove/": {
+  "hash": "1646dc305c09",
+  "date": "2026-09-11"
+ },
+ "stops/apt-gallery/": {
+  "hash": "ff9452344d42",
+  "date": "2026-09-11"
+ },
+ "stops/freeze-exhibition/": {
+  "hash": "3c6322dd49cf",
+  "date": "2026-09-11"
+ },
+ "stops/bankside-gallery/": {
+  "hash": "c1e94736c34d",
+  "date": "2026-09-11"
+ },
+ "stops/peckham-peace-wall/": {
+  "hash": "7405acdd4517",
+  "date": "2026-09-11"
+ },
+ "stops/quantum-cloud/": {
+  "hash": "0bb9b81e1b60",
+  "date": "2026-09-11"
+ },
+ "stops/the-line-here/": {
+  "hash": "113ce764961c",
+  "date": "2026-09-11"
+ },
+ "stops/liberty-grip/": {
+  "hash": "a139b049e7a9",
+  "date": "2026-09-11"
+ },
+ "stops/slice-of-reality/": {
+  "hash": "835a756f8ee3",
+  "date": "2026-09-11"
+ },
+ "stops/tribe-and-tribulation/": {
+  "hash": "7f9c4c517b4f",
+  "date": "2026-09-11"
+ },
+ "stops/assembly-woolwich/": {
+  "hash": "7ee78c265642",
+  "date": "2026-09-11"
+ },
+ "stops/portage-charlton/": {
+  "hash": "5c92a2028223",
+  "date": "2026-09-11"
+ },
+ "stops/the-picnic-lewisham/": {
+  "hash": "8c2752b6a03e",
+  "date": "2026-09-11"
+ },
+ "stops/pensive-girl-catford/": {
+  "hash": "df8791ccb3f5",
+  "date": "2026-09-11"
+ },
+ "stops/camberwell-college/": {
+  "hash": "f8792857f7cc",
+  "date": "2026-09-11"
+ },
+ "stops/albert-mckenzie-vc/": {
+  "hash": "60e5092ea5a3",
+  "date": "2026-09-11"
+ },
+ "stops/st-saviours-war-memorial/": {
+  "hash": "84f341d6f1cc",
+  "date": "2026-09-11"
+ },
+ "stops/southwark-gateway-needle/": {
+  "hash": "580c1446c320",
+  "date": "2026-09-11"
+ },
+ "stops/mandela-way-tank/": {
+  "hash": "62126f46c8cb",
+  "date": "2026-09-11"
+ },
+ "stops/dulwich-outdoor-gallery/": {
+  "hash": "b87af44e54d6",
+  "date": "2026-09-11"
+ },
+ "stops/sands-films-studio/": {
+  "hash": "d19f4ce66468",
+  "date": "2026-09-11"
+ },
+ "stops/deal-porters/": {
+  "hash": "ee4ea02a89ed",
+  "date": "2026-09-11"
+ },
+ "stops/norwegian-seamens-memorial/": {
+  "hash": "acf559b58828",
+  "date": "2026-09-11"
+ },
+ "stops/george-webster-fountain/": {
+  "hash": "2f89b78978d2",
+  "date": "2026-09-11"
+ },
+ "stops/jabez-west-fountain/": {
+  "hash": "b5f4f805c31d",
+  "date": "2026-09-11"
+ },
+ "stops/booth-statues/": {
+  "hash": "405e723f5b27",
+  "date": "2026-09-11"
+ },
+ "stops/damilola-taylor-memorial/": {
+  "hash": "8e5b93649402",
+  "date": "2026-09-11"
+ },
+ "stops/camberwell-beauty-mural/": {
+  "hash": "46d2fd73cb9c",
+  "date": "2026-09-11"
+ },
+ "stops/bluecoat-boy-girl/": {
+  "hash": "9cb1b733a10e",
+  "date": "2026-09-11"
+ },
+ "stops/george-ii-statue/": {
+  "hash": "819e575fca57",
+  "date": "2026-09-11"
+ },
+ "stops/william-iv-statue/": {
+  "hash": "5f250e8b711a",
+  "date": "2026-09-11"
+ },
+ "stops/nelson-statue-greenwich/": {
+  "hash": "03106c5b8ae5",
+  "date": "2026-09-11"
+ },
+ "stops/peter-the-great-deptford/": {
+  "hash": "446313619802",
+  "date": "2026-09-11"
+ },
+ "stops/wellington-statue-woolwich/": {
+  "hash": "8ca9a3ddf409",
+  "date": "2026-09-11"
+ },
+ "stops/woolwich-town-hall-windows/": {
+  "hash": "f38dc5361cb5",
+  "date": "2026-09-11"
+ },
+ "stops/lewisham-clock-tower/": {
+  "hash": "a6a60c9122e6",
+  "date": "2026-09-11"
+ },
+ "stops/lewisham-war-memorial/": {
+  "hash": "47cfc41bfb82",
+  "date": "2026-09-11"
+ },
+ "stops/deptford-war-memorial/": {
+  "hash": "747301f2c4a4",
+  "date": "2026-09-11"
+ },
+ "stops/blackheath-war-memorial/": {
+  "hash": "8e4f0a3dd83f",
+  "date": "2026-09-11"
+ },
+ "stops/charlton-war-memorial/": {
+  "hash": "996179b65cf5",
+  "date": "2026-09-11"
+ },
+ "stops/forest-hill-mural/": {
+  "hash": "aa04dd088909",
+  "date": "2026-09-11"
+ },
+ "stops/bexleyheath-clock-tower/": {
+  "hash": "c9f97a365e67",
+  "date": "2026-09-11"
+ },
+ "stops/brockley-jack/": {
+  "hash": "d5b330207bf7",
+  "date": "2026-09-11"
+ },
+ "stops/sylvan-post/": {
+  "hash": "f923bdd72c45",
+  "date": "2026-09-11"
+ },
+ "stops/rivoli-ballroom/": {
+  "hash": "058ad7361fa7",
+  "date": "2026-09-11"
+ },
+ "stops/ivy-house/": {
+  "hash": "c46b205be21a",
+  "date": "2026-09-11"
+ },
+ "stops/st-peters-brockley/": {
+  "hash": "eedaf27249be",
+  "date": "2026-09-11"
+ },
+ "stops/brockley-cemeteries/": {
+  "hash": "05ce123b9c97",
+  "date": "2026-09-11"
+ },
+ "stops/maunders-plaque/": {
+  "hash": "48ed19efb438",
+  "date": "2026-09-11"
+ },
+ "stops/amersham-arms/": {
+  "hash": "6f3539f79d7a",
+  "date": "2026-09-11"
+ },
+ "stops/tyrwhitt-villas/": {
+  "hash": "fc3270db6993",
+  "date": "2026-09-11"
+ },
+ "stops/peckham-library/": {
+  "hash": "cff9c8608772",
+  "date": "2026-09-11"
+ },
+ "stops/deptford-town-hall/": {
+  "hash": "02b5eca093ec",
+  "date": "2026-09-11"
+ },
+ "stops/montague-arms/": {
+  "hash": "de583eb8828b",
+  "date": "2026-09-11"
+ },
+ "stops/blackheath-halls/": {
+  "hash": "d7e88f742828",
+  "date": "2026-09-11"
+ },
+ "stops/royal-artillery-barracks/": {
+  "hash": "ffd9eea2d6bc",
+  "date": "2026-09-11"
+ },
+ "stops/st-giles-camberwell/": {
+  "hash": "99f33321ff34",
+  "date": "2026-09-11"
+ },
+ "stops/camberwell-town-hall/": {
+  "hash": "7917c5b391aa",
+  "date": "2026-09-11"
+ },
+ "stops/st-barnabas-eltham/": {
+  "hash": "57c59ca52b63",
+  "date": "2026-09-11"
+ },
+ "stops/parris-cues/": {
+  "hash": "2370542dc845",
+  "date": "2026-09-11"
+ },
+ "stops/one-tree-hill/": {
+  "hash": "32b9aa8c8700",
+  "date": "2026-09-11"
+ },
+ "stops/st-augustine-honor-oak/": {
+  "hash": "a631a1acf4d6",
+  "date": "2026-09-11"
+ },
+ "stops/metropolitan-tabernacle/": {
+  "hash": "7ffc83700683",
+  "date": "2026-09-11"
+ },
+ "stops/elephant-castle-shopping-centre/": {
+  "hash": "5515abe4d1c9",
+  "date": "2026-09-11"
+ },
+ "stops/bussey-building/": {
+  "hash": "fcee2887a94b",
+  "date": "2026-09-11"
+ },
+ "stops/cobham-plaque/": {
+  "hash": "3cc7daedc224",
+  "date": "2026-09-11"
+ },
+ "stops/peckham-experiment-plaque/": {
+  "hash": "15da557407c4",
+  "date": "2026-09-11"
+ },
+ "stops/blanch-plaque/": {
+  "hash": "5591758075c2",
+  "date": "2026-09-11"
+ },
+ "stops/griggs-plaque/": {
+  "hash": "decc7d939723",
+  "date": "2026-09-11"
+ },
+ "stops/sheppard-plaque/": {
+  "hash": "3cddb166da21",
+  "date": "2026-09-11"
+ },
+ "stops/friends-meeting-house-peckham/": {
+  "hash": "331adf8fc2da",
+  "date": "2026-09-11"
+ },
+ "stops/hanover-chapel-peckham/": {
+  "hash": "25464cc241a9",
+  "date": "2026-09-11"
+ },
+ "stops/frank-bates-plaque/": {
+  "hash": "921d5802382f",
+  "date": "2026-09-11"
+ },
+ "stops/bridgetower-plaque/": {
+  "hash": "fa450a8f59aa",
+  "date": "2026-09-11"
+ },
+ "stops/walter-rodney-memorial/": {
+  "hash": "c594e1ff5ae3",
+  "date": "2026-09-11"
+ },
+ "stops/bussey-alley-murals/": {
+  "hash": "76f0036ef27e",
+  "date": "2026-09-11"
+ },
+ "stops/edward-turner-plaque/": {
+  "hash": "8289f931d41e",
+  "date": "2026-09-11"
+ },
+ "stops/george-livesey-plaque/": {
+  "hash": "4e27abbd9be9",
+  "date": "2026-09-11"
+ },
+ "stops/rio-ferdinand-plaque/": {
+  "hash": "d6a331b4a35b",
+  "date": "2026-09-11"
+ },
+ "stops/crystal-palace-building/": {
+  "hash": "2a0883084186",
+  "date": "2026-09-11"
+ },
+ "stops/crystal-palace-subway/": {
+  "hash": "f52a7dd50117",
+  "date": "2026-09-11"
+ },
+ "stops/borough-market/": {
+  "hash": "cb57afa0145e",
+  "date": "2026-09-11"
+ },
+ "stops/national-maritime-museum/": {
+  "hash": "b4266ee3f8be",
+  "date": "2026-09-11"
+ },
+ "stops/greenwich-foot-tunnel/": {
+  "hash": "4204a7e61488",
+  "date": "2026-09-11"
+ },
+ "stops/st-pauls-deptford/": {
+  "hash": "8e15799ce4b2",
+  "date": "2026-09-11"
+ },
+ "stops/golden-hinde/": {
+  "hash": "7173338819f2",
+  "date": "2026-09-11"
+ },
+ "stops/danson-house/": {
+  "hash": "2d07e287284b",
+  "date": "2026-09-11"
+ },
+ "stops/avery-hill-winter-garden/": {
+  "hash": "d5e7460b9295",
+  "date": "2026-09-11"
+ },
+ "stops/old-royal-naval-college-domes/": {
+  "hash": "a5e4947db5ed",
+  "date": "2026-09-11"
+ },
+ "stops/the-shard/": {
+  "hash": "5677bbc974c1",
+  "date": "2026-09-11"
+ },
+ "stops/guys-hospital/": {
+  "hash": "2f500c3d3b93",
+  "date": "2026-09-11"
+ },
+ "stops/eyre-massey-shaw-plaque/": {
+  "hash": "be9fa7d9037b",
+  "date": "2026-09-11"
+ },
+ "stops/george-myers-plaque/": {
+  "hash": "6e0865c74f40",
+  "date": "2026-09-11"
+ },
+ "stops/greenwich-market/": {
+  "hash": "6c3f51b1c90f",
+  "date": "2026-09-11"
+ },
+ "stops/royal-military-academy-woolwich/": {
+  "hash": "8acb9c572704",
+  "date": "2026-09-11"
+ },
+ "stops/princess-alice-disaster/": {
+  "hash": "c2fd0e93f517",
+  "date": "2026-09-11"
+ },
+ "stops/palace-of-placentia/": {
+  "hash": "8b2e125f61f3",
+  "date": "2026-09-11"
+ },
+ "stops/globe-fire-1613/": {
+  "hash": "2ef4ceb71d24",
+  "date": "2026-09-11"
+ },
+ "stops/woolworths-v2/": {
+  "hash": "562fe908400b",
+  "date": "2026-09-11"
+ },
+ "stops/tallis-plaque/": {
+  "hash": "8f387cbfe78c",
+  "date": "2026-09-11"
+ },
+ "stops/bermondsey-horror/": {
+  "hash": "6b276fdae1f7",
+  "date": "2026-09-11"
+ },
+ "stops/peckham-riots-2011/": {
+  "hash": "c52f266072b4",
+  "date": "2026-09-11"
+ },
+ "stops/lewisham-v1-1944/": {
+  "hash": "bf8c9622fd3d",
+  "date": "2026-09-11"
+ },
+ "stops/great-harry-woolwich/": {
+  "hash": "735cf8d70b23",
+  "date": "2026-09-11"
+ },
+ "stops/cutty-sark-tavern/": {
+  "hash": "f94fac10fd9d",
+  "date": "2026-09-11"
+ },
+ "stops/coach-and-horses-greenwich/": {
+  "hash": "8e0d1eff2a91",
+  "date": "2026-09-11"
+ },
+ "stops/phoenix-camberwell/": {
+  "hash": "28fa6c278c09",
+  "date": "2026-09-11"
+ },
+ "stops/crown-greyhound-dulwich/": {
+  "hash": "3a6a82c15109",
+  "date": "2026-09-11"
+ },
+ "stops/angel-rotherhithe/": {
+  "hash": "d8886ddd290e",
+  "date": "2026-09-11"
+ },
+ "stops/the-capitol-forest-hill/": {
+  "hash": "0069f1f81cf0",
+  "date": "2026-09-11"
+ },
+ "stops/job-centre-deptford/": {
+  "hash": "eadb972ae65a",
+  "date": "2026-09-11"
+ },
+ "stops/london-and-rye-catford/": {
+  "hash": "1a6cc7866a0d",
+  "date": "2026-09-11"
+ },
+ "stops/white-swan-charlton/": {
+  "hash": "458bb8ae0751",
+  "date": "2026-09-11"
+ },
+ "stops/st-antholins-spire/": {
+  "hash": "b091a8db6bd2",
+  "date": "2026-09-11"
+ },
+ "stops/louise-house/": {
+  "hash": "3801bb0b1558",
+  "date": "2026-09-11"
+ },
+ "stops/forest-hill-pools/": {
+  "hash": "8a33989a676b",
+  "date": "2026-09-11"
+ },
+ "stops/forest-hill-library/": {
+  "hash": "8d71d7c81389",
+  "date": "2026-09-11"
+ },
+ "stops/havelock-walk/": {
+  "hash": "cc6ba50b336c",
+  "date": "2026-09-11"
+ },
+ "stops/one-tree-hill-gun/": {
+  "hash": "3a819d720018",
+  "date": "2026-09-11"
+ },
+ "stops/oxleas-wood/": {
+  "hash": "da7bd9f72731",
+  "date": "2026-09-11"
+ },
+ "stops/sydenham-hill-wood/": {
+  "hash": "9f458bd670d8",
+  "date": "2026-09-11"
+ },
+ "stops/green-chain-crystal-palace-nunhead/": {
+  "hash": "bd7cc1b82539",
+  "date": "2026-09-11"
+ },
+ "stops/capital-ring-woolwich/": {
+  "hash": "51752ede4ec9",
+  "date": "2026-09-11"
+ },
+ "stops/waterlink-way/": {
+  "hash": "777a3eca7f80",
+  "date": "2026-09-11"
+ },
+ "stops/henry-williamson-plaque/": {
+  "hash": "6721e387808c",
+  "date": "2026-09-11"
+ },
+ "stops/richard-jefferies-plaque/": {
+  "hash": "7dd0cbe4cab7",
+  "date": "2026-09-11"
+ },
+ "stops/david-jones-plaque/": {
+  "hash": "ade9910dea00",
+  "date": "2026-09-11"
+ },
+ "stops/edgar-wallace-plaque/": {
+  "hash": "ef478945fbec",
+  "date": "2026-09-11"
+ },
+ "stops/dietrich-bonhoeffer-plaque/": {
+  "hash": "d4d4ec1e00fc",
+  "date": "2026-09-11"
+ },
+ "stops/jim-connell-plaque/": {
+  "hash": "44b88d5c5b40",
+  "date": "2026-09-11"
+ },
+ "stops/henry-cooper-plaque/": {
+  "hash": "9257badbb2c4",
+  "date": "2026-09-11"
+ },
+ "stops/roy-porter-plaque/": {
+  "hash": "3a0afda4537d",
+  "date": "2026-09-11"
+ },
+ "stops/leslie-paul-plaque/": {
+  "hash": "9e64bbba9626",
+  "date": "2026-09-11"
+ },
+ "stops/walters-way/": {
+  "hash": "4781a618fbf6",
+  "date": "2026-09-11"
+ },
+ "stops/wg-grace-plaque/": {
+  "hash": "3e115e5b81bf",
+  "date": "2026-09-11"
+ },
+ "stops/anne-shelton-plaque/": {
+  "hash": "7458705c39b6",
+  "date": "2026-09-11"
+ },
+ "stops/marianne-jean-baptiste-plaque/": {
+  "hash": "360998ce91c5",
+  "date": "2026-09-11"
+ },
+ "stops/mitre-pub-greenwich/": {
+  "hash": "b55a75015186",
+  "date": "2026-09-11"
+ },
+ "stops/dulwich-library-blitz-memorial/": {
+  "hash": "5c6ac8135c97",
+  "date": "2026-09-11"
+ },
+ "stops/herne-tavern/": {
+  "hash": "992af7771198",
+  "date": "2026-09-11"
+ },
+ "stops/white-hart-southwark/": {
+  "hash": "e7c2df223ec1",
+  "date": "2026-09-11"
+ },
+ "stops/lord-nelson-old-kent-road/": {
+  "hash": "53bba2cf2f62",
+  "date": "2026-09-11"
+ },
+ "stops/half-moon-herne-hill/": {
+  "hash": "e8a129cae53d",
+  "date": "2026-09-11"
+ },
+ "stops/dog-and-duck-st-georges/": {
+  "hash": "a2e84b1434f7",
+  "date": "2026-09-11"
+ },
+ "stops/trafalgar-tavern/": {
+  "hash": "56650255c7b0",
+  "date": "2026-09-11"
+ },
+ "stops/hare-and-billet/": {
+  "hash": "b41f1b834aa6",
+  "date": "2026-09-11"
+ },
+ "stops/spanish-galleon/": {
+  "hash": "cba912257b62",
+  "date": "2026-09-11"
+ },
+ "stops/sun-in-the-sands/": {
+  "hash": "830576303b28",
+  "date": "2026-09-11"
+ },
+ "stops/pilot-inn-greenwich/": {
+  "hash": "c52431115a4d",
+  "date": "2026-09-11"
+ },
+ "stops/fellowship-inn-bellingham/": {
+  "hash": "92d8edac5238",
+  "date": "2026-09-11"
+ },
+ "stops/green-man-blackheath-hill/": {
+  "hash": "93c5af7b815b",
+  "date": "2026-09-11"
+ },
+ "stops/royal-albert-new-cross/": {
+  "hash": "235318180b8e",
+  "date": "2026-09-11"
+ },
+ "stops/woolwich-pub-bombing/": {
+  "hash": "b592304197da",
+  "date": "2026-09-11"
+ },
+ "stops/stanhope-herne-hill-mural/": {
+  "hash": "3aa243fea557",
+  "date": "2026-09-11"
+ },
+ "stops/stanhope-brockley-mural/": {
+  "hash": "0af37f923c52",
+  "date": "2026-09-11"
+ },
+ "stops/stanhope-forest-hill-walrus/": {
+  "hash": "06903f8a66a5",
+  "date": "2026-09-11"
+ },
+ "stops/stanhope-lee-heron-mural/": {
+  "hash": "ce58674952b1",
+  "date": "2026-09-11"
+ },
+ "stops/stanhope-catford-mural/": {
+  "hash": "c2cdfdced80e",
+  "date": "2026-09-11"
+ },
+ "stops/stanhope-nunhead-mural/": {
+  "hash": "1db57d03e84e",
+  "date": "2026-09-11"
+ },
+ "stops/stanhope-burbage-road-mural/": {
+  "hash": "a2ee3808cc59",
+  "date": "2026-09-11"
+ },
+ "stops/stanhope-millwall-mural/": {
+  "hash": "c9efe77b046b",
+  "date": "2026-09-11"
+ },
+ "stops/stanhope-charlton-valley-mural/": {
+  "hash": "19b85dcff05b",
+  "date": "2026-09-11"
+ },
+ "stops/affinity-brewing-bermondsey/": {
+  "hash": "49e2383ecec5",
+  "date": "2026-09-14"
+ },
+ "stops/anspach-and-hobday/": {
+  "hash": "0a91fcc9052f",
+  "date": "2026-09-14"
+ },
+ "stops/bianca-road-brewery/": {
+  "hash": "94d733e361f7",
+  "date": "2026-09-14"
+ },
+ "stops/brew-by-numbers-bermondsey/": {
+  "hash": "cbb09ab0e552",
+  "date": "2026-09-14"
+ },
+ "stops/bbno-morden-wharf/": {
+  "hash": "20f3d6cddee0",
+  "date": "2026-09-14"
+ },
+ "stops/brick-brewery/": {
+  "hash": "2f3e31665fd3",
+  "date": "2026-09-14"
+ },
+ "stops/brockley-brewery/": {
+  "hash": "02429113fce6",
+  "date": "2026-09-14"
+ },
+ "stops/cloudwater-bermondsey/": {
+  "hash": "75ad1adcf821",
+  "date": "2026-09-14"
+ },
+ "stops/fourpure-brewing/": {
+  "hash": "116d9f9b90a7",
+  "date": "2026-09-14"
+ },
+ "stops/gipsy-hill-brewing/": {
+  "hash": "e3bd3bf5f85b",
+  "date": "2026-09-14"
+ },
+ "stops/gosnells-bermondsey/": {
+  "hash": "bdcf1aade822",
+  "date": "2026-09-14"
+ },
+ "stops/hiver-beers/": {
+  "hash": "4f12fdd1ca3d",
+  "date": "2026-09-14"
+ },
+ "stops/hop-stuff-woolwich/": {
+  "hash": "603c70e48437",
+  "date": "2026-09-14"
+ },
+ "stops/kanpai-london/": {
+  "hash": "8497c2d60546",
+  "date": "2026-09-14"
+ },
+ "stops/meantime-brewing/": {
+  "hash": "20d232a6ea4b",
+  "date": "2026-09-14"
+ },
+ "stops/moor-beer-bermondsey/": {
+  "hash": "b559be39fca0",
+  "date": "2026-09-14"
+ },
+ "stops/southey-brewing/": {
+  "hash": "c015d6851975",
+  "date": "2026-09-14"
+ },
+ "stops/southwark-brewing/": {
+  "hash": "d71d9eb4779b",
+  "date": "2026-09-14"
+ },
+ "stops/taproom-se8/": {
+  "hash": "ecec5c7d7463",
+  "date": "2026-09-14"
+ },
+ "stops/kernel-brewery/": {
+  "hash": "1937d4a5ba51",
+  "date": "2026-09-14"
+ },
+ "stops/up-the-creek-microbrewery/": {
+  "hash": "6a0ab9c29319",
+  "date": "2026-09-14"
+ },
+ "stops/villages-brewery/": {
+  "hash": "0b4f5fff6739",
+  "date": "2026-09-14"
+ },
+ "stops/zerodegrees-blackheath/": {
+  "hash": "66bf9783f3d6",
+  "date": "2026-09-14"
+ },
+ "stops/family-outing-statue/": {
+  "hash": "c2aa8036ff7e",
+  "date": "2026-09-17"
+ },
+ "stops/nothing-without-industry-sign/": {
+  "hash": "951fd15faf82",
+  "date": "2026-09-17"
+ },
+ "stops/adam-newton/": {
+  "hash": "27c4cd3d3f33",
+  "date": "2026-09-17"
+ },
+ "stops/alexander-fleming-house-metro-central-heights/": {
+  "hash": "0ef2228be733",
+  "date": "2026-09-17"
+ },
+ "stops/alexander-mcqueen/": {
+  "hash": "7c1177efc054",
+  "date": "2026-09-17"
+ },
+ "stops/alfred-and-ada-salter/": {
+  "hash": "e4131b7cd828",
+  "date": "2026-09-17"
+ },
+ "stops/andy-mcnab/": {
+  "hash": "6efaec8a0b86",
+  "date": "2026-09-17"
+ },
+ "stops/anthony-jones/": {
+  "hash": "ae7fa50fd036",
+  "date": "2026-09-17"
+ },
+ "stops/ben-elton/": {
+  "hash": "e8a377ed73f2",
+  "date": "2026-09-17"
+ },
+ "stops/bernard-sunley/": {
+  "hash": "17a5695eda1e",
+  "date": "2026-09-17"
+ },
+ "stops/bernie-ecclestone/": {
+  "hash": "50ee16020da3",
+  "date": "2026-09-17"
+ },
+ "stops/boudica-s-reputed-last-stand-at-one-tree-hill/": {
+  "hash": "4c48600ca839",
+  "date": "2026-09-17"
+ },
+ "stops/brian-willsher/": {
+  "hash": "4370c42c1069",
+  "date": "2026-09-17"
+ },
+ "stops/broadway-theatre/": {
+  "hash": "036bf7de0c13",
+  "date": "2026-09-17"
+ },
+ "stops/captain-william-colbeck/": {
+  "hash": "b447283a0bd2",
+  "date": "2026-09-17"
+ },
+ "stops/catford-bridge-tavern/": {
+  "hash": "e34e46669852",
+  "date": "2026-09-17"
+ },
+ "stops/catford-cycling-club-track/": {
+  "hash": "83d6ac50647c",
+  "date": "2026-09-17"
+ },
+ "stops/charles-babbage/": {
+  "hash": "75cd03c8254c",
+  "date": "2026-09-17"
+ },
+ "stops/charles-dickens-and-ellen-ternan-in-nunhead/": {
+  "hash": "90d5a564e7f7",
+  "date": "2026-09-17"
+ },
+ "stops/charles-tupper/": {
+  "hash": "f245e72378a0",
+  "date": "2026-09-17"
+ },
+ "stops/chris-welch/": {
+  "hash": "c79af29e3892",
+  "date": "2026-09-17"
+ },
+ "stops/christ-church-bexleyheath/": {
+  "hash": "fa66833f23ab",
+  "date": "2026-09-17"
+ },
+ "stops/christopher-marlowe/": {
+  "hash": "fbc523e7c001",
+  "date": "2026-09-17"
+ },
+ "stops/claude-rains/": {
+  "hash": "41d29bd00d23",
+  "date": "2026-09-17"
+ },
+ "stops/cuckold-s-point/": {
+  "hash": "d21417bafbc6",
+  "date": "2026-09-17"
+ },
+ "stops/del-boy-and-rodney-trotter-only-fools-and-horses/": {
+  "hash": "7492be5ba8eb",
+  "date": "2026-09-17"
+ },
+ "stops/delia-smith/": {
+  "hash": "853182d8fa3b",
+  "date": "2026-09-17"
+ },
+ "stops/dulwich-s-great-plague-burials/": {
+  "hash": "4a6f5d0bf564",
+  "date": "2026-09-17"
+ },
+ "stops/edward-iii-s-bermondsey-manor-house/": {
+  "hash": "902c3afbce03",
+  "date": "2026-09-17"
+ },
+ "stops/eros-house/": {
+  "hash": "74115382ba1f",
+  "date": "2026-09-17"
+ },
+ "stops/ethel-le-neve/": {
+  "hash": "18438b84f4ca",
+  "date": "2026-09-17"
+ },
+ "stops/excalibur-estate/": {
+  "hash": "528ef7ec2ffd",
+  "date": "2026-09-17"
+ },
+ "stops/frank-pullen/": {
+  "hash": "33a41f3556c1",
+  "date": "2026-09-17"
+ },
+ "stops/frederick-john-horniman/": {
+  "hash": "1dfe1a44718c",
+  "date": "2026-09-17"
+ },
+ "stops/george-arthur-knowland-vc/": {
+  "hash": "2e4328cba4dc",
+  "date": "2026-09-17"
+ },
+ "stops/george-arthur-roberts/": {
+  "hash": "29d334678c56",
+  "date": "2026-09-17"
+ },
+ "stops/henry-forster-1st-baron-forster/": {
+  "hash": "a4e39ba33311",
+  "date": "2026-09-17"
+ },
+ "stops/henry-kelsey/": {
+  "hash": "152bb8f08588",
+  "date": "2026-09-17"
+ },
+ "stops/henry-oldenburg/": {
+  "hash": "d5d105a259eb",
+  "date": "2026-09-17"
+ },
+ "stops/horatio-henry-couldery/": {
+  "hash": "b7335cb5502a",
+  "date": "2026-09-17"
+ },
+ "stops/hubert-bland-and-edith-nesbit/": {
+  "hash": "141d6bd6e237",
+  "date": "2026-09-17"
+ },
+ "stops/hughroy-currie/": {
+  "hash": "3798a398c494",
+  "date": "2026-09-17"
+ },
+ "stops/jacqui-mcshee/": {
+  "hash": "9fca03bfb2bf",
+  "date": "2026-09-17"
+ },
+ "stops/jade-goody/": {
+  "hash": "c07a5e45f537",
+  "date": "2026-09-17"
+ },
+ "stops/jak-airport/": {
+  "hash": "a022672a95a3",
+  "date": "2026-09-17"
+ },
+ "stops/japan-band/": {
+  "hash": "78a0ab760402",
+  "date": "2026-09-17"
+ },
+ "stops/jem-karacan/": {
+  "hash": "e03f95c35514",
+  "date": "2026-09-17"
+ },
+ "stops/jim-legxacy/": {
+  "hash": "070860688176",
+  "date": "2026-09-17"
+ },
+ "stops/joe-gomez/": {
+  "hash": "4be72a3a00bc",
+  "date": "2026-09-17"
+ },
+ "stops/john-boyega/": {
+  "hash": "07384b4dc66e",
+  "date": "2026-09-17"
+ },
+ "stops/john-evelyn/": {
+  "hash": "a0de581bbeaf",
+  "date": "2026-09-17"
+ },
+ "stops/john-fletcher/": {
+  "hash": "34ededfdfd3a",
+  "date": "2026-09-17"
+ },
+ "stops/john-gower/": {
+  "hash": "d3168ca8fd94",
+  "date": "2026-09-17"
+ },
+ "stops/john-newlands/": {
+  "hash": "e46d92302e2a",
+  "date": "2026-09-17"
+ },
+ "stops/john-ruskin/": {
+  "hash": "b796f15e022a",
+  "date": "2026-09-17"
+ },
+ "stops/john-shaw-sr/": {
+  "hash": "4fa1a777d052",
+  "date": "2026-09-17"
+ },
+ "stops/john-stuart-mill/": {
+  "hash": "6d82735faeca",
+  "date": "2026-09-17"
+ },
+ "stops/k2-telephone-kiosk/": {
+  "hash": "2e907f0eca77",
+  "date": "2026-09-17"
+ },
+ "stops/karl-marx/": {
+  "hash": "4546742266c8",
+  "date": "2026-09-17"
+ },
+ "stops/kate-bush/": {
+  "hash": "0e0141d95009",
+  "date": "2026-09-17"
+ },
+ "stops/leslie-dwyer/": {
+  "hash": "9d71f071dc00",
+  "date": "2026-09-17"
+ },
+ "stops/lillie-langtry/": {
+  "hash": "d971fd85cb9c",
+  "date": "2026-09-17"
+ },
+ "stops/louis-theroux/": {
+  "hash": "956ee51529f8",
+  "date": "2026-09-17"
+ },
+ "stops/lucy-mangan/": {
+  "hash": "76ae8c57ceb6",
+  "date": "2026-09-17"
+ },
+ "stops/manor-house-gardens/": {
+  "hash": "3661e495a05e",
+  "date": "2026-09-17"
+ },
+ "stops/manor-place-baths/": {
+  "hash": "9ffd35810d8b",
+  "date": "2026-09-17"
+ },
+ "stops/margaret-thatcher/": {
+  "hash": "bcd52df9f195",
+  "date": "2026-09-17"
+ },
+ "stops/mary-kingsley/": {
+  "hash": "928e848cca31",
+  "date": "2026-09-17"
+ },
+ "stops/melita-norwood/": {
+  "hash": "6b96343a508d",
+  "date": "2026-09-17"
+ },
+ "stops/michael-caine/": {
+  "hash": "5f783345762d",
+  "date": "2026-09-17"
+ },
+ "stops/michael-faraday/": {
+  "hash": "799be31295a9",
+  "date": "2026-09-17"
+ },
+ "stops/milford-towers/": {
+  "hash": "8b7a61100b38",
+  "date": "2026-09-17"
+ },
+ "stops/mountsfield-park/": {
+  "hash": "123df8f34e63",
+  "date": "2026-09-17"
+ },
+ "stops/new-cross-fire-station/": {
+  "hash": "330cb1f05ab1",
+  "date": "2026-09-17"
+ },
+ "stops/nunhead-f-c/": {
+  "hash": "4381a6dc899c",
+  "date": "2026-09-17"
+ },
+ "stops/olaudah-equiano/": {
+  "hash": "6def99f266e7",
+  "date": "2026-09-17"
+ },
+ "stops/prince-lee-boo/": {
+  "hash": "ab406725bf44",
+  "date": "2026-09-17"
+ },
+ "stops/ray-blk/": {
+  "hash": "5650106e8740",
+  "date": "2026-09-17"
+ },
+ "stops/river-cray/": {
+  "hash": "72f56050b9ce",
+  "date": "2026-09-17"
+ },
+ "stops/river-ravensbourne-at-catford-bridge/": {
+  "hash": "84e4be6acfb6",
+  "date": "2026-09-17"
+ },
+ "stops/robert-browning/": {
+  "hash": "fdce550b44c0",
+  "date": "2026-09-17"
+ },
+ "stops/robert-stanford-tuck/": {
+  "hash": "ace24385086c",
+  "date": "2026-09-17"
+ },
+ "stops/robin-trower/": {
+  "hash": "d9e6f10fbd42",
+  "date": "2026-09-17"
+ },
+ "stops/rosa-may-billinghurst/": {
+  "hash": "48a32f3b024f",
+  "date": "2026-09-17"
+ },
+ "stops/rushey-green-village-water-pump/": {
+  "hash": "33f300cdbcea",
+  "date": "2026-09-17"
+ },
+ "stops/samuel-coleridge-taylor/": {
+  "hash": "13d7f7957783",
+  "date": "2026-09-17"
+ },
+ "stops/samuel-johnson/": {
+  "hash": "2d61296ad0f9",
+  "date": "2026-09-17"
+ },
+ "stops/samuel-palmer/": {
+  "hash": "516a1db692b8",
+  "date": "2026-09-17"
+ },
+ "stops/sandhurst-road-school-wwii-bombing/": {
+  "hash": "a2bb670029f5",
+  "date": "2026-09-17"
+ },
+ "stops/sheila-hancock/": {
+  "hash": "d62552a769b0",
+  "date": "2026-09-17"
+ },
+ "stops/sir-arthur-conan-doyle/": {
+  "hash": "0c7b0b968b4f",
+  "date": "2026-09-17"
+ },
+ "stops/sir-george-airy/": {
+  "hash": "b41b46a75df3",
+  "date": "2026-09-17"
+ },
+ "stops/sir-james-thornhill/": {
+  "hash": "91bc5b305e16",
+  "date": "2026-09-17"
+ },
+ "stops/site-of-catford-stadium/": {
+  "hash": "ebfad6d8c033",
+  "date": "2026-09-17"
+ },
+ "stops/spencer-perceval/": {
+  "hash": "aa9495488daa",
+  "date": "2026-09-17"
+ },
+ "stops/spike-milligan/": {
+  "hash": "dd440c47c751",
+  "date": "2026-09-17"
+ },
+ "stops/st-laurence-s-church/": {
+  "hash": "a12861252fba",
+  "date": "2026-09-17"
+ },
+ "stops/st-margaret-s-church-lee/": {
+  "hash": "67df312e7f15",
+  "date": "2026-09-17"
+ },
+ "stops/st-mary-the-virgin-church-bexley/": {
+  "hash": "26af314a9d36",
+  "date": "2026-09-17"
+ },
+ "stops/st-peter-s-church-walworth/": {
+  "hash": "219e10324f90",
+  "date": "2026-09-17"
+ },
+ "stops/sydenham-wells/": {
+  "hash": "bbbafb56d8d9",
+  "date": "2026-09-17"
+ },
+ "stops/the-bankside-beargarden/": {
+  "hash": "8e0c0dcd6a81",
+  "date": "2026-09-17"
+ },
+ "stops/the-catford-cat/": {
+  "hash": "1a455d3a966b",
+  "date": "2026-09-17"
+ },
+ "stops/the-charlton-horn-fair/": {
+  "hash": "a2b64dc07faa",
+  "date": "2026-09-17"
+ },
+ "stops/the-crystal-palace-fire/": {
+  "hash": "5e206dc63a8f",
+  "date": "2026-09-17"
+ },
+ "stops/the-eltham-well-hall-rail-crash/": {
+  "hash": "de4194cef303",
+  "date": "2026-09-17"
+ },
+ "stops/the-forty-elephants/": {
+  "hash": "1c5a12f62882",
+  "date": "2026-09-17"
+ },
+ "stops/the-lewisham-rail-crash/": {
+  "hash": "4ff527e0faff",
+  "date": "2026-09-17"
+ },
+ "stops/the-murder-of-maxwell-confait/": {
+  "hash": "2025b3a6fb2e",
+  "date": "2026-09-17"
+ },
+ "stops/the-murder-of-stephen-lawrence/": {
+  "hash": "45cfc1956419",
+  "date": "2026-09-17"
+ },
+ "stops/the-old-new-tiger-s-head/": {
+  "hash": "6d49584e6f67",
+  "date": "2026-09-17"
+ },
+ "stops/the-old-nun-s-head/": {
+  "hash": "6a511866878e",
+  "date": "2026-09-17"
+ },
+ "stops/the-one-tree-hill-enclosure-protest/": {
+  "hash": "b57490404dd2",
+  "date": "2026-09-17"
+ },
+ "stops/the-pyrotechnists-arms/": {
+  "hash": "53bdb318776b",
+  "date": "2026-09-17"
+ },
+ "stops/the-queen-of-catford/": {
+  "hash": "1daf42f845bc",
+  "date": "2026-09-17"
+ },
+ "stops/the-southwark-martyrs/": {
+  "hash": "095a8e7d087e",
+  "date": "2026-09-17"
+ },
+ "stops/the-tooley-street-fire/": {
+  "hash": "bba78fd9d653",
+  "date": "2026-09-17"
+ },
+ "stops/thomas-middleton/": {
+  "hash": "ba51bb7dd4a8",
+  "date": "2026-09-17"
+ },
+ "stops/tom-cribb/": {
+  "hash": "41ec1af1d7a3",
+  "date": "2026-09-17"
+ },
+ "stops/walworth-town-hall/": {
+  "hash": "fdf3d4e24d62",
+  "date": "2026-09-17"
+ },
+ "stops/dacres-wood-nature-reserve/": {
+  "hash": "f2ce1f87264d",
+  "date": "2026-09-18"
+ },
+ "stops/desmond-dekker/": {
+  "hash": "d37e8f3eb8f0",
+  "date": "2026-09-18"
+ },
+ "stops/e-w-swanton/": {
+  "hash": "7bb0a5f62b27",
+  "date": "2026-09-18"
+ },
+ "stops/francis-rossi/": {
+  "hash": "00974f94d471",
+  "date": "2026-09-18"
+ },
+ "stops/hayley-squires/": {
+  "hash": "bc7c70fa9e91",
+  "date": "2026-09-18"
+ },
+ "stops/jon-robyns/": {
+  "hash": "ccf7fc8c5b92",
+  "date": "2026-09-18"
+ },
+ "stops/luke-pritchard/": {
+  "hash": "37f7b9488c1b",
+  "date": "2026-09-18"
+ },
+ "stops/michael-gambon-forest-hill/": {
+  "hash": "97bd025957aa",
+  "date": "2026-09-18"
+ },
+ "stops/millie-my-boy-lollipop/": {
+  "hash": "9708e20b30c0",
+  "date": "2026-09-18"
+ },
+ "stops/rachael-wooding/": {
+  "hash": "c24684024057",
+  "date": "2026-09-18"
+ },
+ "stops/raymond-chandler/": {
+  "hash": "22dc73298f23",
+  "date": "2026-09-18"
+ },
+ "stops/timothy-spall/": {
+  "hash": "83427b270d37",
+  "date": "2026-09-18"
+ },
+ "stops/vince-hilaire/": {
+  "hash": "ca7a08767dd9",
+  "date": "2026-09-18"
+ },
+ "stops/blackheath-rugby-club/": {
+  "hash": "305584ec7cc5",
+  "date": "2026-09-18"
+ },
+ "stops/bob-hope-eltham/": {
+  "hash": "be28cd105226",
+  "date": "2026-09-18"
+ },
+ "stops/boy-george/": {
+  "hash": "f621102379ba",
+  "date": "2026-09-18"
+ },
+ "stops/cornish-rebellion-blackheath/": {
+  "hash": "840a83da4a04",
+  "date": "2026-09-18"
+ },
+ "stops/deptford-power-station/": {
+  "hash": "7fd27c0d8a65",
+  "date": "2026-09-18"
+ },
+ "stops/edward-drummond/": {
+  "hash": "28c5e102ab63",
+  "date": "2026-09-18"
+ },
+ "stops/emperor-norton/": {
+  "hash": "cf8cac6960ce",
+  "date": "2026-09-18"
+ },
+ "stops/frankie-howerd/": {
+  "hash": "bdd2b880148c",
+  "date": "2026-09-18"
+ },
+ "stops/greenwich-power-station/": {
+  "hash": "58bbdc485494",
+  "date": "2026-09-18"
+ },
+ "stops/j-stone-and-co-foundry/": {
+  "hash": "98768db082d4",
+  "date": "2026-09-18"
+ },
+ "stops/joseph-rene-bellot-memorial/": {
+  "hash": "900e62322430",
+  "date": "2026-09-18"
+ },
+ "stops/maryon-park/": {
+  "hash": "532b6a2159b1",
+  "date": "2026-09-18"
+ },
+ "stops/morden-college/": {
+  "hash": "0344be1dd551",
+  "date": "2026-09-18"
+ },
+ "stops/richard-jefferies/": {
+  "hash": "35c513d916f6",
+  "date": "2026-09-18"
+ },
+ "stops/royal-blackheath-golf-club/": {
+  "hash": "5bd330806eb4",
+  "date": "2026-09-18"
+ },
+ "stops/siemens-brothers-telegraph-works/": {
+  "hash": "fee712ed2a83",
+  "date": "2026-09-18"
+ },
+ "stops/francis-chichester-gipsy-moth/": {
+  "hash": "cb075f349fdc",
+  "date": "2026-09-18"
+ },
+ "stops/francis-drake-knighted/": {
+  "hash": "b5bf5f9d3d93",
+  "date": "2026-09-18"
+ },
+ "stops/sir-john-vanbrugh/": {
+  "hash": "a709a074ed19",
+  "date": "2026-09-18"
+ },
+ "stops/sir-william-langhorne/": {
+  "hash": "cde5bf3c34c3",
+  "date": "2026-09-18"
+ },
+ "stops/st-michael-and-all-angels-blackheath/": {
+  "hash": "b3bcbc7faf8d",
+  "date": "2026-09-18"
+ },
+ "stops/steve-harley/": {
+  "hash": "c823a49e3c75",
+  "date": "2026-09-18"
+ },
+ "stops/the-pagoda-blackheath/": {
+  "hash": "c600b03a5a8c",
+  "date": "2026-09-18"
+ },
+ "stops/trinity-hospital-greenwich/": {
+  "hash": "2bfb0e49ed1a",
+  "date": "2026-09-18"
+ },
+ "stops/aaron-manby/": {
+  "hash": "c599a89f6bfc",
+  "date": "2026-09-18"
+ },
+ "stops/beestons-gift-almshouses/": {
+  "hash": "8d9484c4d90f",
+  "date": "2026-09-18"
+ },
+ "stops/bermondsey-abbey/": {
+  "hash": "571340f768b9",
+  "date": "2026-09-18"
+ },
+ "stops/donkin-hall-and-gamble/": {
+  "hash": "9904b1fca54b",
+  "date": "2026-09-18"
+ },
+ "stops/gary-oldman/": {
+  "hash": "16047973d000",
+  "date": "2026-09-18"
+ },
+ "stops/goldsmiths-royal-naval-school/": {
+  "hash": "45ba94225436",
+  "date": "2026-09-18"
+ },
+ "stops/harold-bride/": {
+  "hash": "630d2becef05",
+  "date": "2026-09-18"
+ },
+ "stops/jones-and-higgins/": {
+  "hash": "e4e0ac567532",
+  "date": "2026-09-18"
+ },
+ "stops/king-mutesa-ii/": {
+  "hash": "204524f9b771",
+  "date": "2026-09-18"
+ },
+ "stops/marie-lloyd/": {
+  "hash": "8046039bb5dc",
+  "date": "2026-09-18"
+ },
+ "stops/new-cross-v2-bombing/": {
+  "hash": "2851885cc3e6",
+  "date": "2026-09-18"
+ },
+ "stops/peek-freans-biscuit-town/": {
+  "hash": "88c05fa70d2f",
+  "date": "2026-09-18"
+ },
+ "stops/samuel-bourne-bevington/": {
+  "hash": "0dae6741fd08",
+  "date": "2026-09-18"
+ },
+ "stops/sir-barnes-wallis/": {
+  "hash": "9527718ddc4e",
+  "date": "2026-09-18"
+ },
+ "stops/st-antholins-church-nunhead/": {
+  "hash": "eb938fee4e5b",
+  "date": "2026-09-18"
+ },
+ "stops/bermondsey-1983-by-election/": {
+  "hash": "5168a1dc2cb9",
+  "date": "2026-09-18"
+ },
+ "stops/mayflower-departure-1620/": {
+  "hash": "c10a6d46d924",
+  "date": "2026-09-18"
+ },
+ "stops/thomas-coram/": {
+  "hash": "6702985f1209",
+  "date": "2026-09-18"
+ },
+ "stops/austin-osman-spare/": {
+  "hash": "bfe2060a44e7",
+  "date": "2026-09-18"
+ },
+ "stops/brockwell-lido/": {
+  "hash": "58ccb1f4a770",
+  "date": "2026-09-18"
+ },
+ "stops/charles-haddon-spurgeon/": {
+  "hash": "870d52e6489e",
+  "date": "2026-09-18"
+ },
+ "stops/frank-stubbs-vc/": {
+  "hash": "9e33eacf255b",
+  "date": "2026-09-18"
+ },
+ "stops/frankie-fraser/": {
+  "hash": "d78dc1bcfe8a",
+  "date": "2026-09-18"
+ },
+ "stops/herne-hill-velodrome/": {
+  "hash": "c5415004a9ca",
+  "date": "2026-09-18"
+ },
+ "stops/joseph-chamberlain/": {
+  "hash": "48ab65f93140",
+  "date": "2026-09-18"
+ },
+ "stops/mark-ashton-lgsm/": {
+  "hash": "5144fd323d3a",
+  "date": "2026-09-18"
+ },
+ "stops/royal-surrey-gardens/": {
+  "hash": "d9aeb3666af3",
+  "date": "2026-09-18"
+ },
+ "stops/sam-mussabini/": {
+  "hash": "9198c527dfea",
+  "date": "2026-09-18"
+ },
+ "stops/sax-rohmer/": {
+  "hash": "1669b0fed968",
+  "date": "2026-09-18"
+ },
+ "stops/syd-barrett-camberwell/": {
+  "hash": "749a7e1e83cd",
+  "date": "2026-09-18"
+ },
+ "stops/hope-theatre-bankside/": {
+  "hash": "9796a4990043",
+  "date": "2026-09-18"
+ },
+ "stops/lakanal-house-fire/": {
+  "hash": "58ef73627adc",
+  "date": "2026-09-18"
+ },
+ "stops/thomas-hood-camberwell/": {
+  "hash": "c6b9d87f0681",
+  "date": "2026-09-18"
+ },
+ "stops/william-booth-memorial-college/": {
+  "hash": "985f78e83719",
+  "date": "2026-09-18"
+ },
+ "stops/andrew-bonar-law-penge/": {
+  "hash": "3d562599286d",
+  "date": "2026-09-18"
+ },
+ "stops/central-hill-estate/": {
+  "hash": "08619d0a9355",
+  "date": "2026-09-18"
+ },
+ "stops/christ-church-gipsy-hill/": {
+  "hash": "b778239ef610",
+  "date": "2026-09-18"
+ },
+ "stops/crystal-palace-transmitter/": {
+  "hash": "94a38459a8d3",
+  "date": "2026-09-18"
+ },
+ "stops/dadabhai-naoroji-penge/": {
+  "hash": "0945b3993f09",
+  "date": "2026-09-18"
+ },
+ "stops/emile-zola-crystal-palace/": {
+  "hash": "c3572a119216",
+  "date": "2026-09-18"
+ },
+ "stops/errol-brown/": {
+  "hash": "3df63d992bc5",
+  "date": "2026-09-18"
+ },
+ "stops/helena-normanton/": {
+  "hash": "7167a86d9526",
+  "date": "2026-09-18"
+ },
+ "stops/ira-aldridge/": {
+  "hash": "8a0ad840d981",
+  "date": "2026-09-18"
+ },
+ "stops/joseph-paxton-crystal-palace/": {
+  "hash": "3f91fd24294b",
+  "date": "2026-09-18"
+ },
+ "stops/garrison-church-st-george/": {
+  "hash": "3f88f34e9c5a",
+  "date": "2026-09-18"
+ },
+ "stops/thames-barrier/": {
+  "hash": "15a502568b36",
+  "date": "2026-09-18"
+ },
+ "stops/crooked-billet-penge/": {
+  "hash": "1e629764aaa7",
+  "date": "2026-09-18"
+ },
+ "stops/rotunda-woolwich/": {
+  "hash": "1db7df8436ca",
+  "date": "2026-09-18"
+ },
+ "stops/thomas-crapper-penge/": {
+  "hash": "eabeb940ed26",
+  "date": "2026-09-18"
+ },
+ "stops/woolwich-dockyard/": {
+  "hash": "fd3c03867cfb",
+  "date": "2026-09-18"
+ },
+ "stops/bon-scott-east-dulwich/": {
+  "hash": "c36dec8664a4",
+  "date": "2026-09-18"
+ },
+ "stops/charles-stewart-parnell-brockley/": {
+  "hash": "5ed9e9ebf806",
+  "date": "2026-09-18"
+ },
+ "stops/college-road-tollgate/": {
+  "hash": "aa56a8b3810c",
+  "date": "2026-09-18"
+ },
+ "stops/edward-alleyn/": {
+  "hash": "60e09a482ae5",
+  "date": "2026-09-18"
+ },
+ "stops/hilly-fields/": {
+  "hash": "9f28b580b00f",
+  "date": "2026-09-18"
+ },
+ "stops/royal-herbert-hospital/": {
+  "hash": "cd567085ad38",
+  "date": "2026-09-18"
+ },
+ "stops/samuel-matthews-dulwich-hermit/": {
+  "hash": "49a0d83e1d1a",
+  "date": "2026-09-18"
+ },
+ "stops/john-stainer-brockley/": {
+  "hash": "dcb7a8d816ee",
+  "date": "2026-09-18"
+ },
+ "stops/the-bull-shooters-hill/": {
+  "hash": "83bbea1d923d",
+  "date": "2026-09-18"
+ },
+ "stops/edmond-halley-lee/": {
+  "hash": "b6cb3001217c",
+  "date": "2026-09-18"
+ },
+ "stops/ginger-baker-lewisham/": {
+  "hash": "d205340864b3",
+  "date": "2026-09-18"
+ },
+ "stops/john-logie-baird-sydenham/": {
+  "hash": "a5b1b8a5be49",
+  "date": "2026-09-18"
+ },
+ "stops/lionel-logue-sydenham/": {
+  "hash": "c35978c68856",
+  "date": "2026-09-18"
+ },
+ "stops/manor-house-lee/": {
+  "hash": "40415e8c5cb2",
+  "date": "2026-09-18"
+ },
+ "stops/queen-victoria-memorial-sydenham/": {
+  "hash": "5d1b67f70268",
+  "date": "2026-09-18"
+ },
+ "stops/robert-cocking-lee/": {
+  "hash": "30f65573d837",
+  "date": "2026-09-18"
+ },
+ "stops/sid-vicious-lewisham/": {
+  "hash": "4dbe0956ac85",
+  "date": "2026-09-18"
+ },
+ "stops/doveton-sturdee-charlton/": {
+  "hash": "e7d86c322888",
+  "date": "2026-09-18"
+ },
+ "stops/st-christophers-hospice/": {
+  "hash": "041242077b14",
+  "date": "2026-09-18"
+ },
+ "stops/daniel-kitson-gipsy-hill/": {
+  "hash": "b5fcf8eab0df",
+  "date": "2026-09-18"
+ },
+ "stops/kate-thornton-gipsy-hill/": {
+  "hash": "55e7754c9d12",
+  "date": "2026-09-18"
+ },
+ "stops/krept-and-konan/": {
+  "hash": "c9fbe7d78884",
+  "date": "2026-09-18"
+ },
+ "stops/trevoh-chalobah/": {
+  "hash": "21a985533585",
+  "date": "2026-09-18"
+ },
+ "stops/alan-lancaster/": {
+  "hash": "0a7215e9d80d",
+  "date": "2026-09-18"
+ },
+ "stops/ashley-walters/": {
+  "hash": "20c4c59150e9",
+  "date": "2026-09-18"
+ },
+ "stops/camberwell-old-cemetery/": {
+  "hash": "3a3e4f7316dd",
+  "date": "2026-09-18"
+ },
+ "stops/claire-foy/": {
+  "hash": "08ec3d21c113",
+  "date": "2026-09-18"
+ },
+ "stops/giggs/": {
+  "hash": "4431147735a6",
+  "date": "2026-09-18"
+ },
+ "stops/heinz-s-first-uk-factory/": {
+  "hash": "7ea74f8d1132",
+  "date": "2026-09-18"
+ },
+ "stops/king-krule/": {
+  "hash": "d13eb7072881",
+  "date": "2026-09-18"
+ },
+ "stops/kye-whyte/": {
+  "hash": "d0e998793551",
+  "date": "2026-09-18"
+ },
+ "stops/peckham-arch/": {
+  "hash": "9197aa30d529",
+  "date": "2026-09-18"
+ },
+ "stops/peckham-levels/": {
+  "hash": "7c2ae365c30e",
+  "date": "2026-09-18"
+ },
+ "stops/peckham-manor-house/": {
+  "hash": "8e410dd20f91",
+  "date": "2026-09-18"
+ },
+ "stops/peckham-rye-park-common/": {
+  "hash": "c5e2a247e0d7",
+  "date": "2026-09-18"
+ },
+ "stops/peckhamplex/": {
+  "hash": "e6d044fd3e60",
+  "date": "2026-09-18"
+ },
+ "stops/rye-lane-2023-film/": {
+  "hash": "c79c8a00b9db",
+  "date": "2026-09-18"
+ },
+ "stops/the-ballad-of-peckham-rye/": {
+  "hash": "f673e5b644b7",
+  "date": "2026-09-18"
+ },
+ "stops/the-black-lesbian-and-gay-centre-rainbow-plaque/": {
+  "hash": "675bc17bc72b",
+  "date": "2026-09-18"
+ },
+ "stops/the-dolehouse-squat/": {
+  "hash": "5b82a46d3bfd",
+  "date": "2026-09-18"
+ },
+ "stops/the-grand-surrey-canal-branch-to-peckham/": {
+  "hash": "809727f8d836",
+  "date": "2026-09-18"
+ },
+ "stops/the-north-peckham-estate-rise-decline-and-regeneration/": {
+  "hash": "c75050ed56d3",
+  "date": "2026-09-18"
+ },
+ "stops/the-peckham-fair/": {
+  "hash": "299a2792d6c2",
+  "date": "2026-09-18"
+ },
+ "stops/thomas-tilling-s-omnibus-service/": {
+  "hash": "f1cd83145d06",
+  "date": "2026-09-18"
+ },
+ "stops/blythe-hill-fields/": {
+  "hash": "95d8316ab677",
+  "date": "2026-09-19"
+ },
+ "stops/dawsons-heights/": {
+  "hash": "d262e2fafe33",
+  "date": "2026-09-19"
+ },
+ "stops/taymount-grange/": {
+  "hash": "005d79c5b08f",
+  "date": "2026-09-19"
+ },
+ "stops/horniman-conservatory/": {
+  "hash": "7970438c209f",
+  "date": "2026-09-19"
+ },
+ "stops/ted-christmas/": {
+  "hash": "4361403bf6a9",
+  "date": "2026-09-20"
+ },
+ "stops/the-christmas-houses-perry-vale-acrostic-estate/": {
+  "hash": "229e85e9a0df",
+  "date": "2026-09-20"
+ },
+ "stops/172-172a-172b-old-road/": {
+  "hash": "8ec18aeb584c",
+  "date": "2026-09-20"
+ },
+ "stops/albury-street-doorcases/": {
+  "hash": "f417f82f0d71",
+  "date": "2026-09-20"
+ },
+ "stops/alex-james/": {
+  "hash": "76175bc59216",
+  "date": "2026-09-20"
+ },
+ "stops/alexander-duckham/": {
+  "hash": "5d231fc93155",
+  "date": "2026-09-20"
+ },
+ "stops/alfred-marshall/": {
+  "hash": "3a73267b6fb0",
+  "date": "2026-09-20"
+ },
+ "stops/archbishop-desmond-tutu/": {
+  "hash": "75fad5335c6b",
+  "date": "2026-09-20"
+ },
+ "stops/arthur-rhys-davids/": {
+  "hash": "69f66dc415be",
+  "date": "2026-09-20"
+ },
+ "stops/axel-scheffler/": {
+  "hash": "68403064f3a7",
+  "date": "2026-09-20"
+ },
+ "stops/baron-warner-of-brockley/": {
+  "hash": "efbf5f5b9533",
+  "date": "2026-09-20"
+ },
+ "stops/bernardine-evaristo/": {
+  "hash": "a55bff0a4c70",
+  "date": "2026-09-20"
+ },
+ "stops/bill-wyman/": {
+  "hash": "61688519e474",
+  "date": "2026-09-20"
+ },
+ "stops/blackheath-quaker-meeting-house/": {
+  "hash": "eda41752cc0f",
+  "date": "2026-09-20"
+ },
+ "stops/boone-s-chapel/": {
+  "hash": "a5e596343dba",
+  "date": "2026-09-20"
+ },
+ "stops/brian-molko/": {
+  "hash": "12b713942d2c",
+  "date": "2026-09-20"
+ },
+ "stops/burial-mound-winns-common/": {
+  "hash": "8aec39b0172d",
+  "date": "2026-09-20"
+ },
+ "stops/chiwetel-ejiofor/": {
+  "hash": "380abbc5580b",
+  "date": "2026-09-20"
+ },
+ "stops/chris-tarrant/": {
+  "hash": "42769080b335",
+  "date": "2026-09-20"
+ },
+ "stops/crossness-pumping-station/": {
+  "hash": "0fc54b3ebe51",
+  "date": "2026-09-20"
+ },
+ "stops/dame-cicely-saunders/": {
+  "hash": "472003b1b6ea",
+  "date": "2026-09-20"
+ },
+ "stops/david-haye/": {
+  "hash": "b476d3d60896",
+  "date": "2026-09-20"
+ },
+ "stops/david-lodge/": {
+  "hash": "54ca6a41bcca",
+  "date": "2026-09-20"
+ },
+ "stops/david-rocastle/": {
+  "hash": "b015556e1ca3",
+  "date": "2026-09-20"
+ },
+ "stops/don-letts/": {
+  "hash": "ffd882561bca",
+  "date": "2026-09-20"
+ },
+ "stops/doris-stokes/": {
+  "hash": "16fa05c4bb5d",
+  "date": "2026-09-20"
+ },
+ "stops/dulwich-library/": {
+  "hash": "755399424da3",
+  "date": "2026-09-20"
+ },
+ "stops/elsa-lanchester/": {
+  "hash": "e95c5a2c6a2a",
+  "date": "2026-09-20"
+ },
+ "stops/emily-davison/": {
+  "hash": "a3cf5400caaf",
+  "date": "2026-09-20"
+ },
+ "stops/emma-thompson/": {
+  "hash": "fb424624524a",
+  "date": "2026-09-20"
+ },
+ "stops/florence-welch/": {
+  "hash": "3d972de37646",
+  "date": "2026-09-20"
+ },
+ "stops/gabrielle/": {
+  "hash": "651e9c667f74",
+  "date": "2026-09-20"
+ },
+ "stops/grange-walk-and-the-bermondsey-abbey-gatehouse/": {
+  "hash": "617a18f6fbff",
+  "date": "2026-09-20"
+ },
+ "stops/harriet-harman/": {
+  "hash": "9f3a5417f36c",
+  "date": "2026-09-20"
+ },
+ "stops/harry-price/": {
+  "hash": "97d0bba3b7b4",
+  "date": "2026-09-20"
+ },
+ "stops/ian-wright/": {
+  "hash": "3d83617d2de0",
+  "date": "2026-09-20"
+ },
+ "stops/ignatius-sancho/": {
+  "hash": "a86ba948cc17",
+  "date": "2026-09-20"
+ },
+ "stops/isambard-kingdom-brunel/": {
+  "hash": "3ca162b862d4",
+  "date": "2026-09-20"
+ },
+ "stops/iwan-rheon/": {
+  "hash": "91d76e6bc9a3",
+  "date": "2026-09-20"
+ },
+ "stops/james-callaghan/": {
+  "hash": "ae107f73f10f",
+  "date": "2026-09-20"
+ },
+ "stops/james-robertson-justice/": {
+  "hash": "5ebba09891e0",
+  "date": "2026-09-20"
+ },
+ "stops/john-galliano/": {
+  "hash": "046a884ebd2e",
+  "date": "2026-09-20"
+ },
+ "stops/john-harvard/": {
+  "hash": "dda69258761a",
+  "date": "2026-09-20"
+ },
+ "stops/jools-holland/": {
+  "hash": "65b6883e7548",
+  "date": "2026-09-20"
+ },
+ "stops/jude-law/": {
+  "hash": "2c6e6c473bf2",
+  "date": "2026-09-20"
+ },
+ "stops/kae-tempest/": {
+  "hash": "c2cc91009092",
+  "date": "2026-09-20"
+ },
+ "stops/king-henry-viii/": {
+  "hash": "9bfe060f6e35",
+  "date": "2026-09-20"
+ },
+ "stops/laila-morse/": {
+  "hash": "7d48f57076ec",
+  "date": "2026-09-20"
+ },
+ "stops/lewisham-fire-station/": {
+  "hash": "06d873ed917b",
+  "date": "2026-09-20"
+ },
+ "stops/lionel-jeffries/": {
+  "hash": "9ffc59f64728",
+  "date": "2026-09-20"
+ },
+ "stops/malcolm-hardee/": {
+  "hash": "9f691a0482db",
+  "date": "2026-09-20"
+ },
+ "stops/marc-isambard-brunel/": {
+  "hash": "73b56e1ffa3e",
+  "date": "2026-09-20"
+ },
+ "stops/martin-mcdonagh/": {
+  "hash": "03942ffd50e3",
+  "date": "2026-09-20"
+ },
+ "stops/maurice-wilkins/": {
+  "hash": "920390f6d897",
+  "date": "2026-09-20"
+ },
+ "stops/max-wall/": {
+  "hash": "edea6dde373e",
+  "date": "2026-09-20"
+ },
+ "stops/maxi-priest/": {
+  "hash": "804531526432",
+  "date": "2026-09-20"
+ },
+ "stops/mica-paris/": {
+  "hash": "c48e7d9ebcbf",
+  "date": "2026-09-20"
+ },
+ "stops/mitch-mitchell/": {
+  "hash": "3bb73810a3eb",
+  "date": "2026-09-20"
+ },
+ "stops/montague-john-druitt/": {
+  "hash": "a4a6dfd2b8a4",
+  "date": "2026-09-20"
+ },
+ "stops/mother-mary-potter/": {
+  "hash": "c637db66ccdd",
+  "date": "2026-09-20"
+ },
+ "stops/natasha-and-daniel-bedingfield/": {
+  "hash": "e7a67590bf5d",
+  "date": "2026-09-20"
+ },
+ "stops/novelist/": {
+  "hash": "3187925f37f7",
+  "date": "2026-09-20"
+ },
+ "stops/philip-massinger/": {
+  "hash": "281b0e474a78",
+  "date": "2026-09-20"
+ },
+ "stops/richard-ayoade/": {
+  "hash": "af1fa5601ce9",
+  "date": "2026-09-20"
+ },
+ "stops/robert-recorde/": {
+  "hash": "3489f7801bd7",
+  "date": "2026-09-20"
+ },
+ "stops/shaun-wright-phillips/": {
+  "hash": "e08c215dd19d",
+  "date": "2026-09-20"
+ },
+ "stops/shrewsbury-barrow-shooter-s-hill/": {
+  "hash": "e4815046c421",
+  "date": "2026-09-20"
+ },
+ "stops/siouxsie-sioux/": {
+  "hash": "6baa723afd0a",
+  "date": "2026-09-20"
+ },
+ "stops/sir-daniel-day-lewis/": {
+  "hash": "b6e6050e5c9e",
+  "date": "2026-09-20"
+ },
+ "stops/sir-kenneth-branagh/": {
+  "hash": "c7b34753f6c4",
+  "date": "2026-09-20"
+ },
+ "stops/sir-nicholas-serota/": {
+  "hash": "620196a98af0",
+  "date": "2026-09-20"
+ },
+ "stops/sir-richard-branson/": {
+  "hash": "c8ee88fce9d1",
+  "date": "2026-09-20"
+ },
+ "stops/stone-house/": {
+  "hash": "31219f35bb7e",
+  "date": "2026-09-20"
+ },
+ "stops/sybil-phoenix/": {
+  "hash": "e6a3bf173d29",
+  "date": "2026-09-20"
+ },
+ "stops/terry-jones/": {
+  "hash": "97fe820f43ae",
+  "date": "2026-09-20"
+ },
+ "stops/the-cator-estate/": {
+  "hash": "7202e8dc025c",
+  "date": "2026-09-20"
+ },
+ "stops/the-fan-museum/": {
+  "hash": "92481662c079",
+  "date": "2026-09-20"
+ },
+ "stops/the-ha-ha-ha-ha-road/": {
+  "hash": "cf68e7095e83",
+  "date": "2026-09-20"
+ },
+ "stops/the-john-penn-and-widow-smith-almshouses/": {
+  "hash": "60f92827bcdb",
+  "date": "2026-09-20"
+ },
+ "stops/the-king-s-head-inn/": {
+  "hash": "69488161282b",
+  "date": "2026-09-20"
+ },
+ "stops/the-master-shipwright-s-house/": {
+  "hash": "5ac138369768",
+  "date": "2026-09-20"
+ },
+ "stops/the-roman-riverboat/": {
+  "hash": "6168d74b8bb7",
+  "date": "2026-09-20"
+ },
+ "stops/the-romano-celtic-temple-greenwich-park/": {
+  "hash": "01e7a50e21f8",
+  "date": "2026-09-20"
+ },
+ "stops/thomas-tallis/": {
+  "hash": "9e65b24ca634",
+  "date": "2026-09-20"
+ },
+ "stops/tim-roth/": {
+  "hash": "6ad2581ddf1f",
+  "date": "2026-09-20"
+ },
+ "stops/tomb-of-jane-mary-clouston/": {
+  "hash": "bd1711085b87",
+  "date": "2026-09-20"
+ },
+ "stops/tommy-steele/": {
+  "hash": "b7cad358b044",
+  "date": "2026-09-20"
+ },
+ "stops/vanessa-redgrave/": {
+  "hash": "79ab50dd9bc6",
+  "date": "2026-09-20"
+ },
+ "stops/woolwich-old-town-hall/": {
+  "hash": "359f5fc8259b",
+  "date": "2026-09-20"
+ },
+ "stops/woolwich-town-hall/": {
+  "hash": "566ca5b55365",
+  "date": "2026-09-20"
+ },
+ "stops/the-golden-lion/": {
+  "hash": "a30f6c9d9dde",
+  "date": "2026-09-21"
+ },
+ "stops/delroy-grant-the-night-stalker/": {
+  "hash": "442e5ef6f3e6",
+  "date": "2026-09-21"
+ },
+ "stops/operation-countryman/": {
+  "hash": "9606e8c37738",
+  "date": "2026-09-21"
+ },
+ "stops/the-murder-of-lee-rigby/": {
+  "hash": "cb3866913990",
+  "date": "2026-09-21"
+ },
+ "stops/charlton-assembly-rooms/": {
+  "hash": "eb95bd39f9cf",
+  "date": "2026-09-27"
+ },
+ "stops/lewisham-town-hall/": {
+  "hash": "062c26817db4",
+  "date": "2026-09-27"
+ },
+ "stops/meridian-west/": {
+  "hash": "34535ec2722a",
+  "date": "2026-09-27"
+ },
+ "stops/nelson-house/": {
+  "hash": "c36e7030edfd",
+  "date": "2026-09-27"
+ },
+ "stops/six-pillars-house/": {
+  "hash": "d3b726b1e154",
+  "date": "2026-09-27"
+ },
+ "stops/blue-story-2019-film/": {
+  "hash": "aaf35358a316",
+  "date": "2026-11-04"
+ },
+ "stops/supacell-netflix-series/": {
+  "hash": "040ee090a7a6",
+  "date": "2026-11-04"
+ },
+ "stops/the-old-royal-naval-college-on-screen/": {
+  "hash": "029f5eb83de6",
+  "date": "2026-11-04"
+ },
+ "stops/the-royal-arsenal-and-woolwich-on-screen/": {
+  "hash": "a3b98a90b9f3",
+  "date": "2026-11-04"
+ },
+ "stops/we-the-ragamuffin-1992-film/": {
+  "hash": "c22950e033ab",
+  "date": "2026-11-04"
+ },
+ "stops/fight-club-mural/": {
+  "hash": "9930552666cf",
+  "date": "2026-11-11"
+ },
+ "stops/girl-at-a-window-mural/": {
+  "hash": "6f3a8a5888c5",
+  "date": "2026-11-11"
+ },
+ "stops/hello-and-goodbye-mural/": {
+  "hash": "2b9e97f9e162",
+  "date": "2026-11-11"
+ },
+ "stops/his-and-hers-deptford/": {
+  "hash": "b4d332a1e000",
+  "date": "2026-11-11"
+ },
+ "stops/thierry-noir-dulwich-park/": {
+  "hash": "7dbc575e3bcc",
+  "date": "2026-11-11"
+ },
+ "stops/lady-digby-mural/": {
+  "hash": "055c76cc1bb6",
+  "date": "2026-11-11"
+ },
+ "stops/new-world-revolution-mural/": {
+  "hash": "f5f61efe6cd2",
+  "date": "2026-11-11"
+ },
+ "stops/arments-pie-and-mash/": {
+  "hash": "e3bdef2c89b1",
+  "date": "2026-11-11"
+ },
+ "stops/babur/": {
+  "hash": "121a72c77a44",
+  "date": "2026-11-11"
+ },
+ "stops/brockleys-rock/": {
+  "hash": "3be6f0b0ab63",
+  "date": "2026-11-11"
+ },
+ "stops/goddards-greenwich/": {
+  "hash": "0cf8bb7dee27",
+  "date": "2026-11-11"
+ },
+ "stops/le-pont-de-la-tour/": {
+  "hash": "37f3dfa2e0ba",
+  "date": "2026-11-11"
+ },
+ "stops/oma-borough-market/": {
+  "hash": "a7726d4bde1d",
+  "date": "2026-11-11"
+ },
+ "stops/restaurant-story/": {
+  "hash": "eafdbf754c06",
+  "date": "2026-11-11"
+ },
+ "stops/sollip/": {
+  "hash": "76474c4a26c7",
+  "date": "2026-11-11"
+ },
+ "stops/kerfield-arms/": {
+  "hash": "1c3abded002e",
+  "date": "2026-11-11"
+ },
+ "stops/trivet/": {
+  "hash": "2c16e2d77d27",
+  "date": "2026-11-11"
+ },
+ "stops/alan-bush/": {
+  "hash": "b32ac242f16c",
+  "date": "2026-11-13"
+ },
+ "stops/alison-neilans/": {
+  "hash": "5f1afe207496",
+  "date": "2026-11-13"
+ },
+ "stops/amanda-mealing/": {
+  "hash": "ada8f9bee3b7",
+  "date": "2026-11-13"
+ },
+ "stops/anthony-gross/": {
+  "hash": "fa28b45e7be7",
+  "date": "2026-11-13"
+ },
+ "stops/catherine-amy-dawson-scott/": {
+  "hash": "522f49150d0e",
+  "date": "2026-11-13"
+ },
+ "stops/chris-eubank/": {
+  "hash": "d665c57bb173",
+  "date": "2026-11-13"
+ },
+ "stops/daisy-haggard/": {
+  "hash": "6db7255dc75c",
+  "date": "2026-11-13"
+ },
+ "stops/frank-thornton/": {
+  "hash": "c2dda2f2a00e",
+  "date": "2026-11-13"
+ },
+ "stops/grace-wales-bonner/": {
+  "hash": "b15810fcc612",
+  "date": "2026-11-13"
+ },
+ "stops/guy-stevens/": {
+  "hash": "91a2d9b26e35",
+  "date": "2026-11-13"
+ },
+ "stops/john-coghlan/": {
+  "hash": "54764e978108",
+  "date": "2026-11-13"
+ },
+ "stops/john-middleton-murry/": {
+  "hash": "fc0058a759b4",
+  "date": "2026-11-13"
+ },
+ "stops/lisa-vanderpump/": {
+  "hash": "f78302d264bd",
+  "date": "2026-11-13"
+ },
+ "stops/mavis-batey/": {
+  "hash": "0678eb0d91ad",
+  "date": "2026-11-13"
+ },
+ "stops/peter-cushing/": {
+  "hash": "a8b70c3ff02a",
+  "date": "2026-11-13"
+ },
+ "stops/rafe-spall/": {
+  "hash": "7f9729d2ae41",
+  "date": "2026-11-13"
+ },
+ "stops/rob-key/": {
+  "hash": "a260b4f77c00",
+  "date": "2026-11-13"
+ },
+ "stops/samuel-silkin/": {
+  "hash": "b9c67c7c6c88",
+  "date": "2026-11-13"
+ },
+ "stops/norman-reid/": {
+  "hash": "96dc35de1d58",
+  "date": "2026-11-13"
+ },
+ "stops/the-concrete-house/": {
+  "hash": "6685817a00e1",
+  "date": "2026-11-13"
+ },
+ "stops/all-saints-west-dulwich/": {
+  "hash": "73662eed705c",
+  "date": "2026-11-13"
+ },
+ "stops/belair-house/": {
+  "hash": "8955feb0a0a1",
+  "date": "2026-11-13"
+ },
+ "stops/bell-house-dulwich/": {
+  "hash": "875a36e3d1d2",
+  "date": "2026-11-13"
+ },
+ "stops/dulwich-college-new-college/": {
+  "hash": "c3c0f1454f2b",
+  "date": "2026-11-13"
+ },
+ "stops/dulwich-park/": {
+  "hash": "2b0ccbb6c4da",
+  "date": "2026-11-13"
+ },
+ "stops/dulwich-public-baths/": {
+  "hash": "3096131c2def",
+  "date": "2026-11-13"
+ },
+ "stops/david-greig-lordship-lane/": {
+  "hash": "ffde193eaad1",
+  "date": "2026-11-13"
+ },
+ "stops/kingswood-house/": {
+  "hash": "143df276cc38",
+  "date": "2026-11-13"
+ },
+ "stops/dulwich-old-grammar-school/": {
+  "hash": "e348dd5bafe1",
+  "date": "2026-11-13"
+ },
+ "stops/southwark-military-hospital-memorial/": {
+  "hash": "ccdac316f4c9",
+  "date": "2026-11-13"
+ },
+ "stops/st-john-goose-green/": {
+  "hash": "c953c10f3f37",
+  "date": "2026-11-13"
+ },
+ "stops/st-peters-lordship-lane/": {
+  "hash": "4c120cb66429",
+  "date": "2026-11-13"
+ },
+ "stops/st-stephens-south-dulwich/": {
+  "hash": "a6b93007277a",
+  "date": "2026-11-13"
+ },
+ "stops/dulwich-lock-up-stone/": {
+  "hash": "b51895613001",
+  "date": "2026-11-13"
+ },
+ "stops/all-saints-blackheath/": {
+  "hash": "1a7956718e56",
+  "date": "2026-11-13"
+ },
+ "stops/greenwich-park-anglo-saxon-cemetery/": {
+  "hash": "6efd9653aa1c",
+  "date": "2026-11-13"
+ },
+ "stops/brockwell-hall/": {
+  "hash": "b7341c1cee83",
+  "date": "2026-11-13"
+ },
+ "stops/carnegie-library-herne-hill/": {
+  "hash": "de715088b404",
+  "date": "2026-11-13"
+ },
+ "stops/caroline-gardens/": {
+  "hash": "2847e954aacf",
+  "date": "2026-11-13"
+ },
+ "stops/crystal-palace-sports-centre/": {
+  "hash": "de8a7182e3f8",
+  "date": "2026-11-13"
+ },
+ "stops/deptford-pumping-station/": {
+  "hash": "da3dafd759e6",
+  "date": "2026-11-13"
+ },
+ "stops/driscoll-house/": {
+  "hash": "2c4d851e9f58",
+  "date": "2026-11-13"
+ },
+ "stops/eltham-conduit-head/": {
+  "hash": "5882d327ca7e",
+  "date": "2026-11-13"
+ },
+ "stops/eltham-house-orangery/": {
+  "hash": "e6cf81f40cc1",
+  "date": "2026-11-13"
+ },
+ "stops/enderbys-wharf-cable-hauler/": {
+  "hash": "01db7939ca12",
+  "date": "2026-11-13"
+ },
+ "stops/faesten-dic/": {
+  "hash": "2566eb6dbb3e",
+  "date": "2026-11-13"
+ },
+ "stops/granada-woolwich/": {
+  "hash": "765bc006d946",
+  "date": "2026-11-13"
+ },
+ "stops/greenwich-town-hall/": {
+  "hash": "a3a6fb728d13",
+  "date": "2026-11-13"
+ },
+ "stops/penge-gorilla/": {
+  "hash": "34a304ab00cf",
+  "date": "2026-11-13"
+ },
+ "stops/hays-galleria/": {
+  "hash": "a3561ebd85b7",
+  "date": "2026-11-13"
+ },
+ "stops/hoptons-almshouses/": {
+  "hash": "69359c9d1871",
+  "date": "2026-11-13"
+ },
+ "stops/kirkaldy-testing-works/": {
+  "hash": "8576997758fc",
+  "date": "2026-11-13"
+ },
+ "stops/laurie-grove-baths/": {
+  "hash": "66db16a8c2e7",
+  "date": "2026-11-13"
+ },
+ "stops/maritime-greenwich/": {
+  "hash": "986278295d56",
+  "date": "2026-11-13"
+ },
+ "stops/myatts-fields/": {
+  "hash": "3f424f2209e2",
+  "date": "2026-11-13"
+ },
+ "stops/neckinger-mills/": {
+  "hash": "f82d3b9d5606",
+  "date": "2026-11-13"
+ },
+ "stops/cuming-museum/": {
+  "hash": "b7cce1d2e287",
+  "date": "2026-11-13"
+ },
+ "stops/ruskin-park/": {
+  "hash": "f2db8f3276bf",
+  "date": "2026-11-13"
+ },
+ "stops/southwark-park/": {
+  "hash": "aaebdac94f9d",
+  "date": "2026-11-13"
+ },
+ "stops/st-alfege-greenwich/": {
+  "hash": "da3d9630c5f8",
+  "date": "2026-11-13"
+ },
+ "stops/st-bartholomews-sydenham/": {
+  "hash": "cc5a9edfdb57",
+  "date": "2026-11-13"
+ },
+ "stops/st-george-the-martyr/": {
+  "hash": "34e940c173cb",
+  "date": "2026-11-13"
+ },
+ "stops/st-georges-circus-obelisk/": {
+  "hash": "0497bb0eee30",
+  "date": "2026-11-13"
+ },
+ "stops/st-james-bermondsey/": {
+  "hash": "035b49c4632a",
+  "date": "2026-11-13"
+ },
+ "stops/st-lukes-charlton/": {
+  "hash": "ab5467c04cbf",
+  "date": "2026-11-13"
+ },
+ "stops/st-mary-magdalene-woolwich/": {
+  "hash": "802f84ee1ae2",
+  "date": "2026-11-13"
+ },
+ "stops/st-marys-lewisham/": {
+  "hash": "1d98403740e2",
+  "date": "2026-11-13"
+ },
+ "stops/st-marys-rotherhithe/": {
+  "hash": "834fd7cf9fb8",
+  "date": "2026-11-13"
+ },
+ "stops/st-nicholas-deptford/": {
+  "hash": "b7715b9e60f6",
+  "date": "2026-11-13"
+ },
+ "stops/st-olaf-house/": {
+  "hash": "d6f0e506f8ec",
+  "date": "2026-11-13"
+ },
+ "stops/st-pauls-herne-hill/": {
+  "hash": "1e54f2ed23a9",
+  "date": "2026-11-13"
+ },
+ "stops/king-alfred-statue/": {
+  "hash": "04ddd4f23b12",
+  "date": "2026-11-13"
+ },
+ "stops/brockley-school-murals/": {
+  "hash": "68caa0dc6f98",
+  "date": "2026-11-13"
+ },
+ "stops/hop-exchange/": {
+  "hash": "89113bfa776b",
+  "date": "2026-11-13"
+ },
+ "stops/maudsley-hospital/": {
+  "hash": "0bb943a8cffa",
+  "date": "2026-11-13"
+ },
+ "stops/tower-bridge/": {
+  "hash": "fd837ec16b2c",
+  "date": "2026-11-13"
+ },
+ "stops/tudor-naval-storehouse/": {
+  "hash": "eef9d488dfad",
+  "date": "2026-11-13"
+ },
+ "stops/vale-mascal-bath-house/": {
+  "hash": "ab34e77e5b94",
+  "date": "2026-11-13"
+ },
+ "stops/watermen-almshouses-penge/": {
+  "hash": "3250ce5e5bb0",
+  "date": "2026-11-13"
+ },
+ "stops/the-woodlands-charlton/": {
+  "hash": "7dcc2ff74cd6",
+  "date": "2026-11-13"
+ },
+ "stops/denmark-hill-station/": {
+  "hash": "88bb1d1acd51",
+  "date": "2026-11-17"
+ },
+ "stops/zodiac-court-peep-show/": {
+  "hash": "bd3926a53c83",
+  "date": "2026-11-21"
+ },
+ "stops/blackheath-fc-rectory-field/": {
+  "hash": "6442985e6cdd",
+  "date": "2026-11-22"
+ },
+ "stops/joseph-paxton-bust/": {
+  "hash": "5e92d2c1e3c4",
+  "date": "2026-11-22"
+ },
+ "stops/champion-hill/": {
+  "hash": "32921cee744e",
+  "date": "2026-11-22"
+ },
+ "stops/crystal-palace-fc-at-the-palace/": {
+  "hash": "b90bb3c210be",
+  "date": "2026-11-22"
+ },
+ "stops/manor-ground-plumstead/": {
+  "hash": "fb3d49be776c",
+  "date": "2026-11-22"
+ },
+ "stops/pickles-world-cup/": {
+  "hash": "d76e28ad4ba4",
+  "date": "2026-11-22"
+ },
+ "stops/selhurst-park/": {
+  "hash": "cadb4ac65181",
+  "date": "2026-11-22"
+ },
+ "stops/the-den/": {
+  "hash": "bf10b47d5bfb",
+  "date": "2026-11-22"
+ },
+ "stops/the-old-den/": {
+  "hash": "e00c97ca6a87",
+  "date": "2026-11-22"
+ },
+ "stops/the-valley/": {
+  "hash": "91e76cbffc3d",
+  "date": "2026-11-22"
+ },
+ "stops/brunel-water-towers/": {
+  "hash": "f4605fa1fb4e",
+  "date": "2026-11-22"
+ },
+ "stops/crystal-palace-bowl/": {
+  "hash": "9b6680a07b42",
+  "date": "2026-11-22"
+ },
+ "stops/crystal-palace-maze/": {
+  "hash": "283e727e35f3",
+  "date": "2026-11-22"
+ },
+ "stops/crystal-palace-circuit/": {
+  "hash": "966a34cb6631",
+  "date": "2026-11-22"
+ },
+ "stops/crystal-palace-museum/": {
+  "hash": "b9b14311558b",
+  "date": "2026-11-22"
+ },
+ "stops/crystal-palace-pneumatic-railway/": {
+  "hash": "9bb3dcf6b272",
+  "date": "2026-11-22"
+ },
+ "stops/anerley-town-hall/": {
+  "hash": "fc5ac2892ec2",
+  "date": "2026-11-22"
+ },
+ "stops/beltwood-house/": {
+  "hash": "189072ad5c54",
+  "date": "2026-11-22"
+ },
+ "stops/crystal-palace-station/": {
+  "hash": "997e1a3d5736",
+  "date": "2026-11-22"
+ },
+ "stops/everyman-crystal-palace/": {
+  "hash": "487695ac2faf",
+  "date": "2026-11-22"
+ },
+ "stops/foresters-hall-westow-street/": {
+  "hash": "13d98bd93834",
+  "date": "2026-11-22"
+ },
+ "stops/kennedy-shop-westow-hill/": {
+  "hash": "845f77e679b8",
+  "date": "2026-11-22"
+ },
+ "stops/sydenham-lecture-hall/": {
+  "hash": "b18aad08b38f",
+  "date": "2026-11-22"
+ },
+ "stops/greek-orthodox-church-westow-street/": {
+  "hash": "02455bc077d6",
+  "date": "2026-11-22"
+ },
+ "stops/lammas-green/": {
+  "hash": "1084006a4ec0",
+  "date": "2026-11-22"
+ },
+ "stops/queens-hotel-upper-norwood/": {
+  "hash": "88add6376195",
+  "date": "2026-11-22"
+ },
+ "stops/rockhills-gate-piers/": {
+  "hash": "8a531f23dd0e",
+  "date": "2026-11-22"
+ },
+ "stops/royal-naval-asylum-penge/": {
+  "hash": "fd6bd15dc5eb",
+  "date": "2026-11-22"
+ },
+ "stops/st-john-the-evangelist-upper-norwood/": {
+  "hash": "87249cb17442",
+  "date": "2026-11-22"
+ },
+ "stops/alma-crystal-palace/": {
+  "hash": "81c1ed050c0b",
+  "date": "2026-11-22"
+ },
+ "stops/royal-albert-upper-norwood/": {
+  "hash": "3e56210d5045",
+  "date": "2026-11-22"
+ },
+ "stops/white-hart-upper-norwood/": {
+  "hash": "e171aa5bf0cf",
+  "date": "2026-11-22"
+ },
+ "stops/upper-norwood-library/": {
+  "hash": "7f305facf2e7",
+  "date": "2026-11-22"
+ },
+ "stops/westow-house/": {
+  "hash": "9ae97d199813",
+  "date": "2026-11-22"
+ },
+ "stops/rnvr-trophy-memorial/": {
+  "hash": "912325a2bad7",
+  "date": "2026-11-22"
+ },
+ "stops/61st-battery-boer-war-memorial/": {
+  "hash": "49a44771bee7",
+  "date": "2026-11-22"
+ },
+ "stops/addington-square/": {
+  "hash": "140b678964fe",
+  "date": "2026-11-22"
+ },
+ "stops/albion-mills/": {
+  "hash": "5fc17b5c60fc",
+  "date": "2026-11-22"
+ },
+ "stops/anchor-brewhouse/": {
+  "hash": "352716244a5f",
+  "date": "2026-11-22"
+ },
+ "stops/angerstein-wharf/": {
+  "hash": "8d27b0a5993d",
+  "date": "2026-11-22"
+ },
+ "stops/aylesbury-estate/": {
+  "hash": "cc2891094a93",
+  "date": "2026-11-22"
+ },
+ "stops/bermondsey-market/": {
+  "hash": "917908475f9a",
+  "date": "2026-11-22"
+ },
+ "stops/borough-welsh-chapel/": {
+  "hash": "dc91578658e2",
+  "date": "2026-11-22"
+ },
+ "stops/brandon-estate/": {
+  "hash": "fb477a09239b",
+  "date": "2026-11-22"
+ },
+ "stops/bricklayers-arms/": {
+  "hash": "7e948b1cc370",
+  "date": "2026-11-22"
+ },
+ "stops/bridge-theatre/": {
+  "hash": "15f0dd433d26",
+  "date": "2026-11-22"
+ },
+ "stops/browning-hall-walworth/": {
+  "hash": "2dc2f2c67391",
+  "date": "2026-11-22"
+ },
+ "stops/camberwell-grove/": {
+  "hash": "cacd30735eef",
+  "date": "2026-11-22"
+ },
+ "stops/charlton-cemetery/": {
+  "hash": "bf32e0886914",
+  "date": "2026-11-22"
+ },
+ "stops/charlton-lido/": {
+  "hash": "6d593a166753",
+  "date": "2026-11-22"
+ },
+ "stops/christ-church-southwark/": {
+  "hash": "4c8057bdf9a4",
+  "date": "2026-11-22"
+ },
+ "stops/christs-chapel-dulwich/": {
+  "hash": "d0d4a2768207",
+  "date": "2026-11-22"
+ },
+ "stops/church-of-the-ascension-blackheath/": {
+  "hash": "f144d3aa65aa",
+  "date": "2026-11-22"
+ },
+ "stops/cliefden-house-eltham/": {
+  "hash": "6f0913928559",
+  "date": "2026-11-22"
+ },
+ "stops/colonnade-house-blackheath/": {
+  "hash": "5d7722bc4442",
+  "date": "2026-11-22"
+ },
+ "stops/coronet-cinema-eltham/": {
+  "hash": "ce921aaaa7a0",
+  "date": "2026-11-22"
+ },
+ "stops/county-hall/": {
+  "hash": "1c348fcf765d",
+  "date": "2026-11-22"
+ },
+ "stops/dulwich-old-college-war-memorial/": {
+  "hash": "3bd5635cbf06",
+  "date": "2026-11-22"
+ },
+ "stops/east-street-market/": {
+  "hash": "447fa85687b5",
+  "date": "2026-11-22"
+ },
+ "stops/fashion-and-textile-museum/": {
+  "hash": "cf0812629334",
+  "date": "2026-11-22"
+ },
+ "stops/foreign-cattle-market/": {
+  "hash": "1c96da0ff6ff",
+  "date": "2026-11-22"
+ },
+ "stops/forster-memorial-park/": {
+  "hash": "5b6298d08d4c",
+  "date": "2026-11-22"
+ },
+ "stops/greek-necropolis-west-norwood/": {
+  "hash": "efb42ec68dc7",
+  "date": "2026-11-22"
+ },
+ "stops/greenland-dock/": {
+  "hash": "6d1216be66f7",
+  "date": "2026-11-22"
+ },
+ "stops/greenwich-cemetery/": {
+  "hash": "5dc6fa46f129",
+  "date": "2026-11-22"
+ },
+ "stops/greenwich-theatre/": {
+  "hash": "35f6b0f1a8f1",
+  "date": "2026-11-22"
+ },
+ "stops/grove-park-cemetery/": {
+  "hash": "6e0336c339f7",
+  "date": "2026-11-22"
+ },
+ "stops/hither-green-cemetery/": {
+  "hash": "b1b40ab20d1d",
+  "date": "2026-11-22"
+ },
+ "stops/holy-innocents-south-norwood/": {
+  "hash": "b3bfd539c986",
+  "date": "2026-11-22"
+ },
+ "stops/holy-trinity-eltham/": {
+  "hash": "e8eb1c2c4412",
+  "date": "2026-11-22"
+ },
+ "stops/ladywell-fields/": {
+  "hash": "c6e51eaf932b",
+  "date": "2026-11-22"
+ },
+ "stops/lambeth-palace/": {
+  "hash": "6fa20ba322a4",
+  "date": "2026-11-22"
+ },
+ "stops/livesey-hall-war-memorial/": {
+  "hash": "09c389e559b0",
+  "date": "2026-11-22"
+ },
+ "stops/lorrimore-square/": {
+  "hash": "ddf9912fdfb0",
+  "date": "2026-11-22"
+ },
+ "stops/henry-tate-mausoleum/": {
+  "hash": "2f061bcf12f9",
+  "date": "2026-11-22"
+ },
+ "stops/menier-chocolate-factory/": {
+  "hash": "a5f1e6ab16f5",
+  "date": "2026-11-22"
+ },
+ "stops/millennium-dome/": {
+  "hash": "d58508592a89",
+  "date": "2026-11-22"
+ },
+ "stops/minet-library/": {
+  "hash": "8bc4665e790a",
+  "date": "2026-11-22"
+ },
+ "stops/national-theatre/": {
+  "hash": "2e35a40a519a",
+  "date": "2026-11-22"
+ },
+ "stops/goldsmiths-tavern/": {
+  "hash": "1ab32b56b602",
+  "date": "2026-11-22"
+ },
+ "stops/new-cross-inn/": {
+  "hash": "5a4de0c9d30a",
+  "date": "2026-11-22"
+ },
+ "stops/our-lady-of-grace-charlton/": {
+  "hash": "80fed1f2d18e",
+  "date": "2026-11-22"
+ },
+ "stops/oxo-tower/": {
+  "hash": "b0233d821be2",
+  "date": "2026-11-22"
+ },
+ "stops/pullens-buildings/": {
+  "hash": "b78c9d4041f4",
+  "date": "2026-11-22"
+ },
+ "stops/repository-woods/": {
+  "hash": "055944f758cf",
+  "date": "2026-11-22"
+ },
+ "stops/royal-festival-hall/": {
+  "hash": "2317afe61e0d",
+  "date": "2026-11-22"
+ },
+ "stops/sir-john-call-monument/": {
+  "hash": "97184fc6cc4f",
+  "date": "2026-11-22"
+ },
+ "stops/south-bank-lion/": {
+  "hash": "c86e220a371c",
+  "date": "2026-11-22"
+ },
+ "stops/south-london-theatre/": {
+  "hash": "00c5faf5d7dc",
+  "date": "2026-11-22"
+ },
+ "stops/south-norwood-library/": {
+  "hash": "11923a57ff66",
+  "date": "2026-11-22"
+ },
+ "stops/st-andrews-catford/": {
+  "hash": "c8d8dfa2e81e",
+  "date": "2026-11-22"
+ },
+ "stops/st-augustine-bermondsey/": {
+  "hash": "4dd5c7f23f22",
+  "date": "2026-11-22"
+ },
+ "stops/st-john-the-baptist-eltham/": {
+  "hash": "065d178ffc98",
+  "date": "2026-11-22"
+ },
+ "stops/st-lukes-west-norwood/": {
+  "hash": "00dca3c6e281",
+  "date": "2026-11-22"
+ },
+ "stops/st-marys-vicarage-lewisham/": {
+  "hash": "594246be45eb",
+  "date": "2026-11-22"
+ },
+ "stops/st-nicholas-plumstead/": {
+  "hash": "471026fed303",
+  "date": "2026-11-22"
+ },
+ "stops/standard-reservoir-conduit-house/": {
+  "hash": "9a892997ef67",
+  "date": "2026-11-22"
+ },
+ "stops/walter-raleigh-statue/": {
+  "hash": "eee0e8076bc6",
+  "date": "2026-11-22"
+ },
+ "stops/albany-deptford/": {
+  "hash": "6088aa73d3ee",
+  "date": "2026-11-22"
+ },
+ "stops/anchor-tap-bermondsey/": {
+  "hash": "772ce935dbbd",
+  "date": "2026-11-22"
+ },
+ "stops/asylum-tavern-peckham/": {
+  "hash": "923c3a0bcb9c",
+  "date": "2026-11-22"
+ },
+ "stops/beehive-new-eltham/": {
+  "hash": "f6823826d24f",
+  "date": "2026-11-22"
+ },
+ "stops/blacksmiths-arms-rotherhithe/": {
+  "hash": "3840e0c02b5d",
+  "date": "2026-11-22"
+ },
+ "stops/boot-and-flogger-borough/": {
+  "hash": "9182d2b3105d",
+  "date": "2026-11-22"
+ },
+ "stops/british-oak-kidbrooke/": {
+  "hash": "4a52fd152f52",
+  "date": "2026-11-22"
+ },
+ "stops/brunel-rotherhithe/": {
+  "hash": "27414f005bec",
+  "date": "2026-11-22"
+ },
+ "stops/chandos-honor-oak/": {
+  "hash": "3c28cc801225",
+  "date": "2026-11-22"
+ },
+ "stops/commercial-herne-hill/": {
+  "hash": "3fc03f16e98f",
+  "date": "2026-11-22"
+ },
+ "stops/dacre-arms-lee/": {
+  "hash": "2e0a87e118f4",
+  "date": "2026-11-22"
+ },
+ "stops/farmhouse-new-eltham/": {
+  "hash": "e9f53dc988ca",
+  "date": "2026-11-22"
+ },
+ "stops/george-tower-bridge-road/": {
+  "hash": "13e3bc184e27",
+  "date": "2026-11-22"
+ },
+ "stops/good-intent-walworth/": {
+  "hash": "ae7a2601b064",
+  "date": "2026-11-22"
+ },
+ "stops/great-exhibition-east-dulwich/": {
+  "hash": "599adde5ea40",
+  "date": "2026-11-22"
+ },
+ "stops/greyhound-peckham/": {
+  "hash": "b659d6c5a16a",
+  "date": "2026-11-22"
+ },
+ "stops/joiners-camberwell/": {
+  "hash": "2610cfa9f607",
+  "date": "2026-11-22"
+ },
+ "stops/kings-arms-roupell-street/": {
+  "hash": "34aef715ff3f",
+  "date": "2026-11-22"
+ },
+ "stops/lord-clyde-borough/": {
+  "hash": "7f8ee2cdd864",
+  "date": "2026-11-22"
+ },
+ "stops/lord-palmerston-east-dulwich/": {
+  "hash": "745ed3f86588",
+  "date": "2026-11-22"
+ },
+ "stops/man-of-kent-nunhead/": {
+  "hash": "c7e178f44cab",
+  "date": "2026-11-22"
+ },
+ "stops/manor-house-crooms-hill/": {
+  "hash": "fe1e400027a0",
+  "date": "2026-11-22"
+ },
+ "stops/marquis-of-granby-new-cross/": {
+  "hash": "23bab2fea41a",
+  "date": "2026-11-22"
+ },
+ "stops/old-justice-bermondsey/": {
+  "hash": "363a92771066",
+  "date": "2026-11-22"
+ },
+ "stops/old-mill-plumstead-common/": {
+  "hash": "cb6960ce2b90",
+  "date": "2026-11-22"
+ },
+ "stops/old-vic/": {
+  "hash": "d556ab76f879",
+  "date": "2026-11-22"
+ },
+ "stops/plume-of-feathers-greenwich/": {
+  "hash": "e2ae8486d8e4",
+  "date": "2026-11-22"
+ },
+ "stops/princess-of-wales-blackheath/": {
+  "hash": "0a3fd4e996b6",
+  "date": "2026-11-22"
+ },
+ "stops/queen-elizabeth-walworth/": {
+  "hash": "35c9a06c408c",
+  "date": "2026-11-22"
+ },
+ "stops/red-bull-peckham/": {
+  "hash": "334edae777f0",
+  "date": "2026-11-22"
+ },
+ "stops/red-lion-shooters-hill/": {
+  "hash": "684c6b015947",
+  "date": "2026-11-22"
+ },
+ "stops/royal-george-deptford/": {
+  "hash": "ee082ccfdc6b",
+  "date": "2026-11-22"
+ },
+ "stops/ship-rotherhithe/": {
+  "hash": "b9de8049fc30",
+  "date": "2026-11-22"
+ },
+ "stops/shipwrights-arms-tooley-street/": {
+  "hash": "2921dd5616eb",
+  "date": "2026-11-22"
+ },
+ "stops/star-plumstead-common/": {
+  "hash": "6c221a972690",
+  "date": "2026-11-22"
+ },
+ "stops/tankard-walworth/": {
+  "hash": "4be373bfa9cc",
+  "date": "2026-11-22"
+ },
+ "stops/victoria-pages-walk/": {
+  "hash": "8bbb7fc456dc",
+  "date": "2026-11-22"
+ },
+ "stops/white-hart-new-cross/": {
+  "hash": "ea45122e1ade",
+  "date": "2026-11-22"
+ },
+ "stops/wickham-arms-brockley/": {
+  "hash": "11c5d3428885",
+  "date": "2026-11-22"
+ },
+ "stops/well-hall-pleasaunce/": {
+  "hash": "43904e71a8ee",
+  "date": "2026-11-22"
+ },
+ "stops/west-norwood-cemetery/": {
+  "hash": "c5f5f255551e",
+  "date": "2026-11-22"
+ },
+ "stops/westminster-bridge/": {
+  "hash": "a324575d0852",
+  "date": "2026-11-22"
+ },
+ "stops/woolwich-cemetery/": {
+  "hash": "d5a720b8c746",
+  "date": "2026-11-22"
+ },
+ "stops/maya-house-blue-men/": {
+  "hash": "63c5a38f88d8",
+  "date": "2026-11-22"
+ },
+ "stops/borough-yards-murals/": {
+  "hash": "0ba15768fe3f",
+  "date": "2026-11-22"
+ },
+ "stops/london-bridge-attack-hearts-mural/": {
+  "hash": "c9bea1884721",
+  "date": "2026-11-22"
+ },
+ "stops/poured-lines/": {
+  "hash": "c5a893b490fa",
+  "date": "2026-11-22"
+ },
+ "stops/union-swans-mural/": {
+  "hash": "b7a8b067cd39",
+  "date": "2026-11-22"
+ },
+ "stops/cardinal-cap-alley/": {
+  "hash": "364163de13d6",
+  "date": "2026-11-23"
+ },
+ "stops/clink-street/": {
+  "hash": "de1a47c72182",
+  "date": "2026-11-23"
+ },
+ "stops/lant-street/": {
+  "hash": "eae4d263b574",
+  "date": "2026-11-23"
+ },
+ "stops/leake-street-tunnel/": {
+  "hash": "8545cac94559",
+  "date": "2026-11-23"
+ },
+ "stops/newington-butts/": {
+  "hash": "4e1cc3b3e8ba",
+  "date": "2026-11-23"
+ },
+ "stops/old-kent-road/": {
+  "hash": "98e1a6f32d2d",
+  "date": "2026-11-23"
+ },
+ "stops/shad-thames/": {
+  "hash": "524b3da8fc0a",
+  "date": "2026-11-23"
+ },
+ "stops/london-cable-car/": {
+  "hash": "91a8246c0421",
+  "date": "2026-11-24"
+ },
+ "stops/strata-se1/": {
+  "hash": "09a264a9ac8b",
+  "date": "2026-11-26"
+ },
+ "stops/bermondsey-telephone-exchange/": {
+  "hash": "399b5ecd5d23",
+  "date": "2026-11-26"
+ },
+ "stops/beulah-hill-telephone-exchange/": {
+  "hash": "687d8985a978",
+  "date": "2026-11-26"
+ },
+ "stops/bexleyheath-telephone-exchange/": {
+  "hash": "0e10ac182b80",
+  "date": "2026-11-26"
+ },
+ "stops/catford-telephone-exchange/": {
+  "hash": "001134cf693d",
+  "date": "2026-11-26"
+ },
+ "stops/dulwich-telephone-exchange/": {
+  "hash": "79231f7c869f",
+  "date": "2026-11-26"
+ },
+ "stops/forest-hill-telephone-exchange/": {
+  "hash": "ae7a0b43edfd",
+  "date": "2026-11-26"
+ },
+ "stops/former-lewisham-telephone-exchange/": {
+  "hash": "b6e95f68dfad",
+  "date": "2026-11-26"
+ },
+ "stops/gipsy-hill-telephone-exchange/": {
+  "hash": "e7619df620bd",
+  "date": "2026-11-26"
+ },
+ "stops/greenwich-telephone-exchange/": {
+  "hash": "80fff6405b13",
+  "date": "2026-11-26"
+ },
+ "stops/kidbrooke-telephone-exchange/": {
+  "hash": "b181aff9d165",
+  "date": "2026-11-26"
+ },
+ "stops/lee-green-telephone-exchange/": {
+  "hash": "947c2958e70c",
+  "date": "2026-11-26"
+ },
+ "stops/new-cross-telephone-exchange/": {
+  "hash": "718b2b66d05e",
+  "date": "2026-11-26"
+ },
+ "stops/southbank-telephone-exchange/": {
+  "hash": "b1ab143bc2a7",
+  "date": "2026-11-26"
+ },
+ "stops/southwark-telephone-exchange/": {
+  "hash": "c0f8db0799d8",
+  "date": "2026-11-26"
+ },
+ "stops/sydenham-telephone-exchange/": {
+  "hash": "8bd73ace3cf9",
+  "date": "2026-11-26"
+ },
+ "stops/walworth-telephone-exchange/": {
+  "hash": "a9f2341ad506",
+  "date": "2026-11-26"
+ },
+ "stops/woolwich-telephone-exchange/": {
+  "hash": "91afadcb10ce",
+  "date": "2026-11-26"
+ },
+ "stops/charlie-drake/": {
+  "hash": "7bbb742d547a",
+  "date": "2026-11-26"
+ },
+ "stops/corsica-studios/": {
+  "hash": "cd8691e6ec51",
+  "date": "2026-11-26"
+ },
+ "stops/cross-and-star-church/": {
+  "hash": "e88877d78ed5",
+  "date": "2026-11-26"
+ },
+ "stops/draper-house/": {
+  "hash": "42a1e68ce297",
+  "date": "2026-11-26"
+ },
+ "stops/duke-of-york-borough-road/": {
+  "hash": "c1bbe48961b6",
+  "date": "2026-11-26"
+ },
+ "stops/heygate-estate/": {
+  "hash": "004f45e3b9a7",
+  "date": "2026-11-26"
+ },
+ "stops/imperial-war-museum/": {
+  "hash": "3090639f8a53",
+  "date": "2026-11-26"
+ },
+ "stops/inner-london-sessions-house/": {
+  "hash": "a96636438a56",
+  "date": "2026-11-26"
+ },
+ "stops/jack-dash/": {
+  "hash": "ec03d7cef71c",
+  "date": "2026-11-26"
+ },
+ "stops/joy-crookes/": {
+  "hash": "831c5111ba52",
+  "date": "2026-11-26"
+ },
+ "stops/kennedys-sausages-walworth/": {
+  "hash": "8a4652de164e",
+  "date": "2026-11-26"
+ },
+ "stops/massacre-of-st-georges-fields/": {
+  "hash": "64575dc7b511",
+  "date": "2026-11-26"
+ },
+ "stops/mercato-metropolitano/": {
+  "hash": "c9c2c2d36f3f",
+  "date": "2026-11-26"
+ },
+ "stops/ministry-of-sound/": {
+  "hash": "90e7138b443f",
+  "date": "2026-11-26"
+ },
+ "stops/perronet-house/": {
+  "hash": "8efa5b2c7da3",
+  "date": "2026-11-26"
+ },
+ "stops/southwark-playhouse/": {
+  "hash": "a7f5772962e3",
+  "date": "2026-11-26"
+ },
+ "stops/st-mary-newington/": {
+  "hash": "11330dbc0291",
+  "date": "2026-11-26"
+ },
+ "stops/stanley-kubrick-archive/": {
+  "hash": "21d1c60eaef3",
+  "date": "2026-11-26"
+ },
+ "stops/cinema-museum/": {
+  "hash": "78f20267c5f0",
+  "date": "2026-11-26"
+ },
+ "stops/elephant-and-castle-pub/": {
+  "hash": "5165a743e9dd",
+  "date": "2026-11-26"
+ },
+ "stops/elephant-and-castle-statue/": {
+  "hash": "3dc5fd25692b",
+  "date": "2026-11-26"
+ },
+ "stops/the-roebuck-great-dover-street/": {
+  "hash": "7d4fa1f63504",
+  "date": "2026-11-26"
+ },
+ "stops/trocadero-elephant-and-castle/": {
+  "hash": "694aa85e5bed",
+  "date": "2026-11-26"
+ },
+ "stops/trinity-arms-swan-street/": {
+  "hash": "3faba239db27",
+  "date": "2026-11-26"
+ },
+ "stops/198-cal/": {
+  "hash": "c46e2c3f1d91",
+  "date": "2026-11-26"
+ },
+ "stops/67-southwark-street/": {
+  "hash": "3e1e78832d99",
+  "date": "2026-11-26"
+ },
+ "stops/95-peckham-road/": {
+  "hash": "1fd675c2db03",
+  "date": "2026-11-26"
+ },
+ "stops/abbey-wood-station/": {
+  "hash": "89c3907116ae",
+  "date": "2026-11-26"
+ },
+ "stops/appleby-blue-almshouse/": {
+  "hash": "7c47f6841426",
+  "date": "2026-11-26"
+ },
+ "stops/bfi-riverfront/": {
+  "hash": "96d5917b1854",
+  "date": "2026-11-26"
+ },
+ "stops/blackfriars-circus/": {
+  "hash": "b87471a1452b",
+  "date": "2026-11-26"
+ },
+ "stops/borough-yards/": {
+  "hash": "b5a7c80c54c3",
+  "date": "2026-11-26"
+ },
+ "stops/citizens-house/": {
+  "hash": "d4a57a0f3f00",
+  "date": "2026-11-26"
+ },
+ "stops/design-district-c1-d1/": {
+  "hash": "b996e0b76fcb",
+  "date": "2026-11-26"
+ },
+ "stops/elephant-park/": {
+  "hash": "9ef3064429b3",
+  "date": "2026-11-26"
+ },
+ "stops/laban-building/": {
+  "hash": "3ec4e211bc08",
+  "date": "2026-11-26"
+ },
+ "stops/lsbu-hub/": {
+  "hash": "b281d8bd50e2",
+  "date": "2026-11-26"
+ },
+ "stops/mountview-peckham/": {
+  "hash": "86b57a1673ac",
+  "date": "2026-11-26"
+ },
+ "stops/plumstead-centre/": {
+  "hash": "e76b88639056",
+  "date": "2026-11-26"
+ },
+ "stops/rotherhithe-primary-school/": {
+  "hash": "d155af2ac1a5",
+  "date": "2026-11-26"
+ },
+ "stops/rcog-union-street/": {
+  "hash": "645a061d6cc7",
+  "date": "2026-11-26"
+ },
+ "stops/st-johns-waterloo/": {
+  "hash": "f6175363d234",
+  "date": "2026-11-26"
+ },
+ "stops/stockwell-street-building/": {
+  "hash": "e3ef2a302f67",
+  "date": "2026-11-26"
+ },
+ "stops/hoxton-southwark/": {
+  "hash": "4d84a6517da4",
+  "date": "2026-11-26"
+ },
+ "stops/officers-house-royal-arsenal/": {
+  "hash": "3d8e155327fb",
+  "date": "2026-11-26"
+ },
+ "stops/woolwich-works/": {
+  "hash": "56548af9062e",
+  "date": "2026-11-26"
+ },
+ "stops/workstack-charlton/": {
+  "hash": "8fc750dce5ac",
+  "date": "2026-11-26"
+ },
+ "stops/john-lawson-johnston/": {
+  "hash": "c7d623bb50a1",
+  "date": "2026-11-27"
+ },
+ "stops/balamii/": {
+  "hash": "6f6f85584206",
+  "date": "2026-11-29"
+ },
+ "stops/hospital-records/": {
+  "hash": "4f2984c37009",
+  "date": "2026-11-29"
+ },
+ "stops/docklands-bombing-1996/": {
+  "hash": "1d5adb6ed1aa",
+  "date": "2026-11-30"
+ },
+ "stops/billingsgate-fish-market/": {
+  "hash": "0fa5b6e2e156",
+  "date": "2026-11-30"
+ },
+ "stops/canary-wharf-pier/": {
+  "hash": "07825b509d05",
+  "date": "2026-11-30"
+ },
+ "stops/cascades-isle-of-dogs/": {
+  "hash": "97bf45efdde1",
+  "date": "2026-11-30"
+ },
+ "stops/crossrail-place-roof-garden/": {
+  "hash": "1a052feefac5",
+  "date": "2026-11-30"
+ },
+ "stops/limehouse-studios/": {
+  "hash": "3d57575278ef",
+  "date": "2026-11-30"
+ },
+ "stops/london-museum-docklands/": {
+  "hash": "06f9acff78c1",
+  "date": "2026-11-30"
+ },
+ "stops/one-canada-square/": {
+  "hash": "01e172abaf6d",
+  "date": "2026-11-30"
+ },
+ "stops/statue-of-robert-milligan/": {
+  "hash": "230d6a02e928",
+  "date": "2026-11-30"
+ },
+ "stops/traffic-light-tree/": {
+  "hash": "8cd98b586f39",
+  "date": "2026-11-30"
+ },
+ "stops/west-india-docks/": {
+  "hash": "5957decdc53b",
+  "date": "2026-11-30"
+ },
+ "stops/devonshire-road-toilets/": {
+  "hash": "aa7bc4555625",
+  "date": "2026-11-30"
+ },
+ "stops/the-signal-forest-hill/": {
+  "hash": "426c607bedc8",
+  "date": "2026-11-30"
+ },
+ "stops/25-bank-street-lehman-brothers/": {
+  "hash": "4c663f17723f",
+  "date": "2026-11-30"
+ },
+ "stops/citi-tower-25-canada-square/": {
+  "hash": "d6bb1f6126e8",
+  "date": "2026-11-30"
+ },
+ "stops/hsbc-tower-8-canada-square/": {
+  "hash": "a5955ddc4be4",
+  "date": "2026-11-30"
+ },
+ "stops/landmark-pinnacle/": {
+  "hash": "b0f8500d1842",
+  "date": "2026-11-30"
+ },
+ "stops/one-churchill-place-barclays/": {
+  "hash": "e6c1ae634612",
+  "date": "2026-11-30"
+ },
+ "stops/one-park-drive/": {
+  "hash": "df8f31e74f2d",
+  "date": "2026-11-30"
+ },
+ "stops/10-upper-bank-street/": {
+  "hash": "2c48d7f8a6e5",
+  "date": "2026-11-30"
+ },
+ "stops/newfoundland-canary-wharf/": {
+  "hash": "fb872a40afc8",
+  "date": "2026-11-30"
+ },
+ "stops/perry-hill-catford/": {
+  "hash": "4ace2c7a7bbd",
+  "date": "2026-11-30"
+ },
+ "stops/flat-time-house/": {
+  "hash": "fde3ece48637",
+  "date": "2026-12-05"
+ },
+ "stops/gasholder-no-13-old-kent-road/": {
+  "hash": "958315a8f401",
+  "date": "2026-12-05"
+ },
+ "stops/our-lady-of-sorrows-peckham/": {
+  "hash": "8e0749deac36",
+  "date": "2026-12-05"
+ },
+ "stops/peckham-rye-station/": {
+  "hash": "7a909c28c6d7",
+  "date": "2026-12-05"
+ },
+ "stops/sassoon-house-peckham/": {
+  "hash": "d3764ef0816b",
+  "date": "2026-12-05"
+ },
+ "stops/history-of-the-old-kent-road-mural/": {
+  "hash": "df446cc3c4a6",
+  "date": "2026-12-05"
+ },
+ "stops/kentish-drovers-old-kent-road/": {
+  "hash": "1a8367681d32",
+  "date": "2026-12-05"
+ },
+ "stops/white-horse-peckham-rye/": {
+  "hash": "d9e0fefdac41",
+  "date": "2026-12-05"
+ },
+ "stops/wowow-rye-lane-art-squat/": {
+  "hash": "3cfc8dbb8848",
+  "date": "2026-12-05"
+ },
+ "stops/desmonds-sitcom/": {
+  "hash": "cb1fb92ecbee",
+  "date": "2026-12-05"
+ },
+ "stops/peckham-rock-banksy/": {
+  "hash": "4c9c4ff0bb01",
+  "date": "2026-12-05"
+ },
+ "stops/peckham-1908-by-election/": {
+  "hash": "3b0b0686ab96",
+  "date": "2026-12-05"
+ },
+ "stops/spike-surplus-scheme/": {
+  "hash": "4e77d816d867",
+  "date": "2026-12-05"
+ },
+ "stops/theatre-peckham/": {
+  "hash": "c49c7862467e",
+  "date": "2026-12-05"
+ },
+ "stops/crown-blackheath/": {
+  "hash": "6ca126a6599e",
+  "date": "2026-12-05"
+ },
+ "stops/mayflower-pub-rotherhithe/": {
+  "hash": "68aa6a4b12c2",
+  "date": "2026-12-05"
+ },
+ "stops/plume-of-feathers-plumstead/": {
+  "hash": "ff3f932e2da8",
+  "date": "2026-12-05"
+ },
+ "stops/danson-stables/": {
+  "hash": "74355d02f0e7",
+  "date": "2026-12-05"
+ },
+ "stops/crook-log-bexleyheath/": {
+  "hash": "1e66c405336f",
+  "date": "2026-12-05"
+ },
+ "stops/george-bexley/": {
+  "hash": "16990c36eecd",
+  "date": "2026-12-05"
+ },
+ "stops/great-southern-gipsy-hill/": {
+  "hash": "9b8f1ce6b9c3",
+  "date": "2026-12-05"
+ },
+ "stops/hope-west-norwood/": {
+  "hash": "2b25e2e0fdbd",
+  "date": "2026-12-05"
+ },
+ "stops/jolly-sailor-south-norwood/": {
+  "hash": "2e9aeb5fdecc",
+  "date": "2026-12-05"
+ },
+ "stops/park-tavern-penge/": {
+  "hash": "16f6bb5581a4",
+  "date": "2026-12-05"
+ },
+ "stops/prince-regent-herne-hill/": {
+  "hash": "4d0482c38ab1",
+  "date": "2026-12-05"
+ },
+ "stops/royal-oak-bexleyheath/": {
+  "hash": "f2f52211a621",
+  "date": "2026-12-05"
+ },
+ "stops/three-blackbirds-bexley/": {
+  "hash": "2833527003d6",
+  "date": "2026-12-05"
+ },
+ "stops/west-norwood-congregational-chapel/": {
+  "hash": "2079c33e73fe",
+  "date": "2026-12-05"
+ },
+ "stops/herne-hill-baptist-church/": {
+  "hash": "6678e7b7c62b",
+  "date": "2026-12-05"
+ },
+ "stops/penge-congregational-church/": {
+  "hash": "5761d4068898",
+  "date": "2026-12-05"
+ },
+ "stops/st-john-the-evangelist-bexley/": {
+  "hash": "11144e423b8b",
+  "date": "2026-12-05"
+ },
+ "stops/st-john-the-evangelist-penge/": {
+  "hash": "bc8143f75116",
+  "date": "2026-12-05"
+ },
+ "stops/st-marks-south-norwood/": {
+  "hash": "5223db299110",
+  "date": "2026-12-05"
+ },
+ "stops/penge-cattle-trough/": {
+  "hash": "4001d4a78e81",
+  "date": "2026-12-05"
+ },
+ "stops/canal-grove-lamp/": {
+  "hash": "d67f7f7f3a86",
+  "date": "2026-12-05"
+ },
+ "stops/coal-tax-post-bexley/": {
+  "hash": "c9c782e81519",
+  "date": "2026-12-05"
+ },
+ "stops/liphook-crescent-folly/": {
+  "hash": "128aa71d6b29",
+  "date": "2026-12-05"
+ },
+ "stops/holland-distillery-deptford/": {
+  "hash": "02a6b366f5d4",
+  "date": "2026-12-05"
+ },
+ "stops/hyde-vale-fountain/": {
+  "hash": "bc657443767b",
+  "date": "2026-12-05"
+ },
+ "stops/kennedys-south-norwood/": {
+  "hash": "6863120517f0",
+  "date": "2026-12-05"
+ },
+ "stops/ladywell-water-tower/": {
+  "hash": "b346ee3164bf",
+  "date": "2026-12-05"
+ },
+ "stops/manze-deptford/": {
+  "hash": "2db0926f92c4",
+  "date": "2026-12-05"
+ },
+ "stops/new-cross-vent-column/": {
+  "hash": "247dad35c017",
+  "date": "2026-12-05"
+ },
+ "stops/rileys-lewisham-billiard-hall/": {
+  "hash": "9acbf37436cb",
+  "date": "2026-12-05"
+ },
+ "stops/rotherhithe-tunnel/": {
+  "hash": "80cb2271326e",
+  "date": "2026-12-05"
+ },
+ "stops/rotherhithe-tunnel-air-shaft/": {
+  "hash": "af917b6a62c9",
+  "date": "2026-12-05"
+ },
+ "stops/rotherhithe-deptford-boundary-stone/": {
+  "hash": "d3dfa9c1aa16",
+  "date": "2026-12-05"
+ },
+ "stops/sarsons-vinegar-factory/": {
+  "hash": "3e407840a2fd",
+  "date": "2026-12-05"
+ },
+ "stops/clink-cannon-bollard/": {
+  "hash": "95ab1887c289",
+  "date": "2026-12-05"
+ },
+ "stops/ypres-milestone-shooters-hill/": {
+  "hash": "bcbb335c0957",
+  "date": "2026-12-05"
+ },
+ "stops/woolwich-steam-factory/": {
+  "hash": "0f9fcc03a613",
+  "date": "2026-12-05"
+ },
+ "stops/camberwell-new-road-terraces/": {
+  "hash": "f42ab06d927b",
+  "date": "2026-12-05"
+ },
+ "stops/dulwich-village-street/": {
+  "hash": "3e7bfcbcdf4b",
+  "date": "2026-12-05"
+ },
+ "stops/hyde-vale-greenwich/": {
+  "hash": "2e136be9cc8d",
+  "date": "2026-12-05"
+ },
+ "stops/king-george-street-greenwich/": {
+  "hash": "7420a7210258",
+  "date": "2026-12-05"
+ },
+ "stops/lee-road-villas/": {
+  "hash": "4a8d56acf838",
+  "date": "2026-12-05"
+ },
+ "stops/royal-hill-greenwich/": {
+  "hash": "cf180b267ada",
+  "date": "2026-12-05"
+ },
+ "stops/urlwin-street-camberwell/": {
+  "hash": "af7e32923546",
+  "date": "2026-12-05"
+ },
+ "stops/dial-arch-woolwich/": {
+  "hash": "334b7ff5c464",
+  "date": "2026-12-05"
+ },
+ "stops/admiral-hardy-greenwich/": {
+  "hash": "74d88266fcfa",
+  "date": "2026-12-05"
+ },
+ "stops/baring-hall-hotel/": {
+  "hash": "3753639fd24a",
+  "date": "2026-12-05"
+ },
+ "stops/bugle-horn-charlton/": {
+  "hash": "ee6173db84f8",
+  "date": "2026-12-05"
+ },
+ "stops/george-canning-camberwell/": {
+  "hash": "2702ffbb7958",
+  "date": "2026-12-05"
+ },
+ "stops/guard-house-woolwich/": {
+  "hash": "9745dde6b15d",
+  "date": "2026-12-05"
+ },
+ "stops/morden-arms-greenwich/": {
+  "hash": "994ae7fc3ba5",
+  "date": "2026-12-05"
+ },
+ "stops/nags-head-camberwell/": {
+  "hash": "a4329f7c4e57",
+  "date": "2026-12-05"
+ },
+ "stops/olde-rose-crown-greenwich/": {
+  "hash": "b8a95810deb2",
+  "date": "2026-12-05"
+ },
+ "stops/pelton-arms-greenwich/": {
+  "hash": "d8e74ca1178a",
+  "date": "2026-12-05"
+ },
+ "stops/red-lion-walworth/": {
+  "hash": "208551655307",
+  "date": "2026-12-05"
+ },
+ "stops/ship-whale-rotherhithe/": {
+  "hash": "8b982ffa566b",
+  "date": "2026-12-05"
+ },
+ "stops/volunteer-plumstead/": {
+  "hash": "8a69deb48fad",
+  "date": "2026-12-05"
+ },
+ "stops/woolwich-equitable/": {
+  "hash": "20a855ec17cc",
+  "date": "2026-12-05"
+ },
+ "stops/watsons-general-telegraph/": {
+  "hash": "7ddb3585b720",
+  "date": "2026-12-05"
+ },
+ "stops/wolfs-tavern-deptford/": {
+  "hash": "e0d35e1e827d",
+  "date": "2026-12-05"
+ },
+ "stops/royal-brass-foundry/": {
+  "hash": "35c11ebb1401",
+  "date": "2026-12-05"
+ },
+ "stops/clr-james-plaque/": {
+  "hash": "9fd2e9a2aeb1",
+  "date": "2026-12-05"
+ },
+ "stops/celestial-church-peckham/": {
+  "hash": "0e64f9087146",
+  "date": "2026-12-05"
+ },
+ "stops/jah-shaka/": {
+  "hash": "877167ac50f5",
+  "date": "2026-12-05"
+ },
+ "stops/olive-morris-plaque/": {
+  "hash": "62c7b4433934",
+  "date": "2026-12-05"
+ },
+ "stops/sam-king-plaque/": {
+  "hash": "9f5e0e2a658b",
+  "date": "2026-12-05"
+ },
+ "stops/artslav-kennington-cross/": {
+  "hash": "4fbedb3f9fb4",
+  "date": "2026-12-06"
+ },
+ "stops/city-guilds-art-school/": {
+  "hash": "24991c6798ac",
+  "date": "2026-12-06"
+ },
+ "stops/cleaver-square/": {
+  "hash": "b13285321457",
+  "date": "2026-12-06"
+ },
+ "stops/durning-library/": {
+  "hash": "3b90ac697b49",
+  "date": "2026-12-06"
+ },
+ "stops/following-the-leader-vauxhall/": {
+  "hash": "4ed4a1274bf8",
+  "date": "2026-12-06"
+ },
+ "stops/imperial-court-kennington/": {
+  "hash": "fca7e2ce72f4",
+  "date": "2026-12-06"
+ },
+ "stops/kennington-common/": {
+  "hash": "158455368cb3",
+  "date": "2026-12-06"
+ },
+ "stops/kennington-park/": {
+  "hash": "c1ba149cebf4",
+  "date": "2026-12-06"
+ },
+ "stops/kennington-park-shelter-1940/": {
+  "hash": "d78fd7cbeb3e",
+  "date": "2026-12-06"
+ },
+ "stops/kennington-war-memorial/": {
+  "hash": "006cb75a6477",
+  "date": "2026-12-06"
+ },
+ "stops/lambeth-magistrates-court/": {
+  "hash": "91e62c7fcaac",
+  "date": "2026-12-06"
+ },
+ "stops/mc-and-sons-kennington/": {
+  "hash": "6f48992e4635",
+  "date": "2026-12-06"
+ },
+ "stops/old-fire-station-kennington/": {
+  "hash": "9d4d78f3d80b",
+  "date": "2026-12-06"
+ },
+ "stops/prince-albert-model-cottages/": {
+  "hash": "af9759f29f31",
+  "date": "2026-12-06"
+ },
+ "stops/st-anselms-kennington/": {
+  "hash": "567664bd5c15",
+  "date": "2026-12-06"
+ },
+ "stops/st-marks-kennington/": {
+  "hash": "9bac3d49d29f",
+  "date": "2026-12-06"
+ },
+ "stops/st-peters-vauxhall/": {
+  "hash": "4fa5ada2e676",
+  "date": "2026-12-06"
+ },
+ "stops/hanover-arms-kennington/": {
+  "hash": "1215a2874deb",
+  "date": "2026-12-06"
+ },
+ "stops/old-red-lion-kennington/": {
+  "hash": "bea678efa9b3",
+  "date": "2026-12-06"
+ },
+ "stops/the-oval/": {
+  "hash": "5d86fd283d9b",
+  "date": "2026-12-06"
+ },
+ "stops/oval-gasholders/": {
+  "hash": "c784dc5e1a55",
+  "date": "2026-12-06"
+ },
+ "stops/prince-of-wales-kennington/": {
+  "hash": "c2458eb35d11",
+  "date": "2026-12-06"
+ },
+ "stops/royal-vauxhall-tavern/": {
+  "hash": "0cea33d69fde",
+  "date": "2026-12-06"
+ },
+ "stops/white-bear-kennington/": {
+  "hash": "36ca7e347d23",
+  "date": "2026-12-06"
+ },
+ "stops/woodstock-court-kennington/": {
+  "hash": "6886f5ecaf0a",
+  "date": "2026-12-06"
+ },
+ "stops/delight-sculpture-abbey-wood/": {
+  "hash": "67eab492c2fe",
+  "date": "2026-12-06"
+ },
+ "stops/lesnes-abbey/": {
+  "hash": "00f416a0d6f9",
+  "date": "2026-12-06"
+ },
+ "stops/lesnes-abbey-woods/": {
+  "hash": "e149541d802b",
+  "date": "2026-12-06"
+ },
+ "stops/royal-arsenal-canal-lock/": {
+  "hash": "0a1f6e7fcafd",
+  "date": "2026-12-06"
+ },
+ "stops/southmere-lake/": {
+  "hash": "55f57fd6841b",
+  "date": "2026-12-06"
+ },
+ "stops/thamesmead-estate/": {
+  "hash": "97741e247f33",
+  "date": "2026-12-06"
+ },
+ "stops/abbey-arms-abbey-wood/": {
+  "hash": "5dfbcd776269",
+  "date": "2026-12-06"
+ },
+ "stops/bostall-estate/": {
+  "hash": "dac881dd3cb6",
+  "date": "2026-12-06"
+ },
+ "stops/chaplin-kennington-road/": {
+  "hash": "7ec3862d1da5",
+  "date": "2026-12-06"
+ },
+ "stops/edward-whymper/": {
+  "hash": "30114c470f2e",
+  "date": "2026-12-06"
+ },
+ "stops/felix-slade/": {
+  "hash": "3414f07dc6a3",
+  "date": "2026-12-06"
+ },
+ "stops/montgomery-plaque/": {
+  "hash": "fd152c6442db",
+  "date": "2026-12-06"
+ },
+ "stops/george-robey/": {
+  "hash": "2ec6fad28831",
+  "date": "2026-12-06"
+ },
+ "stops/hablot-knight-browne/": {
+  "hash": "13dd83db1a5e",
+  "date": "2026-12-06"
+ },
+ "stops/kate-herron/": {
+  "hash": "424886f58675",
+  "date": "2026-12-06"
+ },
+ "stops/ray-ellington/": {
+  "hash": "a8772187738f",
+  "date": "2026-12-06"
+ },
+ "stops/roy-redgrave/": {
+  "hash": "e94aef48daab",
+  "date": "2026-12-06"
+ },
+ "stops/shantell-martin/": {
+  "hash": "cf216d230176",
+  "date": "2026-12-06"
+ },
+ "stops/charles-tilston-bright/": {
+  "hash": "be0bf085d801",
+  "date": "2026-12-06"
+ },
+ "stops/st-agnes-place/": {
+  "hash": "ca9543af94c2",
+  "date": "2026-12-06"
+ },
+ "stops/steve-davis/": {
+  "hash": "63c8486aa000",
+  "date": "2026-12-06"
+ },
+ "stops/thamesmead-on-screen/": {
+  "hash": "32334e57b949",
+  "date": "2026-12-06"
+ },
+ "stops/van-gogh-kennington/": {
+  "hash": "f62ab6ff9d00",
+  "date": "2026-12-06"
+ },
+ "stops/william-booth-kennington/": {
+  "hash": "2f5dea29cb54",
+  "date": "2026-12-06"
+ },
+ "stops/william-morris-abbey-wood/": {
+  "hash": "b91ab50b7a9a",
+  "date": "2026-12-06"
+ },
+ "stops/nettlefold-clockwork-orange/": {
+  "hash": "6afd70c42e8a",
+  "date": "2026-12-06"
+ },
+ "stops/camberwell-new-cemetery/": {
+  "hash": "30e41f22ec38",
+  "date": "2026-12-06"
+ },
+ "stops/stella-rimington/": {
+  "hash": "06acfce22f00",
+  "date": "2026-12-06"
+ },
+ "stops/doulton-mausoleum/": {
+  "hash": "4608ea5f0884",
+  "date": "2026-12-06"
+ },
+ "stops/georg-hackenschmidt/": {
+  "hash": "cff537bcd93c",
+  "date": "2026-12-06"
+ },
+ "stops/honor-oak-pumping-station/": {
+  "hash": "760291a9e854",
+  "date": "2026-12-06"
+ },
+ "stops/honor-oak-reservoir/": {
+  "hash": "52ac248e4d37",
+  "date": "2026-12-06"
+ },
+ "stops/lionel-atwill/": {
+  "hash": "1a2315ce5cbd",
+  "date": "2026-12-06"
+ },
+ "stops/norwood-junction-rail-crash/": {
+  "hash": "209d2fa43d91",
+  "date": "2026-12-06"
+ },
+ "stops/pear-tree-house/": {
+  "hash": "1a01bc2db2fc",
+  "date": "2026-12-06"
+ },
+ "stops/peter-grant/": {
+  "hash": "5bef52359f36",
+  "date": "2026-12-06"
+ },
+ "stops/selhurst-war-memorial/": {
+  "hash": "88ac75aca8e9",
+  "date": "2026-12-06"
+ },
+ "stops/hiram-maxim/": {
+  "hash": "65e17048f673",
+  "date": "2026-12-06"
+ },
+ "stops/south-norwood-clock-tower/": {
+  "hash": "9175d852a55c",
+  "date": "2026-12-06"
+ },
+ "stops/south-norwood-country-park/": {
+  "hash": "ea14e573fcee",
+  "date": "2026-12-06"
+ },
+ "stops/south-norwood-lake/": {
+  "hash": "18ef6b6f21f9",
+  "date": "2026-12-06"
+ },
+ "stops/stanley-halls/": {
+  "hash": "626e641353c1",
+  "date": "2026-12-06"
+ },
+ "stops/stormzy/": {
+  "hash": "4f2feb6ceaf8",
+  "date": "2026-12-06"
+ },
+ "stops/sungazer/": {
+  "hash": "fe3f0e3ab944",
+  "date": "2026-12-06"
+ },
+ "stops/the-clockworks/": {
+  "hash": "12430b87c9c5",
+  "date": "2026-12-06"
+ },
+ "stops/norwood-gypsies/": {
+  "hash": "12d1720ef581",
+  "date": "2026-12-06"
+ },
+ "stops/west-norwood-old-library/": {
+  "hash": "2459d58b4447",
+  "date": "2026-12-06"
+ },
+ "stops/rosendale-west-dulwich/": {
+  "hash": "eaebf4387cca",
+  "date": "2026-12-06"
+ },
+ "stops/norwood-junction-flyover/": {
+  "hash": "7d6cfb5a6399",
+  "date": "2026-12-06"
+ },
+ "stops/reuter-tomb/": {
+  "hash": "68adc2bf6397",
+  "date": "2026-12-06"
+ },
+ "stops/mantell-tomb/": {
+  "hash": "192ba2d270fa",
+  "date": "2026-12-06"
+ },
+ "stops/bessemer-tomb/": {
+  "hash": "88994510353d",
+  "date": "2026-12-06"
+ },
+ "stops/horace-jones-tomb/": {
+  "hash": "4f0c7028b313",
+  "date": "2026-12-06"
+ },
+ "stops/burges-tomb/": {
+  "hash": "f6204bf1da7d",
+  "date": "2026-12-06"
+ },
+ "stops/marsden-tomb/": {
+  "hash": "96df990ef527",
+  "date": "2026-12-06"
+ },
+ "stops/walter-de-la-mare/": {
+  "hash": "f722b54658cc",
+  "date": "2026-12-06"
+ },
+ "stops/west-norwood-fire-station/": {
+  "hash": "992f17dfe0f0",
+  "date": "2026-12-06"
+ },
+ "stops/william-mitchell-honor-oak-bridge/": {
+  "hash": "53a17a2d09ea",
+  "date": "2026-12-06"
+ },
+ "stops/william-stanley-plaque/": {
+  "hash": "948ddeeb3765",
+  "date": "2026-12-06"
+ },
+ "stops/william-walker-diver/": {
+  "hash": "136555d35ec5",
+  "date": "2026-12-06"
+ },
+ "stops/eko-brewery/": {
+  "hash": "53543a7a4c5a",
+  "date": "2026-12-06"
+ },
+ "stops/copeland-park/": {
+  "hash": "07f9d3249230",
+  "date": "2026-12-06"
+ },
+ "stops/peckham-soul/": {
+  "hash": "f30926147320",
+  "date": "2026-12-06"
+ },
+ "stops/bexley-national-schools/": {
+  "hash": "3f183b92e2cd",
+  "date": "2026-12-06"
+ },
+ "stops/cardboard-city/": {
+  "hash": "ce57e6a8d522",
+  "date": "2026-12-06"
+ },
+ "stops/coin-street/": {
+  "hash": "41474a850a71",
+  "date": "2026-12-06"
+ },
+ "stops/cray-house-bexley/": {
+  "hash": "f9261964a32e",
+  "date": "2026-12-06"
+ },
+ "stops/cupers-gardens/": {
+  "hash": "392cbcf65459",
+  "date": "2026-12-06"
+ },
+ "stops/florence-nightingale-museum/": {
+  "hash": "586bd3853fa9",
+  "date": "2026-12-06"
+ },
+ "stops/foots-cray-meadows/": {
+  "hash": "9a13d2a5e663",
+  "date": "2026-12-06"
+ },
+ "stops/waterloo-road-fire-station/": {
+  "hash": "b30aef6bf15d",
+  "date": "2026-12-06"
+ },
+ "stops/general-lying-in-hospital/": {
+  "hash": "ceb31206c665",
+  "date": "2026-12-06"
+ },
+ "stops/hayward-gallery/": {
+  "hash": "d21e4693bc61",
+  "date": "2026-12-06"
+ },
+ "stops/holy-trinity-penge-war-memorial/": {
+  "hash": "ed75d1e2f50e",
+  "date": "2026-12-06"
+ },
+ "stops/hungerford-golden-jubilee-bridges/": {
+  "hash": "0da098910742",
+  "date": "2026-12-06"
+ },
+ "stops/jubilee-gardens/": {
+  "hash": "0774c85d5cb6",
+  "date": "2026-12-06"
+ },
+ "stops/london-pride-sculpture/": {
+  "hash": "7271f9849ba3",
+  "date": "2026-12-06"
+ },
+ "stops/loring-hall/": {
+  "hash": "efb3f4863085",
+  "date": "2026-12-06"
+ },
+ "stops/lower-marsh-market/": {
+  "hash": "334ab2c75366",
+  "date": "2026-12-06"
+ },
+ "stops/national-poetry-library/": {
+  "hash": "b324eff2a129",
+  "date": "2026-12-06"
+ },
+ "stops/national-windrush-monument/": {
+  "hash": "1ac75861eb9a",
+  "date": "2026-12-06"
+ },
+ "stops/north-cray-war-memorial/": {
+  "hash": "cfc1b80129fc",
+  "date": "2026-12-06"
+ },
+ "stops/nunhead-cemetery-chapel/": {
+  "hash": "43c04cde5142",
+  "date": "2026-12-06"
+ },
+ "stops/nunhead-station/": {
+  "hash": "0641a9ce3bdb",
+  "date": "2026-12-06"
+ },
+ "stops/penge-police-station/": {
+  "hash": "613d92d8a8e7",
+  "date": "2026-12-06"
+ },
+ "stops/penge-war-memorial/": {
+  "hash": "245714f137e6",
+  "date": "2026-12-06"
+ },
+ "stops/southbank-undercroft/": {
+  "hash": "2373d1ab35fe",
+  "date": "2026-12-06"
+ },
+ "stops/revolving-torsion/": {
+  "hash": "8fadd8f1f223",
+  "date": "2026-12-06"
+ },
+ "stops/roupell-street/": {
+  "hash": "e2362d210428",
+  "date": "2026-12-06"
+ },
+ "stops/rutland-barrington/": {
+  "hash": "4fca79fde14e",
+  "date": "2026-12-06"
+ },
+ "stops/shell-centre/": {
+  "hash": "91f6ec05cc41",
+  "date": "2026-12-06"
+ },
+ "stops/st-james-north-cray/": {
+  "hash": "026303ad7ffd",
+  "date": "2026-12-06"
+ },
+ "stops/st-johns-cottages-penge/": {
+  "hash": "e63a2be81ce5",
+  "date": "2026-12-06"
+ },
+ "stops/st-thomas-hospital/": {
+  "hash": "d5dc302aabdd",
+  "date": "2026-12-06"
+ },
+ "stops/stearns-mausoleum/": {
+  "hash": "e4b44b3d395e",
+  "date": "2026-12-06"
+ },
+ "stops/stylemans-almshouses/": {
+  "hash": "2e7e6adff146",
+  "date": "2026-12-06"
+ },
+ "stops/croydon-canal-betts-park/": {
+  "hash": "e8e9107d5563",
+  "date": "2026-12-06"
+ },
+ "stops/festival-of-britain/": {
+  "hash": "d655ac9c89b3",
+  "date": "2026-12-06"
+ },
+ "stops/ibm-building-south-bank/": {
+  "hash": "bc74aa8a24f1",
+  "date": "2026-12-06"
+ },
+ "stops/lambeth-shot-tower/": {
+  "hash": "f245f84860cd",
+  "date": "2026-12-06"
+ },
+ "stops/london-eye/": {
+  "hash": "f1eb4424d28e",
+  "date": "2026-12-06"
+ },
+ "stops/harriet-staunton/": {
+  "hash": "6f0e4c8cf7b9",
+  "date": "2026-12-06"
+ },
+ "stops/railway-tavern-bexley/": {
+  "hash": "1169376d1963",
+  "date": "2026-12-06"
+ },
+ "stops/scottish-martyrs-memorial/": {
+  "hash": "971757380542",
+  "date": "2026-12-06"
+ },
+ "stops/topolski-memoir/": {
+  "hash": "c21887b244b1",
+  "date": "2026-12-06"
+ },
+ "stops/waterloo-bridge/": {
+  "hash": "8a79b29d5896",
+  "date": "2026-12-06"
+ },
+ "stops/waterloo-station/": {
+  "hash": "406a9eff6671",
+  "date": "2026-12-06"
+ },
+ "stops/young-vic/": {
+  "hash": "ecafcd207fb9",
+  "date": "2026-12-06"
+ },
+ "stops/10-dorchester-drive/": {
+  "hash": "50ddb8a68dc1",
+  "date": "2026-12-06"
+ },
+ "stops/all-saints-sydenham/": {
+  "hash": "7bd714d2af39",
+  "date": "2026-12-06"
+ },
+ "stops/bexley-hospital/": {
+  "hash": "49d2033c9e5a",
+  "date": "2026-12-06"
+ },
+ "stops/dorchester-court/": {
+  "hash": "bf59ef6fbac4",
+  "date": "2026-12-06"
+ },
+ "stops/fordham-park/": {
+  "hash": "e82b0ac16f5c",
+  "date": "2026-12-06"
+ },
+ "stops/lewisham-arthouse/": {
+  "hash": "f7209258430f",
+  "date": "2026-12-06"
+ },
+ "stops/herne-hill-station/": {
+  "hash": "2bfd8be80970",
+  "date": "2026-12-06"
+ },
+ "stops/jews-walk/": {
+  "hash": "ba089ac840ea",
+  "date": "2026-12-06"
+ },
+ "stops/lee-station/": {
+  "hash": "476380edf6f6",
+  "date": "2026-12-06"
+ },
+ "stops/mayow-park/": {
+  "hash": "9ba4fec93b78",
+  "date": "2026-12-06"
+ },
+ "stops/st-peters-war-memorial-lee/": {
+  "hash": "459568c8c720",
+  "date": "2026-12-06"
+ },
+ "stops/new-cross-station/": {
+  "hash": "29a1e36c1edb",
+  "date": "2026-12-06"
+ },
+ "stops/old-cedars/": {
+  "hash": "90356bc263a0",
+  "date": "2026-12-06"
+ },
+ "stops/railton-road/": {
+  "hash": "c60eaa64dd56",
+  "date": "2026-12-06"
+ },
+ "stops/sutcliffe-park/": {
+  "hash": "d6681562d603",
+  "date": "2026-12-06"
+ },
+ "stops/river-quaggy/": {
+  "hash": "ca45f47f001c",
+  "date": "2026-12-06"
+ },
+ "stops/wye-lodge/": {
+  "hash": "ee8401a59341",
+  "date": "2026-12-06"
+ },
+ "stops/charlton-park/": {
+  "hash": "b586691039ba",
+  "date": "2026-12-06"
+ },
+ "stops/eltham-library/": {
+  "hash": "bada3d248df1",
+  "date": "2026-12-06"
+ },
+ "stops/prudential-building-lewisham/": {
+  "hash": "fc8367f98d54",
+  "date": "2026-12-06"
+ },
+ "stops/gilberts-pit/": {
+  "hash": "35d0ecdd00da",
+  "date": "2026-12-06"
+ },
+ "stops/hanging-wood/": {
+  "hash": "78b02e2ea798",
+  "date": "2026-12-06"
+ },
+ "stops/harkers-studio/": {
+  "hash": "3d66443cf56f",
+  "date": "2026-12-06"
+ },
+ "stops/kennington-station/": {
+  "hash": "86b5e67601d1",
+  "date": "2026-12-06"
+ },
+ "stops/lady-margaret-church/": {
+  "hash": "b9119626676e",
+  "date": "2026-12-06"
+ },
+ "stops/ladywell-baths/": {
+  "hash": "cfb915af4df8",
+  "date": "2026-12-06"
+ },
+ "stops/ladywell-station/": {
+  "hash": "b70d65f320f8",
+  "date": "2026-12-06"
+ },
+ "stops/lewisham-library/": {
+  "hash": "06808a89b5bd",
+  "date": "2026-12-06"
+ },
+ "stops/merchant-taylors-almshouses/": {
+  "hash": "5e33515771fc",
+  "date": "2026-12-06"
+ },
+ "stops/mottingham-war-memorial/": {
+  "hash": "b56d6fb7eac4",
+  "date": "2026-12-06"
+ },
+ "stops/southend-house/": {
+  "hash": "c098bdfeea3f",
+  "date": "2026-12-06"
+ },
+ "stops/st-lukes-eltham/": {
+  "hash": "547f588f1e4e",
+  "date": "2026-12-06"
+ },
+ "stops/st-saviours-eltham/": {
+  "hash": "5539685d161b",
+  "date": "2026-12-06"
+ },
+ "stops/st-saviours-lewisham/": {
+  "hash": "c3795f5e8013",
+  "date": "2026-12-06"
+ },
+ "stops/st-swithun-hither-green/": {
+  "hash": "006790b660b7",
+  "date": "2026-12-06"
+ },
+ "stops/surrey-square/": {
+  "hash": "a25ec730fec1",
+  "date": "2026-12-06"
+ },
+ "stops/bunch-of-grapes-borough/": {
+  "hash": "3ac6711fbbf2",
+  "date": "2026-12-06"
+ },
+ "stops/globe-borough/": {
+  "hash": "90471a1357e4",
+  "date": "2026-12-06"
+ },
+ "stops/old-kings-head-borough/": {
+  "hash": "52bb04623fef",
+  "date": "2026-12-06"
+ },
+ "stops/the-tarn/": {
+  "hash": "806cbe29e455",
+  "date": "2026-12-06"
+ },
+ "stops/trinity-church-square/": {
+  "hash": "f21aef745153",
+  "date": "2026-12-06"
+ },
+ "stops/blackfriars-bridge/": {
+  "hash": "f3c70c6a5149",
+  "date": "2026-12-06"
+ },
+ "stops/clare-college-mission/": {
+  "hash": "91d8c9c1299d",
+  "date": "2026-12-06"
+ },
+ "stops/clays-printing-works/": {
+  "hash": "4fa340031de4",
+  "date": "2026-12-06"
+ },
+ "stops/creekside-discovery-centre/": {
+  "hash": "bb91c43342bc",
+  "date": "2026-12-06"
+ },
+ "stops/crofton-park-war-memorial/": {
+  "hash": "0767db51244d",
+  "date": "2026-12-06"
+ },
+ "stops/deptford-fire-station/": {
+  "hash": "53028aff55f6",
+  "date": "2026-12-06"
+ },
+ "stops/dulwich-community-hospital/": {
+  "hash": "498d0846c32a",
+  "date": "2026-12-06"
+ },
+ "stops/east-dulwich-station/": {
+  "hash": "afe80cc1edf4",
+  "date": "2026-12-06"
+ },
+ "stops/greenland-lock-buildings/": {
+  "hash": "32d008547b92",
+  "date": "2026-12-06"
+ },
+ "stops/hollands-leaguer/": {
+  "hash": "31d96461cfb9",
+  "date": "2026-12-06"
+ },
+ "stops/house-of-dreams/": {
+  "hash": "edeccd350824",
+  "date": "2026-12-06"
+ },
+ "stops/hydraulic-pumping-station-rotherhithe/": {
+  "hash": "47123f28faff",
+  "date": "2026-12-06"
+ },
+ "stops/millennium-bridge/": {
+  "hash": "caf64eedc302",
+  "date": "2026-12-06"
+ },
+ "stops/peabody-estate-blackfriars/": {
+  "hash": "144d44ec93b1",
+  "date": "2026-12-06"
+ },
+ "stops/printworks-london/": {
+  "hash": "59fdd16aaa66",
+  "date": "2026-12-06"
+ },
+ "stops/rotherhithe-dock-offices/": {
+  "hash": "b6913df3718c",
+  "date": "2026-12-06"
+ },
+ "stops/rotherhithe-wharves/": {
+  "hash": "4f1fad50bb54",
+  "date": "2026-12-06"
+ },
+ "stops/royal-victoria-yard/": {
+  "hash": "bf9637e96760",
+  "date": "2026-12-06"
+ },
+ "stops/russia-dock-woodland/": {
+  "hash": "6689ff2b8ea2",
+  "date": "2026-12-06"
+ },
+ "stops/sam-wanamaker-playhouse/": {
+  "hash": "c5fb5f60697c",
+  "date": "2026-12-06"
+ },
+ "stops/st-hilda-crofton-park/": {
+  "hash": "c7c00a7f9544",
+  "date": "2026-12-06"
+ },
+ "stops/st-john-deptford/": {
+  "hash": "0d71ab2c4210",
+  "date": "2026-12-06"
+ },
+ "stops/surrey-docks-farm/": {
+  "hash": "67d71eb8007b",
+  "date": "2026-12-06"
+ },
+ "stops/swedish-seamens-mission/": {
+  "hash": "20adb6137757",
+  "date": "2026-12-06"
+ },
+ "stops/ferrymans-seat/": {
+  "hash": "317cb14eeb13",
+  "date": "2026-12-06"
+ },
+ "stops/london-greenwich-railway-viaduct/": {
+  "hash": "06ea4f6c7d67",
+  "date": "2026-12-06"
+ },
+ "stops/surrey-commercial-docks/": {
+  "hash": "433f1b9aa690",
+  "date": "2026-12-06"
+ },
+ "stops/unitarian-chapel-portico/": {
+  "hash": "151a77d18bce",
+  "date": "2026-12-06"
+ },
+ "stops/aged-pilgrims-home/": {
+  "hash": "62c02745a85a",
+  "date": "2026-12-06"
+ },
+ "stops/all-saints-upper-norwood/": {
+  "hash": "a80b1c76b72b",
+  "date": "2026-12-06"
+ },
+ "stops/andrew-gibb-shelter/": {
+  "hash": "0b5adba40606",
+  "date": "2026-12-06"
+ },
+ "stops/boyfield-street-estate/": {
+  "hash": "613e34283265",
+  "date": "2026-12-06"
+ },
+ "stops/brunswick-park/": {
+  "hash": "0458eebcec26",
+  "date": "2026-12-06"
+ },
+ "stops/burgess-park/": {
+  "hash": "9891fc24f589",
+  "date": "2026-12-06"
+ },
+ "stops/camberwell-public-baths/": {
+  "hash": "c8bfa77ef036",
+  "date": "2026-12-06"
+ },
+ "stops/cambridge-house-camberwell/": {
+  "hash": "629877fd8a93",
+  "date": "2026-12-06"
+ },
+ "stops/champion-lodge/": {
+  "hash": "a91149453d5f",
+  "date": "2026-12-06"
+ },
+ "stops/chumleigh-gardens/": {
+  "hash": "58cf0f8a9da4",
+  "date": "2026-12-06"
+ },
+ "stops/coombe-cliffe-conservatory/": {
+  "hash": "9f130330b2c6",
+  "date": "2026-12-06"
+ },
+ "stops/crystal-palace-high-level-station/": {
+  "hash": "1030b969539c",
+  "date": "2026-12-06"
+ },
+ "stops/elephant-castle-tube-station/": {
+  "hash": "43669b55dd4f",
+  "date": "2026-12-06"
+ },
+ "stops/jack-cades-cavern/": {
+  "hash": "e4e07c72d93d",
+  "date": "2026-12-06"
+ },
+ "stops/blackheath-jubilee-fountain/": {
+  "hash": "3e55b6bf2910",
+  "date": "2026-12-06"
+ },
+ "stops/london-college-of-communication/": {
+  "hash": "f213830727b8",
+  "date": "2026-12-06"
+ },
+ "stops/mary-datchelor-school/": {
+  "hash": "799651253a82",
+  "date": "2026-12-06"
+ },
+ "stops/st-georges-wells-way-war-memorial/": {
+  "hash": "ed7c71a70b32",
+  "date": "2026-12-06"
+ },
+ "stops/st-giles-circular-ward/": {
+  "hash": "ee2391bb3285",
+  "date": "2026-12-06"
+ },
+ "stops/stanstead-lodge/": {
+  "hash": "ddee39210c0a",
+  "date": "2026-12-06"
+ },
+ "stops/clarendon-hotel-blackheath/": {
+  "hash": "9bb8d2511af3",
+  "date": "2026-12-06"
+ },
+ "stops/festival-of-empire/": {
+  "hash": "cf3e675982cd",
+  "date": "2026-12-06"
+ },
+ "stops/london-marathon-start/": {
+  "hash": "11483c608c35",
+  "date": "2026-12-06"
+ },
+ "stops/webber-row-estate/": {
+  "hash": "6af654c964b6",
+  "date": "2026-12-06"
+ },
+ "stops/baltic-exchange-glass/": {
+  "hash": "938cfe78024f",
+  "date": "2026-12-06"
+ },
+ "stops/beckenham-place-park/": {
+  "hash": "8b2d52d30951",
+  "date": "2026-12-06"
+ },
+ "stops/cambridge-barracks-gate/": {
+  "hash": "577bda714f8a",
+  "date": "2026-12-06"
+ },
+ "stops/connaught-barracks/": {
+  "hash": "b616d180ee1b",
+  "date": "2026-12-06"
+ },
+ "stops/devonport-house/": {
+  "hash": "57aab0c2ebd3",
+  "date": "2026-12-06"
+ },
+ "stops/dreadnought-seamens-hospital/": {
+  "hash": "22e9008d9945",
+  "date": "2026-12-06"
+ },
+ "stops/east-greenwich-library/": {
+  "hash": "8d9942eb712b",
+  "date": "2026-12-06"
+ },
+ "stops/eveline-lowe-school/": {
+  "hash": "0e577534ea6e",
+  "date": "2026-12-06"
+ },
+ "stops/east-greenwich-fire-station/": {
+  "hash": "d21e94049d9c",
+  "date": "2026-12-06"
+ },
+ "stops/government-house-woolwich/": {
+  "hash": "cdb75fe20971",
+  "date": "2026-12-06"
+ },
+ "stops/green-hill-garrison-school/": {
+  "hash": "37d204f1093a",
+  "date": "2026-12-06"
+ },
+ "stops/kings-stairs-gardens/": {
+  "hash": "eab187bd4f2d",
+  "date": "2026-12-06"
+ },
+ "stops/mallets-mortar/": {
+  "hash": "c3b926403ba5",
+  "date": "2026-12-06"
+ },
+ "stops/nelsons-ship-in-a-bottle/": {
+  "hash": "070cd8668b6f",
+  "date": "2026-12-06"
+ },
+ "stops/north-dulwich-station/": {
+  "hash": "b442da6d24d1",
+  "date": "2026-12-06"
+ },
+ "stops/old-blew-house/": {
+  "hash": "e455270377c9",
+  "date": "2026-12-06"
+ },
+ "stops/woolwich-old-fire-station/": {
+  "hash": "7dd7f681343c",
+  "date": "2026-12-06"
+ },
+ "stops/pond-cottages/": {
+  "hash": "bbccb1483f4b",
+  "date": "2026-12-06"
+ },
+ "stops/prince-fredericks-barge/": {
+  "hash": "9bf6ee38a25e",
+  "date": "2026-12-06"
+ },
+ "stops/river-pool/": {
+  "hash": "5b1d69a1ea13",
+  "date": "2026-12-06"
+ },
+ "stops/dockyard-police-station/": {
+  "hash": "9c4cb25eb668",
+  "date": "2026-12-06"
+ },
+ "stops/gas-works-war-memorial/": {
+  "hash": "5a54d6278e95",
+  "date": "2026-12-06"
+ },
+ "stops/spa-road-station/": {
+  "hash": "0b8b438ee31f",
+  "date": "2026-12-06"
+ },
+ "stops/st-barnabas-hall-dulwich/": {
+  "hash": "ae19cde79782",
+  "date": "2026-12-06"
+ },
+ "stops/st-crispin-bermondsey/": {
+  "hash": "4d6bdee723cc",
+  "date": "2026-12-06"
+ },
+ "stops/st-dunstans-college/": {
+  "hash": "13a04a2ab730",
+  "date": "2026-12-06"
+ },
+ "stops/st-saviours-dock/": {
+  "hash": "37219ed4613c",
+  "date": "2026-12-06"
+ },
+ "stops/thackerays-almshouses/": {
+  "hash": "0dbe5ac2a0fe",
+  "date": "2026-12-06"
+ },
+ "stops/bermondsey-settlement/": {
+  "hash": "dc80564685ef",
+  "date": "2026-12-06"
+ },
+ "stops/jason-reactor/": {
+  "hash": "a273bbd39055",
+  "date": "2026-12-06"
+ },
+ "stops/harland-road-cattle-trough/": {
+  "hash": "6679644f1de6",
+  "date": "2026-12-09"
+ },
+ "stops/bostall-heath-and-woods/": {
+  "hash": "797b8cba8305",
+  "date": "2026-12-09"
+ },
+ "stops/crossness-nature-reserve/": {
+  "hash": "431fd0eba0af",
+  "date": "2026-12-09"
+ },
+ "stops/the-ridgeway-thamesmead/": {
+  "hash": "5e26a3b947a4",
+  "date": "2026-12-09"
+ },
+ "stops/charles-alcock-grave/": {
+  "hash": "d6d633fb2baf",
+  "date": "2026-12-09"
+ },
+ "stops/jenny-hill-grave/": {
+  "hash": "374c842caf9d",
+  "date": "2026-12-09"
+ },
+ "stops/mrs-beeton-grave/": {
+  "hash": "3216b555672c",
+  "date": "2026-12-09"
+ },
+ "stops/frederick-abel-grave/": {
+  "hash": "597db7e9a800",
+  "date": "2026-12-09"
+ },
+ "stops/leysdown-scouts-memorial/": {
+  "hash": "c0e8a753aaa4",
+  "date": "2026-12-09"
+ },
+ "stops/john-britton-tomb/": {
+  "hash": "a3f3e2f226c4",
+  "date": "2026-12-09"
+ },
+ "tours/beer-mile/": {
+  "hash": "bbeb07af13c9",
+  "date": "2026-12-10"
+ }
+}
