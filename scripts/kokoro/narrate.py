@@ -254,6 +254,8 @@ LINE_OVERRIDE = {
     "Horniman Museum.": ("hˈɔːnɪmən mjuːzˈiəm", 1.2),
     # At the normal pace with the full stop the title came out as "Michael Caines".
     "Michael Caine.": ("mˈaɪkəl kˈeɪn", 1.2),
+    # The same with this title: it came out as "Daniel Morgans".
+    "Axe murder of Daniel Morgan.": ("ˈaks mˈɜːdəɹ ɒv dˈanjəl mˈɔːɡən", 1.2),
 }
 TITLE_FAST = 1.2  # speed for titles ending in "Museum." (see render)
 
