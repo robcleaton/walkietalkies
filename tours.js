@@ -81,5 +81,16 @@ var TOURS = [
       'taymount-grange',
       'walters-way'
     ]
+  },
+  {
+    id: 'parks-and-playgrounds-se15-se21',
+    name: 'Parks and playgrounds: Peckham Rye to Belair',
+    intro: 'A day out for children through three Victorian and Georgian parks, each with a playground. Start at Peckham Rye Park, which has an adventure playground as well as a children&rsquo;s playground, and where the young William Blake said he saw a tree full of angels. Walk on to Dulwich Park, with a large playground for children up to 14 and a boating lake with pedalos and rowing boats in season. A colourful mural by Thierry Noir is on a park building beside the playground. Finish at Belair Park, which has another playground and a lake. All three parks are run by Southwark Council; check the council&rsquo;s website for opening times, cafés and toilets before you go.',
+    stops: [
+      'peckham-rye-park-common',
+      'dulwich-park',
+      'thierry-noir-dulwich-park',
+      'belair-house'
+    ]
   }
 ];

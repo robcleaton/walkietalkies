@@ -323,7 +323,7 @@ function notFoundPage() {
     '<header class="border-b border-rule"><div class="mx-auto max-w-[1280px] px-5 sm:px-8 py-5 flex items-center">' + logo + '</div></header>\n' +
     '<main id="main" class="flex-1 flex flex-col items-center justify-center text-center px-5">\n' +
     '<h1 class="font-display tracking-[-0.02em] text-[120px] sm:text-[200px] leading-none">404</h1>\n' +
-    '<p class="font-serif text-[18px] sm:text-[20px] text-muted mt-4">Page not found</p>\n' +
+    '<p class="font-serif text-[18px] sm:text-[20px] text-muted mt-4">You look lost</p>\n' +
     '<a href="./" class="mt-8 inline-flex items-center text-[14px] font-semibold px-6 py-3 rounded-full bg-ink text-ground hover:opacity-90 transition-opacity">Back to the homepage</a>\n' +
     '</main>\n</div>\n</body>\n</html>\n';
 }
