@@ -3,8 +3,9 @@
      any areas whose name matches, then the best-matching stops (name
      matches ahead of stops that only mention the words in their
      description), then "See all N results". Arrow keys move through it,
-     Enter opens the highlighted one, Escape closes it. The full results
-     list underneath keeps updating as before.
+     Enter opens the highlighted one (or, with nothing highlighted, the
+     full results page), Escape closes it. Typing never changes the page
+     underneath: only Enter or "See all" opens the results page.
   --------------------------------------------------------------- */
   (function () {
     var input = document.getElementById('search');
@@ -159,9 +160,8 @@
       if (!it) return;
       close();
       if (it.kind === 'all') {
-        // The results are already on the page under the header.
         input.blur();
-        document.getElementById('chips').scrollIntoView({ behavior: 'smooth', block: 'start' });
+        commitSearch(input.value);
         return;
       }
       // Leaving search for a page: clear the box (the mobile search bar
@@ -177,7 +177,16 @@
     input.addEventListener('blur', function () { setTimeout(close, 0); });
 
     input.addEventListener('keydown', function (e) {
-      if (box.classList.contains('hidden')) return;
+      if (box.classList.contains('hidden')) {
+        // No suggestions (e.g. nothing matches): Enter still opens the
+        // results page, with its "no results" message.
+        if (e.key === 'Enter' && searchWords(input.value).length) {
+          e.preventDefault();
+          input.blur();
+          commitSearch(input.value);
+        }
+        return;
+      }
       if (e.key === 'ArrowDown') {
         e.preventDefault();
         setActive(active + 1 >= items.length ? 0 : active + 1);
@@ -186,7 +195,8 @@
         setActive(active <= 0 ? items.length - 1 : active - 1);
       } else if (e.key === 'Enter') {
         e.preventDefault();
-        choose(active >= 0 ? active : items.length - 1);
+        if (active >= 0) choose(active);
+        else { close(); input.blur(); commitSearch(input.value); }
       } else if (e.key === 'Escape') {
         // (The search box's own Escape handler blurs it as well.)
         close();

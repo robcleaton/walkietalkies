@@ -498,9 +498,10 @@ button[data-toggle]:not([role="menuitem"]):not(:disabled):active{ transform:scal
    background they have, so it reads on light, dark and orange alike.
    It lands at once and goes on release. Left out: the outlined buttons,
    Listen and add-to-route, the area/category chips and cards, and the
-   row toggles and stop-card links (their whole row takes .is-pressed). */
+   row toggles and stop-card links (their whole row takes .is-pressed),
+   and the header logo. */
 :where(button:not(:disabled):not([role="menuitem"]):not(.border-rule):not([data-listen]):not([data-toggle]):not([data-route-expand]):not([data-near-expand]):not(.area-chip):not(.cat-chip):not(.area-card):not(.cat-card)):active,
-:where(a.block:not(.stop-link), a.flex:not(.stop-link), a.inline-flex:not(.stop-link)):active{
+:where(a.block:not(.stop-link), a.flex:not(.stop-link):not(#logoLink), a.inline-flex:not(.stop-link)):active{
   background-image:linear-gradient(color-mix(in srgb, currentColor 12%, transparent) 0 0);
 }
 /* Text links (in copy, breadcrumbs, credits): dim while pressed. */

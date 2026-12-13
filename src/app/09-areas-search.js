@@ -39,30 +39,27 @@
     renderList();
   });
 
-  document.getElementById('search').addEventListener('input', function (e) {
-    var wasHome = !filters.q && !filters.cats.length && !filters.area;
-    var wasArea = !!filters.area;
-    var q = e.target.value;
-
-    applySearchState(q, wasArea);
-
-    // Keep the URL in sync (?q=…) so search results are their own
-    // shareable/back-button-able page, the same way ?area= already works
-    // for areas — replaceState, not pushState, so every keystroke doesn't
-    // spam browser history.
-    // Search results belong to the homepage URL, whichever page the
-    // search was typed on.
-    history.replaceState({}, '', q ? '/?q=' + encodeURIComponent(q) : '/');
-
-    if (wasHome && q) {
-      // #chips, not #resultCount or #list — it's the first thing in the
-      // results view (category cards, then the "N stops" count and any
-      // area-chip match, then results). Scrolling to #resultCount instead
-      // left #chips's own height unaccounted for, so it landed with the
-      // category cards clipped off above the fold rather than in view.
-      document.getElementById('chips').scrollIntoView({ behavior: 'smooth', block: 'start' });
+  // Opens the full search results page for `q`. Typing only updates the
+  // suggestions dropdown (12b-search-suggest.js); the page itself changes
+  // when the search is committed — Enter, or "See all N results".
+  function commitSearch(q) {
+    q = q.trim();
+    if (!q) return;
+    applySearchState(q, true);
+    // Search results are their own shareable/back-button-able page on the
+    // homepage URL (?q=…), whichever page the search was typed on — and
+    // now that it's one entry per search, not per keystroke, a real
+    // history entry.
+    if (location.pathname + location.search !== '/?q=' + encodeURIComponent(q)) {
+      history.pushState({ q: q }, '', '/?q=' + encodeURIComponent(q));
     }
-  });
+    // #chips, not #resultCount or #list — it's the first thing in the
+    // results view (category cards, then the "N stops" count and any
+    // area-chip match, then results). Scrolling to #resultCount instead
+    // left #chips's own height unaccounted for, so it landed with the
+    // category cards clipped off above the fold rather than in view.
+    document.getElementById('chips').scrollIntoView({ behavior: 'smooth', block: 'start' });
+  }
 
   document.addEventListener('click', function (e) {
     var t = e.target.closest('[data-toggle]');
