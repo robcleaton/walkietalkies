@@ -97,9 +97,11 @@
   function areaPath(area) { return 'areas/' + areaSlug(area) + '/'; }
   function stopPath(id) { return 'stops/' + id + '/'; }
   function tourPath(id) { return 'tours/' + id + '/'; }
+  var TOURS_PATH = 'tours/'; // the index of every tour
 
   // Which page a URL path is: { area } for /areas/<slug>/, { stop } for
-  // /stops/<id>/, { tour } for /tours/<id>/, or {} for anything else (the homepage and its ?q= /
+  // /stops/<id>/, { tour } for /tours/<id>/, { tours: true } for the
+  // /tours/ index, or {} for anything else (the homepage and its ?q= /
   // ?view=discover states).
   function parsePagePath(pathname) {
     var m = /^\/areas\/([^\/]+)\/?$/.exec(pathname);
@@ -108,6 +110,7 @@
     if (m) return { stop: decodeURIComponent(m[1]) };
     m = /^\/tours\/([^\/]+)\/?$/.exec(pathname);
     if (m) return { tour: decodeURIComponent(m[1]) };
+    if (/^\/tours\/?$/.test(pathname)) return { tours: true };
     return {};
   }
 
@@ -156,6 +159,43 @@
   }
   function tourPageTitle(tour) {
     return htmlToPlain(tour.name) + ': a ' + tour.stops.length + '-stop walking tour | ' + SITE_NAME;
+  }
+  var TOURS_PAGE_TITLE = 'Walking tours of South East London | ' + SITE_NAME;
+  var TOURS_PAGE_INTRO = 'Themed walks through South East London, each a set of stops in walking order.';
+
+  // About 5 km/h, rounded to 5 minutes.
+  function walkMinutes(km) { return Math.max(5, Math.round(km * 12 / 5) * 5); }
+  function tourMetaText(stops) {
+    var km = tourKm(stops);
+    return stops.length + ' stops' + (km ? ' &middot; ' + fmtDist(km) + ' &middot; about ' + walkMinutes(km) + ' min walk' : '');
+  }
+
+  // A tour as a card: the first stop's photo, the name, distance and
+  // intro. inGrid fills its grid cell (the /tours/ index); otherwise it's
+  // a fixed width for the homepage's sideways-scrolling row.
+  function tourCardHTML(tour, inGrid) {
+    var stops = tourStops(tour);
+    var cover = stops.filter(function (s) { return s.img; })[0];
+    return '<a href="' + tourPath(tour.id) + '" data-tour-link="' + tour.id + '" class="' + (inGrid ? 'w-full' : 'w-[300px] sm:w-[340px] shrink-0') + ' tour-card block bg-surface border border-rule rounded-[16px] overflow-hidden">' +
+      (cover ? '<img src="' + bigImg(cover.img) + '" alt="" loading="lazy" class="w-full h-[180px] object-cover border-b border-rule">' : '') +
+      '<span class="block px-5 pt-4 pb-6">' +
+        '<span class="block eyebrow text-faint mb-1">Tour' + (tour.area ? ' &middot; ' + areaTitle(tour.area) : '') + '</span>' +
+        '<span class="block font-display text-[28px] leading-[1.1]">' + tour.name + '</span>' +
+        '<span class="block font-mono text-[11px] text-muted num mt-1">' + tourMetaText(stops) + '</span>' +
+        '<span class="font-serif text-[16px] leading-[1.5] mt-3 line-clamp-3">' + tour.intro + '</span>' +
+      '</span>' +
+    '</a>';
+  }
+
+  // The /tours/ index: every tour as a card, in tours.js order. Shared
+  // by the app and the static page (scripts/build-pages.js).
+  function toursIndexHTML() {
+    var list = typeof TOURS !== 'undefined' ? TOURS : [];
+    return '<h1 class="font-display tracking-[-0.02em] text-[40px] sm:text-[56px] leading-none">Tours</h1>' +
+      '<p class="font-serif text-[18px] sm:text-[19px] leading-[1.55] mt-3 max-w-[62ch]">' + TOURS_PAGE_INTRO + '</p>' +
+      '<div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3 mt-6">' +
+        list.map(function (t) { return tourCardHTML(t, true); }).join('') +
+      '</div>';
   }
   function stopPageTitle(s) {
     return htmlToPlain(s.name) + ', ' + htmlToPlain(s.area) + ' | ' + SITE_NAME;

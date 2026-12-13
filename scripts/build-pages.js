@@ -263,7 +263,7 @@ function tourPage(tour) {
   // The tour, as plain numbered links (the app renders its own on load).
   removeHidden('tourPage');
   fillInner('tourPage',
-    '<p class="eyebrow text-faint mb-2">Tour' + (tour.area ? ' &middot; <a href="' + app.areaPath(tour.area) + '">' + esc(app.areaTitle(tour.area)) + '</a>' : '') + '</p>' +
+    '<p class="eyebrow text-faint mb-2"><a href="' + app.TOURS_PATH + '">Tours</a>' + (tour.area ? ' &middot; <a href="' + app.areaPath(tour.area) + '">' + esc(app.areaTitle(tour.area)) + '</a>' : '') + '</p>' +
     '<h1 class="font-display tracking-[-0.02em] text-[40px] sm:text-[56px] leading-none">' + tour.name + '</h1>' +
     '<p class="font-mono text-[12px] text-muted num mt-3">' + stops.length + ' stops' + (km ? ' &middot; ' + app.fmtDist(km) : '') + '</p>' +
     '<p class="font-serif text-[18px] sm:text-[19px] leading-[1.55] mt-3 max-w-[62ch]">' + tour.intro + '</p>' +
@@ -275,6 +275,34 @@ function tourPage(tour) {
         (s.short ? '<span class="block font-serif text-[17px] leading-[1.55] mt-2">' + s.short + '</span>' : '') +
       '</a></li>').join('') + '</ol>');
   return { path: pagePath, html, key: JSON.stringify([tour, stops.map(s => s.id)]) };
+}
+
+// ---- The tours index (/tours/) ----
+function toursIndexPage() {
+  const pagePath = app.TOURS_PATH;
+  const url = abs(pagePath);
+  const tours = app.TOURS || [];
+  const cover = tours.map(t => app.tourStops(t).find(s => s.img)).find(Boolean);
+  html = template;
+  setHead({
+    title: app.TOURS_PAGE_TITLE, description: app.TOURS_PAGE_INTRO, url, image: cover ? app.bigImg(cover.img) : null,
+    ld: {
+      '@context': 'https://schema.org',
+      '@graph': [
+        { '@type': 'BreadcrumbList', itemListElement: [
+          { '@type': 'ListItem', position: 1, name: SITE_NAME, item: SITE_URL + '/' },
+          { '@type': 'ListItem', position: 2, name: 'Tours', item: url }
+        ] },
+        { '@type': 'CollectionPage', '@id': url, url, name: app.TOURS_PAGE_TITLE, description: app.TOURS_PAGE_INTRO,
+          mainEntity: { '@type': 'ItemList', numberOfItems: tours.length, itemListElement: tours.map((t, i) => (
+            { '@type': 'ListItem', position: i + 1, url: abs(app.tourPath(t.id)), name: plain(t.name) })) } }
+      ]
+    }
+  });
+  setBody(pagePath, 'tour-page');
+  removeHidden('tourPage');
+  fillInner('tourPage', app.toursIndexHTML());
+  return { path: pagePath, html, key: JSON.stringify(tours.map(t => [t.id, t.name])) };
 }
 
 // ---- 404: a small standalone page, not indexed ----
@@ -307,7 +335,7 @@ const compact = h => h.replace(/<!--[\s\S]*?-->/g, '').replace(/^[ \t]+/gm, '').
 
 // ---- Write everything ----
 for (const dir of ['areas', 'stops', 'tours']) fs.rmSync(path.join(ROOT, dir), { recursive: true, force: true });
-const pages = [...AREAS.map(areaPage), ...STOPS.map(stopPage), ...(app.TOURS || []).map(tourPage)];
+const pages = [...AREAS.map(areaPage), ...STOPS.map(stopPage), ...(app.TOURS || []).map(tourPage), ...((app.TOURS || []).length ? [toursIndexPage()] : [])];
 for (const p of pages) {
   const file = path.join(ROOT, p.path, 'index.html');
   fs.mkdirSync(path.dirname(file), { recursive: true });

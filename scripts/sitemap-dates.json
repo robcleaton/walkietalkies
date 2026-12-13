@@ -5494,5 +5494,29 @@
  "tours/beer-mile/": {
   "hash": "bbeb07af13c9",
   "date": "2026-12-10"
+ },
+ "tours/brutalist-se1-se17/": {
+  "hash": "f91848b2e67e",
+  "date": "2026-12-13"
+ },
+ "tours/brutalist-se6/": {
+  "hash": "c9854bf90025",
+  "date": "2026-12-13"
+ },
+ "tours/brutalist-se2-se28/": {
+  "hash": "71fa8644c380",
+  "date": "2026-12-13"
+ },
+ "tours/arts-and-crafts-se23-se26/": {
+  "hash": "1067cfbdf1e4",
+  "date": "2026-12-13"
+ },
+ "tours/modern-homes-se22-se23-se26/": {
+  "hash": "3a6fcd93b5e8",
+  "date": "2026-12-13"
+ },
+ "tours/": {
+  "hash": "09c667bf2697",
+  "date": "2026-12-13"
  }
 }
