@@ -371,7 +371,7 @@
   }
 
   // Shows whatever the current URL is: an area page (/areas/<slug>/), a
-  // stop page (/stops/<id>/), a search (/?q=…), Discover (/?view=discover)
+  // stop page (/stops/<id>/), a tour (/tours/<id>/) or the tours index (/tours/), a search (/?q=…), Discover (/?view=discover)
   // or the plain homepage. Used on load and on back/forward.
   function applyLocation() {
     var page = parsePagePath(location.pathname);
@@ -379,6 +379,7 @@
     var q = params.get('q');
     if (page.stop && byId[page.stop]) applyStopPage(page.stop);
     else if (page.tour && tourById(page.tour)) applyTourPage(page.tour);
+    else if (page.tours) applyToursIndex();
     else if (page.area) applyAreaFilter(page.area, false);
     else if (q) applySearchState(q, true);
     else if (params.get('view') === 'discover') applyDiscover();

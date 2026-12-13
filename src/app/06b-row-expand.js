@@ -3,7 +3,8 @@
      route's rows (.route-row) open a short description underneath on a
      tap, and close it on the next. A tap on the row's own controls
      (thumbnail, Listen, add, ⋯, playbar) does that control's job instead.
-     While held, a row takes a pressed tint (.is-pressed in styles.css).
+     While held, a row, stop card or tour card takes a pressed tint
+     (.is-pressed in styles.css).
   --------------------------------------------------------------- */
   var ROW_KINDS = {
     near: { attr: 'data-near-expand', open: nearOpen },
@@ -50,6 +51,8 @@
   function pressableAt(target) {
     var hit = expandableRowAt(target);
     if (hit) return hit.row;
+    var tourCard = target.closest('.tour-card');
+    if (tourCard) return tourCard;
     var card = target.closest('.stop');
     if (!card || !card.querySelector('.stop-link')) return null;
     if (target.closest('button, [data-pb-track], .playbar')) return null;

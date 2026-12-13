@@ -3,20 +3,13 @@
      walking order. The page shows the tour's intro, its distance, a map
      with the stops numbered along the way, and each stop as a card. One
      button adds every stop on the tour to the visitor's own route.
-     The homepage lists every tour as a card under "Tours".
+     /tours/ lists every tour as a card (toursIndexHTML in 00-shared).
   --------------------------------------------------------------- */
   var tourPageEl = document.getElementById('tourPage');
   var tourPageId = null;
+  var toursIndexOn = false; // showing /tours/
   var tourMap = null, tourMapFor = null;
   var ALL_TOURS = typeof TOURS !== 'undefined' ? TOURS : [];
-
-  // About 5 km/h, rounded to 5 minutes.
-  function walkMinutes(km) { return Math.max(5, Math.round(km * 12 / 5) * 5); }
-
-  function tourMetaText(stops) {
-    var km = tourKm(stops);
-    return stops.length + ' stops' + (km ? ' &middot; ' + fmtDist(km) + ' &middot; about ' + walkMinutes(km) + ' min walk' : '');
-  }
 
   // How many of the tour's stops are already in the route.
   function tourInRoute(stops) {
@@ -36,7 +29,7 @@
   function tourPageHTML(tour) {
     var stops = tourStops(tour);
     return '' +
-      '<p class="eyebrow text-faint mb-2">Tour' +
+      '<p class="eyebrow text-faint mb-2"><a href="' + TOURS_PATH + '" data-tours-link class="hover:text-ink">Tours</a>' +
         (tour.area ? ' &middot; <a href="' + areaPath(tour.area) + '" data-area="' + tour.area + '" class="hover:text-ink">' + areaTitle(tour.area) + '</a>' : '') +
       '</p>' +
       '<h1 class="font-display tracking-[-0.02em] text-[40px] sm:text-[56px] leading-none">' + tour.name + '</h1>' +
@@ -120,9 +113,38 @@
     document.title = tourPageTitle(tourById(id));
   }
 
+  // The /tours/ index, in the tour page's place.
+  function applyToursIndex() {
+    leaveStopPage();
+    leaveTourPage();
+    setDiscoverMode(false);
+    filters.q = '';
+    filters.area = null;
+    filters.cats = [];
+    document.getElementById('search').value = '';
+    document.documentElement.classList.remove('area-active');
+    areaHeroEl.classList.add('hidden');
+    areaMapEl.classList.add('hidden');
+    setHomeFurnitureHidden(true);
+    document.getElementById('areaChipsBottom').classList.remove('hidden');
+    toursIndexOn = true;
+    document.documentElement.classList.add('tour-page');
+    tourPageEl.classList.remove('hidden');
+    tourPageEl.innerHTML = toursIndexHTML();
+    renderList();
+    document.title = TOURS_PAGE_TITLE;
+  }
+
+  function jumpToToursIndex() {
+    applyToursIndex();
+    history.pushState({ tours: true }, '', '/' + TOURS_PATH);
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+
   function leaveTourPage() {
-    if (!tourPageId) return;
+    if (!tourPageId && !toursIndexOn) return;
     tourPageId = null;
+    toursIndexOn = false;
     if (tourMap) { tourMap.remove(); tourMap = null; tourMapFor = null; }
     document.documentElement.classList.remove('tour-page');
     tourPageEl.classList.add('hidden');
@@ -152,21 +174,6 @@
     persist(); renderRoute(); renderList(); refreshPopToggles();
   }
 
-  // Homepage cards: the first stop's photo, the name, distance and intro.
-  function tourCardHTML(tour) {
-    var stops = tourStops(tour);
-    var cover = stops.filter(function (s) { return s.img; })[0];
-    return '<a href="' + tourPath(tour.id) + '" data-tour-link="' + tour.id + '" class="w-[300px] sm:w-[340px] shrink-0 block bg-surface border border-rule rounded-[16px] overflow-hidden hover:border-ink transition-colors">' +
-      (cover ? '<img src="' + bigImg(cover.img) + '" alt="" loading="lazy" class="w-full h-[180px] object-cover border-b border-rule">' : '') +
-      '<span class="block px-5 pt-4 pb-6">' +
-        '<span class="block eyebrow text-faint mb-1">Tour' + (tour.area ? ' &middot; ' + areaTitle(tour.area) : '') + '</span>' +
-        '<span class="block font-display text-[28px] leading-[1.1]">' + tour.name + '</span>' +
-        '<span class="block font-mono text-[11px] text-muted num mt-1">' + tourMetaText(stops) + '</span>' +
-        '<span class="block font-serif text-[16px] leading-[1.5] mt-3 line-clamp-4">' + tour.intro + '</span>' +
-      '</span>' +
-    '</a>';
-  }
-
   var homeToursEl = document.getElementById('homeTours');
   // Tours are hidden from the homepage for now. Set to true to bring the
   // "Tours" row back; the /tours/<id>/ pages work either way.
@@ -176,7 +183,7 @@
     var on = SHOW_HOME_TOURS && show && ALL_TOURS.length > 0;
     homeToursEl.classList.toggle('hidden', !on);
     if (on && !homeToursEl.dataset.filled) {
-      document.getElementById('homeToursList').innerHTML = ALL_TOURS.map(tourCardHTML).join('');
+      document.getElementById('homeToursList').innerHTML = ALL_TOURS.map(function (t) { return tourCardHTML(t); }).join('');
       homeToursEl.dataset.filled = '1';
     }
   }
@@ -184,6 +191,12 @@
   document.addEventListener('click', function (e) {
     var add = e.target.closest('[data-tour-add]');
     if (add) { addTourToRoute(add.getAttribute('data-tour-add')); return; }
+    var index = e.target.closest('[data-tours-link]');
+    if (index && !e.metaKey && !e.ctrlKey && !e.shiftKey && !e.altKey) {
+      e.preventDefault();
+      jumpToToursIndex();
+      return;
+    }
     var link = e.target.closest('[data-tour-link]');
     if (link && !e.metaKey && !e.ctrlKey && !e.shiftKey && !e.altKey) {
       e.preventDefault();
