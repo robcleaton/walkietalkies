@@ -129,6 +129,18 @@
     for (var i = 0; i < list.length; i++) if (list[i].id === id) return list[i];
     return null;
   }
+  // A group of tours with its own page at /tours/<id>/ (TOUR_SETS in tours.js).
+  function tourSetById(id) {
+    var list = typeof TOUR_SETS !== 'undefined' ? TOUR_SETS : [];
+    for (var i = 0; i < list.length; i++) if (list[i].id === id) return list[i];
+    return null;
+  }
+  function toursInSet(id) {
+    return (typeof TOURS !== 'undefined' ? TOURS : []).filter(function (t) { return t.set === id; });
+  }
+  function tourSetTitle(set) {
+    return htmlToPlain(set.name) + ': ' + toursInSet(set.id).length + ' walking tours in South East London | ' + SITE_NAME;
+  }
   function tourStops(tour) {
     return tour.stops.map(function (id) {
       for (var i = 0; i < STOPS.length; i++) if (STOPS[i].id === id) return STOPS[i];
@@ -151,6 +163,12 @@
         '<ul class="flex flex-col gap-1.5">' + links.join('') + '</ul>' +
       '</div>' : '';
   }
+  // The stop whose photo stands for the tour: its cover, else the first
+  // stop with a photo.
+  function tourCover(tour) {
+    var withImg = tourStops(tour).filter(function (s) { return s.img; });
+    return withImg.filter(function (s) { return s.id === tour.cover; })[0] || withImg[0];
+  }
   // Walking distance between a tour's mapped stops, in order.
   function tourKm(stops) {
     var m = stops.filter(function (s) { return s.lat != null && s.lon != null; }), km = 0;
@@ -170,12 +188,30 @@
     return stops.length + ' stops' + (km ? ' &middot; ' + fmtDist(km) + ' &middot; about ' + walkMinutes(km) + ' min walk' : '');
   }
 
-  // A tour as a card: the first stop's photo, the name, distance and
+  // A tour's highlighted list of pubs open on a given day (openPubs in
+  // tours.js). Shared by the app and the static page.
+  function tourPubsHTML(tour) {
+    var box = tour.openPubs;
+    if (!box) return '';
+    return '<section class="bg-surface border border-ink rounded-[16px] px-5 py-4 mt-5 max-w-[620px]">' +
+      '<h2 class="font-semibold text-[16px] leading-snug">' + box.title + '</h2>' +
+      '<ul class="flex flex-col gap-2 mt-2">' +
+        box.pubs.map(function (p) {
+          var s = STOPS.filter(function (x) { return x.id === p.id; })[0];
+          return s ? '<li><a href="' + stopPath(s.id) + '" data-stop-link="' + s.id + '" class="font-semibold underline decoration-1 underline-offset-2 hover:opacity-70">' + s.name + '</a>' +
+            '<span class="block font-mono text-[12px] text-muted num mt-0.5">' + p.hours + '</span></li>' : '';
+        }).join('') +
+      '</ul>' +
+      '<p class="text-[13px] text-muted mt-3">' + box.note + '</p>' +
+    '</section>';
+  }
+
+  // A tour as a card: its cover photo, the name, distance and
   // intro. inGrid fills its grid cell (the /tours/ index); otherwise it's
   // a fixed width for the homepage's sideways-scrolling row.
   function tourCardHTML(tour, inGrid) {
     var stops = tourStops(tour);
-    var cover = stops.filter(function (s) { return s.img; })[0];
+    var cover = tourCover(tour);
     return '<a href="' + tourPath(tour.id) + '" data-tour-link="' + tour.id + '" class="' + (inGrid ? 'w-full' : 'w-[300px] sm:w-[340px] shrink-0') + ' tour-card block bg-surface border border-rule rounded-[16px] overflow-hidden">' +
       (cover ? '<img src="' + bigImg(cover.img) + '" alt="" loading="lazy" class="w-full h-[180px] object-cover border-b border-rule">' : '') +
       '<span class="block px-5 pt-4 pb-6">' +
@@ -183,18 +219,51 @@
         '<span class="block font-display text-[28px] leading-[1.1]">' + tour.name + '</span>' +
         '<span class="block font-mono text-[11px] text-muted num mt-1">' + tourMetaText(stops) + '</span>' +
         '<span class="font-serif text-[16px] leading-[1.5] mt-3 line-clamp-3">' + tour.intro + '</span>' +
+        (tour.openPubs ? '<span class="block border-t border-rule mt-4 pt-3">' +
+          '<span class="block font-semibold text-[14px]">' + tour.openPubs.title + '</span>' +
+          tour.openPubs.pubs.map(function (p) {
+            var s = STOPS.filter(function (x) { return x.id === p.id; })[0];
+            return s ? '<span class="block text-[14px] mt-1">' + s.name + '</span><span class="block font-mono text-[11px] text-muted num">' + p.hours + '</span>' : '';
+          }).join('') +
+        '</span>' : '') +
       '</span>' +
     '</a>';
   }
 
-  // The /tours/ index: every tour as a card, in tours.js order. Shared
-  // by the app and the static page (scripts/build-pages.js).
+  // A group of tours as one card on the /tours/ index.
+  function tourSetCardHTML(set) {
+    var tours = toursInSet(set.id);
+    var cover = tours.map(tourCover).filter(Boolean)[0];
+    return '<a href="' + tourPath(set.id) + '" data-tour-set-link="' + set.id + '" class="w-full tour-card block bg-surface border border-rule rounded-[16px] overflow-hidden">' +
+      (cover ? '<img src="' + bigImg(cover.img) + '" alt="" loading="lazy" class="w-full h-[180px] object-cover border-b border-rule">' : '') +
+      '<span class="block px-5 pt-4 pb-6">' +
+        '<span class="block eyebrow text-faint mb-1">' + tours.length + ' tours</span>' +
+        '<span class="block font-display text-[28px] leading-[1.1]">' + set.name + '</span>' +
+        '<span class="font-serif text-[16px] leading-[1.5] mt-3 line-clamp-3">' + set.intro + '</span>' +
+      '</span>' +
+    '</a>';
+  }
+
+  // A group's own page (/tours/<set id>/): its intro and its tours as cards.
+  function tourSetHTML(set) {
+    return '<p class="eyebrow text-faint mb-2"><a href="' + TOURS_PATH + '" data-tours-link class="hover:text-ink">Tours</a></p>' +
+      '<h1 class="font-display tracking-[-0.02em] text-[40px] sm:text-[56px] leading-none">' + set.name + '</h1>' +
+      '<p class="font-serif text-[18px] sm:text-[19px] leading-[1.55] mt-3 max-w-[62ch]">' + set.intro + '</p>' +
+      '<div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3 mt-6">' +
+        toursInSet(set.id).map(function (t) { return tourCardHTML(t, true); }).join('') +
+      '</div>';
+  }
+
+  // The /tours/ index: a card per group, then every tour that isn't in
+  // one, in tours.js order. Shared by the app and the static page
+  // (scripts/build-pages.js), like tourSetHTML.
   function toursIndexHTML() {
     var list = typeof TOURS !== 'undefined' ? TOURS : [];
     return '<h1 class="font-display tracking-[-0.02em] text-[40px] sm:text-[56px] leading-none">Tours</h1>' +
       '<p class="font-serif text-[18px] sm:text-[19px] leading-[1.55] mt-3 max-w-[62ch]">' + TOURS_PAGE_INTRO + '</p>' +
       '<div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3 mt-6">' +
-        list.map(function (t) { return tourCardHTML(t, true); }).join('') +
+        (typeof TOUR_SETS !== 'undefined' ? TOUR_SETS : []).map(tourSetCardHTML).join('') +
+        list.filter(function (t) { return !tourSetById(t.set); }).map(function (t) { return tourCardHTML(t, true); }).join('') +
       '</div>';
   }
   function stopPageTitle(s) {

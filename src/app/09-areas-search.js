@@ -376,6 +376,7 @@
     var q = params.get('q');
     if (page.stop && byId[page.stop]) applyStopPage(page.stop);
     else if (page.tour && tourById(page.tour)) applyTourPage(page.tour);
+    else if (page.tour && tourSetById(page.tour)) applyToursIndex(page.tour);
     else if (page.tours) applyToursIndex();
     else if (page.area) applyAreaFilter(page.area, false);
     else if (q) applySearchState(q, true);
