@@ -240,7 +240,7 @@ function tourPage(tour) {
   const stops = app.tourStops(tour);
   const km = app.tourKm(stops);
   const description = app.clipText(plain(tour.intro), 158);
-  const cover = stops.find(s => s.img);
+  const cover = app.tourCover(tour);
 
   html = template;
   setHead({
@@ -263,10 +263,11 @@ function tourPage(tour) {
   // The tour, as plain numbered links (the app renders its own on load).
   removeHidden('tourPage');
   fillInner('tourPage',
-    '<p class="eyebrow text-faint mb-2"><a href="' + app.TOURS_PATH + '">Tours</a>' + (tour.area ? ' &middot; <a href="' + app.areaPath(tour.area) + '">' + esc(app.areaTitle(tour.area)) + '</a>' : '') + '</p>' +
+    '<p class="eyebrow text-faint mb-2"><a href="' + app.TOURS_PATH + '">Tours</a>' + (app.tourSetById(tour.set) ? ' &middot; <a href="' + app.tourPath(tour.set) + '">' + app.tourSetById(tour.set).name + '</a>' : '') + (tour.area ? ' &middot; <a href="' + app.areaPath(tour.area) + '">' + esc(app.areaTitle(tour.area)) + '</a>' : '') + '</p>' +
     '<h1 class="font-display tracking-[-0.02em] text-[40px] sm:text-[56px] leading-none">' + tour.name + '</h1>' +
     '<p class="font-mono text-[12px] text-muted num mt-3">' + stops.length + ' stops' + (km ? ' &middot; ' + app.fmtDist(km) : '') + '</p>' +
     '<p class="font-serif text-[18px] sm:text-[19px] leading-[1.55] mt-3 max-w-[62ch]">' + tour.intro + '</p>' +
+    app.tourPubsHTML(tour) +
     '<ol class="flex flex-col gap-3 mt-6">' + stops.map((s, i) =>
       '<li><a href="' + app.stopPath(s.id) + '" data-stop-link="' + s.id + '" class="block bg-surface border border-rule rounded-[16px] px-5 py-4 hover:border-ink">' +
         '<span class="block font-mono text-[11px] text-muted">Stop ' + (i + 1) + '</span>' +
@@ -277,23 +278,26 @@ function tourPage(tour) {
   return { path: pagePath, html, key: JSON.stringify([tour, stops.map(s => s.id)]) };
 }
 
-// ---- The tours index (/tours/) ----
-function toursIndexPage() {
-  const pagePath = app.TOURS_PATH;
+// ---- The tours index (/tours/), or a group of tours' own page (set) ----
+function toursIndexPage(set) {
+  const pagePath = set ? app.tourPath(set.id) : app.TOURS_PATH;
   const url = abs(pagePath);
-  const tours = app.TOURS || [];
-  const cover = tours.map(t => app.tourStops(t).find(s => s.img)).find(Boolean);
+  const tours = set ? app.toursInSet(set.id) : app.TOURS || [];
+  const title = set ? app.tourSetTitle(set) : app.TOURS_PAGE_TITLE;
+  const description = set ? app.clipText(plain(set.intro), 158) : app.TOURS_PAGE_INTRO;
+  const cover = tours.map(t => app.tourCover(t)).find(Boolean);
   html = template;
   setHead({
-    title: app.TOURS_PAGE_TITLE, description: app.TOURS_PAGE_INTRO, url, image: cover ? app.bigImg(cover.img) : null,
+    title, description, url, image: cover ? app.bigImg(cover.img) : null,
     ld: {
       '@context': 'https://schema.org',
       '@graph': [
         { '@type': 'BreadcrumbList', itemListElement: [
           { '@type': 'ListItem', position: 1, name: SITE_NAME, item: SITE_URL + '/' },
-          { '@type': 'ListItem', position: 2, name: 'Tours', item: url }
+          { '@type': 'ListItem', position: 2, name: 'Tours', item: abs(app.TOURS_PATH) },
+          ...(set ? [{ '@type': 'ListItem', position: 3, name: plain(set.name), item: url }] : [])
         ] },
-        { '@type': 'CollectionPage', '@id': url, url, name: app.TOURS_PAGE_TITLE, description: app.TOURS_PAGE_INTRO,
+        { '@type': 'CollectionPage', '@id': url, url, name: title, description,
           mainEntity: { '@type': 'ItemList', numberOfItems: tours.length, itemListElement: tours.map((t, i) => (
             { '@type': 'ListItem', position: i + 1, url: abs(app.tourPath(t.id)), name: plain(t.name) })) } }
       ]
@@ -301,8 +305,8 @@ function toursIndexPage() {
   });
   setBody(pagePath, 'tour-page');
   removeHidden('tourPage');
-  fillInner('tourPage', app.toursIndexHTML());
-  return { path: pagePath, html, key: JSON.stringify(tours.map(t => [t.id, t.name])) };
+  fillInner('tourPage', set ? app.tourSetHTML(set) : app.toursIndexHTML());
+  return { path: pagePath, html, key: JSON.stringify(set ? [set, tours] : tours.map(t => [t.id, t.name])) };
 }
 
 // ---- 404: a small standalone page, not indexed ----
@@ -335,7 +339,7 @@ const compact = h => h.replace(/<!--[\s\S]*?-->/g, '').replace(/^[ \t]+/gm, '').
 
 // ---- Write everything ----
 for (const dir of ['areas', 'stops', 'tours']) fs.rmSync(path.join(ROOT, dir), { recursive: true, force: true });
-const pages = [...AREAS.map(areaPage), ...STOPS.map(stopPage), ...(app.TOURS || []).map(tourPage), ...((app.TOURS || []).length ? [toursIndexPage()] : [])];
+const pages = [...AREAS.map(areaPage), ...STOPS.map(stopPage), ...(app.TOURS || []).map(tourPage), ...((app.TOURS || []).length ? [toursIndexPage(), ...(app.TOUR_SETS || []).map(toursIndexPage)] : [])];
 for (const p of pages) {
   const file = path.join(ROOT, p.path, 'index.html');
   fs.mkdirSync(path.dirname(file), { recursive: true });

@@ -1,7 +1,7 @@
 {
  "": {
-  "hash": "112828f0d4b4",
-  "date": "2026-12-10"
+  "hash": "d5b5c9f8142c",
+  "date": "2026-12-16"
  },
  "areas/elephant-and-castle/": {
   "hash": "1efceb35bacc",
@@ -36,8 +36,8 @@
   "date": "2026-12-06"
  },
  "areas/sydenham/": {
-  "hash": "eef69d9d3fe8",
-  "date": "2026-12-06"
+  "hash": "8fc9b5b51ec3",
+  "date": "2026-12-16"
  },
  "areas/herne-hill/": {
   "hash": "0c84ef42997f",
@@ -5491,6 +5491,10 @@
   "hash": "a3f3e2f226c4",
   "date": "2026-12-09"
  },
+ "stops/wood-house-sydenham-hill/": {
+  "hash": "1eaf93c9a644",
+  "date": "2026-12-16"
+ },
  "tours/beer-mile/": {
   "hash": "bbeb07af13c9",
   "date": "2026-12-10"
@@ -5519,8 +5523,36 @@
   "hash": "d9229e25e1d6",
   "date": "2026-12-13"
  },
+ "tours/boxing-day-walk-se13-se4/": {
+  "hash": "5f3cbfcd37ff",
+  "date": "2026-12-16"
+ },
+ "tours/boxing-day-walk-se10-se3/": {
+  "hash": "4926d2777387",
+  "date": "2026-12-16"
+ },
+ "tours/boxing-day-walk-se21/": {
+  "hash": "ca1969b99c3b",
+  "date": "2026-12-16"
+ },
+ "tours/boxing-day-walk-se1/": {
+  "hash": "81f15ce23568",
+  "date": "2026-12-16"
+ },
+ "tours/boxing-day-walk-se19/": {
+  "hash": "a30c72aa3127",
+  "date": "2026-12-16"
+ },
+ "tours/boxing-day-walk-se23-se26/": {
+  "hash": "c34b0c04d825",
+  "date": "2026-12-16"
+ },
  "tours/": {
-  "hash": "6f4d4b617421",
-  "date": "2026-12-13"
+  "hash": "eb2bfad2078d",
+  "date": "2026-12-16"
+ },
+ "tours/boxing-day/": {
+  "hash": "cc371f8a7d8b",
+  "date": "2026-12-16"
  }
 }

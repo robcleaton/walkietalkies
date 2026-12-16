@@ -977,7 +977,9 @@ html.tour-page #chipsSection, html.tour-page #stopsCol{ display:none; }
 :root:not([data-theme="light"]) .leaflet-container{ background:var(--surface); }
 /* Route and area outlines are drawn in near-black; flip to the ink colour
    so they show on the dark tiles. */
-:root:not([data-theme="light"]) .leaflet-container path.map-line{ stroke:var(--ink); fill:var(--ink); }
+:root:not([data-theme="light"]) .leaflet-container path.map-line{ stroke:var(--ink); }
+/* Only the area outline is filled; Leaflet marks route lines fill="none". */
+:root:not([data-theme="light"]) .leaflet-container path.map-line:not([fill="none"]){ fill:var(--ink); }
 :root:not([data-theme="light"]) .leaflet-container .leaflet-bar a{ background:var(--raised); color:var(--ink); border-bottom-color:var(--rule); }
 :root:not([data-theme="light"]) .leaflet-container .leaflet-bar a:hover{ background:var(--surface); }
 :root:not([data-theme="light"]) .leaflet-container .leaflet-bar{ border-color:var(--rule); }

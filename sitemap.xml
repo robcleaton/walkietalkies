@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://walkietalkies.warface.co.uk/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://walkietalkies.warface.co.uk/</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://walkietalkies.warface.co.uk/areas/elephant-and-castle/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://walkietalkies.warface.co.uk/areas/honor-oak/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://walkietalkies.warface.co.uk/areas/blackheath/</loc><lastmod>2026-12-06</lastmod></url>
@@ -9,7 +9,7 @@
   <url><loc>https://walkietalkies.warface.co.uk/areas/new-cross/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://walkietalkies.warface.co.uk/areas/rotherhithe/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://walkietalkies.warface.co.uk/areas/woolwich/</loc><lastmod>2026-12-06</lastmod></url>
-  <url><loc>https://walkietalkies.warface.co.uk/areas/sydenham/</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://walkietalkies.warface.co.uk/areas/sydenham/</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://walkietalkies.warface.co.uk/areas/herne-hill/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://walkietalkies.warface.co.uk/areas/kennington/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://walkietalkies.warface.co.uk/areas/forest-hill/</loc><lastmod>2026-12-06</lastmod></url>
@@ -1373,6 +1373,7 @@
   <url><loc>https://walkietalkies.warface.co.uk/stops/frederick-abel-grave/</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://walkietalkies.warface.co.uk/stops/leysdown-scouts-memorial/</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://walkietalkies.warface.co.uk/stops/john-britton-tomb/</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://walkietalkies.warface.co.uk/stops/wood-house-sydenham-hill/</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://walkietalkies.warface.co.uk/tours/beer-mile/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://walkietalkies.warface.co.uk/tours/brutalist-se1-se17/</loc><lastmod>2026-12-13</lastmod></url>
   <url><loc>https://walkietalkies.warface.co.uk/tours/brutalist-se6/</loc><lastmod>2026-12-13</lastmod></url>
@@ -1380,5 +1381,12 @@
   <url><loc>https://walkietalkies.warface.co.uk/tours/arts-and-crafts-se23-se26/</loc><lastmod>2026-12-13</lastmod></url>
   <url><loc>https://walkietalkies.warface.co.uk/tours/modern-homes-se22-se23-se26/</loc><lastmod>2026-12-13</lastmod></url>
   <url><loc>https://walkietalkies.warface.co.uk/tours/parks-and-playgrounds-se15-se21/</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://walkietalkies.warface.co.uk/tours/</loc><lastmod>2026-12-13</lastmod></url>
+  <url><loc>https://walkietalkies.warface.co.uk/tours/boxing-day-walk-se13-se4/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://walkietalkies.warface.co.uk/tours/boxing-day-walk-se10-se3/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://walkietalkies.warface.co.uk/tours/boxing-day-walk-se21/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://walkietalkies.warface.co.uk/tours/boxing-day-walk-se1/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://walkietalkies.warface.co.uk/tours/boxing-day-walk-se19/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://walkietalkies.warface.co.uk/tours/boxing-day-walk-se23-se26/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://walkietalkies.warface.co.uk/tours/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://walkietalkies.warface.co.uk/tours/boxing-day/</loc><lastmod>2026-12-16</lastmod></url>
 </urlset>

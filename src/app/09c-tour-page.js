@@ -3,7 +3,8 @@
      walking order. The page shows the tour's intro, its distance, a map
      with the stops numbered along the way, and each stop as a card. One
      button adds every stop on the tour to the visitor's own route.
-     /tours/ lists every tour as a card (toursIndexHTML in 00-shared).
+     /tours/ lists every tour as a card (toursIndexHTML in 00-shared);
+     a group of tours (TOUR_SETS) has its own page the same way.
   --------------------------------------------------------------- */
   var tourPageEl = document.getElementById('tourPage');
   var tourPageId = null;
@@ -30,11 +31,13 @@
     var stops = tourStops(tour);
     return '' +
       '<p class="eyebrow text-faint mb-2"><a href="' + TOURS_PATH + '" data-tours-link class="hover:text-ink">Tours</a>' +
+        (tourSetById(tour.set) ? ' &middot; <a href="' + tourPath(tour.set) + '" data-tour-set-link="' + tour.set + '" class="hover:text-ink">' + tourSetById(tour.set).name + '</a>' : '') +
         (tour.area ? ' &middot; <a href="' + areaPath(tour.area) + '" data-area="' + tour.area + '" class="hover:text-ink">' + areaTitle(tour.area) + '</a>' : '') +
       '</p>' +
       '<h1 class="font-display tracking-[-0.02em] text-[40px] sm:text-[56px] leading-none">' + tour.name + '</h1>' +
       '<p class="font-mono text-[12px] text-muted num mt-3">' + tourMetaText(stops) + '</p>' +
       '<p class="font-serif text-[18px] sm:text-[19px] leading-[1.55] mt-3 max-w-[62ch]">' + tour.intro + '</p>' +
+      tourPubsHTML(tour) +
       '<div data-tour-actions class="flex items-center gap-2 mt-4">' + tourAddButtonHTML(tour, stops) + '</div>' +
       '<div data-tour-map class="w-full h-[280px] sm:h-[380px] rounded-[18px] border border-rule mt-6 overflow-hidden"></div>' +
       '<ol class="flex flex-col gap-3 mt-6">' +
@@ -113,8 +116,9 @@
     document.title = tourPageTitle(tourById(id));
   }
 
-  // The /tours/ index, in the tour page's place.
-  function applyToursIndex() {
+  // The /tours/ index, or a group's page (setId), in the tour page's place.
+  function applyToursIndex(setId) {
+    var set = tourSetById(setId);
     leaveStopPage();
     leaveTourPage();
     setDiscoverMode(false);
@@ -130,14 +134,20 @@
     toursIndexOn = true;
     document.documentElement.classList.add('tour-page');
     tourPageEl.classList.remove('hidden');
-    tourPageEl.innerHTML = toursIndexHTML();
+    tourPageEl.innerHTML = set ? tourSetHTML(set) : toursIndexHTML();
     renderList();
-    document.title = TOURS_PAGE_TITLE;
+    document.title = set ? tourSetTitle(set) : TOURS_PAGE_TITLE;
   }
 
   function jumpToToursIndex() {
     applyToursIndex();
     history.pushState({ tours: true }, '', '/' + TOURS_PATH);
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+
+  function jumpToTourSet(id) {
+    applyToursIndex(id);
+    history.pushState({ tourSet: id }, '', '/' + tourPath(id));
     window.scrollTo({ top: 0, behavior: 'smooth' });
   }
 
@@ -195,6 +205,12 @@
     if (index && !e.metaKey && !e.ctrlKey && !e.shiftKey && !e.altKey) {
       e.preventDefault();
       jumpToToursIndex();
+      return;
+    }
+    var setLink = e.target.closest('[data-tour-set-link]');
+    if (setLink && !e.metaKey && !e.ctrlKey && !e.shiftKey && !e.altKey) {
+      e.preventDefault();
+      jumpToTourSet(setLink.getAttribute('data-tour-set-link'));
       return;
     }
     var link = e.target.closest('[data-tour-link]');
