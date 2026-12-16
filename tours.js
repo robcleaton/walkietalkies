@@ -100,6 +100,133 @@ var TOURS = [
     ]
   },
   {
+    id: 'baroque-se10-se8-se14',
+    cover: 'old-royal-naval-college-domes',
+    name: 'Baroque SE10, SE8 and SE14: Greenwich to New Cross',
+    intro: 'Baroque buildings set out to impress, with domes, giant columns and a sense of theatre. This tour begins with something calmer: Inigo Jones&rsquo;s Queen&rsquo;s House, begun in 1616 and the first consciously classical building in the country. Beside it are Christopher Wren&rsquo;s twin-domed hospital for sailors and the Painted Hall, where James Thornhill spent nineteen years covering the walls and ceiling. Nicholas Hawksmoor&rsquo;s St Alfege and Thomas Archer&rsquo;s St Paul&rsquo;s, Deptford, were both begun in 1712 under the same Act for fifty new churches, and nearby Albury Street shows the carved doorcases of the same years. The tour ends two centuries later, when the style came back for Deptford Town Hall in 1905 and the library on Lewisham Way in 1914. The Painted Hall is ticketed.',
+    stops: [
+      'queens-house',
+      'painted-hall',
+      'old-royal-naval-college-domes',
+      'st-alfege-greenwich',
+      'st-pauls-deptford',
+      'albury-street-doorcases',
+      'deptford-town-hall',
+      'lewisham-arthouse'
+    ]
+  },
+  {
+    id: 'jacobean-se7',
+    name: 'Jacobean SE7: Charlton Village',
+    area: 'charlton',
+    intro: 'Jacobean architecture takes its name from James I, and its great houses are known for red brick, turrets and busy skylines. Charlton House, built between 1607 and 1612 for the tutor to the king&rsquo;s eldest son, is the only complete Jacobean mansion left in Greater London. The same man, Sir Adam Newton, left his mark on St Luke&rsquo;s Church, rebuilt in red brick with his money in 1630. The Assembly Rooms of 1881 show the Victorians borrowing the style again, paid for by a later owner of the house. This is a very short tour, all within a few minutes&rsquo; walk in the middle of the village.',
+    stops: [
+      'charlton-house',
+      'st-lukes-charlton',
+      'charlton-assembly-rooms'
+    ]
+  },
+  {
+    id: 'georgian-se5',
+    name: 'Georgian SE5: Camberwell',
+    area: 'camberwell',
+    intro: 'Georgian and Regency builders liked order: plain brick terraces, tall sash windows, arched doorways and a little stucco. Camberwell filled up with them from the 1770s as London spread south. This tour starts on Camberwell New Road, where at least 24 groups of early 19th-century houses are listed, and goes north to the terraces of Urlwin Street and Camberwell Road. Addington Square was begun in 1810 beside a canal terminus, and in the 1960s was home to the Richardson Gang and two dancing bears. The walk then climbs Camberwell Grove, a long, leafy street laid out from the 1770s, and finishes at Champion Lodge near the top of the hill. Most of the houses are private homes, so this one is for looking at from the street.',
+    stops: [
+      'camberwell-new-road-terraces',
+      'urlwin-street-camberwell',
+      'cambridge-house-camberwell',
+      'addington-square',
+      'camberwell-grove',
+      'champion-lodge'
+    ]
+  },
+  {
+    id: 'gothic-se1-se11',
+    name: 'Gothic SE1 and SE11: Lambeth Palace to Kennington',
+    intro: 'Gothic is the style of pointed arches, rib vaults and tall windows, and it had two lives: one in the Middle Ages and another when the Victorians revived it. Lambeth Palace has both, with a 13th-century chapel and large Gothic Revival wings added in the 19th century. From there the tour is Victorian. St Peter&rsquo;s, Vauxhall, of 1863&ndash;64 is plain brick outside and vaulted throughout inside, on land that was once Vauxhall Pleasure Gardens. The Durning Library of 1889 adds Italian and Flemish touches, a steep roof and a carved griffin, and the former magistrates&rsquo; court of 1869 shows the style put to work for the law.',
+    stops: [
+      'lambeth-palace',
+      'st-peters-vauxhall',
+      'durning-library',
+      'lambeth-magistrates-court'
+    ]
+  },
+  {
+    id: 'art-deco-se1',
+    cover: 'st-olaf-house',
+    name: 'Art Deco SE1: Oxo Tower to London Bridge',
+    intro: 'Art Deco was the glamorous style of the 1920s and 1930s, all clean lines, geometric patterns and confident lettering. This short tour follows the river past three examples. The Oxo Tower was rebuilt in 1928&ndash;29 for a stock cube company that was refused permission for an illuminated sign, so its windows just happen to spell out the name. Borough Market is mostly Victorian, but its Southwark Street entrance is Art Deco, added in 1932. The finish is St Olaf House of 1928&ndash;32, with a Portland stone river front, terracotta panels and a black and gold mosaic of the Norwegian king who helped to defend London.',
+    stops: [
+      'oxo-tower',
+      'borough-market',
+      'st-olaf-house'
+    ]
+  },
+  {
+    id: 'art-deco-se24',
+    name: 'Art Deco SE24: Herne Hill',
+    area: 'herne hill',
+    intro: 'In the 1930s Art Deco went streamlined. The look was called Moderne, and Herne Hill has three listed examples within a short walk. No. 10 Dorchester Drive is one of only three houses built to the design that won the Daily Mail&rsquo;s Ideal House Competition in 1934, and it was listed in 2022 after a threat of demolition. Next door is Dorchester Court, 96 flats by the same architects around a garden with an Art Deco fountain. The tour ends at Brockwell Lido, opened in July 1937, closed in 1990 and brought back by two former council employees. The house and flats are private homes; check the lido&rsquo;s times if you want to swim.',
+    stops: [
+      '10-dorchester-drive',
+      'dorchester-court',
+      'brockwell-lido'
+    ]
+  },
+  {
+    id: 'modern-se15',
+    name: 'Modern SE15: Peckham from the 1930s to now',
+    area: 'peckham',
+    intro: 'Peckham has been trying out new architecture for ninety years. This tour starts with two Modernist buildings on St Mary&rsquo;s Road: Maxwell Fry&rsquo;s Sassoon House of 1934, early working-class flats in concrete, and the glass-fronted Pioneer Health Centre of 1935, built for an experiment in keeping people well. It then jumps to Peckham Levels, a 1982 car park given a second life as studios, and to Will Alsop&rsquo;s Peckham Library, the upside-down L that won the Stirling Prize in 2000. Mountview&rsquo;s drama school and Peter Barber&rsquo;s brick flats at 95 Peckham Road, both winners of a RIBA London Award in 2021, bring the story up to date.',
+    stops: [
+      'sassoon-house-peckham',
+      'pioneer-health',
+      'peckham-levels',
+      'peckham-library',
+      'mountview-peckham',
+      '95-peckham-road'
+    ]
+  },
+  {
+    id: 'postmodern-e14',
+    name: 'Postmodern E14 and after: Canary Wharf',
+    area: 'canary wharf',
+    intro: 'By the 1980s many architects were tired of plain concrete boxes, and Postmodernism brought back colour, jokes and references to the past. Cascades, finished in 1988, is one of its British landmarks: a block of flats with a sloping side and details borrowed from ships. This tour starts there and follows what came next. Landmark Pinnacle and the diamond-framed Newfoundland are much taller towers of flats. One Canada Square, with its pyramid roof, was the tallest building in the UK from 1991 until the Shard passed it. Crossrail Place has a roof garden under a timber canopy, and the round One Park Drive is by Herzog &amp; de Meuron, the architects of Tate Modern.',
+    stops: [
+      'cascades-isle-of-dogs',
+      'landmark-pinnacle',
+      'newfoundland-canary-wharf',
+      'one-canada-square',
+      'crossrail-place-roof-garden',
+      'one-park-drive'
+    ]
+  },
+  {
+    id: 'high-tech-se10',
+    name: 'High-tech SE10: Greenwich Peninsula',
+    intro: 'High-tech architecture puts the engineering on show, with masts, cables and steel doing the work of decoration. Richard Rogers was one of its best-known architects, and his Millennium Dome of 1999 is really a giant tent, hung from twelve yellow masts. A short walk away, the Design District is a newer cluster of 16 buildings by eight practices; Buildings C1 and D1 swap solid balconies for wire mesh. The tour ends at the London Cable Car of 2012, which carries passengers up to 90 metres above the Thames. All three stops are close together, so there is time for the ride across.',
+    stops: [
+      'millennium-dome',
+      'design-district-c1-d1',
+      'london-cable-car'
+    ]
+  },
+  {
+    id: 'contemporary-se1',
+    cover: 'the-shard',
+    name: 'Contemporary SE1: Bankside to the Shard',
+    intro: 'Architecture since the 1990s has no single style, and Bankside shows the range. Some of it is new: the Hoxton hotel, the &ldquo;blade of light&rdquo; Millennium Bridge, which wobbled so much that it closed two days after opening, and a slender tower on Southwark Street with just nine flats. Some of it is reuse: Tate Modern inside a power station, a medical college made by joining a Victorian warehouse to a 1980s office block, and the railway arches of Borough Yards. The walk ends under Renzo Piano&rsquo;s Shard, the tallest building in the United Kingdom, which began as a sketch on a restaurant menu.',
+    stops: [
+      'hoxton-southwark',
+      'millennium-bridge',
+      'tate-modern',
+      '67-southwark-street',
+      'rcog-union-street',
+      'borough-yards',
+      'the-shard'
+    ]
+  },
+  {
     id: 'parks-and-playgrounds-se15-se21',
     name: 'Parks and playgrounds: Peckham Rye to Belair',
     intro: 'A day out for children through three Victorian and Georgian parks, each with a playground. Start at Peckham Rye Park, which has an adventure playground as well as a children&rsquo;s playground, and where the young William Blake said he saw a tree full of angels. Walk on to Dulwich Park, with a large playground for children up to 14 and a boating lake with pedalos and rowing boats in season. A colourful mural by Thierry Noir is on a park building beside the playground. Finish at Belair Park, which has another playground and a lake. All three parks are run by Southwark Council; check the council&rsquo;s website for opening times, cafés and toilets before you go.',
