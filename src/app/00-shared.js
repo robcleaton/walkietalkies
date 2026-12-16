@@ -210,12 +210,6 @@
     '</section>';
   }
 
-  // The line after a loop's last stop, pointing back to its first.
-  function tourLoopEndHTML(tour) {
-    var first = tourStops(tour)[0];
-    return tour.loop && first ? '<p class="font-serif text-[17px] leading-[1.55] mt-5">Finish back where you started, at stop 1: <a href="' + stopPath(first.id) + '" data-stop-link="' + first.id + '" class="font-semibold underline decoration-1 underline-offset-2 hover:opacity-70">' + first.name + '</a>.</p>' : '';
-  }
-
   // A tour as a card: its cover photo, the name, distance and
   // intro. inGrid fills its grid cell (the /tours/ index); otherwise it's
   // a fixed width for the homepage's sideways-scrolling row.
