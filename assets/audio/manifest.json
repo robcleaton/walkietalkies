@@ -1126,7 +1126,7 @@
   },
   "tomb-of-jane-mary-clouston": {
     "file": "kokoro/brockley/tomb-of-jane-mary-clouston.mp3",
-    "fileHash": "0aa4cb9816525b51",
+    "fileHash": "9bc1a0a43b044fc8",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "tyrwhitt-villas": {
@@ -6857,6 +6857,11 @@
   "mrs-beeton-grave": {
     "file": "kokoro/west-norwood/mrs-beeton-grave.mp3",
     "fileHash": "164ea7db11ceef4d",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "wood-house-sydenham-hill": {
+    "file": "kokoro/sydenham/wood-house-sydenham-hill.mp3",
+    "fileHash": "d3464a147afda72a",
     "fileVoice": "kokoro-v1.0/bf_alice"
   }
 }
