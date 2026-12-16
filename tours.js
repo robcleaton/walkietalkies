@@ -9,6 +9,13 @@
 // Optional: cover, the stop whose photo stands for the tour on cards and
 // when shared (otherwise the first stop with a photo).
 //
+// Optional, for a walk along real paths: path, its line on the map as an
+// encoded polyline (precision 5), and km, that line's length; without them
+// the map and distance use straight lines between the stops. loop: true
+// means the walk finishes back at its first stop (don't list it twice).
+// The Boxing Day paths are OpenStreetMap foot routes (routing.openstreetmap.de),
+// so changing a tour's stops means making its path and km again.
+//
 // Optional: openPubs, a highlighted box of pubs open on a given day:
 // { title, note, pubs: [{ id, hours }] }. Each id must exist in data.js.
 //
@@ -106,15 +113,19 @@ var TOURS = [
   {
     id: 'boxing-day-walk-se13-se4',
     set: 'boxing-day',
-    name: 'Boxing Day walk: Ladywell to Crofton Park',
-    intro: 'A walk to shake off Christmas dinner, over a hill with a National Trust story and on to a ballroom that opened on Boxing Day. Start beside the River Ravensbourne in Ladywell Fields, then climb to Hilly Fields for the stone circle and the views across to the City. Octavia Hill and Robert Hunter led the campaign that saved these fields from building, a few years before they helped to found the National Trust. Go down through the Victorian cemeteries of Brockley and Ladywell, where the older parts are run as a nature reserve, and find the memorial to a murdered girl that was paid for by the public. Next is the Rivoli Ballroom, an old cinema that reopened as a dance hall on Boxing Day 1959. Finish at the Brockley Jack, a pub of 1898 named after a highwayman. Cemetery gates can close early over Christmas and few trains run on Boxing Day, so check both before you go.',
+    name: 'Boxing Day walk: Ladywell and Crofton Park',
+    intro: 'A circular walk to shake off Christmas dinner, over a hill with a National Trust story and on to a ballroom that opened on Boxing Day. Start beside the River Ravensbourne in Ladywell Fields, then climb to Hilly Fields for the stone circle and the views across to the City. Octavia Hill and Robert Hunter led the campaign that saved these fields from building, a few years before they helped to found the National Trust. Go down through the Victorian cemeteries of Brockley and Ladywell, where the older parts are run as a nature reserve, and find the memorial to a murdered girl that was paid for by the public. Stop at the Brockley Jack, a pub of 1898 named after a highwayman. The way back passes the Rivoli Ballroom, an old cinema that reopened as a dance hall on Boxing Day 1959, and the tall brick water tower at Ladywell, before you finish where you started. Cemetery gates can close early over Christmas and few trains run on Boxing Day, so check both before you go.',
+    loop: true,
+    km: 5.0,
+    path: 'i}`yHlnBi@OmBzAO|GK?@^a@@@LaAFe@TCKgIxELt@_@t@Gj@FlCCbAaAvBcBtAi@nCSfEhAlAfDxBr@aApAyCrAA`Ao@?mAUe@?i@MBISIJHKHRLC?h@Td@Ax@XVkChH`BpA_@~A_ApCi@z@g@~AIrA^rLC~LfAr@bEdF`DfCENNPhNhJlBlAFOLLDOGIfBaH`BmInAeJKCBQkCDjCE@OL?bBoHBe@qFoEMB}CmBqCmXlAg@h@Bi@CmAf@WcA_MeSMGImHDAYqEPkHlB{Ah@N',
     stops: [
       'ladywell-fields',
       'hilly-fields',
       'brockley-cemeteries',
       'tomb-of-jane-mary-clouston',
+      'brockley-jack',
       'rivoli-ballroom',
-      'brockley-jack'
+      'ladywell-water-tower'
     ],
     openPubs: {
       title: 'Pub open on Boxing Day 2026',
@@ -127,16 +138,20 @@ var TOURS = [
   {
     id: 'boxing-day-walk-se10-se3',
     set: 'boxing-day',
-    name: 'Boxing Day walk: Greenwich Park to Blackheath',
-    intro: 'A walk up through Greenwich Park and out across the heath, with a pub at each end. Start at the Mitre, next to Nicholas Hawksmoor&rsquo;s St Alfege Church, where the infant Henry VIII was baptised in an earlier building. Pass Yinka Shonibare&rsquo;s giant ship in a bottle, then climb the hill to the Royal Observatory for the view over the Queen&rsquo;s House and the river. Close by are the low mounds of an Anglo-Saxon cemetery, saved in part by a public protest in 1844. Leave the park for Blackheath, where Wat Tyler&rsquo;s rebels gathered in 1381, and finish at the Princess of Wales on the edge of the heath. All of it can be enjoyed from outside; check opening times if you want to go into the church or the Observatory.',
+    name: 'Boxing Day walk: Greenwich Park and Blackheath',
+    intro: 'A circular walk up through Greenwich Park, out across the heath and back, with a pub at each end. Start at the Mitre, next to Nicholas Hawksmoor&rsquo;s St Alfege Church, where the infant Henry VIII was baptised in an earlier building. Pass Yinka Shonibare&rsquo;s giant ship in a bottle, then climb the hill to the Royal Observatory for the view over the Queen&rsquo;s House and the river. Cross the heath to the Princess of Wales, the halfway stop. Blackheath is where Wat Tyler&rsquo;s rebels gathered in 1381. Head back over the grass to Ranger&rsquo;s House, a Georgian villa on the edge of the park, and return past the low mounds of an Anglo-Saxon cemetery, saved in part by a public protest in 1844. Then it is downhill all the way to the Mitre. All of it can be enjoyed from outside; check opening times if you want to go into the church or the Observatory.',
+    loop: true,
+    km: 5.6,
+    path: 'mueyHz{@DYy@y@GA@l@Am@k@BYXGWD_@gAmEHOKUI?cBeHxDqC|@`EGF`@dBlCyBEOJYrAeQtC_CLcEj@iBh@y@lAeAhZ}V@[XGN_@pBaBCYzE}CvDch@rCnDNDJb@jAxAzHpEMr@FWVHDL^A?Ll@nA`@lBo@~ADn@PVkDrJaAjFFBC\\_@nC}AhIqAhFaBnFuBdJqCjKwDuMDc@u@M@YiBz@}AeCQIYNEOaJzJUk@g@?EKDs@IeCHdCEr@yBhCg@`Ac@tAgBxBs@b@iC|@gBjE]d@B\\cDrCwBdF?Nr@n@Kf@s@a@ER',
     stops: [
       'mitre-pub-greenwich',
       'st-alfege-greenwich',
       'nelsons-ship-in-a-bottle',
       'royal-observatory',
-      'greenwich-park-anglo-saxon-cemetery',
+      'princess-of-wales-blackheath',
       'blackheath',
-      'princess-of-wales-blackheath'
+      'rangers-house',
+      'greenwich-park-anglo-saxon-cemetery'
     ],
     openPubs: {
       title: 'Pubs open on Boxing Day 2026',
@@ -151,14 +166,18 @@ var TOURS = [
     id: 'boxing-day-walk-se21',
     set: 'boxing-day',
     name: 'Boxing Day walk: Dulwich Park and the village',
-    intro: 'A short, gentle walk through two parks, with the pub in Dulwich Village at the end. Start at Belair Park, then walk up to Dulwich Picture Gallery, designed by Sir John Soane and opened in 1817 as England&rsquo;s first purpose-built public art gallery. Next to it is the chapel where the Elizabethan actor Edward Alleyn, who founded Dulwich College, is buried. Cross into Dulwich Park, opened in 1890, for a lap of the paths and Thierry Noir&rsquo;s bright mural by the playground. Finish at the Crown and Greyhound, which replaced two rival village inns around 1900 and is known to locals as the Dog. Southwark&rsquo;s parks open every day of the year but close around dusk, so set off in good time.',
+    intro: 'A gentle circular walk through two parks, with a pub in Dulwich Village on the way round. Start at Belair Park and go south to Pond Cottages, a row of 18th-century houses beside a pond. Then cross into Dulwich Park, opened in 1890, for Thierry Noir&rsquo;s bright mural by the playground. Leave by Court Lane and walk down to the Crown and Greyhound, which replaced two rival village inns around 1900 and is known to locals as the Dog. The way back passes the chapel where the Elizabethan actor Edward Alleyn, who founded Dulwich College, is buried, and Dulwich Picture Gallery, designed by Sir John Soane and opened in 1817 as England&rsquo;s first purpose-built public art gallery. Belair Park is just beyond. Southwark&rsquo;s parks open every day of the year but close around dusk, so set off in good time.',
+    loop: true,
+    km: 4.4,
+    path: 'cp~xHbmPHSOs@L_AqBwAFYN@m@eQlKyBCQz@WAMdFoB@Ln@WAIe@{@f@dAo@VAMeFnBQGk@gQU}DQB[sEmHe@k@i@QoAE`@g@B]XK[s@_AeAWiALJ|AK}ABkB`@oBLCWl@Gx@NXl@Tm@UOYFy@Vg@MAa@nBCjBsAh@y@Jm@[m@y@[aAYG_@Ze@JkDmBc@m@dAdAeFdXIl@FPYpBgGjOZh@vA_AbAClMjAnFB@b@{ACKrCMKGXfD`CzA^`Bt@nFrCvBzAM~@Nr@IR',
     stops: [
       'belair-house',
-      'dulwich-gallery',
-      'christs-chapel-dulwich',
+      'pond-cottages',
       'dulwich-park',
       'thierry-noir-dulwich-park',
-      'crown-greyhound-dulwich'
+      'crown-greyhound-dulwich',
+      'christs-chapel-dulwich',
+      'dulwich-gallery'
     ],
     openPubs: {
       title: 'Pub open on Boxing Day 2026',
@@ -172,15 +191,19 @@ var TOURS = [
     id: 'boxing-day-walk-se1',
     cover: 'george-inn',
     set: 'boxing-day',
-    name: 'Boxing Day walk: Bankside to the National Trust&rsquo;s pub',
-    intro: 'A riverside walk that ends at a pub owned by the National Trust. Start by the Thames at the Ferryman&rsquo;s Seat, where watermen once waited for customers, and follow the river past Clink Street to Southwark Cathedral. Then head south to Red Cross Garden, which Octavia Hill made in 1887 for families living in the slums around it, eight years before she helped to found the National Trust. Round the corner, stop at the railings of Cross Bones, the burial ground of Bankside&rsquo;s outcasts. Finish at the George Inn, rebuilt in 1677 and London&rsquo;s only surviving galleried coaching inn, which the Trust has owned since 1937. This one is mostly pavement, so it suits a muddy or wet Boxing Day.',
+    name: 'Boxing Day walk: Bankside and the National Trust&rsquo;s pub',
+    intro: 'A short circular walk from the river to a pub owned by the National Trust, and back. Start by the Thames at the Ferryman&rsquo;s Seat, where watermen once waited for customers, and follow the river past Clink Street to Southwark Cathedral. Then head down Borough High Street to the George Inn, rebuilt in 1677 and London&rsquo;s only surviving galleried coaching inn, which the Trust has owned since 1937. Round the corner, stop at the railings of Cross Bones, the burial ground of Bankside&rsquo;s outcasts. Next is Red Cross Garden, which Octavia Hill made in 1887 for families living in the slums around it, eight years before she helped to found the National Trust. Return by the site of the Rose, the first playhouse on Bankside, to finish back at the river. This one is mostly pavement, so it suits a wet Boxing Day.',
+    loop: true,
+    km: 2.5,
+    path: 'gekyHjtQIEd@mC`@AL}@Qe@r@{E`@[ZgAl@@?mDl@gGJM\\JXc@p@Wh@FDc@KIJHEb@dAPb@U|@{BLDPe@nE~GfDhCjA_FLH?LMWc@|Ac@`CJLMh@OK[rBNFOGZsBzElCeAdGPZCGe@dCg@a@ERUQU|@e@MWxAiB{@i@rCgD]IFiE}@Cj@e@Cy@lGKHeCs@qEi@LuCHD',
     stops: [
       'ferrymans-seat',
       'clink-street',
       'southwark-cathedral',
-      'red-cross-garden',
+      'george-inn',
       'cross-bones',
-      'george-inn'
+      'red-cross-garden',
+      'rose-theatre'
     ],
     openPubs: {
       title: 'Pub open on Boxing Day 2026',
@@ -195,15 +218,19 @@ var TOURS = [
     set: 'boxing-day',
     name: 'Boxing Day walk: Crystal Palace Park',
     area: 'crystal palace',
-    intro: 'A green walk uphill through Crystal Palace Park, past dinosaurs, a maze and the remains of a lost glass palace, to a pub at the top. Start near the Penge side with the statue of Guy the Gorilla, then circle the lakes to see the Crystal Palace Dinosaurs, unveiled in 1854 and newly restored in 2026. Cross the park to the Great Maze, first planted around 1870 and linked to the beginnings of the Girl Guides. Climb past the giant marble head of Joseph Paxton to the terraces, where sphinxes still guard the steps of the palace that burned down in 1936. At the top is the Victorian subway that once took first-class passengers from their trains into the palace; you may only be able to see it from outside. Finish in Upper Norwood at the White Hart. The park closes at 4.30pm in December, so set off in good time.',
+    intro: 'A green circular walk up through Crystal Palace Park and back, past a maze, the remains of a lost glass palace and some very old dinosaurs. Start near the Penge side with the statue of Guy the Gorilla, then cross the park to the Great Maze, first planted around 1870 and linked to the beginnings of the Girl Guides. Climb past the giant marble head of Joseph Paxton to the terraces, where sphinxes still guard the steps of the palace that burned down in 1936. At the top, in Upper Norwood, stop at the White Hart. On the way back down, pass the Crystal Palace Museum and the Victorian subway that once took first-class passengers from their trains into the palace; both may only be visible from outside. Save the Crystal Palace Dinosaurs for last: unveiled in 1854 and newly restored in 2026, they stand by the lakes, a few steps from where you began. The park closes at 4.30pm in December, so leave the pub in good time.',
+    loop: true,
+    km: 4.4,
+    path: 'wuyxHlrKGpCHd@]tAOR{@WsADc@]}@nE_JcEkFJF|A\\`BSbBF`@Y|@u@hAYfCSt@_AdB]pDPb@bAa@f@?jCvC`FpC`@qBj@\\RETuAG{AFzAUtASDOK}@~EUESnAILqBgApBfAHM^^EVIEm@xDVj@ERJDCRJFCJpB|CHZGZHBm@tDr@Zp@rAhB|@X?RfBNb@`@QJV@b@~CfEbE`DbB|Bz@h@{@i@cB}BcEaD_DgEAc@KWOFAUP_Cx@_Ee@[d@ZlA{DBg@TgAIyCIo@b@gAZiBVcDf@yB@uDP_Bt@eCXLf@K\\_Cb@A\\_AoA}B[cAs@eAXsBa@m@Do@m@cBHO?a@QQ[Jc@_@Cs@F{B',
     stops: [
       'penge-gorilla',
-      'dinosaurs',
       'crystal-palace-maze',
       'joseph-paxton-bust',
       'crystal-palace-terraces',
+      'white-hart-upper-norwood',
+      'crystal-palace-museum',
       'crystal-palace-subway',
-      'white-hart-upper-norwood'
+      'dinosaurs'
     ],
     openPubs: {
       title: 'Pub open on Boxing Day 2026',
@@ -217,14 +244,18 @@ var TOURS = [
     id: 'boxing-day-walk-se23-se26',
     set: 'boxing-day',
     name: 'Boxing Day walk: Sydenham Hill Wood',
-    intro: 'A walk through the largest surviving part of the Great North Wood, the old oak forest that once covered the hills of south London, with a pub at the top. Start at the Horniman in Forest Hill, then take Cox&rsquo;s Walk, an oak-lined path cut in the 18th century, into Sydenham Hill Wood. Look out for the footbridge over the old Crystal Palace railway, where the painter Camille Pissarro is believed to have stood in 1871. Carry on into Dulwich Wood, home of Samuel Matthews, the Dulwich Hermit, who was found murdered near his cave at Christmas 1802. Climb to Crescent Wood Road, where the television pioneer John Logie Baird lived near Six Pillars, a Modernist house of the 1930s. The Wood House is just round the corner. The woodland paths are steep and can be muddy, so wear boots and finish before dark.',
+    intro: 'A circular walk through part of the Great North Wood, the old oak forest that once covered the hills of south London, with a pub at the top. Start at the Horniman in Forest Hill, then take Cox&rsquo;s Walk, an oak-lined path cut in the 18th century, into Sydenham Hill Wood. Look out for the footbridge over the old Crystal Palace railway, where the painter Camille Pissarro is believed to have stood in 1871. Neighbouring Dulwich Wood was home to the Dulwich Hermit, Samuel Matthews, who was found murdered near his cave at Christmas 1802. Climb to Crescent Wood Road for Six Pillars, a Modernist house of the 1930s, and the house where the television pioneer John Logie Baird lived. The Wood House is at the end of the road. Go back through Sydenham Wells Park, named after the springs that once drew fashionable visitors, and along Kirkdale past the old lecture hall to the Horniman. The woodland paths are steep and can be muddy, so wear boots and finish before dark.',
+    loop: true,
+    km: 5.1,
+    path: 'y~}xHf|JOlHiAhJ[fADTo@nA_FbG}CxEd@bC?cBxVeFXB`DdBnAbAbAXNELi@rCx@P_@z@MKgA~@c@_Ab@Nx@@n@DRNBM^rElBEz@Bb@HPd@m@vAfATAd@}BZQb@j@L?Bn@NT]bIBlBP|AJd@HIp@dCl@fAr@n@z@A?P_@Ha@G[Yd@\\n@AFC?QdAaAd@f@nAiDJuBSsFH_Ax@kEVBZj@PHb@YTX^i@hAm@v@QxEW|@eAL{@IuAe@{A}@y@_AWDg@q@GL{CIwA[}CWM@cAq@GDgAaAIIc@u@MD}@MIsBUFyA{@QWFmAgCy@Om@kAqFbDyFnCaDd@yDRiAh@o@x@OKaB~@e@FaAAI]qFyFwBoCe@K@{BKAAT',
     stops: [
       'horniman',
       'sydenham-hill-wood',
-      'samuel-matthews-dulwich-hermit',
-      'john-logie-baird-sydenham',
       'six-pillars-house',
-      'wood-house-sydenham-hill'
+      'john-logie-baird-sydenham',
+      'wood-house-sydenham-hill',
+      'sydenham-wells',
+      'sydenham-lecture-hall'
     ],
     openPubs: {
       title: 'Pub open on Boxing Day 2026',
@@ -240,6 +271,6 @@ var TOUR_SETS = [
   {
     id: 'boxing-day',
     name: 'Boxing Day walks',
-    intro: 'Walks for the day after Christmas, through parks, woods and along the river, each ending at a historic pub that plans to open on Boxing Day 2026. Pick one near you: few trains run on the day and buses are reduced, so check your journey first. It gets dark early, and some parks and cemeteries close before 4.30pm, so start in good time.'
+    intro: 'Circular walks for the day after Christmas, through parks, woods and along the river. Each ends where it began and passes a historic pub that plans to open on Boxing Day 2026. Pick one near you: few trains run on the day and buses are reduced, so check your journey first. It gets dark early, and some parks and cemeteries close before 4.30pm, so start in good time.'
   }
 ];
