@@ -222,7 +222,13 @@
   function setHomeFurnitureHidden(hidden) {
     homeIntroEl.classList.toggle('hidden', hidden);
     document.getElementById('homeHero').classList.toggle('hidden', hidden);
-    document.getElementById('areaChips').classList.toggle('hidden', hidden);
+    var chipsEl = document.getElementById('areaChips');
+    var changed = chipsEl.classList.contains('hidden') !== hidden;
+    chipsEl.classList.toggle('hidden', hidden);
+    // Hiding the chips once they've scrolled past the header doesn't count
+    // as a change to the sticky bar's observer, so the bar would stay up on
+    // the next page. Reconnecting makes it check again.
+    if (changed && reconnectStickyAreaBar) reconnectStickyAreaBar();
     // The section wrapping #homeIntro/#areaChips keeps its own top padding
     // even once both children are hidden, so it has to be hidden itself
     // too — otherwise that padding renders as dead space above the chips.

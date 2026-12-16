@@ -35,7 +35,7 @@
         (tour.area ? ' &middot; <a href="' + areaPath(tour.area) + '" data-area="' + tour.area + '" class="hover:text-ink">' + areaTitle(tour.area) + '</a>' : '') +
       '</p>' +
       '<h1 class="font-display tracking-[-0.02em] text-[40px] sm:text-[56px] leading-none">' + tour.name + '</h1>' +
-      '<p class="font-mono text-[12px] text-muted num mt-3">' + tourMetaText(stops) + '</p>' +
+      '<p class="font-mono text-[12px] text-muted num mt-3">' + tourMetaText(tour) + '</p>' +
       '<p class="font-serif text-[18px] sm:text-[19px] leading-[1.55] mt-3 max-w-[62ch]">' + tour.intro + '</p>' +
       tourPubsHTML(tour) +
       '<div data-tour-actions class="flex items-center gap-2 mt-4">' + tourAddButtonHTML(tour, stops) + '</div>' +
@@ -49,10 +49,24 @@
             '<div class="min-w-0 flex-1">' + card + '</div>' +
           '</li>';
         }).join('') +
-      '</ol>';
+      '</ol>' +
+      tourLoopEndHTML(tour);
   }
 
-  // The tour's stops, numbered, joined in walking order. The map is kept
+  // Encoded polyline (precision 5) to [lat, lon] pairs.
+  function decodePath(str) {
+    var out = [], i = 0, lat = 0, lon = 0;
+    function next() {
+      var shift = 0, n = 0, b;
+      do { b = str.charCodeAt(i++) - 63; n |= (b & 31) << shift; shift += 5; } while (b >= 32);
+      return n & 1 ? ~(n >> 1) : n >> 1;
+    }
+    while (i < str.length) { lat += next(); lon += next(); out.push([lat / 1e5, lon / 1e5]); }
+    return out;
+  }
+
+  // The tour's stops, numbered, joined in walking order: along its path if
+  // it has one, else by straight lines (closed up on a loop). The map is kept
   // across re-renders (route changes), so an open pin popover stays open.
   function renderTourMap(tour) {
     var el = tourPageEl.querySelector('[data-tour-map]');
@@ -72,7 +86,8 @@
       attribution: '&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>'
     }).addTo(tourMap);
     var latlngs = stops.map(function (s) { return [s.lat, s.lon]; });
-    L.polyline(latlngs, { className: 'map-line', color: '#171717', weight: 3, opacity: .55, dashArray: '1 8', lineCap: 'round' }).addTo(tourMap);
+    var line = tour.path ? decodePath(tour.path) : tour.loop ? latlngs.concat([latlngs[0]]) : latlngs;
+    L.polyline(line, { className: 'map-line', color: '#171717', weight: 3, opacity: .55, dashArray: '1 8', lineCap: 'round' }).addTo(tourMap);
     stops.forEach(function (s) {
       var n = tour.stops.indexOf(s.id) + 1;
       var icon = L.divIcon({
@@ -84,7 +99,7 @@
         .bindPopup(function () { return stopPopHTML(s); }, { closeButton: false, className: 'map-pop-wrap' });
     });
     if (latlngs.length === 1) tourMap.setView(latlngs[0], 16);
-    else tourMap.fitBounds(latlngs, { padding: [28, 28] });
+    else tourMap.fitBounds(latlngs.concat(line), { padding: [28, 28] });
   }
 
   function renderTourPage() {

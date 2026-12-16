@@ -238,7 +238,7 @@ function tourPage(tour) {
   const url = abs(pagePath);
   const title = app.tourPageTitle(tour);
   const stops = app.tourStops(tour);
-  const km = app.tourKm(stops);
+  const km = app.tourKm(tour);
   const description = app.clipText(plain(tour.intro), 158);
   const cover = app.tourCover(tour);
 
@@ -265,7 +265,7 @@ function tourPage(tour) {
   fillInner('tourPage',
     '<p class="eyebrow text-faint mb-2"><a href="' + app.TOURS_PATH + '">Tours</a>' + (app.tourSetById(tour.set) ? ' &middot; <a href="' + app.tourPath(tour.set) + '">' + app.tourSetById(tour.set).name + '</a>' : '') + (tour.area ? ' &middot; <a href="' + app.areaPath(tour.area) + '">' + esc(app.areaTitle(tour.area)) + '</a>' : '') + '</p>' +
     '<h1 class="font-display tracking-[-0.02em] text-[40px] sm:text-[56px] leading-none">' + tour.name + '</h1>' +
-    '<p class="font-mono text-[12px] text-muted num mt-3">' + stops.length + ' stops' + (km ? ' &middot; ' + app.fmtDist(km) : '') + '</p>' +
+    '<p class="font-mono text-[12px] text-muted num mt-3">' + stops.length + ' stops' + (km ? ' &middot; ' + app.fmtDist(km) + (tour.loop ? ' loop' : '') : '') + '</p>' +
     '<p class="font-serif text-[18px] sm:text-[19px] leading-[1.55] mt-3 max-w-[62ch]">' + tour.intro + '</p>' +
     app.tourPubsHTML(tour) +
     '<ol class="flex flex-col gap-3 mt-6">' + stops.map((s, i) =>
@@ -274,7 +274,8 @@ function tourPage(tour) {
         '<span class="block font-display text-[24px] leading-[1.1]">' + s.name + '</span>' +
         '<span class="block font-mono text-[11px] text-muted mt-1">' + app.cardAddress(s) + '</span>' +
         (s.short ? '<span class="block font-serif text-[17px] leading-[1.55] mt-2">' + s.short + '</span>' : '') +
-      '</a></li>').join('') + '</ol>');
+      '</a></li>').join('') + '</ol>' +
+    app.tourLoopEndHTML(tour));
   return { path: pagePath, html, key: JSON.stringify([tour, stops.map(s => s.id)]) };
 }
 

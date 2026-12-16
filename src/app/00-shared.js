@@ -169,8 +169,12 @@
     var withImg = tourStops(tour).filter(function (s) { return s.img; });
     return withImg.filter(function (s) { return s.id === tour.cover; })[0] || withImg[0];
   }
-  // Walking distance between a tour's mapped stops, in order.
-  function tourKm(stops) {
+  // A tour's walking distance: its own km, or else the straight lines
+  // between its mapped stops, in order (and back to the first on a loop).
+  function tourKm(tour) {
+    if (tour.km) return tour.km;
+    var stops = tourStops(tour);
+    if (tour.loop) stops = stops.concat(stops[0]);
     var m = stops.filter(function (s) { return s.lat != null && s.lon != null; }), km = 0;
     for (var i = 1; i < m.length; i++) km += haversine(m[i - 1], m[i]);
     return km;
@@ -183,9 +187,9 @@
 
   // About 5 km/h, rounded to 5 minutes.
   function walkMinutes(km) { return Math.max(5, Math.round(km * 12 / 5) * 5); }
-  function tourMetaText(stops) {
-    var km = tourKm(stops);
-    return stops.length + ' stops' + (km ? ' &middot; ' + fmtDist(km) + ' &middot; about ' + walkMinutes(km) + ' min walk' : '');
+  function tourMetaText(tour) {
+    var km = tourKm(tour);
+    return tourStops(tour).length + ' stops' + (km ? ' &middot; ' + fmtDist(km) + (tour.loop ? ' loop' : '') + ' &middot; about ' + walkMinutes(km) + ' min walk' : '');
   }
 
   // A tour's highlighted list of pubs open on a given day (openPubs in
@@ -206,6 +210,12 @@
     '</section>';
   }
 
+  // The line after a loop's last stop, pointing back to its first.
+  function tourLoopEndHTML(tour) {
+    var first = tourStops(tour)[0];
+    return tour.loop && first ? '<p class="font-serif text-[17px] leading-[1.55] mt-5">Finish back where you started, at stop 1: <a href="' + stopPath(first.id) + '" data-stop-link="' + first.id + '" class="font-semibold underline decoration-1 underline-offset-2 hover:opacity-70">' + first.name + '</a>.</p>' : '';
+  }
+
   // A tour as a card: its cover photo, the name, distance and
   // intro. inGrid fills its grid cell (the /tours/ index); otherwise it's
   // a fixed width for the homepage's sideways-scrolling row.
@@ -217,7 +227,7 @@
       '<span class="block px-5 pt-4 pb-6">' +
         '<span class="block eyebrow text-faint mb-1">Tour' + (tour.area ? ' &middot; ' + areaTitle(tour.area) : '') + '</span>' +
         '<span class="block font-display text-[28px] leading-[1.1]">' + tour.name + '</span>' +
-        '<span class="block font-mono text-[11px] text-muted num mt-1">' + tourMetaText(stops) + '</span>' +
+        '<span class="block font-mono text-[11px] text-muted num mt-1">' + tourMetaText(tour) + '</span>' +
         '<span class="font-serif text-[16px] leading-[1.5] mt-3 line-clamp-3">' + tour.intro + '</span>' +
         (tour.openPubs ? '<span class="block border-t border-rule mt-4 pt-3">' +
           '<span class="block font-semibold text-[14px]">' + tour.openPubs.title + '</span>' +

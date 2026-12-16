@@ -155,7 +155,10 @@
         // Slides down from behind the header (styles.css .is-shown).
         bar.classList.toggle('is-shown', pastIt);
         bar.setAttribute('aria-hidden', String(!pastIt));
-      }, { rootMargin: '-' + headerEl.offsetHeight + 'px 0px 0px 0px', threshold: 0 });
+      // The huge bottom margin counts chips still below the screen as in
+      // view, so a jump straight past them (End key, a restored scroll
+      // position) is still a change the observer reports.
+      }, { rootMargin: '-' + headerEl.offsetHeight + 'px 0px 100000px 0px', threshold: 0 });
       io.observe(target);
     }
     connect();
