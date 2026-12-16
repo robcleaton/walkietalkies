@@ -5519,6 +5519,46 @@
   "hash": "3a6fcd93b5e8",
   "date": "2026-12-13"
  },
+ "tours/baroque-se10-se8-se14/": {
+  "hash": "79ed18b4654f",
+  "date": "2026-12-16"
+ },
+ "tours/jacobean-se7/": {
+  "hash": "f9f02076cb21",
+  "date": "2026-12-16"
+ },
+ "tours/georgian-se5/": {
+  "hash": "27ce890f8543",
+  "date": "2026-12-16"
+ },
+ "tours/gothic-se1-se11/": {
+  "hash": "fd66ec7baf24",
+  "date": "2026-12-16"
+ },
+ "tours/art-deco-se1/": {
+  "hash": "f2e945737a15",
+  "date": "2026-12-16"
+ },
+ "tours/art-deco-se24/": {
+  "hash": "fd44779e9182",
+  "date": "2026-12-16"
+ },
+ "tours/modern-se15/": {
+  "hash": "7e2c9799d34d",
+  "date": "2026-12-16"
+ },
+ "tours/postmodern-e14/": {
+  "hash": "d092fa1522b7",
+  "date": "2026-12-16"
+ },
+ "tours/high-tech-se10/": {
+  "hash": "d95d43fc7d8d",
+  "date": "2026-12-16"
+ },
+ "tours/contemporary-se1/": {
+  "hash": "dd89395ea0fa",
+  "date": "2026-12-16"
+ },
  "tours/parks-and-playgrounds-se15-se21/": {
   "hash": "d9229e25e1d6",
   "date": "2026-12-13"
@@ -5548,7 +5588,7 @@
   "date": "2026-12-16"
  },
  "tours/": {
-  "hash": "197b93480454",
+  "hash": "26d33c3efbb0",
   "date": "2026-12-16"
  },
  "tours/boxing-day/": {

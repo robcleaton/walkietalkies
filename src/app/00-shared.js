@@ -180,7 +180,7 @@
     return km;
   }
   function tourPageTitle(tour) {
-    return htmlToPlain(tour.name) + ': a ' + tour.stops.length + '-stop walking tour | ' + SITE_NAME;
+    return htmlToPlain(tour.name) + ': ' + (/^(8|11|18)$/.test(tour.stops.length) ? 'an ' : 'a ') + tour.stops.length + '-stop walking tour | ' + SITE_NAME;
   }
   var TOURS_PAGE_TITLE = 'Walking tours of South East London | ' + SITE_NAME;
   var TOURS_PAGE_INTRO = 'Themed walks through South East London, each a set of stops in walking order.';
