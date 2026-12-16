@@ -274,8 +274,7 @@ function tourPage(tour) {
         '<span class="block font-display text-[24px] leading-[1.1]">' + s.name + '</span>' +
         '<span class="block font-mono text-[11px] text-muted mt-1">' + app.cardAddress(s) + '</span>' +
         (s.short ? '<span class="block font-serif text-[17px] leading-[1.55] mt-2">' + s.short + '</span>' : '') +
-      '</a></li>').join('') + '</ol>' +
-    app.tourLoopEndHTML(tour));
+      '</a></li>').join('') + '</ol>');
   return { path: pagePath, html, key: JSON.stringify([tour, stops.map(s => s.id)]) };
 }
 

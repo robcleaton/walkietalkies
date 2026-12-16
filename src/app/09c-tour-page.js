@@ -49,8 +49,7 @@
             '<div class="min-w-0 flex-1">' + card + '</div>' +
           '</li>';
         }).join('') +
-      '</ol>' +
-      tourLoopEndHTML(tour);
+      '</ol>';
   }
 
   // Encoded polyline (precision 5) to [lat, lon] pairs.
