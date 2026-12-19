@@ -1,7 +1,7 @@
 {
  "": {
-  "hash": "d5b5c9f8142c",
-  "date": "2026-12-16"
+  "hash": "6ea5531afedc",
+  "date": "2026-12-19"
  },
  "areas/elephant-and-castle/": {
   "hash": "1efceb35bacc",
@@ -104,8 +104,8 @@
   "date": "2026-12-06"
  },
  "areas/catford/": {
-  "hash": "31a75aaff346",
-  "date": "2026-12-06"
+  "hash": "2d1427cda231",
+  "date": "2026-12-19"
  },
  "areas/eltham/": {
   "hash": "3ae782012a39",
@@ -480,8 +480,8 @@
   "date": "2026-09-11"
  },
  "stops/greyhound-sydenham/": {
-  "hash": "6aed4428f19e",
-  "date": "2026-09-11"
+  "hash": "fa5bb91fcd7e",
+  "date": "2026-12-19"
  },
  "stops/blythe-hill-tavern/": {
   "hash": "ec5b96e53cc8",
@@ -1136,8 +1136,8 @@
   "date": "2026-09-11"
  },
  "stops/trafalgar-tavern/": {
-  "hash": "56650255c7b0",
-  "date": "2026-09-11"
+  "hash": "e0c05dfec3df",
+  "date": "2026-12-19"
  },
  "stops/hare-and-billet/": {
   "hash": "b41f1b834aa6",
@@ -4103,10 +4103,6 @@
   "hash": "fb872a40afc8",
   "date": "2026-11-30"
  },
- "stops/perry-hill-catford/": {
-  "hash": "4ace2c7a7bbd",
-  "date": "2026-11-30"
- },
  "stops/flat-time-house/": {
   "hash": "fde3ece48637",
   "date": "2026-12-05"
@@ -4168,8 +4164,8 @@
   "date": "2026-12-05"
  },
  "stops/mayflower-pub-rotherhithe/": {
-  "hash": "68aa6a4b12c2",
-  "date": "2026-12-05"
+  "hash": "f332e7907fe7",
+  "date": "2026-12-19"
  },
  "stops/plume-of-feathers-plumstead/": {
   "hash": "ff3f932e2da8",
@@ -5494,6 +5490,10 @@
  "stops/wood-house-sydenham-hill/": {
   "hash": "1eaf93c9a644",
   "date": "2026-12-16"
+ },
+ "stops/perry-hill-pub-catford/": {
+  "hash": "86b054aef811",
+  "date": "2026-12-19"
  },
  "tours/beer-mile/": {
   "hash": "bbeb07af13c9",
