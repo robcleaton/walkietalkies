@@ -61,6 +61,12 @@ scripts/kokoro/venv/bin/python scripts/kokoro/phonemes.py <Word> <Respelling>
 
 and add a fix to `PRONOUNCE` in `scripts/kokoro/narrate.py` if needed.
 
+Years, dates, prices and Roman numerals are already turned into words by
+`speakable()` in `narrate.py`, so the text in Notion stays as written. Dates
+read as people say them: "12 April" or "12th April" → "the twelfth of
+April". To change how a kind of text is read, change `speakable()`, not the
+data, then redo every clip it affects (see "Redoing clips").
+
 ## 4. Narrate
 
 ```sh
