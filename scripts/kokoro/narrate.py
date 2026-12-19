@@ -68,6 +68,7 @@ PRONOUNCE = {
     "Iguanodon": "Ig-wah-no-don",  # ig-WAH-no-don
     "Scheemakers": "Skay-makers",  # SKAY-mah-kers
     "Castlereagh": "Cassel-ray",  # KASS-el-ray
+    "Oonagh": "Oona",  # OO-na, like Una
     "Adedipe": "Ah-deh-dee-peh",  # ah-deh-DEE-peh
     "Chinakwe": "Chee-nah-kweh",  # chee-NAH-kweh
     "Eko": "Ekko",  # EH-ko
@@ -164,11 +165,28 @@ PRONOUNCE_RE = re.compile(r"\b(" + "|".join(map(re.escape, PRONOUNCE)) + r")\b")
 YEAR_RANGE_RE = re.compile(r"(?<![\d,.£$])(1\d{3}|20\d{2})([–/-])(\d{1,2})(?![\d,]\d|\d)")
 
 
+# A day and month like 12 April: "the twelfth of April", as people say it.
+MONTHS = ("January February March April May June July August September October "
+          "November December").split()
+DATE_RE = re.compile(r"(?<![\d.,£$])(\b[Tt]he )?([1-9]|[12]\d|3[01])(?:st|nd|rd|th)? (" + "|".join(MONTHS) + r")\b")
+DAY_WORDS = ("first second third fourth fifth sixth seventh eighth ninth tenth eleventh twelfth "
+             "thirteenth fourteenth fifteenth sixteenth seventeenth eighteenth nineteenth twentieth").split()
+
+
+def day_words(n):
+    if n <= 20:
+        return DAY_WORDS[n - 1]
+    if n == 30:
+        return "thirtieth"
+    return ("twenty-" if n < 30 else "thirty-") + DAY_WORDS[n % 10 - 1]
+
+
 def range_end(n):
     return ("oh-" + ONES[n]) if n < 10 else two_digits(n)
 
 
 def speakable(line):
+    line = DATE_RE.sub(lambda m: f"{m.group(1) or 'the '}{day_words(int(m.group(2)))} of {m.group(3)}", line)
     line = YEAR_RANGE_RE.sub(lambda m: year_words(int(m.group(1))) +
                              (" or " if m.group(2) == "/" else " to ") + range_end(int(m.group(3))), line)
 

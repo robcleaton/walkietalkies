@@ -2471,7 +2471,7 @@
   },
   "trafalgar-tavern": {
     "file": "kokoro/greenwich/trafalgar-tavern.mp3",
-    "fileHash": "c202a075124ae418",
+    "fileHash": "51ca52be3be1cfc6",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "tribe-and-tribulation": {
@@ -3466,7 +3466,7 @@
   },
   "greyhound-sydenham": {
     "file": "kokoro/sydenham/greyhound-sydenham.mp3",
-    "fileHash": "d37b5e78dcdbeb85",
+    "fileHash": "80de42f0e36af2c3",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "john-logie-baird-sydenham": {
@@ -5109,11 +5109,6 @@
     "fileHash": "4421777e31c096b3",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
-  "perry-hill-catford": {
-    "file": "kokoro/catford/perry-hill-catford.mp3",
-    "fileHash": "9b5bc01982a913b0",
-    "fileVoice": "kokoro-v1.0/bf_alice"
-  },
   "flat-time-house": {
     "file": "kokoro/peckham/flat-time-house.mp3",
     "fileHash": "9064fadd438d248e",
@@ -5191,7 +5186,7 @@
   },
   "mayflower-pub-rotherhithe": {
     "file": "kokoro/rotherhithe/mayflower-pub-rotherhithe.mp3",
-    "fileHash": "b71422079c1d220e",
+    "fileHash": "bf02ccc3bcbf7433",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "plume-of-feathers-plumstead": {
@@ -6862,6 +6857,11 @@
   "wood-house-sydenham-hill": {
     "file": "kokoro/sydenham/wood-house-sydenham-hill.mp3",
     "fileHash": "d3464a147afda72a",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "perry-hill-pub-catford": {
+    "file": "kokoro/catford/perry-hill-pub-catford.mp3",
+    "fileHash": "b77eb4fbd932e80b",
     "fileVoice": "kokoro-v1.0/bf_alice"
   }
 }
