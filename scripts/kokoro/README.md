@@ -48,6 +48,8 @@ clips that exist, so an interrupted run can just be started again.
 
 - **Years** as spoken: 1988 → nineteen eighty-eight, 1901 → nineteen oh-one,
   1980s → nineteen eighties, 1904/5 → nineteen oh-four or oh-five.
+- **Dates** as people say them: 12 April → the twelfth of April, 1st May →
+  the first of May. "the 23rd March" doesn't get a second "the".
 - **Southern vowels**: BATH words (cast, glass, path, after…) get the long
   "ah"; Kokoro's en-gb gives the northern short a. Add words to `BATH_WORDS`.
 - **Names**: respellings in `PRONOUNCE` (Croydon → Croydn, Sydenham → Sidnum…).
