@@ -277,7 +277,8 @@
           (p.sub ? '<p class="eyebrow set-panel__sub">' + p.sub + '</p>' : '') +
         '</div></div>'
       : '<h1 class="font-display tracking-[-0.02em] text-[40px] sm:text-[56px] leading-none">' + set.name + '</h1>';
-    return '<p class="eyebrow text-faint mb-2"><a href="' + TOURS_PATH + '" data-tours-link class="hover:text-ink">Tours</a></p>' +
+    // The "Tours" breadcrumb only above a plain heading; a panel stands alone.
+    return (p ? '' : '<p class="eyebrow text-faint mb-2"><a href="' + TOURS_PATH + '" data-tours-link class="hover:text-ink">Tours</a></p>') +
       title +
       '<p class="font-serif text-[18px] sm:text-[19px] leading-[1.55] mt-3 max-w-[62ch]">' + set.intro + '</p>' +
       '<div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3 mt-6">' +
