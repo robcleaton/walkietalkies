@@ -808,15 +808,15 @@ a.hero-tile:focus-visible{ outline:2px solid var(--focus); outline-offset:-2px; 
    height, side padding about a third of the type size. */
 .set-panel-wrap{ container-type:inline-size; margin-bottom:8px; }
 .set-panel{ --fs:min(13cqi, 88px); display:flex; width:fit-content; max-width:100%; flex-direction:column; align-items:flex-start; justify-content:center;
-  gap:calc(var(--fs) * .3); min-height:calc(var(--fs) * 3.2); padding:calc(var(--fs) * .55) calc(var(--fs) * .4);
+  gap:calc(var(--fs) * .22); min-height:calc(var(--fs) * 3.2); padding:calc(var(--fs) * .55) calc(var(--fs) * .4);
   border-radius:clamp(18px, calc(var(--fs) * .4), 28px); }
 .set-panel__title{ font-family:"Gasoek One", Inter, sans-serif; font-weight:400; font-size:var(--fs);
   line-height:.9; letter-spacing:-.01em; text-transform:uppercase; white-space:nowrap; }
 /* In "Boxing Day walks": the O tighter to the X, the A lowered so its
    top lines up with the top of the L (the panel's gap leaves room
    for its tail above the line under the title). */
-.set-panel__title .hero-glyph--o{ margin-right:calc(-.06em - .04em); }
-.set-panel__title .hero-glyph--a{ top:.12em; }
+.set-panel__title .hero-glyph--o{ margin-right:calc(-.06em - .07em); }
+.set-panel__title .hero-glyph--a{ top:.06em; }
 .set-panel__sub{ font-size:clamp(10px, calc(var(--fs) * .16), 14px); line-height:normal; opacity:.85; }
 
 /* Version C (?hero=c): stops as just the shaped photo, no card behind
