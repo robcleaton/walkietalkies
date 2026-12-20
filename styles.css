@@ -816,7 +816,7 @@ a.hero-tile:focus-visible{ outline:2px solid var(--focus); outline-offset:-2px; 
    top lines up with the top of the L (the panel's gap leaves room
    for its tail above the line under the title). */
 .set-panel__title .hero-glyph--o{ margin-left:-.02em; margin-right:calc(-.06em - .07em); }
-.set-panel__title .hero-glyph--a{ top:calc(.03em - 2px); }
+.set-panel__title .hero-glyph--a{ top:calc(.03em - 1px); }
 .set-panel__sub{ font-size:clamp(10px, calc(var(--fs) * .16), 14px); line-height:normal; opacity:.85; }
 
 /* Version C (?hero=c): stops as just the shaped photo, no card behind
