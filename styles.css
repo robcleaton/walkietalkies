@@ -6,6 +6,8 @@
   --ink:#F4F3EF; --muted:#A6A6AB; --faint:#6E6E74;
   --rule:#2B2B2F; --plaque:#3358E0; --plaque-soft:#1C2748;
   --verdigris:#15855A; --brass:#EFA935;
+  /* Christmas green: the Boxing Day walks header panel (tours.js). */
+  --christmas:#146B3A;
   --tomato:#E1481C; --violet:#8636CC; --bubblegum:#E85C97; --marigold:#F2A400;
   --focus:var(--marigold);
   /* Pressed / active fill: a soft ink tint over the surface. Shared by the
@@ -796,6 +798,21 @@ a.hero-tile:focus-visible{ outline:2px solid var(--focus); outline-offset:-2px; 
 /* "Walk. Listen. Discover.": more room on the right than the other word tiles (11cqh). */
 .hero-word--intent{ padding-right:16cqh; }
 .hero-word--intent .hero-glyph--a{ top:1px; } /* the A in "Walk", 1px lower */
+
+/* Tour-set header panel (tourSetHTML in src/app/00-shared.js): a word
+   tile from the hero ("Blue plaques") at page size. Same type, drawn
+   letters and corner radius, and as wide as its text, like the tile.
+   Sized off the column's width (the wrap is the container), so each
+   line always fits on one line. The
+   proportions follow the hero tile: type about a third of the panel's
+   height, side padding about a third of the type size. */
+.set-panel-wrap{ container-type:inline-size; margin-bottom:8px; }
+.set-panel{ --fs:min(13cqi, 88px); display:flex; width:fit-content; max-width:100%; flex-direction:column; align-items:flex-start; justify-content:center;
+  gap:calc(var(--fs) * .14); min-height:calc(var(--fs) * 3.2); padding:calc(var(--fs) * .55) calc(var(--fs) * .4);
+  border-radius:clamp(18px, calc(var(--fs) * .4), 28px); }
+.set-panel__title{ font-family:"Gasoek One", Inter, sans-serif; font-weight:400; font-size:var(--fs);
+  line-height:.9; letter-spacing:-.01em; text-transform:uppercase; white-space:nowrap; }
+.set-panel__sub{ font-size:clamp(10px, calc(var(--fs) * .16), 14px); line-height:normal; opacity:.85; }
 
 /* Version C (?hero=c): stops as just the shaped photo, no card behind
    it (overriding the inline category colour) and no visible name (kept

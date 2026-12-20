@@ -17,21 +17,15 @@
     var rowsEl = document.getElementById('heroRows');
     if (!heroEl || !rowsEl) return;
 
-    // A letter from the hand-drawn alphabet (assets/alphabet/<L>.svg) set
-    // into display type: shown through a mask so it takes the tile's text
-    // colour, larger than the caps it sits among (.hero-glyph in styles.css).
-    // `w` is the SVG's viewBox width; they're all 511 high.
-    function glyph(letter, w) {
-      var url = 'url(assets/alphabet/' + letter + '.svg)';
-      return '<span class="hero-glyph hero-glyph--' + letter.toLowerCase() + '" style="aspect-ratio:' + w + '/511;-webkit-mask-image:' + url + ';mask-image:' + url + '"></span>';
-    }
+    // Drawn letters set into the type: drawnGlyph() in 00-shared.js.
+    function glyph(letter) { return drawnGlyph(letter); }
 
     var WORDS = {
       // Drawn E and A, as in the intent tile below. Not read out, so no label.
-      plaques: { html:'Blu' + glyph('E', 350) + '<br>pl' + glyph('A', 393) + 'ques',  bg:'var(--plaque)',    fg:'#fff' },
+      plaques: { html:'Blu' + glyph('E') + '<br>pl' + glyph('A') + 'ques',  bg:'var(--plaque)',    fg:'#fff' },
       // What the site is for, three short lines; read out, unlike the others.
       // The A and E are drawn letters; `label` is what screen readers get.
-      intent:  { html:'W' + glyph('A', 393) + 'lk.<br>List' + glyph('E', 350) + 'n.<br>Discover.', label:'Walk. Listen. Discover.',
+      intent:  { html:'W' + glyph('A') + 'lk.<br>List' + glyph('E') + 'n.<br>Discover.', label:'Walk. Listen. Discover.',
                  bg:'var(--marigold)', fg:'var(--ink-dark)', lines:3, read:true, sub:'Audio guides for SE London' }
     };
 

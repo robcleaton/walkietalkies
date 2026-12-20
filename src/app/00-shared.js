@@ -248,10 +248,37 @@
     '</a>';
   }
 
+  // A letter from the hand-drawn alphabet (assets/alphabet/<L>.svg) set
+  // into display type: shown through a mask so it takes the text colour,
+  // larger than the caps it sits among (.hero-glyph in styles.css). Used
+  // by the homepage hero's word tiles and the tour-set header panel.
+  // The SVGs' viewBox widths; they're all 511 high.
+  var ALPHABET_W = { A:393, B:328, C:296, D:358, E:350, F:302, G:371, H:464, I:277, J:381, K:405, L:432, M:485,
+    N:365, O:384, P:347, Q:390, R:404, S:311, T:387, U:376, V:421, W:454, X:409, Y:318, Z:406 };
+  function drawnGlyph(letter) {
+    var url = 'url(assets/alphabet/' + letter + '.svg)';
+    return '<span class="hero-glyph hero-glyph--' + letter.toLowerCase() + '" style="aspect-ratio:' + ALPHABET_W[letter] + '/511;-webkit-mask-image:' + url + ';mask-image:' + url + '"></span>';
+  }
+  // Display text with {X} marking a drawn letter: 'B{O}xing' → B, drawn O, xing.
+  function withDrawnGlyphs(text) {
+    return text.replace(/\{([A-Z])\}/g, function (m, l) { return drawnGlyph(l); });
+  }
+
   // A group's own page (/tours/<set id>/): its intro and its tours as cards.
+  // A group with a `panel` (tours.js) gets its name as a header panel in
+  // the style of the homepage hero's word tiles ("Blue plaques"): a block
+  // of colour with two lines of display type and drawn letters.
   function tourSetHTML(set) {
+    var p = set.panel;
+    var title = p
+      ? '<div class="set-panel-wrap"><div class="set-panel" style="background:' + p.bg + ';color:' + p.fg + '">' +
+          '<h1 class="set-panel__title"><span class="sr-only">' + set.name + '</span>' +
+            '<span aria-hidden="true">' + p.lines.map(withDrawnGlyphs).join('<br>') + '</span></h1>' +
+          (p.sub ? '<p class="eyebrow set-panel__sub">' + p.sub + '</p>' : '') +
+        '</div></div>'
+      : '<h1 class="font-display tracking-[-0.02em] text-[40px] sm:text-[56px] leading-none">' + set.name + '</h1>';
     return '<p class="eyebrow text-faint mb-2"><a href="' + TOURS_PATH + '" data-tours-link class="hover:text-ink">Tours</a></p>' +
-      '<h1 class="font-display tracking-[-0.02em] text-[40px] sm:text-[56px] leading-none">' + set.name + '</h1>' +
+      title +
       '<p class="font-serif text-[18px] sm:text-[19px] leading-[1.55] mt-3 max-w-[62ch]">' + set.intro + '</p>' +
       '<div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3 mt-6">' +
         toursInSet(set.id).map(function (t) { return tourCardHTML(t, true); }).join('') +
