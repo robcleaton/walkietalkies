@@ -403,7 +403,7 @@ var TOUR_SETS = [
     panel: {
       lines: ['B{O}xing day', 'W{A}lks'],
       bg: 'var(--christmas)', fg: '#fff',
-      sub: '6 circular walks &bull; Saturday 26 December'
+      sub: '6 walks &bull; Saturday 26 December'
     },
     intro: 'Circular walks for the day after Christmas, through parks, woods and along the river. Each ends where it began and passes a historic pub that plans to open on Boxing Day 2026. Pick one near you: few trains run on the day and buses are reduced, so check your journey first. It gets dark early, and some parks and cemeteries close before 4.30pm, so start in good time.'
   }
