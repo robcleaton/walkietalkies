@@ -26,8 +26,17 @@
       // What the site is for, three short lines; read out, unlike the others.
       // The A and E are drawn letters; `label` is what screen readers get.
       intent:  { html:'W' + glyph('A') + 'lk.<br>List' + glyph('E') + 'n.<br>Discover.', label:'Walk. Listen. Discover.',
-                 bg:'var(--marigold)', fg:'var(--ink-dark)', lines:3, read:true, sub:'Audio guides for SE London' }
+                 bg:'var(--marigold)', fg:'var(--ink-dark)', lines:3, read:true, sub:'Audio guides for SE London' },
+      // The Boxing Day walks page's header panel (tours.js) as a tile,
+      // linking to that page. Shown only until Boxing Day is over (`until`,
+      // the first day it's gone).
+      boxing:  { html:'B' + glyph('O') + 'xing day<br>W' + glyph('A') + 'lks', label:'Boxing Day walks',
+                 bg:'var(--christmas)', fg:'#fff', read:true, sub:'6 walks &bull; Saturday 26 December',
+                 href: TOURS_PATH + 'boxing-day/', until:'2026-12-27' }
     };
+    // Today in London, as YYYY-MM-DD, to drop word tiles past their `until`.
+    var TODAY = new Date().toLocaleDateString('en-CA', { timeZone:'Europe/London' });
+    function wordShown(key) { var w = WORDS[key]; return !w.until || TODAY < w.until; }
 
     // Rows marked lead open with a tile saying what the site is. One of
     // them, picked at random, starts at the beginning of its loop rather
@@ -37,8 +46,14 @@
     var ROWS = [
       { tiles:['photo', 'shape', 'area', 'tall', 'w:plaques', 'shape', 'photo', 'area', 'shape', 'tall'], dur:95, dir:'normal' },
       { tiles:['w:intent', 'photo', 'area', 'shape', 'tall', 'shape', 'area', 'photo', 'shape'], dur:120, dir:'reverse', lead:true },
-      { tiles:['shape', 'photo', 'area', 'shape', 'tall', 'shape', 'photo', 'area', 'photo'], dur:105, dir:'normal' }
+      { tiles:['w:boxing', 'shape', 'photo', 'area', 'shape', 'tall', 'shape', 'photo', 'area', 'photo'], dur:105, dir:'normal', lead:true }
     ];
+    // Word tiles past their date go, and so does a lead that has lost its word.
+    ROWS.forEach(function (r) {
+      if (!r.tiles) return;
+      r.tiles = r.tiles.filter(function (t) { return t.indexOf('w:') !== 0 || wordShown(t.slice(2)); });
+      if (r.lead && !r.tiles.some(function (t) { return t.indexOf('w:') === 0; })) r.lead = false;
+    });
 
     // Version C (?hero=c): says what the site is. The middle row is a
     // big static headline, "Audio guide to South East London stops";
@@ -111,12 +126,12 @@
     }
 
     function wordHTML(key) {
-      var w = WORDS[key];
-      return '<span class="hero-tile hero-word hero-word--' + key + (w.bare ? ' hero-word--bare' : '') + (w.lines === 3 ? ' hero-word--three' : '') + (w.sub ? ' hero-word--sub' : '') + '" style="' +
+      var w = WORDS[key], tag = w.href ? 'a' : 'span';
+      return '<' + tag + (w.href ? ' href="' + w.href + '"' : '') + ' class="hero-tile hero-word hero-word--' + key + (w.bare ? ' hero-word--bare' : '') + (w.lines === 3 ? ' hero-word--three' : '') + (w.sub ? ' hero-word--sub' : '') + '" style="' +
         (w.bare ? '' : 'background:' + w.bg + ';') + 'color:' + w.fg + '"' + (w.read ? '' : ' aria-hidden="true"') + '>' +
         (w.label ? '<span class="sr-only">' + w.label + '</span>' : '') +
         (w.bare ? w.html : '<span' + (w.label ? ' aria-hidden="true"' : '') + '>' + w.html + '</span>') +
-        (w.sub ? '<span class="eyebrow hero-word__sub">' + w.sub + '</span>' : '') + '</span>';
+        (w.sub ? '<span class="eyebrow hero-word__sub">' + w.sub + '</span>' : '') + '</' + tag + '>';
     }
 
     function photoHTML(s, tall) {
