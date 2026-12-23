@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://walkietalkies.warface.co.uk/</loc><lastmod>2026-12-19</lastmod></url>
-  <url><loc>https://walkietalkies.warface.co.uk/areas/elephant-and-castle/</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://walkietalkies.warface.co.uk/areas/elephant-and-castle/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://walkietalkies.warface.co.uk/areas/honor-oak/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://walkietalkies.warface.co.uk/areas/blackheath/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://walkietalkies.warface.co.uk/areas/charlton/</loc><lastmod>2026-12-06</lastmod></url>
@@ -39,6 +39,14 @@
   <url><loc>https://walkietalkies.warface.co.uk/areas/west-norwood/</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://walkietalkies.warface.co.uk/areas/borough/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://walkietalkies.warface.co.uk/areas/canary-wharf/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://walkietalkies.warface.co.uk/areas/whitechapel/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://walkietalkies.warface.co.uk/areas/spitalfields/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://walkietalkies.warface.co.uk/areas/shoreditch/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://walkietalkies.warface.co.uk/areas/hoxton/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://walkietalkies.warface.co.uk/areas/limehouse/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://walkietalkies.warface.co.uk/areas/isle-of-dogs/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://walkietalkies.warface.co.uk/areas/stratford/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://walkietalkies.warface.co.uk/areas/bow/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://walkietalkies.warface.co.uk/stops/royal-observatory/</loc><lastmod>2026-09-11</lastmod></url>
   <url><loc>https://walkietalkies.warface.co.uk/stops/cutty-sark/</loc><lastmod>2026-09-11</lastmod></url>
   <url><loc>https://walkietalkies.warface.co.uk/stops/painted-hall/</loc><lastmod>2026-09-11</lastmod></url>
@@ -1374,6 +1382,102 @@
   <url><loc>https://walkietalkies.warface.co.uk/stops/john-britton-tomb/</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://walkietalkies.warface.co.uk/stops/wood-house-sydenham-hill/</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://walkietalkies.warface.co.uk/stops/perry-hill-pub-catford/</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://walkietalkies.warface.co.uk/stops/19-princelet-street/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://walkietalkies.warface.co.uk/stops/abbey-mills-pumping-station/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://walkietalkies.warface.co.uk/stops/altab-ali-park/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://walkietalkies.warface.co.uk/stops/arcelormittal-orbit/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://walkietalkies.warface.co.uk/stops/beigel-bake/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://walkietalkies.warface.co.uk/stops/bishopsgate-goods-station/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://walkietalkies.warface.co.uk/stops/bishopsgate-institute/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://walkietalkies.warface.co.uk/stops/black-eagle-brewery/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://walkietalkies.warface.co.uk/stops/boundary-estate/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://walkietalkies.warface.co.uk/stops/bow-church/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://walkietalkies.warface.co.uk/stops/bow-porcelain-factory/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://walkietalkies.warface.co.uk/stops/bow-road-police-station/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://walkietalkies.warface.co.uk/stops/brick-lane-mosque/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://walkietalkies.warface.co.uk/stops/britannia-theatre-hoxton/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://walkietalkies.warface.co.uk/stops/bryant-and-may-factory/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://walkietalkies.warface.co.uk/stops/burrells-wharf/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://walkietalkies.warface.co.uk/stops/cart-and-horses-stratford/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://walkietalkies.warface.co.uk/stops/charlie-browns-limehouse/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://walkietalkies.warface.co.uk/stops/christ-church-spitalfields/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://walkietalkies.warface.co.uk/stops/christ-church-cubitt-town/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://walkietalkies.warface.co.uk/stops/clement-attlee/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://walkietalkies.warface.co.uk/stops/coldharbour-isle-of-dogs/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://walkietalkies.warface.co.uk/stops/dennis-severs-house/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://walkietalkies.warface.co.uk/stops/east-london-mosque/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://walkietalkies.warface.co.uk/stops/f-cooke-hoxton/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://walkietalkies.warface.co.uk/stops/fieldgate-street-great-synagogue/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://walkietalkies.warface.co.uk/stops/fournier-street/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://walkietalkies.warface.co.uk/stops/freedom-press/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://walkietalkies.warface.co.uk/stops/gainsborough-studios/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://walkietalkies.warface.co.uk/stops/george-lansbury/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://walkietalkies.warface.co.uk/stops/gilbert-and-george/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://walkietalkies.warface.co.uk/stops/great-eastern-launch-site/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://walkietalkies.warface.co.uk/stops/holywell-priory/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://walkietalkies.warface.co.uk/stops/hoxton-hall/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://walkietalkies.warface.co.uk/stops/hoxton-square/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://walkietalkies.warface.co.uk/stops/island-gardens/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://walkietalkies.warface.co.uk/stops/isle-of-dogs-independence/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://walkietalkies.warface.co.uk/stops/isle-of-dogs-pumping-station/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://walkietalkies.warface.co.uk/stops/joseph-merrick/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://walkietalkies.warface.co.uk/stops/king-edward-vii-memorial-fountain/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://walkietalkies.warface.co.uk/stops/limehouse-basin/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://walkietalkies.warface.co.uk/stops/limehouse-chinatown/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://walkietalkies.warface.co.uk/stops/limehouse-library/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://walkietalkies.warface.co.uk/stops/limehouse-town-hall/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://walkietalkies.warface.co.uk/stops/london-aquatics-centre/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://walkietalkies.warface.co.uk/stops/london-arena/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://walkietalkies.warface.co.uk/stops/london-stadium/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://walkietalkies.warface.co.uk/stops/millwall-dock/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://walkietalkies.warface.co.uk/stops/millwall-fc-isle-of-dogs/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://walkietalkies.warface.co.uk/stops/mudchute-park-and-farm/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://walkietalkies.warface.co.uk/stops/museum-of-the-home/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://walkietalkies.warface.co.uk/stops/new-era-estate/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://walkietalkies.warface.co.uk/stops/old-ford-lock/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://walkietalkies.warface.co.uk/stops/old-spitalfields-market/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://walkietalkies.warface.co.uk/stops/pavilion-theatre-whitechapel/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://walkietalkies.warface.co.uk/stops/queen-elizabeth-olympic-park/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://walkietalkies.warface.co.uk/stops/ragged-school-museum/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://walkietalkies.warface.co.uk/stops/rivington-place/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://walkietalkies.warface.co.uk/stops/royal-london-hospital/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://walkietalkies.warface.co.uk/stops/sandys-row-synagogue/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://walkietalkies.warface.co.uk/stops/shoreditch-town-hall/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://walkietalkies.warface.co.uk/stops/st-annes-limehouse/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://walkietalkies.warface.co.uk/stops/st-john-the-baptist-hoxton/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://walkietalkies.warface.co.uk/stops/st-johns-church-stratford/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://walkietalkies.warface.co.uk/stops/st-leonards-shoreditch/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://walkietalkies.warface.co.uk/stops/stadthaus/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://walkietalkies.warface.co.uk/stops/strangers-home/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://walkietalkies.warface.co.uk/stops/stratford-martyrs-memorial/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://walkietalkies.warface.co.uk/stops/stratford-town-hall/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://walkietalkies.warface.co.uk/stops/stratford-works/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://walkietalkies.warface.co.uk/stops/syds-coffee-stall/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://walkietalkies.warface.co.uk/stops/sylvia-pankhurst-bow/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://walkietalkies.warface.co.uk/stops/blind-beggar/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://walkietalkies.warface.co.uk/stops/clerks-house-shoreditch/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://walkietalkies.warface.co.uk/stops/curtain-theatre/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://walkietalkies.warface.co.uk/stops/eagle-tavern-city-road/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://walkietalkies.warface.co.uk/stops/golden-heart-spitalfields/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://walkietalkies.warface.co.uk/stops/the-grapes-limehouse/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://walkietalkies.warface.co.uk/stops/limehouse-declaration/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://walkietalkies.warface.co.uk/stops/lord-tredegar-bow/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://walkietalkies.warface.co.uk/stops/matchgirls-strike/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://walkietalkies.warface.co.uk/stops/owl-and-pussycat-shoreditch/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://walkietalkies.warface.co.uk/stops/the-space-isle-of-dogs/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://walkietalkies.warface.co.uk/stops/ten-bells/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://walkietalkies.warface.co.uk/stops/the-theatre-shoreditch/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://walkietalkies.warface.co.uk/stops/wenlock-arms/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://walkietalkies.warface.co.uk/stops/theatre-royal-stratford-east/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://walkietalkies.warface.co.uk/stops/thomas-fairchild/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://walkietalkies.warface.co.uk/stops/three-mills/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://walkietalkies.warface.co.uk/stops/toynbee-hall/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://walkietalkies.warface.co.uk/stops/tredegar-square/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://walkietalkies.warface.co.uk/stops/troxy/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://walkietalkies.warface.co.uk/stops/v-and-a-east/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://walkietalkies.warface.co.uk/stops/victoria-park-bow/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://walkietalkies.warface.co.uk/stops/whitechapel-bell-foundry/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://walkietalkies.warface.co.uk/stops/whitechapel-gallery/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://walkietalkies.warface.co.uk/tours/beer-mile/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://walkietalkies.warface.co.uk/tours/brutalist-se1-se17/</loc><lastmod>2026-12-13</lastmod></url>
   <url><loc>https://walkietalkies.warface.co.uk/tours/brutalist-se6/</loc><lastmod>2026-12-13</lastmod></url>

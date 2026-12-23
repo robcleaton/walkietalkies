@@ -102,7 +102,7 @@
 
   function nearestStops() {
     return STOPS.filter(function (s) {
-      return s.lat !== null && s.lat !== undefined && s.lon !== null && s.lon !== undefined;
+      return s.lat !== null && s.lat !== undefined && s.lon !== null && s.lon !== undefined && !inUnlistedArea(s);
     }).map(function (s) {
       return { s: s, km: haversine(nearPos, s) };
     }).sort(function (a, b) { return a.km - b.km; }).slice(0, NEAR_COUNT);
