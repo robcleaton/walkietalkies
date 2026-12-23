@@ -62,6 +62,14 @@ YEAR_RE = re.compile(r"(?<![\d,.£$])(1\d{3}|20\d{2})(s?)(?![\d,]\d|\d)")
 # Words Kokoro mispronounces, respelled so it says them as locals do.
 # Whole words only; add more as they turn up.
 PRONOUNCE = {
+    "Tredegar": "Truh-deeger",  # tre-DEE-gar, not TRED-eh-gar
+    "Jamme": "Jahmee",  # JAH-mee (Brick Lane Jamme Masjid)
+    "Masjid": "Moss-jid",  # MOSS-jid
+    "Minar": "Mee-nar",  # mee-NAR (Shaheed Minar)
+    "Prousch": "Proosh",  # Gilbert Prousch
+    "Geffrye": "Jeffree",  # said like Jeffrey
+    "Ogier": "Oh-zhee-yay",  # French: oh-zhee-AY
+    "Kropotkin": "Kruh-pot-kin",  # kruh-POT-kin
     "Croydon": "Croydn",  # Kroy-dn, not Kroy-don
     "Adshead": "Adz-hed",  # AD-z-hed
     "Goupil": "Goo-peel",  # goo-PEEL
