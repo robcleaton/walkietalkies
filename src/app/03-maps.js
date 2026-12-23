@@ -197,7 +197,7 @@
   function buildHomeMap() {
     if (homeMap || typeof L === 'undefined') return;
     var mapped = STOPS.filter(function (s) {
-      return s.lat !== null && s.lat !== undefined && s.lon !== null && s.lon !== undefined;
+      return s.lat !== null && s.lat !== undefined && s.lon !== null && s.lon !== undefined && !inUnlistedArea(s);
     });
     if (!mapped.length) return;
     homeMap = L.map(homeMapEl, { scrollWheelZoom: false, preferCanvas: true });

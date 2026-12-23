@@ -50,14 +50,34 @@
     'rotherhithe': 'Where Brunel dug the first tunnel under a navigable river, and the Mayflower is said to have set sail.',
     'sydenham': 'The hill above Crystal Palace Park, still trading on the shadow of the palace that once stood there.',
     'walworth': 'Dense Victorian streets off the Old Kent Road &mdash; working-class London the guidebooks tend to skip.',
-    'woolwich': 'The Royal Arsenal turned riverside flats, with a free ferry that’s been crossing the Thames since 1889.'
+    'woolwich': 'The Royal Arsenal turned riverside flats, with a free ferry that’s been crossing the Thames since 1889.',
+    'whitechapel': 'The East End’s old high road, where a century of newcomers &mdash; Huguenot, Irish, Jewish, Bengali &mdash; left their mark on the same streets.',
+    'spitalfields': 'Georgian weavers’ houses and a Victorian market in the shadow of Hawksmoor’s Christ Church.',
+    'shoreditch': 'Where London’s first playhouses stood, long before the warehouses filled with studios and street art.',
+    'hoxton': 'Almshouses, music halls and a square that became the centre of 1990s British art.',
+    'limehouse': 'London’s first Chinatown, a Hawksmoor church and a basin where the canal meets the Thames.',
+    'isle of dogs': 'The loop of the Thames around Canary Wharf: docks, ship-building yards and the foot tunnel to Greenwich.',
+    'stratford': 'Railway works and industrial marshes, cleared and rebuilt for the 2012 Olympic Games.',
+    'bow': 'The match factory where the matchgirls struck in 1888, by the tide mills on the River Lea.'
   };
   // Areas with a page that's reached only through search: no homepage
   // chip, hero tile or Discover card. Each value is the chip's style, as
   // the homepage chips write it.
-  var UNLISTED_AREAS = { 'canary wharf': 'background:var(--verdigris);color:#fff' };
+  var UNLISTED_AREAS = {
+    'canary wharf': 'background:var(--verdigris);color:#fff',
+    // East London: pages of their own, kept off the homepage.
+    'whitechapel': 'background:var(--tomato);color:#fff',
+    'spitalfields': 'background:var(--marigold);color:#171717',
+    'shoreditch': 'background:var(--violet);color:#fff',
+    'hoxton': 'background:#A6C83A;color:#171717',
+    'limehouse': 'background:#4AA8E0;color:#171717',
+    'isle of dogs': 'background:#0B7477;color:#fff',
+    'stratford': 'background:var(--bubblegum);color:#fff',
+    'bow': 'background:#A1262E;color:#fff'
+  };
   function areaListed(area) { return !UNLISTED_AREAS[area]; }
-  // A stop on an unlisted area's page; the homepage hero leaves these out.
+  // A stop on an unlisted area's page. Nothing on the homepage shows these:
+  // not the hero, the random carousel, the map, Near you or Recently added.
   function inUnlistedArea(s) {
     return Object.keys(UNLISTED_AREAS).some(function (a) { return stopInArea(s, a); });
   }
@@ -80,7 +100,12 @@
     return area.replace(/\b\w/g, function (c) { return c.toUpperCase(); });
   }
 
+  // Stops whose name happens to contain an area's name but which are
+  // somewhere else: "The Hoxton, Southwark" is on Blackfriars Road, and
+  // Limehouse Studios stood at Canary Wharf.
+  var NOT_IN_AREA = { 'hoxton': ['hoxton-southwark'], 'limehouse': ['limehouse-studios'] };
   function stopInArea(s, area) {
+    if (NOT_IN_AREA[area] && NOT_IN_AREA[area].indexOf(s.id) !== -1) return false;
     if (Array.isArray(s.areas)) {
       var title = plainLower(areaTitle(area));
       for (var i = 0; i < s.areas.length; i++) { if (plainLower(s.areas[i]) === title) return true; }
@@ -407,7 +432,7 @@
   // engines reach new stop pages from the homepage) and by the app
   // (07-stop-lists.js) when it comes back to the homepage.
   var HOME_RECENT_COUNT = 12;
-  function recentStops(n) { return STOPS.slice(-n).reverse(); }
+  function recentStops(n) { return STOPS.filter(function (s) { return !inUnlistedArea(s); }).slice(-n).reverse(); }
   function recentStopsHTML(n) {
     return '<ul class="grid gap-2 sm:grid-cols-2 lg:grid-cols-4">' + recentStops(n).map(function (s) {
       return '<li><a href="' + stopPath(s.id) + '" data-stop-link="' + s.id + '" class="block h-full bg-surface border border-rule rounded-[16px] px-4 py-3 hover:border-ink">' +

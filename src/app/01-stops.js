@@ -103,4 +103,4 @@
   // A fixed set of 10 random stops for the homepage's horizontal-scroll
   // teaser row, picked once per page load so it doesn't reshuffle as the
   // user adds/removes stops from their route.
-  var HOME_RANDOM_STOPS = STOPS.slice().sort(function () { return Math.random() - 0.5; }).slice(0, 10);
+  var HOME_RANDOM_STOPS = STOPS.filter(function (s) { return !inUnlistedArea(s); }).sort(function () { return Math.random() - 0.5; }).slice(0, 10);
