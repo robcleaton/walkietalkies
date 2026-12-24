@@ -170,10 +170,25 @@ More than one Claude session may be working on the WalkieTalkies database at onc
 
 ## Listed buildings across every area
 
+### Listed-building audit (required, every area)
+
+**Every listed building with its own Wikipedia page gets a stop, whatever its grade.** Don't leave one out for being minor, plain, a pub, a church, closed, converted or private. The December 2026 East London pass missed more than 80 by treating Grade II as optional. Run all four checks, because each finds things the others miss:
+
+1. **Historic England's register**, by map box, at all grades. If the scripts can't reach the network, open this in a browser: `https://services-eu1.arcgis.com/ZOdPfBS3aqqDYPUQ/arcgis/rest/services/National_Heritage_List_for_England_NHLE_v02_VIEW/FeatureServer/0/query?where=1%3D1&geometry=<west>,<south>,<east>,<north>&geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects&outFields=Name,ListEntry,Grade&returnGeometry=false&f=json`
+2. **Wikipedia's listed-building categories** for the borough: Grade I, II* and II, plus the separate categories for listed churches, listed pubs, hospitals, schools, cemeteries, theatres and railway stations.
+3. **Wikipedia articles near the area that mention a listing:** search `nearcoord:1200m,<lat>,<lon> "listed"` for each district. This finds pages missing from the categories.
+4. **Compare every hit with the existing stops** by name, address and list entry number, not by name alone.
+
+A listed building may be left out only if its postcode isn't an option in Notion, an existing stop already covers it, or it has no Wikipedia page. Name each one left out, and why, in the report to the person. Never drop one silently.
+
+**When reviewing East London buildings, a Wikipedia page is a must.** Put it first in Sources, with the building's own Historic England entry after it. Report good candidates that have no page instead of adding them.
+
+**Name a stop by the name people search for.** The Truman Brewery was filed as "Black Eagle Brewery", so it looked missing. Put the common name first and the historic one in brackets, and keep the Slug ID unchanged when renaming.
+
 Historic England's list is the one source that covers every area evenly, so check it **site-wide**, not only for the area in hand:
 
 - **When asked to check listed buildings, heritage or "what's missing" without a single area named**, or when starting research on any area, run `python3 scripts/nhle_listings.py --all-areas --new-only --out <scratch dir>/nhle` first. The summary table shows how many designations in each area have no stop near them; the per-area files list them with grade, postcode and Historic England link.
-- **Triage, don't bulk-add.** A busy area can show 100+ Grade II entries, mostly terraces. Shortlist every Grade I and II* entry, every scheduled monument, registered park and World Heritage Site, and Grade II entries with a story (their own Wikipedia article — cross-check `geosearch.py` — an early building method, a famous architect, a first of its kind, a pub or war memorial). Read the Historic England entry before writing; its "Reasons for designation" and "History" sections are good Sources.
+- **Triage only what has no Wikipedia page.** Listed buildings with their own page always go in (see the audit above). Of the rest, a busy area can show 100+ Grade II entries, mostly terraces. Shortlist every Grade I and II* entry, every scheduled monument, registered park and World Heritage Site, and Grade II entries with a story (their own Wikipedia article — cross-check `geosearch.py` — an early building method, a famous architect, a first of its kind, a pub or war memorial). Read the Historic England entry before writing; its "Reasons for designation" and "History" sections are good Sources.
 - **"Already on site" is a heuristic.** A stop within 50 m counts, so a plaque on the same corner can hide a different building; skim the hidden count when a famous building seems to be missing. Read the `[on site: <id>]` ids in the full output (without `--new-only`): if the matched stop is about something else (Peckham Rye station matched `peckham-rye-park-common`), the listing is a gap and the stop's pin may be wrong. Equally, a listed entry may match a stop by a different name (“NUMBER 549 AND GATE PIERS” is the Concrete House) — check before proposing a duplicate.
 - **`[names stop: <id>]` is not "done".** It means a nearby stop's name sits inside the listing's name. Sometimes the stop covers it; often the listing is the bigger thing. Denmark Hill station was skipped because the Phoenix pub, its old booking hall, was already a stop; it got its own entry later. Ask whether the listing has a story the stop doesn't tell.
 - Use the postcode the script prints for the Postcode field, and the list entry URL in Sources. This applies to every stop that is on the list, including existing stops you edit: if a listed stop's Sources has no Historic England entry, add it.
@@ -241,7 +256,20 @@ Still to research: Gwynne House, Whitechapel (1930s flats), left out so far beca
 
 **Already covered by a South East stop, so don't add an East one:** Mary Wollstonecraft, Marie Lloyd, William Booth, the Thames Tunnel, the Greenwich Foot Tunnel.
 
-**Not yet added:** Nicholas Culpeper (birthplace needs a better source), St Peter's London Docks, Wapping Hydraulic Power Station, St Matthew's Bethnal Green, Blackwall Basin, 56 Artillery Lane, the Burdett-Coutts fountain in Victoria Park, Trinity Buoy Wharf. Canary Wharf and the Isle of Dogs are thin on people and events.
+**Buildings and listed buildings, 94 added on 24 December 2026 after the Wikipedia and Historic England audit:**
+
+- **Grade I and II\*:** 56 Artillery Lane, St Peter's London Docks, St Chad's Haggerston, All Saints West Ham, St Michael's Shoreditch, Wesley's Chapel, Bunhill Fields, St Luke's Old Street, St Matthew's Bethnal Green, St Augustine with St Philip's, Wapping Hydraulic Power Station, Burdett-Coutts Drinking Fountain, The Blind Beggar and His Dog, University House Stratford, St Mary of Eton, Trinity Independent Chapel
+- **Modern:** Haggerston School, Lakeview Estate, Dorset Estate, Lansbury Lawrence School, Donnybrook Quarter, Blizard Building, Sadler's Wells East, Here East, Stratford Market Depot
+- **Churches:** All Saints Poplar, St John's Wapping, English Martyrs, St Mary and St Michael, St Monica's Hoxton, St Michael and All Angels Poplar, Guardian Angels, St Boniface's, Holy Trinity Hoxton, St Peter's and St James-the-Less Bethnal Green, St Paul's Old Ford, St Mary and St Joseph Poplar
+- **Civic and social:** Passmore Edwards Museum, Oxford House, London Buddhist Centre, East London Central Synagogue, Queens' Building, Leopold Buildings, Mildmay, St Clement's, London Chest, Mile End and St Leonard's hospitals, Vagina Museum, Courtyard Theatre, Malplaquet House, Arbour Square, Davenant Centre, Meridian House, Old Poplar Town Hall, St Margaret's House, Tower Hamlets Local History Library, Tower Hamlets Town Hall, Bethnal Green Library, Haggerston Baths, Old Dispensary, Central Foundation Girls' School, Bow Road and Wapping stations
+- **Docks and industry:** Trinity Buoy Wharf, St Katharine Docks, East India Docks, Oliver's Wharf, Twelvetrees Crescent gasholders, Hertford Union Canal, Wool House
+- **Lost playhouses:** Red Lion, Boar's Head, Goodman's Fields
+- **Cemeteries and memorials:** Alderney Road, Velho and Novo cemeteries, Virginia Quay Settlers Monument, North London Railway war memorial
+- **Pubs:** George Tavern, Gun, Commercial Tavern, Royal Oak, Stag's Head, King Edward VII, Black Horse, Brown Bear, Captain Kidd, Duke of Wellington, Knave of Clubs, Queen's Head, Rose and Crown, Joiners Arms
+
+**Left out, with reasons:** All Saints Haggerston (E8), the Tower of London, Royal Mint Court and the Hoop and Grapes (EC3), because those postcodes aren't options in Notion. Sutton House and the French Hospital, because Hackney has no area page. St Columba's Haggerston (Grade I), Phoenix School, 91–101 Worship Street and 16 Charles Square (all Grade II\*), because they have no Wikipedia page. Blackwall Basin (Grade I), because Wikipedia covers it only within West India Docks.
+
+**Not yet added:** Nicholas Culpeper (birthplace needs a better source). Canary Wharf and the Isle of Dogs are thin on people and events.
 
 Every East district has now had a full category sweep. When one is named again, look for what these lists miss.
 

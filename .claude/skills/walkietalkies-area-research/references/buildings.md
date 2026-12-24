@@ -13,7 +13,7 @@ Churches, civic buildings, notable houses and architecture. Don't skip Brutalist
    - **World Heritage Sites, battlefields and protected wrecks** — rare in SE London (Maritime Greenwich), but always candidates.
    - **Listed buildings** — the bulk. A suburb can return ~300 entries, so:
    - **Grade I and II\*** — always candidates (`--grade II*` lists just these).
-   - **Grade II** — a candidate when it also appears in the geosearch or category sweep (it has its own Wikipedia article), or has a genuinely unusual story: an early building method, a famous architect, a first of its kind. Not every listed terrace, wall or lamp post.
+   - **Grade II** — **always added when it has its own Wikipedia article** (see "Listed-building audit" in SKILL.md). Without one, a candidate only if it has a genuinely unusual story: an early building method, a famous architect, a first of its kind. Not every listed terrace, wall or lamp post.
    - Names come back as listed, often in capitals ("NUMBER 549 AND GATE PIERS"). The script also matches by location — anything within 50 m of an existing stop is marked `[on site: <id>]`, and `--new-only` hides it — but check by address too before adding.
    - Each entry shows its postcode (for the Postcode field). To see what's missing across the whole site rather than one area, use `--all-areas --new-only --out <dir>` (see "Listed buildings across every area" in SKILL.md).
    - The list entry URL (`https://historicengland.org.uk/listing/the-list/list-entry/<number>`) is a good line for Sources.

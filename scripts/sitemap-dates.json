@@ -152,39 +152,39 @@
   "date": "2026-12-06"
  },
  "areas/canary-wharf/": {
-  "hash": "b109ad32efc8",
+  "hash": "02eb9eef4282",
   "date": "2026-12-24"
  },
  "areas/whitechapel/": {
-  "hash": "84eb7a4d1e36",
+  "hash": "4ab7cba0498e",
   "date": "2026-12-24"
  },
  "areas/spitalfields/": {
-  "hash": "b99da9e12c50",
+  "hash": "96b8d0798d4f",
   "date": "2026-12-24"
  },
  "areas/shoreditch/": {
-  "hash": "48723e6bade3",
+  "hash": "c27e777a09fd",
   "date": "2026-12-24"
  },
  "areas/hoxton/": {
-  "hash": "90d03788503d",
+  "hash": "87e8336d423a",
   "date": "2026-12-24"
  },
  "areas/limehouse/": {
-  "hash": "72ff217b4e0f",
+  "hash": "25b01cd89df7",
   "date": "2026-12-24"
  },
  "areas/isle-of-dogs/": {
-  "hash": "a48e34decf93",
+  "hash": "2aab78c7867a",
   "date": "2026-12-24"
  },
  "areas/stratford/": {
-  "hash": "c4b446efe7b9",
+  "hash": "dec211092b8e",
   "date": "2026-12-24"
  },
  "areas/bow/": {
-  "hash": "ed0a505c32a2",
+  "hash": "621feea50f9c",
   "date": "2026-12-24"
  },
  "stops/royal-observatory/": {
@@ -5556,8 +5556,8 @@
   "date": "2026-12-23"
  },
  "stops/black-eagle-brewery/": {
-  "hash": "3547ded4684c",
-  "date": "2026-12-23"
+  "hash": "fc5d178a579e",
+  "date": "2026-12-24"
  },
  "stops/boundary-estate/": {
   "hash": "7f7ac4ec34db",
@@ -5976,7 +5976,7 @@
   "date": "2026-12-24"
  },
  "stops/sivill-house/": {
-  "hash": "be5e0b623774",
+  "hash": "57bb4343233d",
   "date": "2026-12-24"
  },
  "stops/st-george-in-the-east/": {
@@ -6008,7 +6008,7 @@
   "date": "2026-12-24"
  },
  "stops/york-hall/": {
-  "hash": "9e8e0ba5e5c1",
+  "hash": "965b06fbc3f9",
   "date": "2026-12-24"
  },
  "stops/anna-maria-garthwaite/": {
@@ -6156,7 +6156,7 @@
   "date": "2026-12-24"
  },
  "stops/sir-thomas-fowell-buxton/": {
-  "hash": "4c7915568e07",
+  "hash": "0af929d59274",
   "date": "2026-12-24"
  },
  "stops/sir-william-henry-perkin/": {
@@ -6220,7 +6220,7 @@
   "date": "2026-12-24"
  },
  "stops/the-palm-tree/": {
-  "hash": "98418c503b79",
+  "hash": "f2ea60ebddd6",
   "date": "2026-12-24"
  },
  "stops/the-peasants-revolt-at-mile-end/": {
@@ -6285,6 +6285,382 @@
  },
  "stops/young-v-a/": {
   "hash": "1ce007edd08e",
+  "date": "2026-12-24"
+ },
+ "stops/56-artillery-lane/": {
+  "hash": "b92a65e72b17",
+  "date": "2026-12-24"
+ },
+ "stops/alderney-road-cemetery/": {
+  "hash": "6c00afe9ceb5",
+  "date": "2026-12-24"
+ },
+ "stops/all-saints-poplar/": {
+  "hash": "972390358d7f",
+  "date": "2026-12-24"
+ },
+ "stops/all-saints-west-ham/": {
+  "hash": "ea12a5ab843e",
+  "date": "2026-12-24"
+ },
+ "stops/arbour-square/": {
+  "hash": "7d7e6e45ca93",
+  "date": "2026-12-24"
+ },
+ "stops/bethnal-green-library/": {
+  "hash": "974e9c01b074",
+  "date": "2026-12-24"
+ },
+ "stops/blizard-building/": {
+  "hash": "275ddf291bef",
+  "date": "2026-12-24"
+ },
+ "stops/bow-road-station/": {
+  "hash": "f569ec4ec369",
+  "date": "2026-12-24"
+ },
+ "stops/bunhill-fields/": {
+  "hash": "8699081b15ba",
+  "date": "2026-12-24"
+ },
+ "stops/burdett-coutts-drinking-fountain/": {
+  "hash": "4aa6d3598b52",
+  "date": "2026-12-24"
+ },
+ "stops/central-foundation-girls-school/": {
+  "hash": "d9daf2804352",
+  "date": "2026-12-24"
+ },
+ "stops/davenant-centre/": {
+  "hash": "abee2af73a1b",
+  "date": "2026-12-24"
+ },
+ "stops/donnybrook-quarter/": {
+  "hash": "f5b7808f22d8",
+  "date": "2026-12-24"
+ },
+ "stops/dorset-estate/": {
+  "hash": "cc448ef3e83b",
+  "date": "2026-12-24"
+ },
+ "stops/east-india-docks/": {
+  "hash": "5fa5b0a8f12b",
+  "date": "2026-12-24"
+ },
+ "stops/east-london-central-synagogue/": {
+  "hash": "03955637daad",
+  "date": "2026-12-24"
+ },
+ "stops/english-martyrs-tower-hill/": {
+  "hash": "942a34192896",
+  "date": "2026-12-24"
+ },
+ "stops/goodman-s-fields-theatre/": {
+  "hash": "79eb5f846a46",
+  "date": "2026-12-24"
+ },
+ "stops/guardian-angels-mile-end/": {
+  "hash": "8f78340eb7db",
+  "date": "2026-12-24"
+ },
+ "stops/haggerston-baths/": {
+  "hash": "5fc8aef66a69",
+  "date": "2026-12-24"
+ },
+ "stops/haggerston-school/": {
+  "hash": "c79adfac616b",
+  "date": "2026-12-24"
+ },
+ "stops/here-east/": {
+  "hash": "1a2b40c20e03",
+  "date": "2026-12-24"
+ },
+ "stops/hertford-union-canal/": {
+  "hash": "cfb3b7f93ca9",
+  "date": "2026-12-24"
+ },
+ "stops/holy-trinity-hoxton/": {
+  "hash": "97234f1f3b2a",
+  "date": "2026-12-24"
+ },
+ "stops/king-edward-vii-stratford/": {
+  "hash": "95c96a19abb0",
+  "date": "2026-12-24"
+ },
+ "stops/lakeview-estate/": {
+  "hash": "6eb9f19c22d9",
+  "date": "2026-12-24"
+ },
+ "stops/lansbury-lawrence-school/": {
+  "hash": "7ed86e2ed6c3",
+  "date": "2026-12-24"
+ },
+ "stops/leopold-buildings/": {
+  "hash": "c1837cc19dad",
+  "date": "2026-12-24"
+ },
+ "stops/london-buddhist-centre/": {
+  "hash": "993321d15e4b",
+  "date": "2026-12-24"
+ },
+ "stops/london-chest-hospital/": {
+  "hash": "493f1858bd87",
+  "date": "2026-12-24"
+ },
+ "stops/malplaquet-house/": {
+  "hash": "3d76f34ac746",
+  "date": "2026-12-24"
+ },
+ "stops/meridian-house/": {
+  "hash": "7ad4c6333f24",
+  "date": "2026-12-24"
+ },
+ "stops/mildmay-mission-hospital/": {
+  "hash": "1d9ce6884fc1",
+  "date": "2026-12-24"
+ },
+ "stops/mile-end-hospital/": {
+  "hash": "7fb8dd0ef0af",
+  "date": "2026-12-24"
+ },
+ "stops/north-london-railway-war-memorial/": {
+  "hash": "039307f01240",
+  "date": "2026-12-24"
+ },
+ "stops/novo-cemetery/": {
+  "hash": "9ac1803b97b9",
+  "date": "2026-12-24"
+ },
+ "stops/old-poplar-town-hall/": {
+  "hash": "9437e7b03394",
+  "date": "2026-12-24"
+ },
+ "stops/oliver-s-wharf/": {
+  "hash": "718388903b2f",
+  "date": "2026-12-24"
+ },
+ "stops/oxford-house/": {
+  "hash": "e7bb1e9f1687",
+  "date": "2026-12-24"
+ },
+ "stops/passmore-edwards-museum-stratford/": {
+  "hash": "a45b523303cb",
+  "date": "2026-12-24"
+ },
+ "stops/queens-building/": {
+  "hash": "285dc0d4bb78",
+  "date": "2026-12-24"
+ },
+ "stops/sadler-s-wells-east/": {
+  "hash": "0db9825b4027",
+  "date": "2026-12-24"
+ },
+ "stops/st-augustine-with-st-philip-s-church/": {
+  "hash": "34a3056b7b3b",
+  "date": "2026-12-24"
+ },
+ "stops/st-boniface-s-german-church/": {
+  "hash": "9daf36d52a85",
+  "date": "2026-12-24"
+ },
+ "stops/st-chad-s-haggerston/": {
+  "hash": "83dd334626bb",
+  "date": "2026-12-24"
+ },
+ "stops/st-clement-s-hospital/": {
+  "hash": "e438030172c0",
+  "date": "2026-12-24"
+ },
+ "stops/st-james-the-less-bethnal-green/": {
+  "hash": "e833649987c5",
+  "date": "2026-12-24"
+ },
+ "stops/st-john-s-wapping/": {
+  "hash": "041c654f974a",
+  "date": "2026-12-24"
+ },
+ "stops/st-katharine-docks/": {
+  "hash": "12e67f49450f",
+  "date": "2026-12-24"
+ },
+ "stops/st-leonard-s-hospital/": {
+  "hash": "c5a8d47f1426",
+  "date": "2026-12-24"
+ },
+ "stops/st-luke-s-old-street/": {
+  "hash": "f10d9360f1f1",
+  "date": "2026-12-24"
+ },
+ "stops/st-margaret-s-house-bethnal-green/": {
+  "hash": "5621092d6063",
+  "date": "2026-12-24"
+ },
+ "stops/st-mary-and-st-joseph-poplar/": {
+  "hash": "d819e1c01229",
+  "date": "2026-12-24"
+ },
+ "stops/st-mary-and-st-michael-stepney/": {
+  "hash": "ff608058f7b6",
+  "date": "2026-12-24"
+ },
+ "stops/st-mary-of-eton/": {
+  "hash": "c94821c0fd5d",
+  "date": "2026-12-24"
+ },
+ "stops/st-matthew-s-bethnal-green/": {
+  "hash": "50dc8c8f408a",
+  "date": "2026-12-24"
+ },
+ "stops/st-michael-and-all-angels-poplar/": {
+  "hash": "4a7812975f59",
+  "date": "2026-12-24"
+ },
+ "stops/st-michael-s-shoreditch/": {
+  "hash": "c9d2e74feb34",
+  "date": "2026-12-24"
+ },
+ "stops/st-monica-s-hoxton/": {
+  "hash": "547c6b72c3ba",
+  "date": "2026-12-24"
+ },
+ "stops/st-paul-s-old-ford/": {
+  "hash": "3321cbc41908",
+  "date": "2026-12-24"
+ },
+ "stops/st-peter-s-bethnal-green/": {
+  "hash": "f68ceaacb28a",
+  "date": "2026-12-24"
+ },
+ "stops/st-peter-s-london-docks/": {
+  "hash": "feaf4c815718",
+  "date": "2026-12-24"
+ },
+ "stops/stratford-market-depot/": {
+  "hash": "0d1bbc74e37b",
+  "date": "2026-12-24"
+ },
+ "stops/the-black-horse-mile-end-road/": {
+  "hash": "186c42ccae22",
+  "date": "2026-12-24"
+ },
+ "stops/the-blind-beggar-and-his-dog/": {
+  "hash": "292ceac4790b",
+  "date": "2026-12-24"
+ },
+ "stops/the-boar-s-head-playhouse/": {
+  "hash": "32e967471c10",
+  "date": "2026-12-24"
+ },
+ "stops/the-brown-bear/": {
+  "hash": "28f784b39b3f",
+  "date": "2026-12-24"
+ },
+ "stops/the-captain-kidd/": {
+  "hash": "e30c8e9228d7",
+  "date": "2026-12-24"
+ },
+ "stops/the-commercial-tavern/": {
+  "hash": "cc1ef3b2aac2",
+  "date": "2026-12-24"
+ },
+ "stops/the-courtyard-theatre/": {
+  "hash": "5f1c45c11985",
+  "date": "2026-12-24"
+ },
+ "stops/the-duke-of-wellington-cyprus-street/": {
+  "hash": "43e3fa64e6bf",
+  "date": "2026-12-24"
+ },
+ "stops/the-george-tavern/": {
+  "hash": "5b9e05d788ce",
+  "date": "2026-12-24"
+ },
+ "stops/the-gun/": {
+  "hash": "d353d1da6f8d",
+  "date": "2026-12-24"
+ },
+ "stops/the-joiners-arms-hackney-road/": {
+  "hash": "b752d8d18c86",
+  "date": "2026-12-24"
+ },
+ "stops/the-knave-of-clubs/": {
+  "hash": "a9afed24aee4",
+  "date": "2026-12-24"
+ },
+ "stops/the-old-dispensary-stratford/": {
+  "hash": "481c8f6ebe87",
+  "date": "2026-12-24"
+ },
+ "stops/the-queen-s-head-limehouse/": {
+  "hash": "1ad31e30eb50",
+  "date": "2026-12-24"
+ },
+ "stops/the-red-lion-playhouse/": {
+  "hash": "3dd9cf69b690",
+  "date": "2026-12-24"
+ },
+ "stops/the-rose-and-crown-stroudley-walk/": {
+  "hash": "53aabf7fb726",
+  "date": "2026-12-24"
+ },
+ "stops/the-royal-oak-columbia-road/": {
+  "hash": "44bb13476b06",
+  "date": "2026-12-24"
+ },
+ "stops/the-stag-s-head-hoxton/": {
+  "hash": "0b8831cdb4ac",
+  "date": "2026-12-24"
+ },
+ "stops/tower-hamlets-local-history-library/": {
+  "hash": "3d1bf6e134fc",
+  "date": "2026-12-24"
+ },
+ "stops/tower-hamlets-town-hall/": {
+  "hash": "6f0e89e35827",
+  "date": "2026-12-24"
+ },
+ "stops/trinity-buoy-wharf/": {
+  "hash": "724df13b684c",
+  "date": "2026-12-24"
+ },
+ "stops/trinity-independent-chapel-poplar/": {
+  "hash": "133e29d41b7a",
+  "date": "2026-12-24"
+ },
+ "stops/twelvetrees-crescent-gasholders/": {
+  "hash": "a5055ccc74ed",
+  "date": "2026-12-24"
+ },
+ "stops/university-house-stratford/": {
+  "hash": "485f33c03d5a",
+  "date": "2026-12-24"
+ },
+ "stops/vagina-museum/": {
+  "hash": "804cc1e946ba",
+  "date": "2026-12-24"
+ },
+ "stops/velho-cemetery/": {
+  "hash": "e4c58b573e45",
+  "date": "2026-12-24"
+ },
+ "stops/virginia-quay-settlers-monument/": {
+  "hash": "ac6c96198701",
+  "date": "2026-12-24"
+ },
+ "stops/wapping-hydraulic-power-station/": {
+  "hash": "2fac682eb699",
+  "date": "2026-12-24"
+ },
+ "stops/wapping-station/": {
+  "hash": "8f0d5f9efe74",
+  "date": "2026-12-24"
+ },
+ "stops/wesley-s-chapel/": {
+  "hash": "7acd01e82dfb",
+  "date": "2026-12-24"
+ },
+ "stops/wool-house/": {
+  "hash": "42cb2d152c1f",
   "date": "2026-12-24"
  },
  "tours/beer-mile/": {
