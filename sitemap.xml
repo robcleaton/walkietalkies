@@ -38,15 +38,15 @@
   <url><loc>https://walkietalkies.warface.co.uk/areas/south-bank/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://walkietalkies.warface.co.uk/areas/west-norwood/</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://walkietalkies.warface.co.uk/areas/borough/</loc><lastmod>2026-12-06</lastmod></url>
-  <url><loc>https://walkietalkies.warface.co.uk/areas/canary-wharf/</loc><lastmod>2026-11-30</lastmod></url>
-  <url><loc>https://walkietalkies.warface.co.uk/areas/whitechapel/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://walkietalkies.warface.co.uk/areas/canary-wharf/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://walkietalkies.warface.co.uk/areas/whitechapel/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://walkietalkies.warface.co.uk/areas/spitalfields/</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://walkietalkies.warface.co.uk/areas/shoreditch/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://walkietalkies.warface.co.uk/areas/shoreditch/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://walkietalkies.warface.co.uk/areas/hoxton/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://walkietalkies.warface.co.uk/areas/limehouse/</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://walkietalkies.warface.co.uk/areas/isle-of-dogs/</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://walkietalkies.warface.co.uk/areas/stratford/</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://walkietalkies.warface.co.uk/areas/bow/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://walkietalkies.warface.co.uk/areas/isle-of-dogs/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://walkietalkies.warface.co.uk/areas/stratford/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://walkietalkies.warface.co.uk/areas/bow/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://walkietalkies.warface.co.uk/stops/royal-observatory/</loc><lastmod>2026-09-11</lastmod></url>
   <url><loc>https://walkietalkies.warface.co.uk/stops/cutty-sark/</loc><lastmod>2026-09-11</lastmod></url>
   <url><loc>https://walkietalkies.warface.co.uk/stops/painted-hall/</loc><lastmod>2026-09-11</lastmod></url>
@@ -1474,10 +1474,35 @@
   <url><loc>https://walkietalkies.warface.co.uk/stops/toynbee-hall/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://walkietalkies.warface.co.uk/stops/tredegar-square/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://walkietalkies.warface.co.uk/stops/troxy/</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://walkietalkies.warface.co.uk/stops/v-and-a-east/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://walkietalkies.warface.co.uk/stops/v-and-a-east/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://walkietalkies.warface.co.uk/stops/victoria-park-bow/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://walkietalkies.warface.co.uk/stops/whitechapel-bell-foundry/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://walkietalkies.warface.co.uk/stops/whitechapel-gallery/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://walkietalkies.warface.co.uk/stops/balfron-tower/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://walkietalkies.warface.co.uk/stops/bethnal-green-town-hall/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://walkietalkies.warface.co.uk/stops/cable-street-mural-and-st-george-s-town-hall/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://walkietalkies.warface.co.uk/stops/chrisp-street-market-and-the-lansbury-estate/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://walkietalkies.warface.co.uk/stops/cranbrook-estate/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://walkietalkies.warface.co.uk/stops/e-pellicci/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://walkietalkies.warface.co.uk/stops/financial-times-print-works-east-india-dock-house/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://walkietalkies.warface.co.uk/stops/idea-store-whitechapel/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://walkietalkies.warface.co.uk/stops/keeling-house/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://walkietalkies.warface.co.uk/stops/kingsley-hall/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://walkietalkies.warface.co.uk/stops/olympic-velodrome/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://walkietalkies.warface.co.uk/stops/people-s-palace-mile-end/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://walkietalkies.warface.co.uk/stops/poplar-baths/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://walkietalkies.warface.co.uk/stops/poplar-town-hall-bow-house/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://walkietalkies.warface.co.uk/stops/robin-hood-gardens-site/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://walkietalkies.warface.co.uk/stops/samuda-estate-and-kelson-house/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://walkietalkies.warface.co.uk/stops/sivill-house/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://walkietalkies.warface.co.uk/stops/st-george-in-the-east/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://walkietalkies.warface.co.uk/stops/st-paul-s-bow-common/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://walkietalkies.warface.co.uk/stops/stairway-to-heaven-memorial/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://walkietalkies.warface.co.uk/stops/sulkin-house-and-trevelyan-house/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://walkietalkies.warface.co.uk/stops/trinity-green-almshouses/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://walkietalkies.warface.co.uk/stops/wickhams-and-the-spiegelhalter-shop/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://walkietalkies.warface.co.uk/stops/wilton-s-music-hall/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://walkietalkies.warface.co.uk/stops/york-hall/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://walkietalkies.warface.co.uk/tours/beer-mile/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://walkietalkies.warface.co.uk/tours/brutalist-se1-se17/</loc><lastmod>2026-12-13</lastmod></url>
   <url><loc>https://walkietalkies.warface.co.uk/tours/brutalist-se6/</loc><lastmod>2026-12-13</lastmod></url>

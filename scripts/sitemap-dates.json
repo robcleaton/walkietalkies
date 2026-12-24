@@ -152,20 +152,20 @@
   "date": "2026-12-06"
  },
  "areas/canary-wharf/": {
-  "hash": "e51740169d73",
-  "date": "2026-11-30"
+  "hash": "d2d5f4751336",
+  "date": "2026-12-24"
  },
  "areas/whitechapel/": {
-  "hash": "230147cab06f",
-  "date": "2026-12-23"
+  "hash": "021ae3009ff8",
+  "date": "2026-12-24"
  },
  "areas/spitalfields/": {
   "hash": "b02e5edde8bb",
   "date": "2026-12-23"
  },
  "areas/shoreditch/": {
-  "hash": "469af9c08104",
-  "date": "2026-12-23"
+  "hash": "066d82d7ede2",
+  "date": "2026-12-24"
  },
  "areas/hoxton/": {
   "hash": "bae6dc472037",
@@ -176,16 +176,16 @@
   "date": "2026-12-23"
  },
  "areas/isle-of-dogs/": {
-  "hash": "7168e700c1c8",
-  "date": "2026-12-23"
+  "hash": "8a8f6ac67c3f",
+  "date": "2026-12-24"
  },
  "areas/stratford/": {
-  "hash": "a84f1fae6ca0",
-  "date": "2026-12-23"
+  "hash": "05427eab9b53",
+  "date": "2026-12-24"
  },
  "areas/bow/": {
-  "hash": "c5a93c2f6e97",
-  "date": "2026-12-23"
+  "hash": "ea71c5544716",
+  "date": "2026-12-24"
  },
  "stops/royal-observatory/": {
   "hash": "173956b91cff",
@@ -5896,8 +5896,8 @@
   "date": "2026-12-23"
  },
  "stops/v-and-a-east/": {
-  "hash": "f290d4474023",
-  "date": "2026-12-23"
+  "hash": "b300c0dfd547",
+  "date": "2026-12-24"
  },
  "stops/victoria-park-bow/": {
   "hash": "53f555e1c3d9",
@@ -5910,6 +5910,106 @@
  "stops/whitechapel-gallery/": {
   "hash": "489db544b3a1",
   "date": "2026-12-23"
+ },
+ "stops/balfron-tower/": {
+  "hash": "f545f32de98b",
+  "date": "2026-12-24"
+ },
+ "stops/bethnal-green-town-hall/": {
+  "hash": "452b2533df5a",
+  "date": "2026-12-24"
+ },
+ "stops/cable-street-mural-and-st-george-s-town-hall/": {
+  "hash": "2f841c278ac4",
+  "date": "2026-12-24"
+ },
+ "stops/chrisp-street-market-and-the-lansbury-estate/": {
+  "hash": "d23f0ce774c2",
+  "date": "2026-12-24"
+ },
+ "stops/cranbrook-estate/": {
+  "hash": "bc26447ad8b5",
+  "date": "2026-12-24"
+ },
+ "stops/e-pellicci/": {
+  "hash": "e4bc1283ecd6",
+  "date": "2026-12-24"
+ },
+ "stops/financial-times-print-works-east-india-dock-house/": {
+  "hash": "0a30bb3666b2",
+  "date": "2026-12-24"
+ },
+ "stops/idea-store-whitechapel/": {
+  "hash": "a1b153fb60bb",
+  "date": "2026-12-24"
+ },
+ "stops/keeling-house/": {
+  "hash": "de43150acafb",
+  "date": "2026-12-24"
+ },
+ "stops/kingsley-hall/": {
+  "hash": "afa410408b5c",
+  "date": "2026-12-24"
+ },
+ "stops/olympic-velodrome/": {
+  "hash": "09ef6ab86e0b",
+  "date": "2026-12-24"
+ },
+ "stops/people-s-palace-mile-end/": {
+  "hash": "8defce470d1d",
+  "date": "2026-12-24"
+ },
+ "stops/poplar-baths/": {
+  "hash": "2fd7153e0159",
+  "date": "2026-12-24"
+ },
+ "stops/poplar-town-hall-bow-house/": {
+  "hash": "e9d659cbd805",
+  "date": "2026-12-24"
+ },
+ "stops/robin-hood-gardens-site/": {
+  "hash": "53f697a6a1fd",
+  "date": "2026-12-24"
+ },
+ "stops/samuda-estate-and-kelson-house/": {
+  "hash": "cb98a6bbe960",
+  "date": "2026-12-24"
+ },
+ "stops/sivill-house/": {
+  "hash": "be5e0b623774",
+  "date": "2026-12-24"
+ },
+ "stops/st-george-in-the-east/": {
+  "hash": "de78127a3e1d",
+  "date": "2026-12-24"
+ },
+ "stops/st-paul-s-bow-common/": {
+  "hash": "a586a4ebad52",
+  "date": "2026-12-24"
+ },
+ "stops/stairway-to-heaven-memorial/": {
+  "hash": "5f5b44a8abe2",
+  "date": "2026-12-24"
+ },
+ "stops/sulkin-house-and-trevelyan-house/": {
+  "hash": "b2d53ae7c6d8",
+  "date": "2026-12-24"
+ },
+ "stops/trinity-green-almshouses/": {
+  "hash": "e2182d6de1fc",
+  "date": "2026-12-24"
+ },
+ "stops/wickhams-and-the-spiegelhalter-shop/": {
+  "hash": "a43aac4601c7",
+  "date": "2026-12-24"
+ },
+ "stops/wilton-s-music-hall/": {
+  "hash": "316bf3213f30",
+  "date": "2026-12-24"
+ },
+ "stops/york-hall/": {
+  "hash": "9e8e0ba5e5c1",
+  "date": "2026-12-24"
  },
  "tours/beer-mile/": {
   "hash": "bbeb07af13c9",
