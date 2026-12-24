@@ -152,39 +152,39 @@
   "date": "2026-12-06"
  },
  "areas/canary-wharf/": {
-  "hash": "d2d5f4751336",
+  "hash": "b109ad32efc8",
   "date": "2026-12-24"
  },
  "areas/whitechapel/": {
-  "hash": "021ae3009ff8",
+  "hash": "84eb7a4d1e36",
   "date": "2026-12-24"
  },
  "areas/spitalfields/": {
-  "hash": "b02e5edde8bb",
-  "date": "2026-12-23"
+  "hash": "b99da9e12c50",
+  "date": "2026-12-24"
  },
  "areas/shoreditch/": {
-  "hash": "066d82d7ede2",
+  "hash": "48723e6bade3",
   "date": "2026-12-24"
  },
  "areas/hoxton/": {
-  "hash": "bae6dc472037",
-  "date": "2026-12-23"
+  "hash": "90d03788503d",
+  "date": "2026-12-24"
  },
  "areas/limehouse/": {
-  "hash": "42bd81286580",
-  "date": "2026-12-23"
+  "hash": "72ff217b4e0f",
+  "date": "2026-12-24"
  },
  "areas/isle-of-dogs/": {
-  "hash": "8a8f6ac67c3f",
+  "hash": "a48e34decf93",
   "date": "2026-12-24"
  },
  "areas/stratford/": {
-  "hash": "05427eab9b53",
+  "hash": "c4b446efe7b9",
   "date": "2026-12-24"
  },
  "areas/bow/": {
-  "hash": "ea71c5544716",
+  "hash": "ed0a505c32a2",
   "date": "2026-12-24"
  },
  "stops/royal-observatory/": {
@@ -6009,6 +6009,282 @@
  },
  "stops/york-hall/": {
   "hash": "9e8e0ba5e5c1",
+  "date": "2026-12-24"
+ },
+ "stops/anna-maria-garthwaite/": {
+  "hash": "9e51b6c9cfa7",
+  "date": "2026-12-24"
+ },
+ "stops/barbara-windsor/": {
+  "hash": "c08a979eec04",
+  "date": "2026-12-24"
+ },
+ "stops/ben-jonson-s-duel/": {
+  "hash": "7f9eaa0b51c1",
+  "date": "2026-12-24"
+ },
+ "stops/bromley-hall/": {
+  "hash": "d6fadf88a0b1",
+  "date": "2026-12-24"
+ },
+ "stops/bud-flanagan/": {
+  "hash": "6a82be9ec778",
+  "date": "2026-12-24"
+ },
+ "stops/captain-james-cook/": {
+  "hash": "a5f77b363088",
+  "date": "2026-12-24"
+ },
+ "stops/charles-bradlaugh/": {
+  "hash": "b1c3ecdfd339",
+  "date": "2026-12-24"
+ },
+ "stops/columbia-road-flower-market/": {
+  "hash": "ce03aaf77414",
+  "date": "2026-12-24"
+ },
+ "stops/crate-brewery/": {
+  "hash": "dc4a17a99ad8",
+  "date": "2026-12-24"
+ },
+ "stops/daniel-mendoza/": {
+  "hash": "c00b51f49e98",
+  "date": "2026-12-24"
+ },
+ "stops/dizzee-rascal-wiley-and-tinchy-stryder/": {
+  "hash": "12b20e7bd3ca",
+  "date": "2026-12-24"
+ },
+ "stops/dr-thomas-barnardo/": {
+  "hash": "70b773f447d3",
+  "date": "2026-12-24"
+ },
+ "stops/edith-cavell/": {
+  "hash": "0ce6f4becc23",
+  "date": "2026-12-24"
+ },
+ "stops/execution-dock/": {
+  "hash": "d9ad41d34078",
+  "date": "2026-12-24"
+ },
+ "stops/house-by-rachel-whiteread/": {
+  "hash": "788822634251",
+  "date": "2026-12-24"
+ },
+ "stops/how-the-isle-of-dogs-got-its-name/": {
+  "hash": "273da927bd5f",
+  "date": "2026-12-24"
+ },
+ "stops/howling-hops/": {
+  "hash": "32e274eeadf8",
+  "date": "2026-12-24"
+ },
+ "stops/isaac-rosenberg/": {
+  "hash": "9b0aa43c198d",
+  "date": "2026-12-24"
+ },
+ "stops/israel-zangwill/": {
+  "hash": "77ea2b436d7c",
+  "date": "2026-12-24"
+ },
+ "stops/jack-sheppard/": {
+  "hash": "81ecdfb3fcfd",
+  "date": "2026-12-24"
+ },
+ "stops/james-parkinson/": {
+  "hash": "7fb3bf7b7596",
+  "date": "2026-12-24"
+ },
+ "stops/kamal-chunchie/": {
+  "hash": "70776601994a",
+  "date": "2026-12-24"
+ },
+ "stops/king-edward-memorial-park/": {
+  "hash": "0c4e62464b16",
+  "date": "2026-12-24"
+ },
+ "stops/lionel-bart/": {
+  "hash": "a3bd80a937d3",
+  "date": "2026-12-24"
+ },
+ "stops/london-s-first-cholera-case/": {
+  "hash": "7dede827e25a",
+  "date": "2026-12-24"
+ },
+ "stops/mark-gertler/": {
+  "hash": "f01b0edebd0f",
+  "date": "2026-12-24"
+ },
+ "stops/mary-hughes/": {
+  "hash": "7f6bf6ee6dc9",
+  "date": "2026-12-24"
+ },
+ "stops/peter-green/": {
+  "hash": "466135b01d99",
+  "date": "2026-12-24"
+ },
+ "stops/prospect-of-whitby/": {
+  "hash": "c2acec3d7833",
+  "date": "2026-12-24"
+ },
+ "stops/raine-s-house/": {
+  "hash": "f1b9e56d6853",
+  "date": "2026-12-24"
+ },
+ "stops/royal-foundation-of-st-katharine/": {
+  "hash": "86f6c78f1ab7",
+  "date": "2026-12-24"
+ },
+ "stops/rudolf-rocker/": {
+  "hash": "8acf30b8492d",
+  "date": "2026-12-24"
+ },
+ "stops/samuel-gompers/": {
+  "hash": "25046941db81",
+  "date": "2026-12-24"
+ },
+ "stops/samuel-gurney-obelisk/": {
+  "hash": "5bee43bff22f",
+  "date": "2026-12-24"
+ },
+ "stops/shadwell-basin/": {
+  "hash": "1b11fd7c3c29",
+  "date": "2026-12-24"
+ },
+ "stops/sir-jack-cohen/": {
+  "hash": "396c1dc4ba7e",
+  "date": "2026-12-24"
+ },
+ "stops/sir-thomas-fowell-buxton/": {
+  "hash": "4c7915568e07",
+  "date": "2026-12-24"
+ },
+ "stops/sir-william-henry-perkin/": {
+  "hash": "d5cd537a417a",
+  "date": "2026-12-24"
+ },
+ "stops/spratt-s-complex/": {
+  "hash": "602bd0e4475a",
+  "date": "2026-12-24"
+ },
+ "stops/st-dunstan-s-stepney/": {
+  "hash": "df2173c5e9ae",
+  "date": "2026-12-24"
+ },
+ "stops/st-george-s-german-lutheran-church/": {
+  "hash": "e30164c2d82c",
+  "date": "2026-12-24"
+ },
+ "stops/st-john-on-bethnal-green/": {
+  "hash": "979add2ca0f4",
+  "date": "2026-12-24"
+ },
+ "stops/st-matthias-old-church/": {
+  "hash": "ab44e1db1397",
+  "date": "2026-12-24"
+ },
+ "stops/st-paul-s-shadwell/": {
+  "hash": "b4b90ffbb9c2",
+  "date": "2026-12-24"
+ },
+ "stops/stratford-langthorne-abbey/": {
+  "hash": "27d0cc3c48d7",
+  "date": "2026-12-24"
+ },
+ "stops/thames-ironworks/": {
+  "hash": "bcace99ff058",
+  "date": "2026-12-24"
+ },
+ "stops/thames-river-police-museum/": {
+  "hash": "921245016761",
+  "date": "2026-12-24"
+ },
+ "stops/the-battle-of-wapping/": {
+  "hash": "19bc10f94d23",
+  "date": "2026-12-24"
+ },
+ "stops/the-coal-heavers-hangings/": {
+  "hash": "f4de7e12402a",
+  "date": "2026-12-24"
+ },
+ "stops/the-first-v-1-on-london/": {
+  "hash": "1604d5124808",
+  "date": "2026-12-24"
+ },
+ "stops/the-gunpowder-plot-letter/": {
+  "hash": "f8783895c8fd",
+  "date": "2026-12-24"
+ },
+ "stops/the-kray-twins/": {
+  "hash": "2552edcdf592",
+  "date": "2026-12-24"
+ },
+ "stops/the-palm-tree/": {
+  "hash": "98418c503b79",
+  "date": "2026-12-24"
+ },
+ "stops/the-peasants-revolt-at-mile-end/": {
+  "hash": "7ff026f3306e",
+  "date": "2026-12-24"
+ },
+ "stops/the-poplar-rates-rebellion/": {
+  "hash": "b3f519e14175",
+  "date": "2026-12-24"
+ },
+ "stops/the-ratcliff-highway-murders/": {
+  "hash": "f00082deae85",
+  "date": "2026-12-24"
+ },
+ "stops/the-rex-stratford/": {
+  "hash": "372c7a281c56",
+  "date": "2026-12-24"
+ },
+ "stops/the-siege-of-sidney-street/": {
+  "hash": "39c0dcfcd904",
+  "date": "2026-12-24"
+ },
+ "stops/the-weavers-hangings/": {
+  "hash": "71dcb9b8e4c7",
+  "date": "2026-12-24"
+ },
+ "stops/the-whitechapel-murders/": {
+  "hash": "b286c95d3aa7",
+  "date": "2026-12-24"
+ },
+ "stops/the-widow-s-son/": {
+  "hash": "31c562867828",
+  "date": "2026-12-24"
+ },
+ "stops/thomas-rainsborough/": {
+  "hash": "ab4ca2855dae",
+  "date": "2026-12-24"
+ },
+ "stops/tobacco-dock/": {
+  "hash": "6afb3a1d3a35",
+  "date": "2026-12-24"
+ },
+ "stops/tommy-flowers/": {
+  "hash": "e7041a88ecee",
+  "date": "2026-12-24"
+ },
+ "stops/tower-hamlets-cemetery-park/": {
+  "hash": "8914ddc9582c",
+  "date": "2026-12-24"
+ },
+ "stops/town-of-ramsgate/": {
+  "hash": "093b4f79ee7c",
+  "date": "2026-12-24"
+ },
+ "stops/upper-north-street-school-bombing/": {
+  "hash": "baf1f7cddd1d",
+  "date": "2026-12-24"
+ },
+ "stops/will-crooks/": {
+  "hash": "e0adfde9e5db",
+  "date": "2026-12-24"
+ },
+ "stops/young-v-a/": {
+  "hash": "1ce007edd08e",
   "date": "2026-12-24"
  },
  "tours/beer-mile/": {
