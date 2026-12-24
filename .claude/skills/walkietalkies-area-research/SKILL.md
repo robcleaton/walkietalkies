@@ -47,7 +47,7 @@ The scripts use only the Python standard library, take the area's extent from Op
 | Name | title | Stop name |
 | Category | select | See categories below. Fixed option list. |
 | Area | text | Free text, e.g. "Catford", "Lordship Lane, East Dulwich" |
-| Postcode | select | Fixed option list, which grows over time, so check the current options in Notion before writing. As of 30 Nov 2026, stops use DA5, DA6, SE1–SE27 (including SE2, SE11 and SE25) and one CR0 (Croydon, a boundary case). None use SE28 or any E, N or W postcode. A postcode outside SE/DA is a sign the place may be outside the site's scope (see "Is the area on the site?"). |
+| Postcode | select | Fixed option list, which grows over time, so check the current options in Notion before writing. As of 30 Nov 2026, stops use DA5, DA6, SE1–SE27 (including SE2, SE11 and SE25) and one CR0 (Croydon, a boundary case). East stops use E1, E2, E3, E9, E14, E15, E20, EC1, EC2 and N1. A postcode outside these is a sign the place may be outside the site's scope (see "Is the area on the site?"). |
 | Address | text | Street address; leave blank rather than invent one. Cards show it under the title. |
 | Description | text | The full text — see "Writing" below. Used for search and read in full by the narration audio. |
 | Short description | text | **Up to 40 words**, shown on the stop cards. Fill it for every new page. |
@@ -71,11 +71,12 @@ Twelve categories, with their site keys: Blue plaque (`plaque`), Great building 
 
 ## Is the area on the site?
 
-The site covers South East London, plus a few boundary stops (Bexleyheath and Bexley in DA5/DA6, one in Croydon). Before researching, check that the area has an area page. The list of area pages is the `.area-chip[data-area]` buttons in `index.html`; the `areas/` folder holds the built pages.
+The site covers South East London and, since December 2026, nine East London areas (see "East London coverage checklist"), plus a few boundary stops (Bexleyheath and Bexley in DA5/DA6, one in Croydon). Before researching, check that the area has an area page. The list of area pages is the `.area-chip[data-area]` buttons in `index.html`; the `areas/` folder holds the built pages.
 
 - **An existing area page:** carry on with the workflow below.
 - **A new area inside South East London** (an SE or DA postcode with no area page yet, such as Abbey Wood or Thamesmead): say so, and offer to add the area page as well as the stops. See "Adding an area page".
-- **Somewhere outside South East London** (north of the river, such as Canary Wharf in E14, or outer boroughs): stop and ask the person before doing anything. Going north of the river changes what the site is. It needs new Postcode options and a new area page, and the person may prefer research only, with no writes, or a south-bank area instead. Canary Wharf was handled as research only on 30 Nov 2026.
+- **East London** (Whitechapel, Spitalfields, Shoreditch, Hoxton, Bow, Stratford, Limehouse, Isle of Dogs, Canary Wharf, and the districts filed under them): go ahead, following "East naming and area rules". These areas are in `UNLISTED_AREAS` in `src/app/00-shared.js`, so they have pages but stay off the homepage.
+- **Anywhere else outside South East London** (the rest of north, west or outer London): stop and ask the person before doing anything. Adding a new part of London changes what the site is. It needs new Postcode options and a new area page, and the person may prefer research only, with no writes, or a south-bank area instead.
 
 ### Adding an area page
 
@@ -214,6 +215,43 @@ Match the existing entries — they're read on a walking tour (and aloud by the 
 - House style: plain Unicode in Notion (curly quotes ’ “ ”, en/em dashes) — the export converts them; British spelling; dry, factual, curious, no marketing fluff.
 
 **Short description:** up to 40 words (aim for 20–35), one or two sentences — what it is plus the single most interesting fact, using only facts in the Description. It must stand alone, and shouldn't just repeat the Era, which already leads the card ("Built 1935." then "Built in 1935…"). If the Description is already 40 words or fewer, reuse it.
+
+## East London coverage checklist
+
+When working on or reviewing East London, confirm that each of these has a row, searching by name first to avoid duplicates. The first 25, all buildings and places, were added on 24 December 2026:
+
+- **Poplar:** Balfron Tower (its entry also covers Carradale House and Glenkerry House), Robin Hood Gardens (site), Chrisp Street Market and the Lansbury Estate, Financial Times print works (East India Dock House), Poplar Baths
+- **Bethnal Green:** Keeling House, Sivill House, Sulkin House and Trevelyan House, Cranbrook Estate, Bethnal Green Town Hall, York Hall, E. Pellicci, Stairway to Heaven memorial
+- **Bow and Bow Common:** St Paul's Bow Common, Kingsley Hall, Poplar Town Hall (Bow House)
+- **Isle of Dogs:** Samuda Estate and Kelson House
+- **Shadwell:** Cable Street Mural and St George's Town Hall, Wilton's Music Hall, St George in the East
+- **Whitechapel and Mile End:** Trinity Green Almshouses, People's Palace, Wickhams and the Spiegelhalter shop, Idea Store Whitechapel
+- **Stratford:** Olympic Velodrome (don't put "Lee" in the name: see "East naming and area rules" below)
+
+Still to research: Gwynne House, Whitechapel (1930s flats), left out so far because no good source had been found.
+
+**People, places and events, all 69 added on 24 December 2026:**
+
+- **Blue plaques:** Edith Cavell, Isaac Rosenberg, Sir Jack Cohen, Mary Hughes, Anna Maria Garthwaite, Mark Gertler, Bud Flanagan, Sir Thomas Fowell Buxton, James Parkinson, Dr Thomas Barnardo, Israel Zangwill, Captain James Cook, Kamal Chunchie
+- **Notable residents:** Rudolf Rocker, Jack Sheppard, Samuel Gompers, Charles Bradlaugh, Barbara Windsor, the Kray twins, Daniel Mendoza, Peter Green, Dizzee Rascal with Wiley and Tinchy Stryder, Lionel Bart, Tommy Flowers, Will Crooks, Sir William Henry Perkin, Thomas Rainsborough
+- **History:** the Peasants' Revolt at Mile End, Ben Jonson's duel, the Gunpowder Plot letter, Execution Dock, the coal-heavers' hangings, the weavers' hangings, the Ratcliff Highway murders, London's first cholera case, the Whitechapel murders, the Siege of Sidney Street, Upper North Street School bombing, the Poplar Rates Rebellion, the first V-1, the Battle of Wapping, how the Isle of Dogs got its name
+- **Buildings:** St Dunstan's Stepney, Tobacco Dock, St Matthias Old Church, St John on Bethnal Green, Young V&A, St George's German Lutheran Church, St Paul's Shadwell, Bromley Hall, Raine's House, Spratt's Complex, Royal Foundation of St Katharine
+- **Pubs and breweries:** Prospect of Whitby, Town of Ramsgate, the Palm Tree, the Widow's Son, Crate Brewery, Howling Hops
+- **Other:** Tower Hamlets Cemetery Park, King Edward Memorial Park, Shadwell Basin, Stratford Langthorne Abbey, Samuel Gurney obelisk, the Rex, Thames Ironworks, House by Rachel Whiteread, Columbia Road Flower Market, Thames River Police Museum
+
+**Already covered by a South East stop, so don't add an East one:** Mary Wollstonecraft, Marie Lloyd, William Booth, the Thames Tunnel, the Greenwich Foot Tunnel.
+
+**Not yet added:** Nicholas Culpeper (birthplace needs a better source), St Peter's London Docks, Wapping Hydraulic Power Station, St Matthew's Bethnal Green, Blackwall Basin, 56 Artillery Lane, the Burdett-Coutts fountain in Victoria Park, Trinity Buoy Wharf. Canary Wharf and the Isle of Dogs are thin on people and events.
+
+Every East district has now had a full category sweep. When one is named again, look for what these lists miss.
+
+### East naming and area rules
+
+- The site has East pages only for Whitechapel, Spitalfields, Shoreditch, Hoxton, Bow, Stratford, Limehouse, Isle of Dogs and Canary Wharf. End every East stop's Area with one of these, as "Street, District, Nearest page": "Wapping Lane, Wapping, Whitechapel" or "Abbott Road, Poplar, Canary Wharf". Otherwise the stop shows up on the South East homepage.
+- The site matches area names as whole words in the stop's Name as well as its Area. A name containing Lee, Bow, Borough or another area name files the stop there too, so reword it.
+- There is no E1W option (use E1 for Wapping) and no E8.
+- Breweries go under **Food & drink**. There is no Brewery option in the database.
+- If a person has a plaque, use Blue plaque, not Notable residents.
 
 ## Scaling to further areas
 
