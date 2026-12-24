@@ -47,7 +47,7 @@ The scripts use only the Python standard library, take the area's extent from Op
 | Name | title | Stop name |
 | Category | select | See categories below. Fixed option list. |
 | Area | text | Free text, e.g. "Catford", "Lordship Lane, East Dulwich" |
-| Postcode | select | Fixed option list, which grows over time, so check the current options in Notion before writing. As of 30 Nov 2026, stops use DA5, DA6, SE1–SE27 (including SE2, SE11 and SE25) and one CR0 (Croydon, a boundary case). East stops use E1, E2, E3, E9, E14, E15, E20, EC1, EC2 and N1. A postcode outside these is a sign the place may be outside the site's scope (see "Is the area on the site?"). |
+| Postcode | select | Fixed option list, which grows over time, so check the current options in Notion before writing. As of 30 Nov 2026, stops use DA5, DA6, SE1–SE27 (including SE2, SE11 and SE25) and one CR0 (Croydon, a boundary case). East stops use E1, E2, E3, E8, E9, E14, E15, E20, EC1, EC2, EC3 and N1 (E8 and EC3 added 24 December 2026). A postcode outside these is a sign the place may be outside the site's scope (see "Is the area on the site?"). |
 | Address | text | Street address; leave blank rather than invent one. Cards show it under the title. |
 | Description | text | The full text — see "Writing" below. Used for search and read in full by the narration audio. |
 | Short description | text | **Up to 40 words**, shown on the stop cards. Fill it for every new page. |
@@ -267,7 +267,9 @@ Still to research: Gwynne House, Whitechapel (1930s flats), left out so far beca
 - **Cemeteries and memorials:** Alderney Road, Velho and Novo cemeteries, Virginia Quay Settlers Monument, North London Railway war memorial
 - **Pubs:** George Tavern, Gun, Commercial Tavern, Royal Oak, Stag's Head, King Edward VII, Black Horse, Brown Bear, Captain Kidd, Duke of Wellington, Knave of Clubs, Queen's Head, Rose and Crown, Joiners Arms
 
-**Left out, with reasons:** All Saints Haggerston (E8), the Tower of London, Royal Mint Court and the Hoop and Grapes (EC3), because those postcodes aren't options in Notion. Sutton House and the French Hospital, because Hackney has no area page. St Columba's Haggerston (Grade I), Phoenix School, 91–101 Worship Street and 16 Charles Square (all Grade II\*), because they have no Wikipedia page. Blackwall Basin (Grade I), because Wikipedia covers it only within West India Docks.
+**Also added on 24 December 2026, once E8 and EC3 became postcode options:** Tower of London, Royal Mint Court, the Hoop and Grapes in Aldgate, All Saints Haggerston.
+
+**Left out, with reasons:** the rest of EC3 and E8 (the City and Hackney), which have had no sweep because neither has an area page. Sutton House and the French Hospital, because Hackney has no area page. St Columba's Haggerston (Grade I), Phoenix School, 91–101 Worship Street and 16 Charles Square (all Grade II\*), because they have no Wikipedia page. Blackwall Basin (Grade I), because Wikipedia covers it only within West India Docks.
 
 **Not yet added:** Nicholas Culpeper (birthplace needs a better source). Canary Wharf and the Isle of Dogs are thin on people and events.
 
@@ -277,7 +279,7 @@ Every East district has now had a full category sweep. When one is named again, 
 
 - The site has East pages only for Whitechapel, Spitalfields, Shoreditch, Hoxton, Bow, Stratford, Limehouse, Isle of Dogs and Canary Wharf. End every East stop's Area with one of these, as "Street, District, Nearest page": "Wapping Lane, Wapping, Whitechapel" or "Abbott Road, Poplar, Canary Wharf". Otherwise the stop shows up on the South East homepage.
 - The site matches area names as whole words in the stop's Name as well as its Area. A name containing Lee, Bow, Borough or another area name files the stop there too, so reword it.
-- There is no E1W option (use E1 for Wapping) and no E8.
+- There is no E1W option, so use E1 for Wapping. E8 and EC3 are for places on the edge of an East area page: file E8 under Hoxton, and Tower Hill and Aldgate under Whitechapel.
 - Breweries go under **Food & drink**. There is no Brewery option in the database.
 - If a person has a plaque, use Blue plaque, not Notable residents.
 

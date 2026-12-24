@@ -156,7 +156,7 @@
   "date": "2026-12-24"
  },
  "areas/whitechapel/": {
-  "hash": "4ab7cba0498e",
+  "hash": "6956d22a0b0e",
   "date": "2026-12-24"
  },
  "areas/spitalfields/": {
@@ -168,7 +168,7 @@
   "date": "2026-12-24"
  },
  "areas/hoxton/": {
-  "hash": "87e8336d423a",
+  "hash": "a33eab748699",
   "date": "2026-12-24"
  },
  "areas/limehouse/": {
@@ -6661,6 +6661,22 @@
  },
  "stops/wool-house/": {
   "hash": "42cb2d152c1f",
+  "date": "2026-12-24"
+ },
+ "stops/all-saints-haggerston/": {
+  "hash": "8cdfd776c787",
+  "date": "2026-12-24"
+ },
+ "stops/royal-mint-court/": {
+  "hash": "ce5f03122938",
+  "date": "2026-12-24"
+ },
+ "stops/the-hoop-and-grapes-aldgate/": {
+  "hash": "8479cebf3759",
+  "date": "2026-12-24"
+ },
+ "stops/tower-of-london/": {
+  "hash": "992e2fdba3cb",
   "date": "2026-12-24"
  },
  "tours/beer-mile/": {
