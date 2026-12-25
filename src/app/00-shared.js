@@ -58,7 +58,9 @@
     'limehouse': 'London’s first Chinatown, a Hawksmoor church and a basin where the canal meets the Thames.',
     'isle of dogs': 'The loop of the Thames around Canary Wharf: docks, ship-building yards and the foot tunnel to Greenwich.',
     'stratford': 'Railway works and industrial marshes, cleared and rebuilt for the 2012 Olympic Games.',
-    'bow': 'The match factory where the matchgirls struck in 1888, by the tide mills on the River Lea.'
+    'bow': 'The match factory where the matchgirls struck in 1888, by the tide mills on the River Lea.',
+    'clerkenwell': 'Priories, wells and radicals on the City’s northern edge, from St John’s Gate to Smithfield’s meat market.',
+    'barbican': 'Concrete towers on a Blitz bomb site, around a medieval church, the Roman wall and Smithfield’s ancient priory.'
   };
   // Areas with a page that's reached only through search: no homepage
   // chip, hero tile or Discover card. Each value is the chip's style, as
@@ -73,7 +75,10 @@
     'limehouse': 'background:#4AA8E0;color:#171717',
     'isle of dogs': 'background:#0B7477;color:#fff',
     'stratford': 'background:var(--bubblegum);color:#fff',
-    'bow': 'background:#A1262E;color:#fff'
+    'bow': 'background:#A1262E;color:#fff',
+    // City fringe: also kept off the homepage.
+    'clerkenwell': 'background:#5C4B8B;color:#fff',
+    'barbican': 'background:#6B6B66;color:#fff'
   };
   function areaListed(area) { return !UNLISTED_AREAS[area]; }
   // A stop on an unlisted area's page. Nothing on the homepage shows these:
