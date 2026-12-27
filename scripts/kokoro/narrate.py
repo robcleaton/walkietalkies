@@ -62,6 +62,14 @@ YEAR_RE = re.compile(r"(?<![\d,.£$])(1\d{3}|20\d{2})(s?)(?![\d,]\d|\d)")
 # Words Kokoro mispronounces, respelled so it says them as locals do.
 # Whole words only; add more as they turn up.
 PRONOUNCE = {
+    "Clottey": "Klottee",  # Serge Attukwei Clottey
+    "Attukwei": "Ah-took-way",
+    "Sofaer": "So-fair",  # Julian Sofaer, architect
+    "Tregothnan": "Treh-goth-nun",  # Cornish name
+    "Segelman": "Seegle-man",  # Frances Segelman
+    "Henriques": "Hen-reeks",  # Julian Henriques
+    "imaone": "Eema-oh-nay",
+    "Woodwarde": "Woodward",
     "Tredegar": "Truh-deeger",  # tre-DEE-gar, not TRED-eh-gar
     "Jamme": "Jahmee",  # JAH-mee (Brick Lane Jamme Masjid)
     "Masjid": "Moss-jid",  # MOSS-jid
