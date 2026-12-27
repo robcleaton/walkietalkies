@@ -160,16 +160,16 @@
   "date": "2026-12-27"
  },
  "areas/spitalfields/": {
-  "hash": "96b8d0798d4f",
-  "date": "2026-12-24"
+  "hash": "0350e24afb9e",
+  "date": "2026-12-27"
  },
  "areas/shoreditch/": {
-  "hash": "c27e777a09fd",
-  "date": "2026-12-24"
+  "hash": "6c821b3ae048",
+  "date": "2026-12-27"
  },
  "areas/hoxton/": {
-  "hash": "a33eab748699",
-  "date": "2026-12-24"
+  "hash": "aca851ce5c42",
+  "date": "2026-12-27"
  },
  "areas/limehouse/": {
   "hash": "25b01cd89df7",
@@ -8377,6 +8377,58 @@
  },
  "stops/ye-olde-cock-tavern/": {
   "hash": "190d760ba735",
+  "date": "2026-12-27"
+ },
+ "stops/alphabet-street-ben-eine/": {
+  "hash": "9624b5f90fe4",
+  "date": "2026-12-27"
+ },
+ "stops/banksy-cargo-rivington-street/": {
+  "hash": "b78d05e1f3a5",
+  "date": "2026-12-27"
+ },
+ "stops/banksy-brick-lane-monkeys/": {
+  "hash": "9d7108bdc017",
+  "date": "2026-12-27"
+ },
+ "stops/banksy-pulp-fiction/": {
+  "hash": "17b381c20f4f",
+  "date": "2026-12-27"
+ },
+ "stops/brick-lane-arch/": {
+  "hash": "100f0a6eecf6",
+  "date": "2026-12-27"
+ },
+ "stops/dont-shoot-bambi/": {
+  "hash": "fe0310ce0337",
+  "date": "2026-12-27"
+ },
+ "stops/freedom-for-humanity/": {
+  "hash": "e7c8164acf48",
+  "date": "2026-12-27"
+ },
+ "stops/stik-holding-hands/": {
+  "hash": "c2ccd6e948f6",
+  "date": "2026-12-27"
+ },
+ "stops/mateer-tan-brick-lane/": {
+  "hash": "aa19d56c9f9a",
+  "date": "2026-12-27"
+ },
+ "stops/roa-crane-hanbury-street/": {
+  "hash": "900a3a355208",
+  "date": "2026-12-27"
+ },
+ "stops/scary-ben-eine/": {
+  "hash": "173105e56ef5",
+  "date": "2026-12-27"
+ },
+ "stops/whitechapel-threads/": {
+  "hash": "c4e1bee83714",
+  "date": "2026-12-27"
+ },
+ "stops/village-underground-wall/": {
+  "hash": "87c6319c0900",
   "date": "2026-12-27"
  },
  "tours/beer-mile/": {

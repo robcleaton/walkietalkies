@@ -12568,5 +12568,83 @@
       lat:51.5138, lon:-0.1106, addr:'22 Fleet Street, EC4Y 1AA',
       text:'Ye Olde Cock Tavern dates from before the 17th century and was a haunt of Samuel Pepys. In the 1880s it moved across the road when a branch of the Bank of England was built on its old site, and parts of its old interior, thought to include carving by Grinling Gibbons, went with it. It is Grade II listed.',
       short:'A tavern Samuel Pepys knew, which moved across Fleet Street in the 1880s, taking its old carvings with it.',
-      refs:['https://en.wikipedia.org/wiki/Ye_Olde_Cock_Tavern', 'https://historicengland.org.uk/listing/the-list/list-entry/1192621'] }
+      refs:['https://en.wikipedia.org/wiki/Ye_Olde_Cock_Tavern', 'https://historicengland.org.uk/listing/the-list/list-entry/1192621'] },
+
+    { id:'alphabet-street-ben-eine', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Middlesex_St_6831.jpg/330px-Middlesex_St_6831.jpg', name:'Alphabet Street, Middlesex Street', area:'Middlesex Street, Spitalfields', pc:'E1', cat:'art', year:2010, era:'Painted 2010',
+      lat:51.5177, lon:-0.078, addr:'Middlesex Street, E1',
+      text:'In May 2010 Ben Eine painted the whole alphabet, one big letter at a time, on the shop shutters of Middlesex Street, home of Petticoat Lane market. Residents took to calling it Alphabet Street. Two months later the Prime Minister, David Cameron, gave President Barack Obama a painting by Eine, Twenty First Century City, as an official gift, and The Times described the street as a living artwork with links to the White House.',
+      short:'Ben Eine painted the whole alphabet on Petticoat Lane&rsquo;s shop shutters in 2010, just before David Cameron gave Obama one of his paintings.',
+      refs:['https://en.wikipedia.org/wiki/Ben_Eine'] },
+
+    { id:'banksy-cargo-rivington-street', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Cargo%2C_Shoreditch%2C_EC2_%282803434045%29.jpg/330px-Cargo%2C_Shoreditch%2C_EC2_%282803434045%29.jpg', name:'Banksy&rsquo;s Guard Dog at Cargo', area:'Rivington Street, Shoreditch', pc:'EC2', cat:'art', year:null, era:'Painted early 2000s',
+      lat:51.5263, lon:-0.0786, addr:'83 Rivington Street, EC2A 3AY',
+      text:'In the courtyard of Cargo, a club in the railway arches on Rivington Street, is one of Banksy&rsquo;s earliest surviving London works. It shows a security guard holding a poodle on a lead, beside the words &ldquo;this is a designated graffiti area&rdquo;, and is now kept behind perspex. Banksy had strong links to this street: in May 2000 he held his first London show in a railway tunnel on Rivington Street. The photograph shows the archway into the courtyard.',
+      short:'One of Banksy&rsquo;s earliest surviving London stencils, a guard with a poodle in Cargo&rsquo;s courtyard, kept behind perspex on the street of his first London show.',
+      refs:['https://en.wikipedia.org/wiki/Banksy', 'https://artofthestate.co.uk/Banksy/Banksy_guard_dog.htm', 'https://londonist.com/2016/10/where-can-you-still-see-banksy-in-london'] },
+
+    { id:'banksy-brick-lane-monkeys', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Bridge_over_Brick_Lane_at_Shoreditch_High_Street_station%2C_2010_-_geograph.org.uk_-_5636193.jpg/330px-Bridge_over_Brick_Lane_at_Shoreditch_High_Street_station%2C_2010_-_geograph.org.uk_-_5636193.jpg', name:'Banksy&rsquo;s monkeys, Brick Lane', area:'Brick Lane, Shoreditch', pc:'E1', cat:'art', year:2024, era:'Painted 2024',
+      lat:51.5231, lon:-0.0715, addr:'Railway bridge over Brick Lane, near Shoreditch High Street station, E1',
+      text:'On 7 August 2024 three monkeys appeared, swinging along the side of the railway bridge over Brick Lane near Shoreditch High Street station. Banksy confirmed them on Instagram as the third of nine animals he painted around London over nine days, a series that ended with a gorilla on the shutters of London Zoo. Some of the other animals were removed within days; whether the monkeys survive has not been confirmed. The photograph shows the bridge in 2010, before they were painted.',
+      short:'Three swinging monkeys painted by Banksy in 2024, the third of his nine London Zoo animals.',
+      refs:['https://www.timeout.com/london/news/another-new-banksy-in-east-london-brick-lane-location-and-potential-meaning-for-monkey-artwork-080824', 'https://www.euronews.com/2024/08/07/banksys-london-zoo-explained-third-consecutive-artwork-from-street-artist-emerges', 'https://en.wikipedia.org/wiki/List_of_public_art_in_the_London_Borough_of_Tower_Hamlets'] },
+
+    { id:'banksy-pulp-fiction', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Old_Street_roundabout_and_station_entrance_-_panoramio.jpg/330px-Old_Street_roundabout_and_station_entrance_-_panoramio.jpg', name:'Banksy&rsquo;s Pulp Fiction, Old Street', area:'Old Street, Shoreditch', pc:'EC1', cat:'art', year:2002, era:'2002&ndash;2007',
+      lat:51.526, lon:-0.0864, addr:'Old Street, near Old Street station',
+      text:'In 2002 Banksy stencilled a scene from Pulp Fiction on a wall near Old Street station, with Samuel L. Jackson and John Travolta pointing bananas instead of guns. In April 2007 Transport for London painted over it, saying its policy was to remove graffiti that created &ldquo;an atmosphere of neglect and social decay&rdquo;, although the work was by then said to be worth hundreds of thousands of pounds. Banksy later painted a new version on the same spot, with the pair holding real guns and dressed as bananas. Nothing of it survives; the photograph shows Old Street station.',
+      short:'Banksy&rsquo;s Travolta and Jackson pointing bananas, painted over by Transport for London in 2007 despite being worth a fortune.',
+      refs:['https://en.wikipedia.org/wiki/Pulp_Fiction_(Banksy)', 'https://londonist.com/2007/04/yes_we_have_no'] },
+
+    { id:'brick-lane-arch', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Arch%2C_Brick_Lane_-_geograph.org.uk_-_7541744.jpg/330px-Arch%2C_Brick_Lane_-_geograph.org.uk_-_7541744.jpg', name:'Brick Lane Arch', area:'Brick Lane, Spitalfields', pc:'E1', cat:'art', year:1997, era:'Put up 1997',
+      lat:51.5177, lon:-0.0709, addr:'Brick Lane, near Osborn Street, E1',
+      text:'The decorative arch over the southern end of Brick Lane, by Mina Thakur, went up in 1997, the year the area was branded Banglatown. It spells out the name in Bengali script, framed by green and red ironwork. It marks the start of the street&rsquo;s curry houses and Bengali shops, with Mohammed Ali&rsquo;s mural Mateer Tan beside it.',
+      short:'The 1997 arch spelling Banglatown in Bengali script over the southern end of Brick Lane.',
+      refs:['https://en.wikipedia.org/wiki/List_of_public_art_in_the_London_Borough_of_Tower_Hamlets', 'https://en.wikipedia.org/wiki/Brick_Lane'] },
+
+    { id:'dont-shoot-bambi', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Street_Art%2C_Rivington_Street.jpg/330px-Street_Art%2C_Rivington_Street.jpg', name:'Don&rsquo;t Shoot by Bambi', area:'Rivington Street, Shoreditch', pc:'EC2', cat:'art', year:2014, era:'Painted 2014',
+      lat:51.5262, lon:-0.0789, addr:'Rivington Street, west of the railway viaduct, EC2A',
+      text:'Don&rsquo;t Shoot is a stencil by the anonymous London street artist Bambi, painted on bare brick on Rivington Street in late 2014. It repeats the same figure five times, each with a hand raised, above the words &ldquo;don&rsquo;t shoot&rdquo;. It was a response to the police shooting of Michael Brown in Ferguson, Missouri, that August, and the protest slogan &ldquo;hands up, don&rsquo;t shoot&rdquo;. The photograph was taken in 2019.',
+      short:'Bambi&rsquo;s 2014 stencil of five figures with hands raised, a response to the police shooting of Michael Brown in Ferguson.',
+      refs:['https://en.wikipedia.org/wiki/Bambi_(artist)', 'https://www.shoreditchstreetarttours.co.uk/bambi-hits-shoreditch-against-ferguson-missouri-cops/', 'https://en.wikipedia.org/wiki/List_of_public_art_in_the_London_Borough_of_Hackney'] },
+
+    { id:'freedom-for-humanity', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/Hanbury_Street%2C_Spitalfields_-_geograph.org.uk_-_4340553.jpg/330px-Hanbury_Street%2C_Spitalfields_-_geograph.org.uk_-_4340553.jpg', name:'Freedom for Humanity mural', area:'Hanbury Street, Spitalfields', pc:'E1', cat:'art', year:2012, era:'Painted 2012; removed 2012',
+      lat:51.5203, lon:-0.0716, addr:'Hanbury Street, E1',
+      text:'Freedom for Humanity was a mural painted on Hanbury Street in September 2012 by the American artist Mear One. It showed men in suits playing a Monopoly-like game on the backs of naked workers, under an Eye of Providence. It was widely condemned for using antisemitic caricatures, and the Mayor of Tower Hamlets, Lutfur Rahman, had it removed. In 2018 it returned to the news when Jeremy Corbyn, then Labour leader, apologised for a 2012 Facebook comment questioning its removal. Nothing remains; the photograph shows Hanbury Street.',
+      short:'A 2012 mural removed for its antisemitic caricatures, which became a national controversy in 2018 over Jeremy Corbyn&rsquo;s comment on it.',
+      refs:['https://en.wikipedia.org/wiki/Freedom_for_Humanity'] },
+
+    { id:'stik-holding-hands', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/Holding_Hands_2020_by_STIK.jpg/330px-Holding_Hands_2020_by_STIK.jpg', name:'Holding Hands by Stik', area:'Hoxton Square, Hoxton', pc:'N1', cat:'art', year:2020, era:'Installed 2020',
+      lat:51.5274, lon:-0.0813, addr:'Hoxton Square, N1',
+      text:'Holding Hands is a sculpture by the London street artist Stik, installed in Hoxton Square in 2020. It shows two of his trademark figures, each drawn with six lines and two dots, standing hand in hand. Stik began by painting these figures on walls around Hoxton and Shoreditch, without formal art training, and now paints murals around the world.',
+      short:'Stik&rsquo;s 2020 sculpture of two of his six-line, two-dot figures, in the square where his street art began.',
+      refs:['https://en.wikipedia.org/wiki/Stik', 'https://en.wikipedia.org/wiki/List_of_public_art_in_the_London_Borough_of_Hackney'] },
+
+    { id:'mateer-tan-brick-lane', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Mural_in_Brick_Lane_-_geograph.org.uk_-_8212679.jpg/330px-Mural_in_Brick_Lane_-_geograph.org.uk_-_8212679.jpg', name:'Mateer Tan (The Land is Calling)', area:'Brick Lane, Spitalfields', pc:'E1', cat:'art', year:2022, era:'Painted 2022',
+      lat:51.5178, lon:-0.0708, addr:'14 Brick Lane, at Hopetown Street, E1',
+      text:'Mateer Tan, Bengali for &ldquo;the land is calling&rdquo;, is a mural by the Birmingham artist Mohammed Ali on the side of 14 Brick Lane, at the corner of Hopetown Street. Tower Hamlets Council commissioned it to mark fifty years of Bangladesh&rsquo;s independence, choosing the design after consulting residents. Framed by Bengali script, it shows a boatman paddling the waterways and a woman working the fields, based on film Ali shot in Sylhet, the home region of many local families.',
+      short:'Mohammed Ali&rsquo;s mural of a Sylheti boatman and farmer, commissioned to mark fifty years of Bangladesh&rsquo;s independence.',
+      refs:['https://towerhamlets.gov.uk/lgnl/leisure_and_culture/Bangladesh-at-50/Brick-Lane-mural.aspx', 'https://jameshodkinson.silvrback.com/the-land-is-calling', 'https://en.wikipedia.org/wiki/List_of_public_art_in_the_London_Borough_of_Tower_Hamlets'] },
+
+    { id:'roa-crane-hanbury-street', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Hanbury_Street%2C_off_Brick_Lane_-_geograph.org.uk_-_1017157.jpg/330px-Hanbury_Street%2C_off_Brick_Lane_-_geograph.org.uk_-_1017157.jpg', name:'ROA&rsquo;s crane, Hanbury Street', area:'Hanbury Street, Spitalfields', pc:'E1', cat:'art', year:2010, era:'Painted 2010',
+      lat:51.5205, lon:-0.0715, addr:'Hanbury Street at Brick Lane, E1',
+      text:'In April 2010 the Belgian artist ROA painted a giant bird on the side of an Indian restaurant at the corner of Hanbury Street and Brick Lane. He meant to paint a heron, but Bengali neighbours asked whether it was a crane, a bird sacred to many in the Sylhet region the local community came from, so he made it one. In 2012 the council hung a &ldquo;Curry Capital&rdquo; banner across it, and was criticised for covering a mural the community had welcomed. No free photograph of the crane is available; the photograph shows Hanbury Street.',
+      short:'ROA&rsquo;s giant 2010 bird, turned from a heron into a crane because the bird is sacred to Brick Lane&rsquo;s Bengali community.',
+      refs:['https://en.wikipedia.org/wiki/ROA_(artist)', 'https://spitalfieldslife.com/2012/05/20/the-sacred-crane-the-flayed-pig-the-mighty-hedgehog/', 'https://londonist.com/2012/05/roa-artwork-covered-up-with-council-advert'] },
+
+    { id:'scary-ben-eine', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/SCARY-By_Eine.jpg/330px-SCARY-By_Eine.jpg', name:'Scary by Ben Eine', area:'Rivington Street, Shoreditch', pc:'EC2', cat:'art', year:2007, era:'Painted 2007',
+      lat:51.5263, lon:-0.0787, addr:'Rivington Street, under the railway bridge, EC2A',
+      text:'Ben Eine painted the word SCARY in huge letters along the wall under the railway bridge on Rivington Street in August 2007. The word is a joke at the expense of people who see graffiti as threatening, and Eine has described it as six metres tall and thirty long. It is one of the longest-lasting pieces of street art in Shoreditch, often called its oldest mural. In November 2019 Eine painted moustaches behind the letters for Movember, before returning it to the original design.',
+      short:'Ben Eine&rsquo;s giant 2007 lettering under the Rivington Street bridge, a joke about graffiti being threatening and one of Shoreditch&rsquo;s longest-lasting murals.',
+      refs:['https://en.wikipedia.org/wiki/Ben_Eine', 'https://www.sothebys.com/en/articles/the-writings-on-the-wall-for-ben-eine', 'https://www.theartnewspaper.com/2019/11/27/ben-eine-gives-his-scary-mural-a-moustache-makeover-for-movember-mental-health-month', 'https://www.shoreditchstreetarttours.co.uk/eine-street-art-scary-monsters/', 'https://en.wikipedia.org/wiki/List_of_public_art_in_the_London_Borough_of_Hackney'] },
+
+    { id:'whitechapel-threads', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Whitechapel_Threads_%28cropped%29.jpg/330px-Whitechapel_Threads_%28cropped%29.jpg', name:'The Whitechapel Threads', area:'Bethnal Green Road, Shoreditch', pc:'E1', cat:'art', year:1996, era:'Made 1996',
+      lat:51.5236, lon:-0.0747, addr:'Bethnal Green Road, between Sclater Street and Braithwaite Street, E1',
+      text:'The Whitechapel Threads is a tall sculpture of a knotted rope standing on Bethnal Green Road, made in 1996 by Tim and Hattie Coppard. The rope stands for threads of cotton, a reminder of the garment and textile industries in this part of London and of the many communities who have worked in them.',
+      short:'A 1996 sculpture of a knotted rope, standing for the threads of the garment trades that employed generations of East Enders.',
+      refs:['https://en.wikipedia.org/wiki/List_of_public_art_in_the_London_Borough_of_Tower_Hamlets'] },
+
+    { id:'village-underground-wall', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Village_Underground_-_geograph.org.uk_-_4092461.jpg/330px-Village_Underground_-_geograph.org.uk_-_4092461.jpg', name:'Village Underground wall', area:'Holywell Lane, Shoreditch', pc:'EC2', cat:'art', year:2012, era:'Murals since 2012',
+      lat:51.5236, lon:-0.0787, addr:'54 Holywell Lane, EC2A',
+      text:'Village Underground is an arts venue on Holywell Lane, easily spotted by the old London Underground carriages on its roof, used as studios. Its big end wall facing Great Eastern Street is repainted every few months by invited street artists. Pablo Delgado painted it in December 2012, Phlegm in January 2013, Stik with Thierry Noir in February 2013 and RUN that June, so what you see today will be different.',
+      short:'An arts venue with Tube carriages on its roof, whose end wall is repainted every few months by street artists such as Phlegm, Stik and RUN.',
+      refs:['https://en.wikipedia.org/wiki/Phlegm_(artist)', 'https://en.wikipedia.org/wiki/Pablo_Delgado', 'https://en.wikipedia.org/wiki/Thierry_Noir', 'https://en.wikipedia.org/wiki/Giacomo_Bufarini'] }
   ];
