@@ -116,11 +116,13 @@
 
   // Stops whose name happens to contain an area's name but which are
   // somewhere else: "The Hoxton, Southwark" is on Blackfriars Road,
-  // Limehouse Studios stood at Canary Wharf, St Mary-le-Bow is in the City
+  // Limehouse Studios stood at Canary Wharf, St Mary-le-Bow is in the City,
+  // the Whitechapel Threads sculpture is on Bethnal Green Road in Shoreditch
   // and the other St Paul's churches and monuments are nowhere near them.
   var NOT_IN_AREA = {
     'hoxton': ['hoxton-southwark'],
     'limehouse': ['limehouse-studios'],
+    'whitechapel': ['whitechapel-threads'],
     'bow': ['st-mary-le-bow'],
     'monument': ['sir-john-call-monument', 'national-windrush-monument', 'virginia-quay-settlers-monument'],
     'st paul’s': ['deptford-war-memorial', 'st-pauls-deptford', 'st-pauls-herne-hill', 'the-space-isle-of-dogs',
