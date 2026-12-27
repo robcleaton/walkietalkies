@@ -446,7 +446,7 @@
       lat:51.5069, lon:-0.0913, addr:'Pickfords Wharf, Clink Street, SE1 9DG',
       text:'A former spice warehouse on Pickfords Wharf, converted into a pub within sight of wharves that have worked this stretch of river since the sixteenth century.\n\nIt stands beside the Clink, the Bishop of Winchester&rsquo;s private prison &mdash; a site that has held a jail, on and off, since the ninth century, and given the language its word for a lock-up.',
       short:'A former spice warehouse turned pub, beside the Clink &mdash; the Bishop of Winchester&rsquo;s private prison, which gave the language its word for a lock-up.',
-      refs:['https://camra.org.uk/pubs/old-thameside-inn-london-158461'] },
+      refs:['https://camra.org.uk/pubs/old-thameside-inn-london-158461', 'https://en.wikipedia.org/wiki/The_Clink'] },
 
     { id:'samuel-smiles', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Samuel_Smiles_by_Sir_George_Reid.jpg/330px-Samuel_Smiles_by_Sir_George_Reid.jpg', name:'Samuel Smiles', area:'Blackheath edge, Lewisham', pc:'SE13', cat:'plaque', year:1859, era:'Blue plaque',
       lat:51.4657, lon:-0.0106, addr:'11 Granville Park, SE13 7DY',
@@ -588,8 +588,9 @@
 
     { id:'chaplin-birthplace', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/East_Street_Market_Entry.jpg/330px-East_Street_Market_Entry.jpg', name:'Charlie Chaplin&rsquo;s birthplace', area:'East Street Market, Walworth', pc:'SE17', cat:'plaque', year:1889, era:'Born 16 April 1889',
       lat:51.4885, lon:-0.0925, addr:'East Street Market, SE17 2DL',
-      text:'A Southwark Council plaque on the market gate marks the street where Charlie Chaplin was born in 1889 and spent his first years, son of music-hall performers Charles Chaplin Sr and Hannah Hill.\n\nNo birth certificate has ever turned up. The plaque marks a long local tradition rather than a verified address &mdash; Southwark backed the tradition anyway.',
-      short:'A plaque on the market gate marks the street where Charlie Chaplin was born in 1889. No birth certificate has ever turned up; Southwark backed the local tradition anyway.' },
+      text:'A Southwark blue plaque at the Walworth Road entrance to East Street Market calls Charlie Chaplin a &ldquo;Walworth-born comic genius&rdquo;. He was born on 16 April 1889, the son of the music-hall performers Charles Chaplin Sr and Hannah Hill, and believed he had been born in East Street.\n\nNo birth certificate has ever been found, so the plaque marks a long local tradition rather than a proven address. Southwark&rsquo;s plaques are chosen by public vote, and local people backed the tradition anyway.',
+      short:'A Southwark blue plaque at the entrance to East Street Market marks where Charlie Chaplin believed he was born in 1889. No birth certificate has ever been found; local people voted for the plaque anyway.',
+      refs:['https://londonremembers.com/memorials/charlie-chaplin-birth', 'https://en.wikipedia.org/wiki/East_Street_Market'] },
 
     { id:'drysdale-plaque', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/Margaret_Sanger_and_Charles_V._Drysdale_cph.3b18067.jpg/330px-Margaret_Sanger_and_Charles_V._Drysdale_cph.3b18067.jpg', name:'Dr Charles Vickery Drysdale', area:'Walworth', pc:'SE17', cat:'plaque', year:1874, era:'Blue plaque',
       lat:51.4895, lon:-0.0879, addr:'153 East Street, SE17 2SD',
@@ -620,7 +621,8 @@
     { id:'bold-tendencies', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Frank%27s_Caf%C3%A9%2C_Peckham_-_geograph.org.uk_-_6238619.jpg/330px-Frank%27s_Caf%C3%A9%2C_Peckham_-_geograph.org.uk_-_6238619.jpg', name:'Bold Tendencies', area:'Rye Lane, Peckham', pc:'SE15', cat:'art', year:2007, era:'Founded 2007',
       lat:51.4706, lon:-0.0693, addr:'Multi-storey car park, 95a Rye Lane, SE15 4ST',
       text:'A twenty-three-year-old art history graduate, Hannah Barry, talked her way onto the roof of a derelict 1982 Sainsbury&rsquo;s car park and started staging sculpture and performance there with no funding and no permission to stay.\n\nA five-thousand-name community petition in 2017 persuaded the council to drop the car park from its redevelopment plans entirely &mdash; the temporary use won outright over demolition.',
-      short:'Hannah Barry, then twenty-three, started staging sculpture on the roof of a derelict Peckham car park in 2007 with no funding. A 2017 petition saved it from redevelopment.' },
+      short:'Hannah Barry, then twenty-three, started staging sculpture on the roof of a derelict Peckham car park in 2007 with no funding. A 2017 petition saved it from redevelopment.',
+      refs:['https://boldtendencies.com/history/'] },
 
     { id:'white-cube-bermondsey', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/White_Cube_Bermondsey_%286969207087%29.jpg/330px-White_Cube_Bermondsey_%286969207087%29.jpg', name:'White Cube Bermondsey', area:'Bermondsey Street', pc:'SE1', cat:'art', year:2011, era:'Opened October 2011',
       lat:51.4985, lon:-0.0805, addr:'144&ndash;152 Bermondsey Street, SE1 3TQ',
@@ -636,19 +638,21 @@
 
     { id:'dilston-grove', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Dilston_Grove_%28former_church%29_-_geograph.org.uk_-_4487372.jpg/330px-Dilston_Grove_%28former_church%29_-_geograph.org.uk_-_4487372.jpg', name:'Dilston Grove', area:'Southwark Park, Rotherhithe', pc:'SE16', cat:'art', year:1911, era:'Rebuilt 1911, gallery since 1999',
       lat:51.4939, lon:-0.0508, addr:'Southwark Park, SE16 2UA',
-      text:'Built for a Cambridge college mission in one of the poorest parishes in London, this is thought to be the first poured-concrete building in England &mdash; called &ldquo;the finest modern church in South London&rdquo; when it opened.\n\nIt stood derelict from the 1950s, used informally as sculpture studios by Royal College of Art students, before being converted into a public gallery in 1999.',
-      short:'Built as a mission church in one of London&rsquo;s poorest parishes, it is thought to be England&rsquo;s first poured-concrete building. Derelict from the 1950s, it became a public gallery in 1999.' },
+      text:'Built in 1911 as the Clare College Mission Church, for a Cambridge college&rsquo;s mission in one of the poorest parishes in London, this is thought to be one of the first poured-concrete buildings in England. It was called &ldquo;the finest modern church in South London&rdquo; when it opened, and is now Grade II listed.\n\nIt later fell out of use as a church. The sculptor Richard Wentworth used it as a studio in the 1970s, but for long stretches it stood derelict, until the arts charity CGP London took it on in 1999. After a renovation costing about &pound;870,000, it reopened in 2010 as a gallery, now part of Southwark Park Galleries.',
+      short:'Built in 1911 as a Cambridge college&rsquo;s mission church, it is thought to be one of England&rsquo;s first poured-concrete buildings. Long derelict, it became a gallery in 1999 and reopened after renovation in 2010.',
+      refs:['https://historicengland.org.uk/listing/the-list/list-entry/1385919', 'https://cgplondon.org/about/about-2', 'https://www.theartsdesk.com/reopening-historic-church-art-space'] },
 
     { id:'apt-gallery', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/Art_in_Perpetuity_Trust1.jpg/330px-Art_in_Perpetuity_Trust1.jpg', name:'APT Gallery', area:'Deptford Creek', pc:'SE8', cat:'art', year:1995, era:'Founded 1995',
       lat:51.474, lon:-0.0208, addr:'6 Creekside, Harold Wharf, SE8 4SA',
       text:'A group of artists converted a Deptford Creek warehouse into forty-two studios and a public gallery, keeping the working sculpture yard and a stretch of the creek&rsquo;s edge as part of the site.\n\nIts open-submission Creekside Open, running since 2005, is one of the most competitive annual shows for London artists &mdash; and the neighbourhood also hosts Deptford X, London&rsquo;s longest-running artist-led festival, founded in 1998.',
       short:'Artists turned a Deptford Creek warehouse into forty-two studios and a public gallery, keeping the sculpture yard and creek edge. Its Creekside Open is one of London&rsquo;s most competitive annual shows.',
-      refs:['https://en.wikipedia.org/wiki/Deptford'] },
+      refs:['https://en.wikipedia.org/wiki/Deptford', 'https://www.aptstudios.org/about', 'https://register-of-charities.charitycommission.gov.uk/en/charity-search/-/charity-details/1045363'] },
 
     { id:'freeze-exhibition', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Surrey_Quays_Road_by_former_dock_offices_-_geograph.org.uk_-_6112428.jpg/330px-Surrey_Quays_Road_by_former_dock_offices_-_geograph.org.uk_-_6112428.jpg', name:'Site of &ldquo;Freeze&rdquo;', area:'Surrey Docks, Rotherhithe', pc:'SE16', cat:'art', year:1988, era:'Held summer 1988',
       lat:51.493, lon:-0.0483, addr:'Surrey Docks Road, SE16 &mdash; the dockside building itself no longer stands',
-      text:'Damien Hirst, then a second-year Goldsmiths student, borrowed an empty Port of London Authority building here for a self-curated show of his own generation: Sarah Lucas, Gary Hume, Michael Landy, Angus Fairhurst and Fiona Rae among them, several taught by Michael Craig-Martin at the college up the road in New Cross.\n\n&ldquo;Freeze&rdquo; is now treated as the founding moment of the Young British Artists. The building is gone, so the story now lives only in the docklands street it once stood on.',
-      short:'In 1988 Damien Hirst, then a Goldsmiths student, borrowed an empty docklands building for a show of his own generation. &ldquo;Freeze&rdquo; is now seen as the founding moment of the Young British Artists.' },
+      text:'In July 1988 Damien Hirst, then a student at Goldsmiths, put on a show of his own generation in an empty Port of London Authority building, the old fire station at Surrey Docks. Luigi Scalera, a young architecture graduate working for the London Docklands Development Corporation, found the building and some money to paint it. The artists included Sarah Lucas, Gary Hume, Michael Landy, Angus Fairhurst and Fiona Rae, several of them taught by Michael Craig-Martin at Goldsmiths up the road in New Cross.\n\nCraig-Martin persuaded Nicholas Serota and Norman Rosenthal to visit. &ldquo;Freeze&rdquo; is now treated as the founding moment of the Young British Artists. The building has gone, so the story lives on only in the docklands streets where it stood.',
+      short:'In 1988 Damien Hirst, then a Goldsmiths student, borrowed an empty docklands building for a show of his own generation. &ldquo;Freeze&rdquo; is now seen as the founding moment of the Young British Artists.',
+      refs:['https://en.wikipedia.org/wiki/Freeze_(exhibition)'] },
 
     { id:'bankside-gallery', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/St_Paul%27s_-_Tate_Modern.JPG/330px-St_Paul%27s_-_Tate_Modern.JPG', name:'Bankside Gallery', area:'Hopton Street', pc:'SE1', cat:'art', year:1980, era:'Opened 1980',
       lat:51.507, lon:-0.1015, addr:'48 Hopton Street, SE1 9JH',
@@ -657,10 +661,11 @@
       refs:['https://en.wikipedia.org/wiki/Bankside_Gallery'],
       web:'https://www.banksidegallery.com/' },
 
-    { id:'peckham-peace-wall', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Peckham_Peace_Wall%2C_London.jpg/330px-Peckham_Peace_Wall%2C_London.jpg', name:'Rye Lane murals', area:'Choumert Grove, Peckham', pc:'SE15', cat:'art', year:2012, era:'Unveiled 2012, extended 2025',
-      lat:51.4715, lon:-0.0693, addr:'Rye Lane / Choumert Grove alley, SE15',
-      text:'After the 2011 riots, Peckham Platform commissioned artists to turn thousands of the community&rsquo;s hand-written post-it notes of hope into a permanent public wall here; a sixty-metre painted &ldquo;promenade&rdquo; of Rye Lane life was added along the same alley soon after.\n\nThree more murals, on food, music and resistance, were added in July 2025, made with more than twenty local community groups.',
-      short:'After the 2011 riots, the community&rsquo;s handwritten post-it notes of hope became a permanent wall here, joined by a sixty-metre mural of Rye Lane life and, in 2025, three more.' },
+    { id:'peckham-peace-wall', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Peckham_Peace_Wall%2C_London.jpg/330px-Peckham_Peace_Wall%2C_London.jpg', name:'Peckham Peace Wall', area:'Peckham Square, Peckham', pc:'SE15', cat:'art', year:2012, era:'Unveiled 8 August 2012',
+      lat:51.474, lon:-0.0695, addr:'Peckham Square, Peckham High Street, SE15',
+      text:'After the riots of August 2011, people covered the boarded-up windows of Poundland on Rye Lane with thousands of post-it notes saying what they loved about Peckham, an idea started by the local theatre group Peckham Shed on 9 August. Peckham Space, now Peckham Platform, commissioned the design studio Garudio Studiage to make the notes permanent.\n\nThe Peckham Peace Wall, about 3 by 9 metres and made from 4,000 of the messages, was unveiled on the western wall of Peckham Square on 8 August 2012, a year after the riots. Blank notes were left in the design so that new messages could be added. In July 2025 three new community murals, on Peckham&rsquo;s diversity, food and music, were unveiled along nearby Rye Lane.',
+      short:'After the 2011 riots, thousands of post-it notes of hope covered Poundland&rsquo;s boarded-up windows on Rye Lane. A year later, 4,000 of them were made permanent as the Peace Wall on Peckham Square.',
+      refs:['https://peckhamplatform.com/all-exhibitions/peckham-peace-wall/', 'https://londonremembers.com/memorials/peckham-peace-wall', 'https://www.southwark.gov.uk/news/2025/three-new-murals-unveiled-celebrating-history-and-culture-peckham'] },
 
     { id:'quantum-cloud', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Antony_Gormley_Quantum_Cloud_2000.jpg/330px-Antony_Gormley_Quantum_Cloud_2000.jpg', name:'Quantum Cloud', area:'North Greenwich Pier', pc:'SE10', cat:'art', year:1999, era:'Installed 1999',
       lat:51.5018, lon:0.0091, addr:'River platform off North Greenwich Pier, SE10',
@@ -688,18 +693,21 @@
 
     { id:'tribe-and-tribulation', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/View_from_a_Gondola_on_the_IFS_Cloud_Cable_Car_%28January_2024%29_44.jpg/330px-View_from_a_Gondola_on_the_IFS_Cloud_Cable_Car_%28January_2024%29_44.jpg', name:'Tribe and Tribulation', area:'Olympian Way, Greenwich Peninsula', pc:'SE10', cat:'art', year:2022, era:'Installed 2022',
       lat:51.5015, lon:0.0025, addr:'Olympian Way, SE10',
-      text:'Serge Attukwei Clottey&rsquo;s five-and-a-half-metre totem is built from cubes of reclaimed timber, including planks from Ghanaian fishing boats &mdash; a material history of trade routes running down the same meridian this trail follows.\n\nClottey is best known for stitching sculptures from cut-up yellow plastic jerry cans; this piece swapped plastic for salvaged wood, the first time he had built at this scale in timber.',
-      short:'Serge Attukwei Clottey&rsquo;s five-and-a-half-metre totem is built from reclaimed timber, including planks from Ghanaian fishing boats &mdash; his first piece at this scale in wood.' },
+      text:'Serge Attukwei Clottey&rsquo;s totem, five and a half metres tall, is built from reclaimed wood, including painted timber from Ghanaian fishing boats. A sound installation inside it plays recordings from former slave forts on the Ghana coast, among them James Fort in Accra.\n\nThe work grew out of Clottey&rsquo;s 2021 residency at Royal Museums Greenwich and was the first commission in The Line&rsquo;s Longitudinal Dialogues series, which links artists along the Greenwich meridian. Around 600 children made masks from plastic waste for the project, in the spirit of Clottey&rsquo;s usual materials: he is best known for sculptures stitched from cut-up yellow plastic jerry cans.',
+      short:'Serge Attukwei Clottey&rsquo;s five-and-a-half-metre totem of reclaimed wood, including timber from Ghanaian fishing boats, holds sound recorded at former slave forts on the Ghana coast.',
+      refs:['https://greenwichpeninsula.co.uk/whats-here/tribe-and-tribulation-by-serge-attukwei-clottey', 'https://the-line.org/artist/serge-attukwei-clottey/', 'https://plinth.uk.com/blogs/magazine/crossroads-serge-attukwei-clottey', 'https://en.wikipedia.org/wiki/The_Line_(art_trail)'] },
 
-    { id:'assembly-woolwich', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/%22Assembly%22%2C_by_Peter_Burke%2C_Woolwich_Arsenal_%28geograph_2293655%29.jpg/330px-%22Assembly%22%2C_by_Peter_Burke%2C_Woolwich_Arsenal_%28geograph_2293655%29.jpg', name:'Assembly', area:'Royal Arsenal Riverside, Woolwich', pc:'SE18', cat:'art', year:2001, era:'Cast 2001, installed 2009',
+    { id:'assembly-woolwich', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/%22Assembly%22%2C_by_Peter_Burke%2C_Woolwich_Arsenal_%28geograph_2293655%29.jpg/330px-%22Assembly%22%2C_by_Peter_Burke%2C_Woolwich_Arsenal_%28geograph_2293655%29.jpg', name:'Assembly', area:'Royal Arsenal Riverside, Woolwich', pc:'SE18', cat:'art', year:null, era:'Early 2000s',
       lat:51.4913, lon:0.0685, addr:'Beside Woolwich Arsenal Pier, SE18 6ND',
-      text:'Peter Burke&rsquo;s sixteen larger-than-life cast-iron figures, deliberately repeated and industrially finished, stand as a tribute to the munitions workers once employed a few yards from here.\n\nThe figures were cast in 2001 but sat in storage for eight years before the council finally erected them on this spot in 2009.',
-      short:'Peter Burke&rsquo;s sixteen larger-than-life cast-iron figures honour the munitions workers once employed a few yards away. Cast in 2001, they sat in storage for eight years first.' },
+      text:'Peter Burke&rsquo;s Assembly is a group of sixteen cast-iron figures, each 1.88 metres tall, standing on the riverside at the Royal Arsenal. The figures are only partly formed, deliberately repeated and finished like industrial products, as a tribute to the thousands of munitions workers once employed a few yards from here.\n\nSources disagree on its date. A list of public art in Greenwich gives 2001, while the arts agency Futurecity, which managed the commission, dates it to 2005.',
+      short:'Peter Burke&rsquo;s sixteen partly formed cast-iron figures, each 1.88 metres tall, honour the munitions workers once employed a few yards away at the Royal Arsenal.',
+      refs:['https://www.futurecity.co.uk/arts/work/assembly', 'https://en.wikipedia.org/wiki/List_of_public_art_in_the_Royal_Borough_of_Greenwich'] },
 
     { id:'portage-charlton', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/Charlton_House%2C_Peace_Garden%2C_Portage%27_sculpture.jpg/330px-Charlton_House%2C_Peace_Garden%2C_Portage%27_sculpture.jpg', name:'Portage', area:'Charlton House Peace Garden', pc:'SE7', cat:'art', year:2006, era:'Unveiled 2006',
       lat:51.4818, lon:0.0338, addr:'Peace Garden, Charlton House grounds, SE7 8RE',
       text:'Margaret Higginson&rsquo;s bronze, inspired by Amnesty International&rsquo;s campaign against violence towards women, stands in the walled garden of the Jacobean house next door.\n\nIt shares grounds with a mulberry tree planted around 1608 for James I&rsquo;s failed silk-industry scheme &mdash; the newest and oldest things on the site are metres apart.',
-      short:'Margaret Higginson&rsquo;s bronze, inspired by Amnesty&rsquo;s campaign against violence towards women, stands in Charlton House&rsquo;s walled garden &mdash; metres from a mulberry planted around 1608.' },
+      short:'Margaret Higginson&rsquo;s bronze, inspired by Amnesty&rsquo;s campaign against violence towards women, stands in Charlton House&rsquo;s walled garden &mdash; metres from a mulberry planted around 1608.',
+      refs:['https://www.amnesty.org.uk/knowledge-hub/all-resources/uk-comedian-jo-brand-inaugurates-amnesty-peace-garden-and-commends-grassrootsa'] },
 
     { id:'the-picnic-lewisham', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Gerda_Rubinstein_1993.jpg/330px-Gerda_Rubinstein_1993.jpg', name:'The Picnic', area:'Conington Road, Lewisham', pc:'SE13', cat:'art', year:1988, era:'Made 1988',
       lat:51.464, lon:-0.014, addr:'Conington Road, SE13 7LG',
@@ -733,8 +741,9 @@
 
     { id:'southwark-gateway-needle', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/John_Keats_at_Guy%27s_Hospital%2C_London_%2812375849294%29.jpg/330px-John_Keats_at_Guy%27s_Hospital%2C_London_%2812375849294%29.jpg', name:'Southwark Gateway Needle', area:'Duke Street Hill, London Bridge, Bankside', pc:'SE1', cat:'art', year:1999, era:'Installed 1999',
       lat:51.5065, lon:-0.088, addr:'Duke Street Hill, SE1 9SA',
-      text:'A tapering stainless-steel spike by Eric Parry Architects marks the south end of London Bridge &mdash; a deliberate, uneasy echo of the iron spikes that once held the severed heads of traitors executed at the Tower and displayed on the old bridge for centuries.\n\nIt was commissioned as part of a Millennium-era gateway project meant to announce Southwark&rsquo;s side of the river without pretending its history was gentler than it was.',
-      short:'A tapering steel spike marking the south end of London Bridge &mdash; a deliberate echo of the spikes that once displayed traitors&rsquo; heads on the old bridge.' },
+      text:'The Southwark Needle is a 16-metre splinter of Portland stone, set at a slant of 19.5 degrees at the southern end of London Bridge. Eric Parry Architects designed it in 1999 for the Southwark Gateway project, which also built a tourist information centre nearby.\n\nIt is often said to recall the spikes on the old bridge&rsquo;s southern gatehouse, where the heads of executed traitors were displayed from about 1300 to 1660; in 1598 a German visitor counted more than thirty. The architects have rejected that reading. The needle&rsquo;s tilt points across the river towards St Magnus the Martyr, where the medieval bridge reached the City, so it may simply mark the old crossing.',
+      short:'A slanting 16-metre splinter of Portland stone at the south end of London Bridge. It is often said to recall the traitors&rsquo; heads once spiked on the old bridge, though its architects say otherwise.',
+      refs:['https://londonremembers.com/memorials/southwark-gateway-needle', 'https://londonist.com/2016/05/what-s-the-spike-on-london-bridge-for', 'https://www.teamlondonbridge.co.uk/directory/southwark-gateway-needle'] },
 
     { id:'mandela-way-tank', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Stompie_Nov_2020_%281%29.jpg/330px-Stompie_Nov_2020_%281%29.jpg', name:'The Mandela Way tank', area:'Bermondsey', pc:'SE1', cat:'memory', year:1995, era:'Parked since 1995',
       lat:51.4928, lon:-0.0748, addr:'Corner of Mandela Way and Page&rsquo;s Walk, SE1 4HP',
@@ -757,9 +766,9 @@
 
     { id:'deal-porters', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Deal_Porters_by_Philip_Bews.jpg/330px-Deal_Porters_by_Philip_Bews.jpg', name:'The Deal Porters', area:'Canada Water, Rotherhithe', pc:'SE16', cat:'art', year:1990, era:'Installed 1990',
       lat:51.4977, lon:-0.0489, addr:'Surrey Quays Road, SE16',
-      text:'A sculptural group recalls the deal porters &mdash; dockers who once carried sawn Baltic softwood (&ldquo;deal&rdquo;) across these docks strapped to leather-padded shoulder hooks, a trade that gave Rotherhithe&rsquo;s timber wharves their name and vanished when the docks closed in the 1970s.\n\nThe sculpture stands within sight of the water it replaced: Canada Water itself is one of the old Surrey Commercial Docks basins, kept as a lake once the trade that dug it disappeared.',
-      short:'A sculpture of the deal porters, dockers who carried Baltic softwood across these docks on their shoulders &mdash; a trade that vanished when the Surrey Docks closed in the 1970s.',
-      refs:['https://en.wikipedia.org/wiki/Port_of_London_Deal_Porters%27_Union'] },
+      text:'Philip Bews&rsquo;s sculpture at Canada Water honours the deal porters, the specialist dockers who handled baulks of softwood, or &ldquo;deal&rdquo;, at the Surrey Commercial Docks, which specialised in timber. They stacked the planks up to 60 feet high in the quayside sheds, crossing narrow, springy plankways with the load on one shoulder and wearing leather &ldquo;backing hats&rdquo; to protect their heads and necks from splinters.\n\nThe work was so precarious that they were nicknamed &ldquo;Blondins&rdquo;, after the tightrope walker Charles Blondin. Machines made them obsolete, and the docks closed in 1970, but the trade lives on in the street names around the lake: Deal Porters Way, Blondin Way and Deal Porters Square beside Canada Water Library.',
+      short:'A sculpture of the deal porters, dockers who carried timber on their shoulders up 60-foot stacks at the Surrey Docks, so nimbly that they were nicknamed &ldquo;Blondins&rdquo; after the tightrope walker.',
+      refs:['https://en.wikipedia.org/wiki/Port_of_London_Deal_Porters%27_Union', 'https://en.wikipedia.org/wiki/Deal_porter'] },
 
     { id:'norwegian-seamens-memorial', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Norwegian_Church_%28St_Olavs%29_-_Albion_Street%2C_Rotherhithe%2C_SE16_-_geograph.org.uk_-_1482595.jpg/330px-Norwegian_Church_%28St_Olavs%29_-_Albion_Street%2C_Rotherhithe%2C_SE16_-_geograph.org.uk_-_1482595.jpg', name:'Norwegian Seamen&rsquo;s War Memorial', area:'St Olav&rsquo;s Square, Rotherhithe', pc:'SE16', cat:'memory', year:1927, era:'Unveiled 1927',
       lat:51.4986, lon:-0.0526, addr:'St Olav&rsquo;s Church, St Olav&rsquo;s Square, SE16 2XB',
@@ -767,10 +776,11 @@
       short:'St Olav&rsquo;s was the wartime church of King Haakon VII&rsquo;s government-in-exile. Its 1927 memorial honours some 2,100 Norwegian merchant seamen killed in the First World War.',
       refs:['https://historicengland.org.uk/listing/the-list/list-entry/1449959'] },
 
-    { id:'george-webster-fountain', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/College_of_God%E2%80%99s_Gift%2C_Dr_Webster%E2%80%99s_Fountain_and_Old_Grammar_School%2C_Dulwich.jpg/330px-College_of_God%E2%80%99s_Gift%2C_Dr_Webster%E2%80%99s_Fountain_and_Old_Grammar_School%2C_Dulwich.jpg', name:'George Webster Fountain', area:'Dulwich Village', pc:'SE21', cat:'memory', year:1876, era:'Erected 1876',
+    { id:'george-webster-fountain', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/College_of_God%E2%80%99s_Gift%2C_Dr_Webster%E2%80%99s_Fountain_and_Old_Grammar_School%2C_Dulwich.jpg/330px-College_of_God%E2%80%99s_Gift%2C_Dr_Webster%E2%80%99s_Fountain_and_Old_Grammar_School%2C_Dulwich.jpg', name:'George Webster Fountain', area:'Dulwich Village', pc:'SE21', cat:'memory', year:1877, era:'Erected 1877',
       lat:51.4468, lon:-0.0868, addr:'Dulwich Village, SE21',
-      text:'A drinking fountain paid for by public subscription honours Dr George Webster, the village GP for thirty years until his death in 1876 &mdash; a small, unshowy memorial from neighbours rather than any institution.\n\nIt was restored in 1977 for the Queen&rsquo;s Silver Jubilee, a century after it first went up, by the same kind of local, voluntary effort that built it.',
-      short:'A drinking fountain paid for by neighbours to honour Dr George Webster, the village GP for thirty years until his death in 1876.' },
+      text:'This drinking fountain in the middle of Dulwich Village was paid for by public subscription in memory of Dr George Webster, who practised as the village doctor from 1815 until his death on 19 November 1876. Webster was also a magistrate, and in 1836 he founded the first British Medical Association, a short-lived body that predates today&rsquo;s BMA.\n\nThe inscription reads &ldquo;To George Webster, MD, JP, 1877&rdquo;, so the fountain probably went up the year after his death, though some sources give 1876. It was restored in 1977 for the Queen&rsquo;s Silver Jubilee by Southwark Council, the Dulwich Society and the Civic Trust, and is Grade II listed.',
+      short:'A drinking fountain paid for by neighbours in memory of Dr George Webster, Dulwich&rsquo;s village doctor for sixty years and founder of the first British Medical Association.',
+      refs:['https://en.wikipedia.org/wiki/George_Webster_(medical_practitioner)', 'https://londonremembers.com/memorials/george-webster-fountain', 'https://historicengland.org.uk/listing/the-list/list-entry/1385491'] },
 
     { id:'jabez-west-fountain', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Jabez_West_Drinking_Fountain%2C_Southwark_Park_%2801%29.jpg/330px-Jabez_West_Drinking_Fountain%2C_Southwark_Park_%2801%29.jpg', name:'Jabez West Fountain', area:'Southwark Park, Rotherhithe', pc:'SE16', cat:'memory', year:1885, era:'Unveiled 3 April 1885',
       lat:51.4939, lon:-0.0517, addr:'Southwark Park, SE16 2UA',
@@ -786,18 +796,21 @@
 
     { id:'damilola-taylor-memorial', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Damilola_Taylor_memorial.jpg/330px-Damilola_Taylor_memorial.jpg', name:'Damilola Taylor memorial', area:'Oliver Goldsmith School, Peckham', pc:'SE5', cat:'memory', year:2002, era:'Unveiled 2002',
       lat:51.4748, lon:-0.0782, addr:'Oliver Goldsmith Primary School, 83 Peckham Road, SE5 8UH',
-      text:'A small sculpture of a phoenix taking flight was unveiled at his former primary school in memory of Damilola Taylor, a ten-year-old who died in 2000 after being attacked on a stairwell on the nearby North Peckham estate, days after arriving in London from Nigeria.\n\nA second, larger memorial garden is now planned for a rebuilt Peckham Square nearby, expected to open in 2027 &mdash; this quiet school sculpture may end up the earlier of two.',
-      short:'A phoenix sculpture at his former primary school remembers Damilola Taylor, ten, who died in 2000 after an attack on the nearby North Peckham estate, days after arriving from Nigeria.' },
+      text:'A six-foot stainless-steel phoenix stands in the garden of Oliver Goldsmith Primary School in memory of Damilola Taylor, a pupil here, who was killed on 27 November 2000, aged ten, as he walked home from Peckham Library. He had arrived from Lagos with his family only that August.\n\nThe school&rsquo;s governors chose the phoenix as a symbol of hope rising out of tragedy. It was made by Alexandra Brooke, a student at Camberwell College of Arts, and unveiled by the Education Secretary, Estelle Morris, in June 2002. A larger memorial is planned for the rebuilt Peckham Square, a five-minute walk away.',
+      short:'A stainless-steel phoenix at his old primary school remembers Damilola Taylor, ten, killed in 2000 on his way home from Peckham Library, three months after arriving from Nigeria.',
+      refs:['https://en.wikipedia.org/wiki/Murder_of_Damilola_Taylor', 'http://news.bbc.co.uk/2/hi/uk_news/england/2065857.stm', 'https://artuk.org/discover/artworks/memorial-to-damilola-taylor-19892000-311493'] },
 
-    { id:'camberwell-beauty-mural', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/St_Giles_Church_Camberwell_2000.jpg/330px-St_Giles_Church_Camberwell_2000.jpg', name:'Camberwell Beauty mural', area:'Wells Way, Camberwell', pc:'SE5', cat:'art', year:1920, era:'Installed c.1920',
+    { id:'camberwell-beauty-mural', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/St_Giles_Church_Camberwell_2000.jpg/330px-St_Giles_Church_Camberwell_2000.jpg', name:'Camberwell Beauty mural', area:'Wells Way, Camberwell', pc:'SE5', cat:'art', year:1982, era:'Made 1920s, moved here 1982',
       lat:51.4735, lon:-0.087, addr:'Wells Way, SE5',
-      text:'A large Doulton faience tile mural of the Camberwell Beauty &mdash; a butterfly first recorded in Britain in this parish in 1748, and the source of Camberwell&rsquo;s own civic emblem &mdash; decorates a wall on Wells Way.\n\nThe butterfly itself hasn&rsquo;t bred in Britain for decades. It survives here only as decoration, on a building that has outlasted the insect it&rsquo;s named after.',
-      short:'A large Doulton tile mural of the Camberwell Beauty, a butterfly first recorded in Britain in this parish in 1748. The insect no longer breeds here; the mural has outlasted it.' },
+      text:'A Doulton tile mural of a Camberwell Beauty butterfly, about 20 feet by 14 feet, decorates the south gable of the former library on Wells Way, built in 1902 as part of the Passmore Edwards library and baths. The butterfly was the trademark of the stationers Samuel Jones &amp; Co., and the tiles first decorated their 1920s factory on nearby Southampton Way.\n\nWhen the factory was demolished in 1982 the mural was saved and moved here. The butterfly is named after Camberwell because two were first identified in Britain on Coldharbour Lane in 1748. It is a rare visitor that does not breed here, so it survives in Camberwell mostly as decoration.',
+      short:'A Doulton tile mural of the Camberwell Beauty butterfly, rescued from a demolished stationery factory in 1982. The butterfly was first identified in Britain on Coldharbour Lane in 1748.',
+      refs:['https://tilesoc.org.uk/tile-gazetteer/southwark.html', 'https://londonremembers.com/memorials/samuel-jones-and-company', 'https://en.wikipedia.org/wiki/Camberwell'] },
 
     { id:'bluecoat-boy-girl', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/St._Mary_Rotherhithe_%28former%29_charity_school_-_Bluecoat_boy_statue_-_geograph.org.uk_-_2694749.jpg/330px-St._Mary_Rotherhithe_%28former%29_charity_school_-_Bluecoat_boy_statue_-_geograph.org.uk_-_2694749.jpg', name:'The Bluecoat Boy &amp; Girl', area:'St Marychurch Street, Rotherhithe', pc:'SE16', cat:'culture', year:1613, era:'School founded 1613',
       lat:51.5008, lon:-0.0522, addr:'St Marychurch Street, SE16 4JE',
-      text:'Two painted figures of a charity-school boy and girl in blue-coat uniform look down from a wall beside St Mary&rsquo;s Church &mdash; survivors of the free school founded here in 1613 to educate the children of Rotherhithe watermen and sailors.\n\nThey stand almost exactly where the Mayflower left the Thames in 1620, a reminder that this stretch of river was a working parish long before it became a heritage postcard.',
-      short:'Two painted figures in blue-coat uniform survive from the free school founded here in 1613 for the children of Rotherhithe watermen and sailors.' },
+      text:'Two Portland stone figures of a charity-school boy and girl, in the blue coats that gave such schools their nickname, stand on the front of 70 St Marychurch Street. They belonged to the free school founded in 1613 by Peter Hills and Robert Bell to educate the children of Rotherhithe seafarers.\n\nThe school moved into this building in the 1790s and taught local children until 1939. Its name lives on in Peter Hills with St Mary&rsquo;s and St Paul&rsquo;s C of E Primary School nearby. The figures look out a few yards from St Mary&rsquo;s Church, close to where the Mayflower set out in 1620.',
+      short:'Two stone figures in blue-coat uniform survive from the free school founded here in 1613 by Peter Hills and Robert Bell for the children of Rotherhithe seafarers.',
+      refs:['https://londonremembers.com/memorials/st-mary-rotherhithe-free-school', 'https://historicengland.org.uk/listing/the-list/list-entry/1385864', 'https://ideal-homes.gre.ac.uk/southwark/assets/galleries/rotherhithe/peter-hills-school.html'] },
 
     { id:'george-ii-statue', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Statue_of_George_III%2C_Pall_Mall_SW1.jpg/330px-Statue_of_George_III%2C_Pall_Mall_SW1.jpg', name:'George II statue', area:'Old Royal Naval College, Greenwich', pc:'SE10', cat:'memory', year:1735, era:'Carved 1735',
       lat:51.4832, lon:-0.007, addr:'Grand Square, Old Royal Naval College, SE10 9NN',
@@ -835,11 +848,11 @@
       short:'An Edwardian Baroque town hall of 1906, its stained glass telling the history of Woolwich, Plumstead and Eltham.',
       refs:['https://en.wikipedia.org/wiki/Woolwich_Town_Hall', 'https://historicengland.org.uk/listing/the-list/list-entry/1289668'] },
 
-    { id:'lewisham-clock-tower', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Lewisham_Clock_Tower_%28I%29.jpg/330px-Lewisham_Clock_Tower_%28I%29.jpg', name:'Lewisham Clock Tower', area:'Lewisham High Street', pc:'SE13', cat:'grand', year:1900, era:'Completed 1900',
+    { id:'lewisham-clock-tower', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Lewisham_Clock_Tower_%28I%29.jpg/330px-Lewisham_Clock_Tower_%28I%29.jpg', name:'Lewisham Clock Tower', area:'Lewisham High Street', pc:'SE13', cat:'grand', year:1897, era:'Built for the 1897 Jubilee',
       lat:51.4615, lon:-0.0155, addr:'Rennell Street junction, SE13 5JH',
-      text:'Lewisham&rsquo;s clock tower was built to mark Queen Victoria&rsquo;s Diamond Jubilee of 1897, although it was not completed until 1900. It stands at the heart of the town centre, close to the market, and has remained a landmark through the area&rsquo;s many rebuildings.',
-      short:'Built for Queen Victoria&rsquo;s Diamond Jubilee of 1897 and finished in 1900, a landmark in the middle of Lewisham.',
-      refs:['https://en.wikipedia.org/wiki/Lewisham'] },
+      text:'Lewisham&rsquo;s clock tower was put up to mark Queen Victoria&rsquo;s Diamond Jubilee of 1897. Historic England dates it to 1897, though some local accounts say it was not finished until 1900.\n\nIt is built of Portland stone in three stages and topped with a small spire, and is Grade II listed. In 1995, during one of the town centre&rsquo;s many rebuildings, it was moved closer to the market, where it still marks the middle of Lewisham.',
+      short:'A Portland stone clock tower built for Queen Victoria&rsquo;s Diamond Jubilee of 1897, moved closer to the market in 1995.',
+      refs:['https://en.wikipedia.org/wiki/Lewisham', 'https://historicengland.org.uk/listing/the-list/list-entry/1079987'] },
 
     { id:'lewisham-war-memorial', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Lewisham_War_Memorial_-_geograph.org.uk_-_2632594.jpg/330px-Lewisham_War_Memorial_-_geograph.org.uk_-_2632594.jpg', name:'Lewisham War Memorial', area:'Lewisham War Memorial Gardens', pc:'SE13', cat:'memory', year:1921, era:'Unveiled 1921',
       lat:51.461, lon:-0.016, addr:'Rennell Street, SE13 5EZ',
@@ -853,10 +866,11 @@
       short:'A bronze soldier and sailor, heads bowed, flank a stone shaft &mdash; Deptford&rsquo;s dockyard past putting both services on the same plinth.',
       refs:['https://historicengland.org.uk/listing/the-list/list-entry/1449913'] },
 
-    { id:'blackheath-war-memorial', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Blackheath_War_Memorial_-_geograph.org.uk_-_624652.jpg/330px-Blackheath_War_Memorial_-_geograph.org.uk_-_624652.jpg', name:'Blackheath war memorial', area:'Blackheath', pc:'SE3', cat:'memory', year:1921, era:'Unveiled 1921',
+    { id:'blackheath-war-memorial', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Blackheath_War_Memorial_-_geograph.org.uk_-_624652.jpg/330px-Blackheath_War_Memorial_-_geograph.org.uk_-_624652.jpg', name:'Blackheath war memorial', area:'Blackheath', pc:'SE3', cat:'memory', year:1920, era:'Built c.1920',
       lat:51.47, lon:0.002, addr:'Maze Hill / Charlton Way, SE3',
-      text:'Beneath the Borough of Greenwich&rsquo;s coat of arms, it names more than 1,600 men of the borough killed in the Great War, with a later inscription added for the dead of 1939&ndash;45.\n\nIt stands on the same open heath where medieval rebels once mustered to march on London.',
-      short:'It names more than 1,600 men of the Borough of Greenwich killed in the Great War, with a later inscription for the dead of 1939&ndash;45.' },
+      text:'The Borough of Greenwich&rsquo;s war memorial stands where Maze Hill meets Charlton Way, on the edge of the heath. It is a classical Portland stone screen about twelve feet high, with Ionic pilasters and the borough&rsquo;s coat of arms, flanked by curved cast-iron railings.\n\nIts inscription says that the men of the borough killed in the Great War number more than 1,600, and that their names are kept on a roll of honour deposited inside the memorial rather than carved on it. A line added to the plinth remembers residents who died in the Second World War. It is Grade II listed.',
+      short:'The Borough of Greenwich&rsquo;s Portland stone memorial to more than 1,600 local men killed in the Great War. Their names are not carved on it but kept on a roll of honour inside.',
+      refs:['https://historicengland.org.uk/listing/the-list/list-entry/1031859', 'https://londonremembers.com/memorials/blackheath-war-memorial'] },
 
     { id:'charlton-war-memorial', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/Charlton_war_memorial_-_geograph.org.uk_-_971762.jpg/330px-Charlton_war_memorial_-_geograph.org.uk_-_971762.jpg', name:'Charlton war memorial', area:'St Luke&rsquo;s Church, Charlton', pc:'SE7', cat:'memory', year:1920, era:'Unveiled 1920',
       lat:51.4845, lon:0.0365, addr:'Charlton Village, SE7 8QT',
@@ -872,9 +886,9 @@
 
     { id:'bexleyheath-clock-tower', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/The_Clocktower_at_Bexleyheath.jpg/330px-The_Clocktower_at_Bexleyheath.jpg', name:'Bexleyheath Clock Tower', area:'The Broadway, Bexleyheath', pc:'DA6', cat:'grand', year:1912, era:'Opened 17 July 1912',
       lat:51.463, lon:0.15, addr:'The Broadway, DA6 7JJ',
-      text:'Bexleyheath&rsquo;s clock tower was built in 1912 to mark the coronation of George V, at the centre of the Broadway. For the Queen&rsquo;s Diamond Jubilee in 2012 a bust of Elizabeth II was added to it, unveiled the following year.',
-      short:'A clock tower of 1912 for George V&rsquo;s coronation, with a bust of Elizabeth II added for her Diamond Jubilee.',
-      refs:['https://en.wikipedia.org/wiki/Bexleyheath'] },
+      text:'Bexleyheath&rsquo;s clock tower was paid for by public subscription to mark the coronation of George V, and was unveiled in the middle of the Broadway on 17 July 1912. It was designed by Walter Maxted Epps and is Grade II listed.\n\nA plaster bust of the King once filled its niche, but it crumbled and had gone by 1935. The niche stayed empty for decades until a bust of Elizabeth II by the sculptor Frances Segelman was unveiled on 9 June 2013, sixty years after her coronation.',
+      short:'A clock tower of 1912 for George V&rsquo;s coronation. Its plaster bust of the King crumbled; a bust of Elizabeth II filled the empty niche in 2013.',
+      refs:['https://en.wikipedia.org/wiki/Bexleyheath', 'https://historicengland.org.uk/listing/the-list/list-entry/1273420', 'https://www.bexley.gov.uk/sites/default/files/2021-01/Broadway-Bexleyheath-Heritage-Trail.pdf'] },
 
     { id:'brockley-jack', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/The_Brockley_Jack_pub%2C_Crofton_Park.jpg/330px-The_Brockley_Jack_pub%2C_Crofton_Park.jpg', name:'The Brockley Jack', area:'Brockley Road', pc:'SE4', cat:'pub', year:1863, era:'Renamed 1863, rebuilt 1898',
       lat:51.4534, lon:-0.0385, addr:'410 Brockley Road, SE4 2DH',
@@ -884,9 +898,9 @@
 
     { id:'sylvan-post', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Sylvan_Post%2C_Forest_Hill%2C_SE23_%286880191506%29.jpg/330px-Sylvan_Post%2C_Forest_Hill%2C_SE23_%286880191506%29.jpg', name:'The Sylvan Post', area:'Dartmouth Road, Forest Hill', pc:'SE23', cat:'pub', year:1960, era:'A 1960s post office, now a pub',
       lat:51.438, lon:-0.0545, addr:'24&ndash;28 Dartmouth Road, SE23 3XU',
-      text:'A post office of the 1960s on Dartmouth Road, converted into a pub by Antic and taken over by the Portobello brewery in late 2020. The old strong room is now a snug, and post office equipment is still on show in the snugs.',
+      text:'The Sylvan Post is a pub in Forest Hill&rsquo;s former post office, a 1960s building on Dartmouth Road. The post office counter moved into a nearby WH Smith in 2008, and around 2015 the pub group Antic turned the empty building into a pub.\n\nPortobello Brewery took it over in late 2020. The old strong room is now a snug, and post office fittings are still on show around the bar.',
       short:'A 1960s post office turned pub, with the old strong room now a snug.',
-      refs:['https://camra.org.uk/pubs/sylvan-post-forest-hill-158714'],
+      refs:['https://camra.org.uk/pubs/sylvan-post-forest-hill-158714', 'https://londonist.com/pubs/sylvan-post'],
       web:'https://sylvanpost.co.uk/' },
 
     { id:'rivoli-ballroom', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Rivoli_Ballroom%2C_Brockley%2C_SE4.jpg/330px-Rivoli_Ballroom%2C_Brockley%2C_SE4.jpg', name:'Rivoli Ballroom', area:'Crofton Park, Brockley', pc:'SE4', cat:'culture', year:1913, era:'Cinema 1913, ballroom since 1959',
@@ -930,7 +944,8 @@
     { id:'tyrwhitt-villas', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Wickham_Road_%289175973215%29.jpg/330px-Wickham_Road_%289175973215%29.jpg', name:'Tyrwhitt Road villas', area:'Brockley', pc:'SE4', cat:'grand', year:1880, era:'Developed 1870s&ndash;1900',
       lat:51.465, lon:-0.03, addr:'Tyrwhitt Road, SE4 1QE',
       text:'The Tyrwhitt-Drake family developed north Brockley&rsquo;s grand villas, terraces and semi-detached houses through the late nineteenth century &mdash; Tyrwhitt Road and neighbouring Drake Road both carry the family name, with Chalsey Road the last to be finished, in 1900.\n\nIt&rsquo;s now one of inner London&rsquo;s most complete Victorian suburbs, protected since 1974 by both a conservation area designation and the volunteer Brockley Society founded that same year.',
-      short:'The Tyrwhitt-Drake family built north Brockley&rsquo;s grand villas and terraces through the late nineteenth century. It is now one of inner London&rsquo;s most complete Victorian suburbs, protected since 1974.' },
+      short:'The Tyrwhitt-Drake family built north Brockley&rsquo;s grand villas and terraces through the late nineteenth century. It is now one of inner London&rsquo;s most complete Victorian suburbs, protected since 1974.',
+      refs:['https://en.wikipedia.org/wiki/Brockley'] },
 
     { id:'peckham-library', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/DSCN4087.JPG/330px-DSCN4087.JPG', name:'Peckham Library', area:'Peckham Hill Street', pc:'SE15', cat:'grand', year:2000, era:'Won the Stirling Prize, 2000',
       lat:51.4733, lon:-0.0692, addr:'122 Peckham Hill Street, SE15 5JR',
@@ -979,8 +994,9 @@
 
     { id:'st-barnabas-eltham', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/St_Barnabas%2C_Rochester_Way_-_geograph.org.uk_-_2801704.jpg/330px-St_Barnabas%2C_Rochester_Way_-_geograph.org.uk_-_2801704.jpg', name:'St Barnabas Church', area:'Rochester Way, Eltham', pc:'SE9', cat:'grand', year:1859, era:'Built 1859, moved 1933',
       lat:51.4548, lon:0.0505, addr:'Rochester Way, SE9 6DP',
-      text:'Built by George Gilbert Scott as the chapel for Woolwich&rsquo;s Royal Dockyard in 1859; when the dockyard closed and the chapel became redundant, the entire building was dismantled and moved to this Eltham site in 1933.\n\nA building can outlive the industry it was built to serve &mdash; this one simply relocated when its own congregation&rsquo;s jobs disappeared.',
-      short:'Built by George Gilbert Scott in 1859 as the Woolwich Dockyard chapel. When the dockyard closed, the whole church was dismantled and moved here in 1933.' },
+      text:'St Barnabas was built in 1857&ndash;59 as the chapel of the Royal Dockyard at Woolwich, to designs by George Gilbert Scott. The dockyard closed in 1869 and the chapel eventually fell out of use, so in 1932&ndash;33 it was taken down and rebuilt, in modified form, here on Rochester Way, on the edge of the Progress Estate at Well Hall.\n\nIt was badly damaged by bombing in the Second World War, and was restored and remodelled in a neo-Regency style in 1956&ndash;57. It is still a working parish church: a building that outlived the industry it was built to serve by simply moving.',
+      short:'Built by George Gilbert Scott as the chapel of Woolwich Dockyard, it was taken down and rebuilt here in 1932&ndash;33, long after the dockyard closed.',
+      refs:['https://gilbertscott.org/buildings/st-barnabas-rochester-way-woolwich-greenwich', 'https://londonchurchbuildings.com/2019/02/08/st-barnabas-rochester-way-eltham-well-hall/', 'https://achurchnearyou.com/church/635'] },
 
     { id:'parris-cues', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Parris-cue-rosewood.jpg/330px-Parris-cue-rosewood.jpg', name:'Parris Cues', area:'Church Vale, Forest Hill', pc:'SE23', cat:'works', year:1984, era:'Workshop since 1984',
       lat:51.4373, lon:-0.0502, addr:'5 Church Vale, SE23 2UW',
@@ -1056,10 +1072,11 @@
       short:'The home of Peckham&rsquo;s Quakers; the best-known Peckham Quaker was Elizabeth Cadbury, born in Peckham Rye in 1858.',
       refs:['https://en.wikipedia.org/wiki/Elizabeth_Cadbury'] },
 
-    { id:'hanover-chapel-peckham', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/William_Bengo_Collyer.jpg/330px-William_Bengo_Collyer.jpg', name:'Hanover Chapel', area:'Peckham', pc:'SE15', cat:'plaque', year:1657, era:'Founded 1657, demolished early 20th century',
+    { id:'hanover-chapel-peckham', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/William_Bengo_Collyer.jpg/330px-William_Bengo_Collyer.jpg', name:'Hanover Chapel', area:'Peckham', pc:'SE15', cat:'plaque', year:1817, era:'Rebuilt 1817, demolished c.1920',
       lat:51.4732, lon:-0.0699, addr:'1&ndash;2 Central Buildings, Rye Lane, SE15 5DW',
-      text:'A Congregational meeting house has stood on this corner of Rye Lane since 1657; it was rebuilt in 1817 under the popular minister William Bengo Collyer and renamed Hanover Chapel after its royal patrons.\n\nThe building itself was demolished in the early twentieth century to make way for tram tracks &mdash; the plaque here marks a site, not a survivor.',
-      short:'A Congregational meeting house stood on this corner of Rye Lane from 1657. It was demolished in the early twentieth century for tram tracks; the plaque marks the site.' },
+      text:'A plaque at 1&ndash;2 Central Buildings on Rye Lane marks the site of Hanover Chapel, home to one of Peckham&rsquo;s oldest Nonconformist congregations. When William Bengo Collyer came here as a teenage minister around 1800, the congregation was down to about ten people.\n\nHis preaching filled the place, and in 1816&ndash;17 the chapel was rebuilt and named Hanover Chapel, after the royal House of Hanover. The congregation moved out in 1910, and the building was demolished around 1920; a shop and then the Peckham Picture Playhouse took its place. The plaque gives the dates 1717&ndash;1910, so it marks a site and a congregation, not a surviving building.',
+      short:'A plaque on Rye Lane marks the site of Hanover Chapel, rebuilt in 1817 for the hugely popular minister William Bengo Collyer and demolished around 1920.',
+      refs:['https://www.peckhamsociety.org.uk/?p=919', 'https://en.wikipedia.org/wiki/William_Bengo%27_Collyer'] },
 
     { id:'frank-bates-plaque', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/B207_Southern_Syncopated_Orchestra_on_tour.jpg/330px-B207_Southern_Syncopated_Orchestra_on_tour.jpg', name:'Frank Bates', area:'Nunhead', pc:'SE15', cat:'plaque', year:1889, era:'Nubian Jak plaque, unveiled 2013',
       lat:51.4574, lon:-0.051, addr:'19 Hichisson Road, SE15 3AN',
@@ -1079,10 +1096,11 @@
       short:'A memorial tree honours the Guyanese historian Walter Rodney, whose How Europe Underdeveloped Africa became a foundational Pan-Africanist text. He was assassinated in 1980.',
       refs:['https://en.wikipedia.org/wiki/Walter_Rodney'] },
 
-    { id:'bussey-alley-murals', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Bussey_Building%2C_Peckham_-_geograph.org.uk_-_5086244.jpg/330px-Bussey_Building%2C_Peckham_-_geograph.org.uk_-_5086244.jpg', name:'Bussey Alley murals', area:'Copeland Park, Peckham', pc:'SE15', cat:'art', year:2020, era:'Painted and repainted since the 2010s',
+    { id:'bussey-alley-murals', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Bussey_Building%2C_Peckham_-_geograph.org.uk_-_5086244.jpg/330px-Bussey_Building%2C_Peckham_-_geograph.org.uk_-_5086244.jpg', name:'Bussey Alley murals', area:'Copeland Park, Peckham', pc:'SE15', cat:'art', year:2020, era:'Repainted since the 2010s; THA mural 2020',
       lat:51.47, lon:-0.0675, addr:'Copeland Park, off Copeland Road, SE15 4ST',
-      text:'Thierry Noir &mdash; the first artist ever to legally paint the Berlin Wall &mdash; covered this alley in his trademark cartoon heads; INSA wrapped a gym next door in his signature rainbow pattern, and Japanese graffiti collective THA repainted the building&rsquo;s flank during the 2020 London Mural Festival.\n\nThe walls turn over every few years as new artists are invited in &mdash; what you see photographed here today may already be painted over by the time you visit.',
-      short:'Thierry Noir, the first artist to legally paint the Berlin Wall, covered this alley in cartoon heads, with INSA and THA alongside. The walls change every few years.' },
+      text:'The walls around Copeland Park and the Bussey Building, a cluster of former industrial buildings off Rye Lane now full of studios, bars and clubs, are repainted every few years as new artists are invited in. During the first London Mural Festival in 2020, the Japanese graffiti collective THA, the artists SUIKO, imaone and FATE, spent four days covering walls here in a geometric, futuristic design.\n\nThe alley is also said to have carried work by Thierry Noir and INSA, but no record of either here has been found; Noir&rsquo;s documented Peckham mural, from 2015, is on Bellenden Road. Because the walls keep changing, what is photographed here may already have been painted over.',
+      short:'Walls at Copeland Park and the Bussey Building that change every few years; in 2020 the Japanese collective THA painted them for the first London Mural Festival.',
+      refs:['https://londonnewsonline.co.uk/?p=97320', 'https://globalstreetart.com/public-art/pure-art/bussey-building-suiko-imaone-fate', 'https://londonist.com/2015/12/thierry-noir-mural-peckham'] },
 
     { id:'edward-turner-plaque', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Edward_Turner_Blue_Plaque_Unveiling1.jpg/330px-Edward_Turner_Blue_Plaque_Unveiling1.jpg', name:'Edward Turner', area:'Philip Walk, Peckham Rye', pc:'SE15', cat:'plaque', year:1901, era:'Blue plaque',
       lat:51.464, lon:-0.0665, addr:'8 Philip Walk, SE15 3NH',
@@ -1158,8 +1176,9 @@
 
     { id:'avery-hill-winter-garden', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Avery_Hill_Park_hothouse_%2817767255915%29.jpg/330px-Avery_Hill_Park_hothouse_%2817767255915%29.jpg', name:'Avery Hill Winter Garden', area:'Eltham', pc:'SE9', cat:'green', year:1889, era:'Built 1889',
       lat:51.445, lon:0.07, addr:'Bexley Road, SE9 2PQ',
-      text:'Colonel John North, who made his fortune in Chilean nitrates, commissioned this domed iron-and-glass winter garden in 1889 to house palms and exotics from across the empire, part of a mansion complex that cost some &pound;200,000 to build.\n\nIt is the second-largest Victorian glasshouse in Britain after Kew&rsquo;s Temperate House, and still holds one of the country&rsquo;s largest Canary date palms, planted when the glass went up around it.',
-      short:'Built in 1889 for a Chilean nitrate millionaire, it is Britain&rsquo;s second-largest Victorian glasshouse after Kew&rsquo;s, and still holds one of the country&rsquo;s largest Canary date palms.' },
+      text:'Colonel John Thomas North, who made his fortune in the Chilean nitrate trade, built a palatial house at Avery Hill in the late 1880s, with a domed iron-and-glass winter garden for palms and exotic plants. After his death in 1896 the London County Council bought the estate in 1902, opening the grounds as Avery Hill Park and turning the house into a teacher-training college in 1906.\n\nThe winter garden is the second-largest Victorian glasshouse in Britain, after the Temperate House at Kew. It fell into neglect in the early 21st century but has since been restored and reopened to the public.',
+      short:'The domed winter garden of the nitrate millionaire John Thomas North&rsquo;s mansion, the second-largest Victorian glasshouse in Britain after Kew&rsquo;s Temperate House.',
+      refs:['https://en.wikipedia.org/wiki/Avery_Hill'] },
 
     { id:'old-royal-naval-college-domes', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Royal_Naval_College_Greenwich_view_from_the_Thames.jpg/330px-Royal_Naval_College_Greenwich_view_from_the_Thames.jpg', name:'Old Royal Naval College', area:'King William Walk, Greenwich', pc:'SE10', cat:'grand', year:1712, era:'Designed from the 1690s, largely complete by 1712',
       lat:51.4826, lon:-0.0089, addr:'King William Walk, SE10 9NN',
@@ -1268,11 +1287,11 @@
       refs:['https://camra.org.uk/pubs/cutty-sark-greenwich-158507', 'https://historicengland.org.uk/listing/the-list/list-entry/1358923', 'https://en.wikipedia.org/wiki/Cutty_Sark,_Greenwich'],
       web:'https://www.cuttysarkse10.co.uk/' },
 
-    { id:'coach-and-horses-greenwich', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Soho_coach_and_horses_1.jpg/330px-Soho_coach_and_horses_1.jpg', name:'Coach and Horses', area:'Greenwich Market', pc:'SE10', cat:'pub', year:1780, era:'Inside Greenwich Market',
+    { id:'coach-and-horses-greenwich', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Soho_coach_and_horses_1.jpg/330px-Soho_coach_and_horses_1.jpg', name:'Coach and Horses', area:'Greenwich Market', pc:'SE10', cat:'pub', year:1840, era:'Built c.1840',
       lat:51.4816, lon:-0.0097, addr:'Greenwich Market, SE10 9HZ',
-      text:'A Grade II-listed pub inside [[greenwich-market|Greenwich Market]], a few doors from the [[cutty-sark|Cutty Sark]], the Naval College and the park. Young&rsquo;s took it over as operator in January 2019, and it serves real ale from five handpumps.',
-      short:'A listed pub inside Greenwich Market, run by Young&rsquo;s since 2019.',
-      refs:['https://camra.org.uk/pubs/coach-horses-greenwich-158499'],
+      text:'The Coach and Horses stands inside [[greenwich-market|Greenwich Market]], a few doors from the [[cutty-sark|Cutty Sark]], the Naval College and the park. A Coach and Horses is recorded in Greenwich from at least 1805, at addresses given as Turnpin Lane and Market Place, and Historic England dates the present building to around 1840.\n\nIt is part of the market complex that Joseph Kay built in 1829&ndash;36 to raise money for Greenwich Hospital, which still owns the freehold. Young&rsquo;s took the pub over in January 2019. It is Grade II listed.',
+      short:'A Grade II listed pub of around 1840 inside Greenwich Market, which was built to raise money for Greenwich Hospital, still the pub&rsquo;s freeholder.',
+      refs:['https://camra.org.uk/pubs/coach-horses-greenwich-158499', 'https://historicengland.org.uk/listing/the-list/list-entry/1214365', 'https://pubwiki.co.uk/LondonPubs/Greenwich/CoachHorsesMarket.shtml'],
       web:'https://www.the-coach-and-horses.co.uk/' },
 
     { id:'phoenix-camberwell', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Phoenix%2C_Denmark_Hill%2C_SE5_%282429314820%29.jpg/330px-Phoenix%2C_Denmark_Hill%2C_SE5_%282429314820%29.jpg', name:'The Phoenix', area:'Windsor Walk, Camberwell', pc:'SE5', cat:'pub', year:1866, era:'Station 1864&ndash;66; pub from 1984',
@@ -1299,10 +1318,11 @@
       short:'A 1929 cinema that became a bingo hall, then a Wetherspoon pub, and now a children&rsquo;s play centre.',
       refs:['https://camra.org.uk/pubs/capitol-forest-hill-158713'] },
 
-    { id:'job-centre-deptford', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/Deptford%27s_Job_Centre_pub.jpg/330px-Deptford%27s_Job_Centre_pub.jpg', name:'The Job Centre', area:'Deptford High Street', pc:'SE8', cat:'pub', year:2014, era:'Opened 2014 in a real job centre, closed 2026',
+    { id:'job-centre-deptford', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/Deptford%27s_Job_Centre_pub.jpg/330px-Deptford%27s_Job_Centre_pub.jpg', name:'The Job Centre', area:'Deptford High Street', pc:'SE8', cat:'pub', year:2014, era:'Opened 2014 in a former job centre; now closed',
       lat:51.4785, lon:-0.0261, addr:'120&ndash;122 Deptford High Street, SE8 4NP',
-      text:'Opened by the pub group Antic in 2014 inside a genuine former DHSS job centre, keeping the name as a deliberately blunt joke that split Deptford between finding it funny and finding it tone-deaf.\n\nIt was rebranded as Jam Circus in 2023, then closed for good in January 2026 &mdash; a short life for a very short-lived idea of a joke.',
-      short:'A pub opened in 2014 inside a real former job centre, keeping the name as a blunt joke that split Deptford. It closed for good in January 2026.' },
+      text:'The Job Centre was a pub opened by the pub group Antic in June 2014 in Deptford&rsquo;s former Jobcentre Plus on the high street. It kept the old name as a deliberately blunt joke, which some locals found funny and others thought tone-deaf on a street where many people had signed on.\n\nIt was refurbished and renamed Jam Circus in 2023. By 2025 CAMRA listed it as closed long term: a short life for a one-line joke.',
+      short:'A pub opened in 2014 inside Deptford&rsquo;s former job centre, keeping the name as a blunt joke. Renamed Jam Circus in 2023, it has since closed.',
+      refs:['https://camra.org.uk/pubs/jam-circus-deptford-159547', 'https://en.wikipedia.org/wiki/Antic_Collective'] },
 
     { id:'london-and-rye-catford', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/London_and_Rye%2C_Catford%2C_SE6_%282663879410%29.jpg/330px-London_and_Rye%2C_Catford%2C_SE6_%282663879410%29.jpg', name:'London &amp; Rye', area:'Catford town centre', pc:'SE6', cat:'pub', year:1890, era:'Pub since 2000, reopened 2025',
       lat:51.447, lon:-0.0183, addr:'109 Rushey Green, SE6 4AF',
@@ -1343,12 +1363,14 @@
     { id:'havelock-walk', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Havelock_Walk%2C_Forest_Hill.jpg/330px-Havelock_Walk%2C_Forest_Hill.jpg', name:'Havelock Walk', area:'Forest Hill', pc:'SE23', cat:'art', year:1988, era:'Artists\' studios since the late 1980s',
       lat:51.437, lon:-0.0505, addr:'Havelock Walk, SE23',
       text:'A cobbled mews first laid out as a field path in the 1850s, badly bombed in the Second World War, and left mostly as derelict industrial storage until the artist Jeff Lowe started buying up the cheap warehouse space in the late 1980s and converting it into live-work studios.\n\nSixteen working studios now line the mews, among them the illustrator Rob Lowe &mdash; who works under the name Supermundane, all bold colour and repeating pattern &mdash; and [[ian-wright|Ian Wright]], whose scratchy black-and-white portraits ran weekly in the NME and monthly in The Face through the 1980s. The Canvas &amp; Cream gallery anchors the far end, and the whole street throws its doors open for a public Open Studios weekend at least twice a year, spring and winter, with live music, printmaking demonstrations, a small artisan market and a kids&rsquo; craft table set up between the workshops.',
-      short:'A cobbled mews of sixteen working artists&rsquo; studios, converted from derelict warehouses from the late 1980s. It throws its doors open for public Open Studios weekends twice a year.' },
+      short:'A cobbled mews of sixteen working artists&rsquo; studios, converted from derelict warehouses from the late 1980s. It throws its doors open for public Open Studios weekends twice a year.',
+      refs:['https://www.ianvisits.co.uk/articles/londons-alleys-havelock-walk-se23-61500/'] },
 
     { id:'one-tree-hill-gun', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Gun_emplacement_-_One_Tree_Hill_-_geograph.org.uk_-_5995972.jpg/330px-Gun_emplacement_-_One_Tree_Hill_-_geograph.org.uk_-_5995972.jpg', name:'The One Tree Hill gun emplacement', area:'Honor Oak', pc:'SE23', cat:'memory', year:1916, era:'Built 1916',
       lat:51.4482, lon:-0.043, addr:'One Tree Hill, Honor Oak Park, SE23',
       text:'An octagonal concrete platform, built in 1916 to mount a Royal Naval anti-aircraft gun against Zeppelin and Gotha bomber raids, still sits on the hill&rsquo;s summit &mdash; two watches of ten naval ratings were stationed here to crew it.\n\nBy most accounts it never brought down a single German aircraft in the whole war, though it did reportedly manage to damage some tram equipment down in Peckham Rye. The mounting-ring bolts and a groove for the lightning conductor are still visible in the concrete.',
-      short:'A 1916 concrete platform that once mounted a naval anti-aircraft gun against Zeppelin raids. It reportedly never downed a German aircraft, but did damage some Peckham tram equipment.' },
+      short:'A 1916 concrete platform that once mounted a naval anti-aircraft gun against Zeppelin raids. It reportedly never downed a German aircraft, but did damage some Peckham tram equipment.',
+      refs:['https://foresthillsociety.blogspot.com/2016/06/', 'https://gwagbulletins.blogspot.com/2009/05/bulletin-28-may-2009-great-war.html', 'https://en.wikipedia.org/wiki/Honor_Oak'] },
 
     { id:'oxleas-wood', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/Trees_in_Jack_Wood%2C_Shooter%27s_Hill.jpg/330px-Trees_in_Jack_Wood%2C_Shooter%27s_Hill.jpg', name:'Oxleas Wood', area:'Eltham / Shooter\'s Hill', pc:'SE18', cat:'green', year:1993, era:'Ancient woodland, saved from a road scheme in 1993',
       lat:51.467, lon:0.066, addr:'Oxleas Wood, SE18 3JA',
@@ -1368,10 +1390,11 @@
       short:'The final stage of the Green Chain Walk, an 82-kilometre network linking 300 open spaces, runs from Crystal Palace Park to Nunhead Cemetery.',
       refs:['https://en.wikipedia.org/wiki/South_East_London_Green_Chain'] },
 
-    { id:'capital-ring-woolwich', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Capital_Ring_waymarker_post.jpg/330px-Capital_Ring_waymarker_post.jpg', name:'The Capital Ring', area:'Woolwich to Falconwood', pc:'SE18', cat:'green', year:2005, era:'First stage of London\'s orbital walking route',
+    { id:'capital-ring-woolwich', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Capital_Ring_waymarker_post.jpg/330px-Capital_Ring_waymarker_post.jpg', name:'The Capital Ring', area:'Woolwich to Falconwood', pc:'SE18', cat:'green', year:2005, era:'Opened 2005',
       lat:51.4913, lon:0.0688, addr:'Starts at the Woolwich Foot Tunnel, SE18 6DX',
-      text:'The Capital Ring, London&rsquo;s 126-kilometre orbital walking route, officially begins at the Woolwich foot tunnel, and its first stretch to Falconwood runs through Charlton and past Eltham, overlapping with the Green Chain network for its whole South East London run.\n\nIts opening section starts at the same 1902 tunnel entrance dockers once used to get to work &mdash; a Victorian engineering project now doubling as the start line for a twenty-first-century walking route.',
-      short:'London&rsquo;s 126-kilometre orbital walking route begins at the Woolwich foot tunnel, the same 1902 entrance dockers once used to get to work.' },
+      text:'The Capital Ring is a circular walking route around inner London, about 126 kilometres long by Transport for London&rsquo;s count, though other measurements range from 115 to 133 kilometres. It was officially opened in 2005, and its official start is the Woolwich foot tunnel, opened under the Thames in 1912.\n\nThe first section runs from Woolwich through Charlton and past Eltham to Falconwood, sharing much of its way with the Green Chain Walk. Because it is a ring, it can be started anywhere, but the official route ends where it began, back at the tunnel.',
+      short:'London&rsquo;s 126-kilometre circular walking route officially starts at the Woolwich foot tunnel; its first stretch runs through Charlton and past Eltham to Falconwood.',
+      refs:['https://en.wikipedia.org/wiki/Capital_Ring', 'https://en.wikipedia.org/wiki/Woolwich_foot_tunnel'] },
 
     { id:'waterlink-way', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/Footpaths_across_Cator_Park%2C_Beckenham._-_geograph.org.uk_-_59155.jpg/330px-Footpaths_across_Cator_Park%2C_Beckenham._-_geograph.org.uk_-_59155.jpg', name:'The Waterlink Way', area:'Ladywell to Greenwich', pc:'SE13', cat:'green', year:1995, era:'Riverside route, part of the National Cycle Network since the 1990s',
       lat:51.4535, lon:-0.0175, addr:'Ladywell Fields, SE13 7TY',
@@ -1464,9 +1487,10 @@
       refs:['https://camra.org.uk/pubs/mitre-greenwich-158483', 'https://en.wikipedia.org/wiki/The_Mitre,_Greenwich'] },
 
     { id:'dulwich-library-blitz-memorial', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Dulwichlibraryfront.jpg/330px-Dulwichlibraryfront.jpg', name:'1940 Blitz memorial', area:'Dulwich Library', pc:'SE22', cat:'memory', year:1940, era:'24 September 1940, plaque placed 2013',
-      lat:51.452, lon:-0.073, addr:'Dulwich Library, Eynella Road, SE22',
-      text:'A plaque outside [[dulwich-library|Dulwich Library]] names three civilians &mdash; Walter Stacey, Ruth Stacey and Rosie Crawford &mdash; killed nearby in a German air raid on 24 September 1940.\n\nThe Dulwich Society placed it in 2013, seventy-three years after the raid &mdash; three ordinary names kept legible on a library wall that any of the thousands of daily borrowers might otherwise never learn.',
-      short:'A plaque outside Dulwich Library names three civilians &mdash; Walter Stacey, Ruth Stacey and Rosie Crawford &mdash; killed nearby in an air raid on 24 September 1940.' },
+      lat:51.452, lon:-0.073, addr:'Dulwich Library, 368 Lordship Lane, SE22',
+      text:'A plaque on the railings of [[dulwich-library|Dulwich Library]] remembers three neighbours killed in an air raid on 24 September 1940, when a bomb fell on Woodwarde Road, opposite. Walter and Ruth Stacey, a married couple in their late twenties, died at their home there, and so did Rosie Crawford, who lived next door; the bomb also destroyed the local post office.\n\nThe Dulwich Society put up the plaque in 2013, its fiftieth year. Later research suggests two of the ages on it are a year out: Rosie Crawford was 55, not 54, and Ruth Stacey was 29, not 28.',
+      short:'A plaque on the library railings remembers Walter and Ruth Stacey and their neighbour Rosie Crawford, killed when a bomb fell on Woodwarde Road on 24 September 1940.',
+      refs:['https://londonremembers.com/memorials/dulwich-library-air-raid', 'https://www.warmemorialsonline.org.uk/memorial/262401'] },
 
     { id:'herne-tavern', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Herne_Tavern%2C_Honor_Oak%2C_SE22.jpg/330px-Herne_Tavern%2C_Honor_Oak%2C_SE22.jpg', name:'Herne Tavern', area:'East Dulwich', pc:'SE22', cat:'pub', year:1850, era:'Mid-19th century, refitted in the 1930s',
       lat:51.4541, lon:-0.0632, addr:'2 Forest Hill Road, SE22 0RR',
@@ -1541,8 +1565,9 @@
 
     { id:'green-man-blackheath-hill', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/Domreiter%2C_Blattmaske.jpg/330px-Domreiter%2C_Blattmaske.jpg', name:'Site of the Green Man', area:'Blackheath Hill', pc:'SE10', cat:'memory', year:1629, era:'Recorded from 1629, demolished 1970',
       lat:51.4725, lon:-0.0081, addr:'Blackheath Hill, SE10 &mdash; demolished, replaced by flats',
-      text:'A coaching inn with a legend attached &mdash; supposedly named for Herne the Hunter, with tales of worshippers in cellars beneath it &mdash; that hosted the first recorded toast to Nelson&rsquo;s &ldquo;Immortal Memory&rdquo; on Trafalgar Day, 1811.\n\nA 1960s jazz club here, the Jazzhouse, hosted Ronnie Scott, Paul Simon and a teenage David Bowie; the whole building was demolished in 1970. This marks where it stood, not somewhere to visit.',
-      short:'A coaching inn that hosted the first recorded toast to Nelson&rsquo;s &ldquo;Immortal Memory&rdquo; in 1811, and later a jazz club where a teenage David Bowie played. It was demolished in 1970.' },
+      text:'A coaching inn recorded from at least 1629, with a legend attached: it was supposedly named after Herne the Hunter, whose followers were said to meet in a cavern beneath it. It was the headquarters of the Royal Blackheath Golf Club, Madame Tussaud showed her waxworks here several times before settling in London, and it hosted the first recorded toast to Nelson&rsquo;s &ldquo;Immortal Memory&rdquo; on Trafalgar Day, 1811.\n\nIn the early 1960s the Jazzhouse club here hosted Ronnie Scott, Tubby Hayes and Paul Simon, and in 1963 a sixteen-year-old David Bowie, then David Jones, stepped in as lead singer of his band the Konrads. The pub was demolished in 1970 and replaced by flats, so this marks where it stood, not somewhere to visit.',
+      short:'A coaching inn that hosted the first recorded toast to Nelson&rsquo;s &ldquo;Immortal Memory&rdquo; in 1811, and later a jazz club where a teenage David Bowie played. It was demolished in 1970.',
+      refs:['https://en.wikipedia.org/wiki/Green_Man,_Blackheath'] },
 
     { id:'royal-albert-new-cross', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/UEL_Docklands_and_Royal_Albert_Dock.jpg/330px-UEL_Docklands_and_Royal_Albert_Dock.jpg', name:'Royal Albert', area:'New Cross Road', pc:'SE14', cat:'pub', year:1858, era:'Trading by 1858, listed 1973',
       lat:51.4752, lon:-0.0287, addr:'460 New Cross Road, SE14 6TA',
@@ -1559,53 +1584,62 @@
     { id:'stanhope-herne-hill-mural', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Herne_Hill_Station_Main_2012.jpg/330px-Herne_Hill_Station_Main_2012.jpg', name:'Herne Hill railway mural', area:'Railton Road, Herne Hill', pc:'SE24', cat:'art', year:2013, era:'Painted 2013, the first of the series',
       lat:51.453, lon:-0.103, addr:'Railway bridge, Railton Road, near Herne Hill station, SE24',
       text:'After a burst water main flooded the area in 2013, Herne Hill traders crowdfunded a vintage-style painted sign for the dingy railway bridge on Railton Road, commissioning the sign writer and film-set painter Lionel Stanhope to brighten it up.\n\nNetwork Rail liked the results enough to start funding further Stanhope bridges itself &mdash; a single flood-recovery sign that grew into a whole genre of South East London street art, eventually reaching Brockley, Forest Hill, Lee, Catford, Nunhead and beyond. It sits on the Herne Hill/Dulwich border.',
-      short:'After a 2013 flood, Herne Hill traders crowdfunded Lionel Stanhope to paint a vintage-style sign on the railway bridge. Network Rail liked it enough to fund a whole series across South East London.' },
+      short:'After a 2013 flood, Herne Hill traders crowdfunded Lionel Stanhope to paint a vintage-style sign on the railway bridge. Network Rail liked it enough to fund a whole series across South East London.',
+      refs:['https://www.timeout.com/london/news/meet-the-man-behind-south-londons-awesome-bridge-murals-100518', 'https://www.networkrailmediacentre.co.uk/news/meet-the-street-artist-transforming-londons-rail-bridges-into-works-of-art'] },
 
     { id:'stanhope-brockley-mural', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Brockley_railway_station_MMB_03.jpg/330px-Brockley_railway_station_MMB_03.jpg', name:'Brockley Cross mural', area:'Brockley Cross, Brockley', pc:'SE4', cat:'art', year:2016, era:'Painted c.2016, among the first wave of bridges',
       lat:51.469, lon:-0.037, addr:'Railway bridge, Brockley Cross, SE4',
       text:'Lionel Stanhope painted this vintage-lettered &ldquo;Brockley&rdquo; sign onto the railway bridge at Brockley Cross for his own neighbourhood &mdash; he has lived here since long before Network Rail started funding his work nationally.\n\nIt was one of the first seven Stanhope bridge signs, back when local crowdfunding rather than Network Rail money still paid for them.',
       short:'Lionel Stanhope painted this vintage-lettered &ldquo;Brockley&rdquo; sign for his own neighbourhood &mdash; one of his first seven bridge signs, paid for by local crowdfunding.',
-      refs:['https://en.wikipedia.org/wiki/Brockley'] },
+      refs:['https://en.wikipedia.org/wiki/Brockley', 'https://www.networkrailmediacentre.co.uk/news/meet-the-street-artist-transforming-londons-rail-bridges-into-works-of-art', 'https://www.timeout.com/london/news/meet-the-man-behind-south-londons-awesome-bridge-murals-100518'] },
 
     { id:'stanhope-forest-hill-walrus', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Forest_Hill_stn_main_building_June_2010.JPG/330px-Forest_Hill_stn_main_building_June_2010.JPG', name:'Forest Hill walrus mural', area:'Waldram Crescent, Forest Hill', pc:'SE23', cat:'art', year:2018, era:'Painted March 2018',
       lat:51.4408, lon:-0.0546, addr:'Railway bridge, Waldram Crescent, SE23',
       text:'A fifty-foot vintage-lettered sign under the railway bridge on Waldram Crescent works a walrus into its design &mdash; a nod to the stuffed Victorian walrus that has anchored the Horniman Museum&rsquo;s taxidermy collection for over a century.\n\nLocal group SE23.life ran the design and colour choice as an online poll before Lionel Stanhope, assisted by Owain Nicholls, painted it &mdash; part of a run of bridge murals he brought to South East London stop by stop.',
-      short:'A fifty-foot vintage-lettered sign under the railway bridge on Waldram Crescent works in a walrus &mdash; a nod to the Horniman Museum&rsquo;s famous stuffed one. Locals voted on the design.' },
+      short:'A fifty-foot vintage-lettered sign under the railway bridge on Waldram Crescent works in a walrus &mdash; a nod to the Horniman Museum&rsquo;s famous stuffed one. Locals voted on the design.',
+      refs:['https://www.networkrailmediacentre.co.uk/news/meet-the-street-artist-transforming-londons-rail-bridges-into-works-of-art', 'https://www.timeout.com/london/news/meet-the-man-behind-south-londons-awesome-bridge-murals-100518'] },
 
     { id:'stanhope-lee-heron-mural', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Lee_station_building.JPG/330px-Lee_station_building.JPG', name:'Lee railway bridge heron mural', area:'Burnt Ash Hill, Lee', pc:'SE12', cat:'art', year:2018, era:'Painted 2018',
       lat:51.4462, lon:0.0128, addr:'Railway bridge, Burnt Ash Hill, SE12',
-      text:'Lionel Stanhope&rsquo;s vintage-style sign on the brick railway abutment beside Lee station works a heron into its lettering, in honour of the birds that nest along the River Quaggy as it runs through nearby [[manor-house-gardens|Manor House Gardens]].\n\nIt was commissioned by the Hither Green Murals community group, who had already brought Stanhope&rsquo;s bridge signs to their own neighbourhood next door.',
-      short:'Lionel Stanhope&rsquo;s sign beside Lee station works a heron into its lettering, for the birds that nest along the River Quaggy in nearby Manor House Gardens.' },
+      text:'Lionel Stanhope&rsquo;s vintage-style sign on the brick railway abutment beside Lee station works a heron into its lettering. Stanhope added it at local people&rsquo;s suggestion, for the herons along the River Quaggy in nearby [[manor-house-gardens|Manor House Gardens]].\n\nIt came after the first seven of his bridge signs, in Herne Hill, Hither Green, Catford, Brockley and Forest Hill, had been crowdfunded by their neighbourhoods. By the time of Lee and Nunhead, Network Rail was paying for the murals itself.',
+      short:'Lionel Stanhope&rsquo;s sign beside Lee station works a heron into its lettering, for the birds that nest along the River Quaggy in nearby Manor House Gardens.',
+      refs:['https://www.networkrailmediacentre.co.uk/news/meet-the-street-artist-transforming-londons-rail-bridges-into-works-of-art', 'https://www.timeout.com/london/news/meet-the-man-behind-south-londons-awesome-bridge-murals-100518'] },
 
     { id:'stanhope-catford-mural', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/Catford_Bridge_stn_building.JPG/330px-Catford_Bridge_stn_building.JPG', name:'Catford Bridge greyhound mural', area:'Catford Bridge', pc:'SE6', cat:'art', year:2018, era:'Painted 2018',
       lat:51.4436, lon:-0.0207, addr:'Railway bridge opposite Catford Bridge station, SE6',
       text:'One of two Lionel Stanhope signs in Catford, this one under the bridge opposite Catford Bridge station runs a pack of yellow greyhounds through its lettering &mdash; a nod to Catford Stadium, the dog track that ran nearby until its last meeting in November 2003.\n\nPaired with the borough&rsquo;s giant fibreglass cat a short walk away on Winslade Way, it means Catford now has street art referencing both halves of its own name.',
-      short:'Lionel Stanhope&rsquo;s sign opposite Catford Bridge station runs yellow greyhounds through its lettering &mdash; a nod to Catford Stadium, the dog track that closed in 2003.' },
+      short:'Lionel Stanhope&rsquo;s sign opposite Catford Bridge station runs yellow greyhounds through its lettering &mdash; a nod to Catford Stadium, the dog track that closed in 2003.',
+      refs:['https://www.networkrailmediacentre.co.uk/news/meet-the-street-artist-transforming-londons-rail-bridges-into-works-of-art', 'https://en.wikipedia.org/wiki/Catford_Stadium'] },
 
     { id:'stanhope-nunhead-mural', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/Nunhead_station_entrance.JPG/330px-Nunhead_station_entrance.JPG', name:'Nunhead railway bridge mural', area:'Consort Road, Nunhead', pc:'SE15', cat:'art', year:2018, era:'Painted 2018',
       lat:51.465, lon:-0.0554, addr:'Railway bridge near Nunhead station, SE15',
       text:'Lionel Stanhope&rsquo;s bold vintage lettering greets travellers near Nunhead station, its design worked carefully around a lamp post bolted to the bridge rather than simply painted over it.\n\nIt stands a short walk from Consort Road&rsquo;s other mural, Faith47&rsquo;s reworking of Guido Reni&rsquo;s Europa and the Bull &mdash; two very different kinds of borrowed image within a few minutes of each other.',
-      short:'Lionel Stanhope&rsquo;s bold vintage lettering near Nunhead station, its design worked carefully around a lamp post bolted to the bridge.' },
+      short:'Lionel Stanhope&rsquo;s bold vintage lettering near Nunhead station, its design worked carefully around a lamp post bolted to the bridge.',
+      refs:['https://www.networkrailmediacentre.co.uk/news/meet-the-street-artist-transforming-londons-rail-bridges-into-works-of-art'] },
 
-    { id:'stanhope-burbage-road-mural', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Autumn_on_Burbage_Road%2C_Dulwich_-_geograph.org.uk_-_3229401.jpg/330px-Autumn_on_Burbage_Road%2C_Dulwich_-_geograph.org.uk_-_3229401.jpg', name:'Richard Burbage mural', area:'Burbage Road, Dulwich', pc:'SE24', cat:'art', year:2019, era:'Unveiled 13 May 2019',
+    { id:'stanhope-burbage-road-mural', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Autumn_on_Burbage_Road%2C_Dulwich_-_geograph.org.uk_-_3229401.jpg/330px-Autumn_on_Burbage_Road%2C_Dulwich_-_geograph.org.uk_-_3229401.jpg', name:'Richard Burbage mural', area:'Burbage Road, Dulwich', pc:'SE24', cat:'art', year:2019, era:'Unveiled May 2019',
       lat:51.4515, lon:-0.0908, addr:'Railway bridge, Burbage Road, SE24',
       text:'Marking four hundred years since the death of Richard Burbage &mdash; the Shakespearean actor the road is named after &mdash; Lionel Stanhope and Owain Nicholls covered the railway bridge in Shakespeare quotations and a portrait of the man himself, Network Rail&rsquo;s fiftieth bridge mural nationally.\n\nA second Stanhope mural went up on the same bridge in 2020, celebrating the cricket, tennis, hockey, squash and croquet played at Dulwich Sports Club next door, and nodding to [[sam-mussabini|Sam Mussabini]], the Olympic athletics coach who lived on the same road and trained Harold Abrahams of Chariots of Fire.',
-      short:'Shakespeare quotations and a portrait of the actor Richard Burbage cover this bridge, marking four hundred years since his death &mdash; Network Rail&rsquo;s fiftieth bridge mural.' },
+      short:'Shakespeare quotations and a portrait of the actor Richard Burbage cover this bridge, marking four hundred years since his death &mdash; Network Rail&rsquo;s fiftieth bridge mural.',
+      refs:['https://www.networkrailmediacentre.co.uk/news/network-rail-and-celebrated-street-artist-team-up-to-celebrate-400-year-anniversary-of-famed-shakespearian-actor-richard-burbage', 'https://www.networkrailmediacentre.co.uk/news/network-rail-sponsors-mural-by-celebrated-street-artist-lionel-stanhope-highlighting-the-rich-sporting-history-of-dulwich', 'https://dulwichonview.org.uk/2021/05/03/burbage-road-mural'] },
 
     { id:'stanhope-millwall-mural', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/South_bermondsey_station.JPG/330px-South_bermondsey_station.JPG', name:'Millwall FC mural', area:'Zampa Road, South Bermondsey', pc:'SE16', cat:'art', year:2020, era:'Painted 2020',
       lat:51.4859, lon:-0.0478, addr:'Railway bridge, Zampa Road, SE16',
-      text:'Near the approach to The Den, Lionel Stanhope painted Millwall Football Club&rsquo;s leaping-lion crest onto a railway bridge on Zampa Road &mdash; the current badge, reintroduced in 2007 after a spell out of use from 1999.\n\nBy the time he painted it, Stanhope&rsquo;s day job had already taken him from South London brickwork to film and TV sets, including Black Mirror, Humans, The Good Liar and The Courier.',
-      short:'Near The Den, Lionel Stanhope painted Millwall&rsquo;s leaping-lion crest onto a railway bridge on Zampa Road.' },
+      text:'Near the approach to The Den, Lionel Stanhope painted Millwall Football Club&rsquo;s leaping-lion crest onto a railway bridge on Zampa Road, in a project organised by the Millwall Supporters&rsquo; Club with Network Rail. The crest first appeared on a Millwall kit in 1979, was dropped in 1999 and came back in 2007.\n\nBy the time he painted it, Stanhope&rsquo;s day job had already taken him from South London brickwork to film and TV sets, including Black Mirror, Humans, The Good Liar and The Courier.',
+      short:'Near The Den, Lionel Stanhope painted Millwall&rsquo;s leaping-lion crest onto a railway bridge on Zampa Road.',
+      refs:['https://www.networkrailmediacentre.co.uk/news/hollywood-artist-lionel-stanhope-designs-mural-for-millwall-football-club-with-backing-from-network-rail'] },
 
     { id:'stanhope-charlton-valley-mural', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Charlton_Station_-_geograph.org.uk_-_234017.jpg/330px-Charlton_Station_-_geograph.org.uk_-_234017.jpg', name:'Charlton Athletic centenary mural', area:'Charlton Church Lane, Charlton', pc:'SE7', cat:'art', year:2020, era:'Painted March 2020',
       lat:51.487, lon:0.0335, addr:'Railway bridge, Charlton Church Lane, SE7',
-      text:'Lionel Stanhope and sculptor Zara Gaze marked one hundred years of Charlton Athletic at The Valley with a mural on the bridge outside Charlton station, funded by the Charlton Athletic Museum and painted in graffiti-resistant materials over two days.\n\nIt includes a small tribute reading &ldquo;Seb 1076&rdquo;, for supporter Seb Lewis and the 1,076 consecutive matches he attended before his death.',
-      short:'A mural outside Charlton station marks a hundred years of Charlton Athletic at The Valley &mdash; including a tribute to a supporter who attended 1,076 consecutive matches.' },
+      text:'Lionel Stanhope and the sculptor Zara Gaze marked one hundred years of Charlton Athletic at The Valley with a mural on the bridge outside Charlton station, paid for by the Charlton Athletic Museum and painted in graffiti-resistant materials over two days.\n\nIn one corner Gaze added a small tribute, &ldquo;Seb 1076&rdquo;, for the supporter Seb Lewis, who had died of Covid-19 that week after attending 1,076 consecutive Charlton matches, home and away.',
+      short:'A mural outside Charlton station marks a hundred years of Charlton Athletic at The Valley &mdash; including a tribute to a supporter who attended 1,076 consecutive matches.',
+      refs:['https://www.cafc.co.uk/news/view/5e7dc8f5625ef/charlton-station-mural-marks-valley-centenary'] },
 
     { id:'affinity-brewing-bermondsey', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Affinity_Brew_Co._Tasting_Room%2C_Bermondsey%2C_SE16.jpg/330px-Affinity_Brew_Co._Tasting_Room%2C_Bermondsey%2C_SE16.jpg', name:'Affinity Brewing Co.', area:'Brixton (formerly Bermondsey)', pc:'SE16', cat:'food', year:2017, era:'On the Beer Mile 2017&ndash;2020',
       lat:51.4918, lon:-0.0596, addr:'7 Almond Road, South Bermondsey, SE16 3LR',
-      text:'A small-batch brewer &mdash; Social Seduction IPA its standout &mdash; that started in a shipping container in Tottenham Hale in 2016 before taking this Almond Road arch at the quiet, southern end of the Beer Mile in 2017. It moved out to a Brixton brewpub in 2020.',
-      short:'A small-batch brewer, best known for Social Seduction IPA, that brewed in this arch at the quiet end of the Beer Mile from 2017 until moving to Brixton in 2020.' },
+      text:'Affinity Brew Co. started in a shipping container in Tottenham Hale in 2016 and moved into Railway Arch 7 on Almond Road, at the quiet southern end of the Bermondsey Beer Mile, in 2017. Its small-batch beers, Social Seduction IPA the best known, were sold from a taproom in the arch.\n\nWhen lockdown shut the taproom in 2020, the Grosvenor Arms in Brixton invited the brewery to move in; the brewing kit stayed behind, too tall for its new home. Three Hills Brewing took over the arch in May 2021, and Affinity stopped brewing in March 2024.',
+      short:'A small-batch brewer, best known for Social Seduction IPA, that brewed in this Almond Road arch on the Beer Mile from 2017 until moving to a Brixton pub in 2020. It stopped brewing in 2024.',
+      refs:['https://breweryhistory.com/wiki/index.php/Affinity_Brew_Co_Ltd', 'https://desdemoor.co.uk/?p=7792'] },
 
     { id:'anspach-and-hobday', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Anspach_%26_Hobday%2C_Bermondsey_2026-05-09.jpg/330px-Anspach_%26_Hobday%2C_Bermondsey_2026-05-09.jpg', name:'Anspach &amp; Hobday', area:'Bermondsey', pc:'SE1', cat:'food', year:2014, era:'Beer Mile stalwart since 2014',
       lat:51.4986, lon:-0.0734, addr:'118 Druid Street, SE1 2HH (the Arch House Taproom)',
@@ -1616,8 +1650,9 @@
 
     { id:'bianca-road-brewery', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Bianca_Road_Brew_Co._Taproom%2C_Bermondsey%2C_SE16.jpg/330px-Bianca_Road_Brew_Co._Taproom%2C_Bermondsey%2C_SE16.jpg', name:'Bianca Road Bakery &amp; Brewery', area:'Bermondsey', pc:'SE16', cat:'food', year:2019, era:'On Enid Street since 2019',
       lat:51.4972, lon:-0.0717, addr:'82-84 Enid Street, SE16 3RA',
-      text:'West Coast US-inspired beers, including the TropiCali IPA, from a brewery that started in Peckham in 2016 before settling into this two-arch Enid Street site in 2019.',
-      short:'West Coast US-inspired beers, including the TropiCali IPA, from a brewery that started in Peckham in 2016 before settling into this two-arch Enid Street site in 2019.',
+      text:'Bianca Road Brew Co. was founded by Reece Wood in 2016 in a partly derelict industrial unit off Bianca Road in Peckham, which gave the brewery its name. It brews West Coast US-style beers, including the TropiCali IPA.\n\nIt moved to Pages Walk in Bermondsey, then in 2019 settled into two railway arches on Enid Street on the Beer Mile, with a bakery alongside the taproom. A second taproom, the Enid St Tavern, followed in 2023.',
+      short:'West Coast US-style beers, including TropiCali IPA, from a brewery founded off Bianca Road in Peckham in 2016 that settled into these Enid Street arches in 2019.',
+      refs:['https://londondrinker.camra.org.uk/wordpress/index.php/2026/07/28/five-friends-creating-a-community/', 'https://www.pubology.co.uk/pubs/15637.html', 'https://camra.org.uk/pubs/bianca-road-brewery-taproom-bermondsey-east-159712'],
       web:'https://biancaroad.com/' },
 
     { id:'brew-by-numbers-bermondsey', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Brew_by_Numbers%2C_Bermondsey%2C_SE16.jpg/330px-Brew_by_Numbers%2C_Bermondsey%2C_SE16.jpg', name:'Brew By Numbers (Bermondsey)', area:'Bermondsey', pc:'SE16', cat:'food', year:2012, era:'Founded 2012, taproom closed 2023',
@@ -1669,8 +1704,9 @@
 
     { id:'gosnells-bermondsey', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Gosnells%2C_Bermondsey_2025-08-30.jpg/330px-Gosnells%2C_Bermondsey_2025-08-30.jpg', name:'Gosnells', area:'Bermondsey', pc:'SE16', cat:'food', year:2022, era:'Taproom here 2022&ndash;2026',
       lat:51.4978, lon:-0.0727, addr:'72 Enid Street, SE16 3RD',
-      text:'The UK&rsquo;s only dedicated mead bar and brewery opened this Enid Street taproom in September 2022. It closed its Peckham brewery and moved out of this site around May 2026, when Big Hug Brewing took over the arch.',
-      short:'The UK&rsquo;s only dedicated mead bar and brewery opened this Enid Street taproom in September 2022. It closed its Peckham brewery and moved out of this site around May 2026, when Big Hug Brewing took over the arch.' },
+      text:'Gosnells made mead, the drink brewed from honey, and called itself the UK&rsquo;s only dedicated mead brewery and bar. Having started in Peckham, it opened this taproom in a railway arch on Enid Street, Bermondsey, in September 2022.\n\nIn 2026 it closed its Peckham brewery and left the arch. Big Hug Brewing took the site over as Big Hug Social, the brewery&rsquo;s first permanent home.',
+      short:'The UK&rsquo;s only dedicated mead bar and brewery opened this Enid Street taproom in 2022. It left in 2026, when Big Hug Brewing took over the arch.',
+      refs:['https://camra.org.uk/pubs/gosnells-meadery-taproom-bermondsey-east-159724'] },
 
     { id:'hiver-beers', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/Hiver_Beers_Taproom%2C_Bermondsey%2C_SE16.jpg/330px-Hiver_Beers_Taproom%2C_Bermondsey%2C_SE16.jpg', name:'Hiver Beers', area:'Bermondsey', pc:'SE1', cat:'food', year:2013, era:'Founded 2013',
       lat:51.4988, lon:-0.0747, addr:'Arch 56, Stanworth Street, SE1 3NY',
@@ -1767,10 +1803,11 @@
       short:'A bronze family out for the day, by Bexleyheath sculptor John Ravera, unveiled outside the Broadway Shopping Centre in 1985.',
       refs:['https://en.wikipedia.org/wiki/Bexleyheath', 'https://en.wikipedia.org/wiki/John_Ravera'] },
 
-    { id:'nothing-without-industry-sign', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/16_Brownhill_Road%2C_Catford%2C_LB_Lewisham_1.11.2021.jpg/330px-16_Brownhill_Road%2C_Catford%2C_LB_Lewisham_1.11.2021.jpg', name:'"Nothing Without Industry" sign', area:'Catford', pc:'SE6', cat:'art', year:null, era:'',
+    { id:'nothing-without-industry-sign', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/16_Brownhill_Road%2C_Catford%2C_LB_Lewisham_1.11.2021.jpg/330px-16_Brownhill_Road%2C_Catford%2C_LB_Lewisham_1.11.2021.jpg', name:'&ldquo;Nothing Without Industry&rdquo; inscription', area:'Catford', pc:'SE6', cat:'art', year:1912, era:'Built 1912',
       lat:51.4457, lon:-0.017, addr:'16 Brownhill Road',
-      text:'A painted sign bearing Catford\'s old civic motto, "Nothing Without Industry," displayed at 16 Brownhill Road. It is a small surviving piece of the area\'s civic identity from an era when local mottoes and slogans were a common feature of English town and borough branding, tucked away as an easily missed curiosity for anyone who knows to look for it.',
-      short:'A painted sign carrying Catford&rsquo;s old civic motto, &ldquo;Nothing Without Industry&rdquo; &mdash; an easily missed survival of the area&rsquo;s civic identity.' },
+      text:'The words &ldquo;Nothing without industry&rdquo; are carved above an upper-floor window of 16&ndash;18 Brownhill Road, a turreted corner building of 1912. It was built as a branch of the Bromley and Crays Co-operative Society, on a stretch of road that had only been laid out in the late 1870s and is now part of the South Circular.\n\nThe phrase is sometimes described as Catford&rsquo;s old civic motto, but the only record of it found is as the inscription on this co-operative building. Either way, it is easy to miss unless you know to look up.',
+      short:'&ldquo;Nothing without industry&rdquo; is carved above a window of a turreted corner building of 1912, built as a branch of the Bromley and Crays Co-operative Society.',
+      refs:['https://edithsstreets.blogspot.com/2010/02/thames-tributary-ravensbourne-catford.html'] },
 
     { id:'adam-newton', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Newton%2C_Adam.jpg/330px-Newton%2C_Adam.jpg', name:'Adam Newton', area:'Charlton', pc:'SE7', cat:'resident', year:1607, era:'Built Charlton House 1607&ndash;1612',
       lat:null, lon:null, addr:'',
@@ -1798,9 +1835,9 @@
 
     { id:'andy-mcnab', img:'', name:'Andy McNab', area:'Catford', pc:'SE6', cat:'resident', year:null, era:'',
       lat:null, lon:null, addr:'',
-      text:'Former Special Air Service (SAS) soldier and bestselling author, born in Catford. He became one of Britain\'s most widely read military writers following the publication of Bravo Two Zero, his account of an SAS patrol during the 1991 Gulf War, and has since built a long career writing military thrillers.',
-      short:'The former SAS soldier, born in Catford, became one of Britain&rsquo;s most widely read military writers with Bravo Two Zero, his account of a patrol in the 1991 Gulf War.',
-      refs:['https://en.wikipedia.org/wiki/Andy_McNab'] },
+      text:'Andy McNab is the pen name of Steven Mitchell, born in 1959, who led the SAS patrol Bravo Two Zero behind Iraqi lines during the 1991 Gulf War. His 1993 account of the mission sold more than 1.7 million copies and was filmed by the BBC with Sean Bean, though other SAS veterans later disputed much of it. He has since written a long run of military thrillers.\n\nCatford&rsquo;s Wikipedia page lists him as born in Catford, but his own account says he was abandoned as a baby at Guy&rsquo;s Hospital and grew up in south London, so the Catford link is uncertain.',
+      short:'The former SAS soldier behind Bravo Two Zero, his disputed account of a 1991 Gulf War patrol. He is often said to have been born in Catford, but the link is uncertain.',
+      refs:['https://en.wikipedia.org/wiki/Andy_McNab', 'https://en.wikipedia.org/wiki/Catford'] },
 
     { id:'anthony-jones', img:'', name:'Anthony Jones', area:'Catford', pc:'SE6', cat:'resident', year:null, era:'',
       lat:null, lon:null, addr:'',
@@ -1829,7 +1866,8 @@
     { id:'boudica-s-reputed-last-stand-at-one-tree-hill', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/The_Honor_Oak%2C_One_Tree_Hill.JPG/330px-The_Honor_Oak%2C_One_Tree_Hill.JPG', name:'Boudica\'s reputed last stand at One Tree Hill', area:'Honor Oak', pc:'SE23', cat:'memory', year:null, era:'Legendary connections, unverified',
       lat:51.4515, lon:-0.0513, addr:'One Tree Hill, Honor Oak Park, SE23',
       text:'[[one-tree-hill|One Tree Hill]] is reputed &mdash; though not proven &mdash; to be the site of Queen Boudica\'s final defeat by the Romans in 61 AD, and separately carries a local legend that the highwayman Dick Turpin used its height as a lookout post. Neither claim is firmly documented, but both have become durably attached to the hill\'s identity alongside its more reliably sourced connection to Elizabeth I, who is reputed to have picnicked under the oak tree that gave the area its name.',
-      short:'Legend says Boudica fell to the Romans here in 61 AD and Dick Turpin used the hill as a lookout. Neither is proven; Elizabeth I reputedly picnicked under its oak.' },
+      short:'Legend says Boudica fell to the Romans here in 61 AD and Dick Turpin used the hill as a lookout. Neither is proven; Elizabeth I reputedly picnicked under its oak.',
+      refs:['https://en.wikipedia.org/wiki/Honor_Oak', 'https://en.wikipedia.org/wiki/One_Tree_Hill,_Honor_Oak'] },
 
     { id:'brian-willsher', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/Sculptural_puzzle_by_Brian_Willsher.jpg/330px-Sculptural_puzzle_by_Brian_Willsher.jpg', name:'Brian Willsher', area:'Catford', pc:'SE6', cat:'resident', year:1930, era:'1930&ndash;2010',
       lat:null, lon:null, addr:'',
@@ -1889,7 +1927,7 @@
 
     { id:'christ-church-bexleyheath', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Christ_Church%2C_Bexleyheath_02.jpg/330px-Christ_Church%2C_Bexleyheath_02.jpg', name:'Christ Church, Bexleyheath', area:'Bexleyheath', pc:'DA6', cat:'grand', year:1877, era:'Built 1872&ndash;77',
       lat:51.4574, lon:0.1412, addr:'174a Broadway, Bexleyheath DA6 7EE',
-      text:'Bexleyheath&rsquo;s parish church stands on Broadway. A church was first built here in 1841, and the present building was put up in 1872&ndash;77 to designs by William Knight of Nottingham. It is Grade II listed.',
+      text:'Bexleyheath&rsquo;s parish church stands on the Broadway. A church was first built here in 1841, and the present building went up in 1872&ndash;77 to designs by William Knight of Nottingham.\n\nIt is built of ragstone in the shape of a cross, with an aisled nave, a polygonal apse and a lofty interior under a wooden roof, but the tower over the crossing was never finished. It is Grade II listed.',
       short:'Bexleyheath&rsquo;s parish church, built in 1872&ndash;77 by William Knight of Nottingham.',
       refs:['https://historicengland.org.uk/listing/the-list/list-entry/1359404', 'https://en.wikipedia.org/wiki/Bexleyheath'] },
 
@@ -1899,10 +1937,10 @@
       short:'The playwright of Doctor Faustus was stabbed to death in a Deptford house in 1593, in circumstances still debated, and buried in St Nicholas&rsquo;s churchyard.',
       refs:['https://en.wikipedia.org/wiki/Christopher_Marlowe'] },
 
-    { id:'claude-rains', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Claude_Rains_by_Elmer_Fryer.jpg/330px-Claude_Rains_by_Elmer_Fryer.jpg', name:'Claude Rains', area:'Camberwell', pc:'SE5', cat:'resident', year:null, era:'',
+    { id:'claude-rains', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Claude_Rains_by_Elmer_Fryer.jpg/330px-Claude_Rains_by_Elmer_Fryer.jpg', name:'Claude Rains', area:'Camberwell', pc:'SE5', cat:'resident', year:1889, era:'Born 1889',
       lat:null, lon:null, addr:'',
-      text:'Actor associated with Camberwell, celebrated for his stage and screen career including an Academy Award nomination and a Tony Award, with notable film roles including The Invisible Man and Casablanca.',
-      short:'Actor associated with Camberwell, celebrated for his stage and screen career including an Academy Award nomination and a Tony Award, with notable film roles including The Invisible Man and Casablanca.',
+      text:'The actor Claude Rains is often listed among Camberwell&rsquo;s notable people, but Wikipedia records his birth, on 10 November 1889, at 26 Tregothnan Road in Clapham, a couple of miles west. He was one of twelve children, only four of whom survived infancy, and worked his way into the theatre, later teaching at RADA.\n\nIn Hollywood he became one of the great character actors, starring in The Invisible Man (1933) and Casablanca (1942) and earning four Oscar nominations, and on Broadway he won a Tony Award in 1951 for Darkness at Noon. No Camberwell address for him has been confirmed.',
+      short:'The star of The Invisible Man and Casablanca is often linked with Camberwell, though he was born in Clapham in 1889 and no Camberwell address has been confirmed.',
       refs:['https://en.wikipedia.org/wiki/Claude_Rains'] },
 
     { id:'cuckold-s-point', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Cuckold%27s_Point.png/330px-Cuckold%27s_Point.png', name:'Cuckold\'s Point', area:'Rotherhithe', pc:'SE16', cat:'maritime', year:null, era:'',
@@ -1923,10 +1961,11 @@
       short:'The television cook grew up in Bexleyheath and went to Bexleyheath School, before teaching a generation of home cooks from the 1970s on.',
       refs:['https://en.wikipedia.org/wiki/Delia_Smith'] },
 
-    { id:'dulwich-s-great-plague-burials', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Dulwich_Old_Burial_Ground_-_geograph.org.uk_-_1260097.jpg/330px-Dulwich_Old_Burial_Ground_-_geograph.org.uk_-_1260097.jpg', name:'Dulwich\'s Great Plague burials', area:'Dulwich', pc:'SE21', cat:'memory', year:null, era:'Plague years 1625 and 1655',
+    { id:'dulwich-s-great-plague-burials', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Dulwich_Old_Burial_Ground_-_geograph.org.uk_-_1260097.jpg/330px-Dulwich_Old_Burial_Ground_-_geograph.org.uk_-_1260097.jpg', name:'Dulwich\'s Great Plague burials', area:'Dulwich', pc:'SE21', cat:'memory', year:1616, era:'Burial ground consecrated 1616',
       lat:null, lon:null, addr:'',
-      text:'Dulwich\'s burial ground holds victims of the Great Plague from both 1625 and 1655, with a death rate in the small village matching that of the City of London itself &mdash; roughly one in every six residents. The dead include a number of "nurse children," infants farmed out to wet-nurses in rural Dulwich between 1700 and 1820, a once-common practice for well-off London families.',
-      short:'Dulwich&rsquo;s burial ground holds victims of the plagues of 1625 and 1655, when about one in six villagers died &mdash; and infants farmed out to local wet-nurses.' },
+      text:'Dulwich&rsquo;s old burial ground was consecrated on 1 September 1616 by the Archbishop of Canterbury, George Abbot, after Edward Alleyn founded his college here; until then the village had no burial ground of its own, and the nearest church was about two miles away.\n\nThirty-five Dulwich victims of plague are said to lie in unmarked graves inside it. Which outbreak they died in is not recorded in the published sources, nor is the claim that the register also lists many &ldquo;nurse children&rdquo;, London babies sent out to wet-nurses in the country. The ground was full by the 1850s and closed to burials, and its gates and twelve tombs are Grade II listed.',
+      short:'Dulwich&rsquo;s old burial ground, consecrated in 1616, holds thirty-five victims of plague in unmarked graves.',
+      refs:['https://en.wikipedia.org/wiki/Dulwich', 'https://www.parksandgardens.org/places/dulwich-old-burial-ground'] },
 
     { id:'edward-iii-s-bermondsey-manor-house', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/King_Edward_III_Manor_House%2C_Bermondsey_1.jpg/330px-King_Edward_III_Manor_House%2C_Bermondsey_1.jpg', name:'Edward III\'s Bermondsey manor house', area:'Bermondsey', pc:'SE16', cat:'grand', year:1350, era:'Built c.1350',
       lat:51.5001, lon:-0.0594, addr:'Cathay Street, SE16 4QH',
@@ -1942,8 +1981,8 @@
 
     { id:'ethel-le-neve', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/Hawley_Harvey_Crippen_and_Ethel_Le_Neve._Photograph_by_Arthu_Wellcome_V0026226.jpg/330px-Hawley_Harvey_Crippen_and_Ethel_Le_Neve._Photograph_by_Arthu_Wellcome_V0026226.jpg', name:'Ethel Le Neve', area:'Catford', pc:'SE6', cat:'resident', year:null, era:'Trial and acquittal, 1910',
       lat:null, lon:null, addr:'',
-      text:'The mistress of Dr Hawley Harvey Crippen, who was hanged in 1910 for the murder of his wife, Cora Crippen, in one of the most notorious criminal cases of Edwardian Britain. Le Neve herself was tried as an accessory but was acquitted, and later lived under a changed identity; her connection to Catford comes from residing in the area in the years that followed the case.',
-      short:'The mistress of Dr Crippen, hanged in 1910 for murdering his wife, Le Neve was tried as an accessory and acquitted, later living in the area under a new identity.',
+      text:'Ethel Le Neve, born Ethel Neave in Diss, Norfolk, was the lover of Dr Hawley Harvey Crippen, who was hanged in 1910 for murdering his wife, Cora. The couple fled to Canada on the SS Montrose, with Ethel disguised as a boy, and were arrested when they landed, in one of the first manhunts helped by wireless telegraphy.\n\nTried separately as an accessory, she was acquitted. She later married Stanley Smith, whom she met while working at a furniture store off Trafalgar Square, and lived quietly as Ethel Smith in Croydon until her death in 1967. Her link to Catford is often repeated, but no address there has been confirmed.',
+      short:'Dr Crippen&rsquo;s lover fled with him to Canada disguised as a boy, and was acquitted as his accessory in 1910. She later lived quietly in Croydon; her Catford link is unconfirmed.',
       refs:['https://en.wikipedia.org/wiki/Ethel_Le_Neve'] },
 
     { id:'excalibur-estate', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/Excalibur-estate-catford.jpg/330px-Excalibur-estate-catford.jpg', name:'Excalibur Estate', area:'Bellingham (south of Catford)', pc:'SE6', cat:'grand', year:1945, era:'Built at the end of WWII, c.1945',
@@ -2156,11 +2195,11 @@
       short:'Victorian baths opened in 1898, later a boxing venue and from 2007 a Tibetan Buddhist meditation centre.',
       refs:['https://en.wikipedia.org/wiki/Manor_Place_Baths', 'https://historicengland.org.uk/listing/the-list/list-entry/1385689'] },
 
-    { id:'margaret-thatcher', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/Margaret_Thatcher_stock_portrait_%28cropped%29.jpg/330px-Margaret_Thatcher_stock_portrait_%28cropped%29.jpg', name:'Margaret Thatcher', area:'Dulwich', pc:'SE21', cat:'resident', year:1979, era:'PM 1979&ndash;1990',
+    { id:'margaret-thatcher', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/Margaret_Thatcher_stock_portrait_%28cropped%29.jpg/330px-Margaret_Thatcher_stock_portrait_%28cropped%29.jpg', name:'Margaret Thatcher', area:'Dulwich', pc:'SE21', cat:'resident', year:1986, era:'Bought a house here 1986',
       lat:null, lon:null, addr:'',
-      text:'Margaret Thatcher, Prime Minister of the United Kingdom from 1979 to 1990 and the first woman to hold the office, was a notable resident of Dulwich, giving this quiet, leafy corner of South East London an unexpected link to one of the most consequential political careers in modern British history.',
-      short:'Britain&rsquo;s first woman Prime Minister, in office from 1979 to 1990, lived in Dulwich &mdash; an unexpected link for this quiet, leafy corner of South East London.',
-      refs:['https://en.wikipedia.org/wiki/Margaret_Thatcher'] },
+      text:'Margaret Thatcher, Prime Minister from 1979 to 1990 and the first woman to hold the office, bought a new house in Hambledon Place, a gated close near Dulwich Park, in 1986, apparently with retirement in mind. Her papers show she spent only a couple of nights there.\n\nWhen she left Downing Street in 1990 she chose to live in central London instead, so her Dulwich connection is a house she owned rather than a home she lived in.',
+      short:'Margaret Thatcher bought a house beside Dulwich Park in 1986 with retirement in mind, but spent only a couple of nights there and moved to central London instead.',
+      refs:['https://en.wikipedia.org/wiki/Margaret_Thatcher', 'https://www.margaretthatcher.org/archive/1986cac5'] },
 
     { id:'mary-kingsley', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Mary_Kingsley_-_Project_Gutenberg_eText_13103.jpg/330px-Mary_Kingsley_-_Project_Gutenberg_eText_13103.jpg', name:'Mary Kingsley', area:'Bexleyheath', pc:'DA6', cat:'resident', year:1862, era:'1862&ndash;1900',
       lat:null, lon:null, addr:'',
@@ -2264,10 +2303,11 @@
       short:'Suffragette and disability rights campaigner associated with Lewisham, notable both for her militant activism in the fight for women\'s votes and for being one of the few prominent disabled suffragettes of the movement, campaigning from a wheelchair-adapted tricycle.',
       refs:['https://en.wikipedia.org/wiki/Rosa_May_Billinghurst'] },
 
-    { id:'rushey-green-village-water-pump', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Rushey_Green%2C_Catford_-_geograph.org.uk_-_3850906.jpg/330px-Rushey_Green%2C_Catford_-_geograph.org.uk_-_3850906.jpg', name:'Rushey Green village water pump', area:'Catford', pc:'SE6', cat:'grand', year:null, era:'1850s',
+    { id:'rushey-green-village-water-pump', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Rushey_Green%2C_Catford_-_geograph.org.uk_-_3850906.jpg/330px-Rushey_Green%2C_Catford_-_geograph.org.uk_-_3850906.jpg', name:'Rushey Green village water pump', area:'Catford', pc:'SE6', cat:'grand', year:null, era:'19th century',
       lat:51.4448, lon:-0.0199, addr:'Rushey Green',
-      text:'A surviving hand-operated water pump dating from the 1850s, once used by the original village of Rushey Green (also spelled Rush Green) before the area grew and took on the name "Catford" following the opening of Catford Bridge railway station nearby. It stands today as one of the very few physical traces left of the pre-Victorian settlement that predates the town centre now built around it.',
-      short:'An 1850s hand pump from the village of Rushey Green, before the area took the name Catford &mdash; one of the few traces left of the earlier settlement.' },
+      text:'A 19th-century cast-iron hand pump on the strip of green along Rushey Green, opposite the Catford cat. Catford&rsquo;s Wikipedia page dates it to the 1850s, when Rushey Green was still a village strung along the road south of Lewisham.\n\nA stream once ran the length of Rushey Green and the high street until it was drained in 1855, and pumps like this one were how villagers drew water. The name Catford is much older than the town, first recorded in 1254, but the town itself only grew up after the railway arrived in 1857, and the pump is one of the few things left from before it.',
+      short:'A 19th-century hand pump on Rushey Green, opposite the Catford cat, from when this was a village strung along the road south of Lewisham.',
+      refs:['https://ideal-homes.gre.ac.uk/lewisham/assets/galleries/catford/rushey-green.html', 'https://edithsstreets.blogspot.com/2010/02/thames-tributary-ravensbourne-catford.html'] },
 
     { id:'samuel-coleridge-taylor', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Samuel_Coleridge-Taylor.jpg/330px-Samuel_Coleridge-Taylor.jpg', name:'Samuel Coleridge-Taylor', area:'Dagnall Park, South Norwood', pc:'SE25', cat:'resident', year:1912, era:'Died 1912',
       lat:51.3913, lon:-0.0897, addr:'30 Dagnall Park, SE25',
@@ -2290,7 +2330,8 @@
     { id:'sandhurst-road-school-wwii-bombing', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/Sandhurst_Road_School_%2823935092374%29.jpg/330px-Sandhurst_Road_School_%2823935092374%29.jpg', name:'Sandhurst Road School (WWII bombing)', area:'Catford', pc:'SE6', cat:'memory', year:1943, era:'20 January 1943',
       lat:51.4408, lon:0.0004, addr:'Minard Road',
       text:'On 20 January 1943, a German Focke-Wulf fighter-bomber dropped a single 500kg bomb on Sandhurst Road School at lunchtime, destroying much of the building and killing 38 children and 6 teachers &mdash; one of the deadliest single attacks on a British school during the Second World War. Some accounts report the pilot looped low over the playground and waved at children moments before releasing the bomb, which struck directly over the school dining room. Many victims were buried for hours under the rubble; 31 children and one teacher are buried together in a civilian war dead plot at [[hither-green-cemetery|Hither Green Cemetery]], following a funeral conducted by the Bishop of Southwark and attended by over 7,000 mourners. The school, now Sandhurst Primary School, still holds a stained-glass memorial window and a small memorial garden marking the date.',
-      short:'On 20 January 1943 a German bomb hit Sandhurst Road School at lunchtime, killing 38 children and 6 teachers. A stained-glass window at the school remembers them.' },
+      short:'On 20 January 1943 a German bomb hit Sandhurst Road School at lunchtime, killing 38 children and 6 teachers. A stained-glass window at the school remembers them.',
+      refs:['https://en.wikipedia.org/wiki/Bombing_of_Sandhurst_Road_School'] },
 
     { id:'sheila-hancock', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Sheila_Hancock_-_GylesDamesPalladium050323_%2874_of_74%29_%2852728634758%29.jpg/330px-Sheila_Hancock_-_GylesDamesPalladium050323_%2874_of_74%29_%2852728634758%29.jpg', name:'Sheila Hancock', area:'Bexleyheath', pc:'DA6', cat:'resident', year:null, era:'',
       lat:null, lon:null, addr:'',
@@ -2419,10 +2460,11 @@
       short:'The racist murder of 18-year-old Stephen Lawrence on Well Hall Road in 1993, and its long aftermath.',
       refs:['https://en.wikipedia.org/wiki/Murder_of_Stephen_Lawrence', 'https://en.wikipedia.org/wiki/The_Murder_of_Stephen_Lawrence'] },
 
-    { id:'the-old-new-tiger-s-head', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Lee%2C_Old_Tiger%27s_Head_and_old_New_Tiger%27s_Head_-_geograph.org.uk_-_491150.jpg/330px-Lee%2C_Old_Tiger%27s_Head_and_old_New_Tiger%27s_Head_-_geograph.org.uk_-_491150.jpg', name:'The Old &amp; New Tiger\'s Head', area:'Lee', pc:'SE12', cat:'pub', year:1815, era:'History dating to 1815',
+    { id:'the-old-new-tiger-s-head', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Lee%2C_Old_Tiger%27s_Head_and_old_New_Tiger%27s_Head_-_geograph.org.uk_-_491150.jpg/330px-Lee%2C_Old_Tiger%27s_Head_and_old_New_Tiger%27s_Head_-_geograph.org.uk_-_491150.jpg', name:'The Old &amp; New Tiger\'s Head', area:'Lee', pc:'SE12', cat:'pub', year:1896, era:'Old Tiger&rsquo;s Head rebuilt 1896',
       lat:51.4565, lon:0.0122, addr:'Lee Green crossroads, Lee High Road, SE12',
-      text:'A pair of pubs at the Lee Green crossroads, with a history dating back to at least 1815, when troops moving between Dover and the Battle of Waterloo used the original Tiger\'s Head as a resting place to watch boxing matches and horse and foot races. The original pub stood on the Greenwich side of the road before being rebuilt across the street in the Lewisham borough, leaving both an "Old" and "New" Tiger\'s Head as local landmarks.',
-      short:'Two pubs at the Lee Green crossroads with history back to 1815, when troops bound for Waterloo rested at the Tiger&rsquo;s Head to watch boxing and races.' },
+      text:'Until 2006 the Lee Green crossroads had two pubs with almost the same name facing each other across the road: the Old Tiger&rsquo;s Head and the New Tiger&rsquo;s Head. The Old Tiger&rsquo;s Head dates from at least the mid-18th century and was the centre of village life, known for its bowling green, for the cricket played on the green and, in the early 19th century, for boxing matches. It was rebuilt in its present form in 1896.\n\nThe New Tiger&rsquo;s Head began across the road as a beer shop called the Tiger tavern in the 1830s, possibly on the site of the original inn. In 1815, cavalry and foot regiments passed through Lee Green on their way to Waterloo, and the open space in front of the Tiger&rsquo;s Head was used to move their baggage onto local farmers&rsquo; waggons for the next stage of the road to Dover.',
+      short:'Two pubs with almost the same name faced each other across Lee Green until 2006. The Old Tiger&rsquo;s Head, rebuilt in 1896, was known for boxing matches and its bowling green.',
+      refs:['https://en.wikipedia.org/wiki/Lee,_London', 'https://ideal-homes.gre.ac.uk/lewisham/assets/galleries/lee/old-tigers-head.html', 'https://pubwiki.co.uk/LondonPubs/Lee/OldTigersHead.shtml', 'https://pubwiki.co.uk/LondonPubs/Lee/NewTigersHead.shtml', 'https://wikishire.co.uk/wiki/Lee,_Kent'] },
 
     { id:'the-old-nun-s-head', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/The_Old_Nun%27s_Head%2C_Nunhead_Green%2C_SE15_-_geograph.org.uk_-_6110680.jpg/330px-The_Old_Nun%27s_Head%2C_Nunhead_Green%2C_SE15_-_geograph.org.uk_-_6110680.jpg', name:'The Old Nun\'s Head', area:'Nunhead', pc:'SE15', cat:'pub', year:1905, era:'First recorded 1583; rebuilt 20th century',
       lat:51.4653, lon:-0.0595, addr:'15 Nunhead Green, SE15',
@@ -2430,10 +2472,11 @@
       short:'Recorded as &ldquo;Nunn-Head&rdquo; in 1583, this pub may have given Nunhead its name. Legend says it recalls a nun beheaded at the Dissolution.',
       refs:['https://en.wikipedia.org/wiki/Nunhead', 'https://camra.org.uk/pubs/old-nuns-head-nunhead-158582'] },
 
-    { id:'the-one-tree-hill-enclosure-protest', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Honor_Oak_Park%2C_city_view_from_One_Tree_Hill_-_geograph.org.uk_-_1331516.jpg/330px-Honor_Oak_Park%2C_city_view_from_One_Tree_Hill_-_geograph.org.uk_-_1331516.jpg', name:'The One Tree Hill enclosure protest', area:'Honor Oak', pc:'SE23', cat:'memory', year:1897, era:'Protest 1897; land secured for public use 1905',
+    { id:'the-one-tree-hill-enclosure-protest', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Honor_Oak_Park%2C_city_view_from_One_Tree_Hill_-_geograph.org.uk_-_1331516.jpg/330px-Honor_Oak_Park%2C_city_view_from_One_Tree_Hill_-_geograph.org.uk_-_1331516.jpg', name:'The One Tree Hill enclosure protest', area:'Honor Oak', pc:'SE23', cat:'memory', year:1896, era:'Protest 1896&ndash;97; bought for the public 1905',
       lat:51.4519, lon:-0.0507, addr:'One Tree Hill, Honor Oak Park, SE23',
-      text:'In 1897, the owner of [[one-tree-hill|One Tree Hill]] &mdash; long used informally as common land by local people to gather firewood, walk and graze animals &mdash; attempted to sell it to a golf club and fence it off from public access. The move provoked a mass local outcry: the Enclosure of Honor Hill Protest Committee formed within days and grew to around 150 members, and the resulting pressure halted the enclosure. The hill was formally acquired by Camberwell Borough Council as public open space in 1905 and remains so today, making it a small but genuine local victory in the wider English history of resistance to the enclosure of common land.',
-      short:'In 1897 the owner of One Tree Hill tried to fence it off for a golf club. Local protest stopped it, and the hill became public open space in 1905.' },
+      text:'For centuries local people used [[one-tree-hill|One Tree Hill]] as common land, to walk, gather firewood and graze animals. In the 1890s a local golf club fenced the hill off, provoking large protests: crowds occupied the hill and pulled down the fences, with members of the Selborne Society and the Society for the Protection of Birds, later the RSPB, among them.\n\nWikipedia dates the fencing to 1896; other local accounts give 1897 and describe an Enclosure of Honor Hill Protest Committee of around 150 members. In 1905 the new Camberwell Borough Council bought the hill by compulsory purchase, and it has been public open space ever since. The oak on the summit, the third on the site, was planted the same year.',
+      short:'When a golf club fenced off One Tree Hill in the 1890s, crowds occupied it and tore the fences down. Camberwell council bought the hill for the public in 1905.',
+      refs:['https://en.wikipedia.org/wiki/One_Tree_Hill,_Honor_Oak', 'https://en.wikipedia.org/wiki/Honor_Oak'] },
 
     { id:'the-pyrotechnists-arms', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/Pyrotechnists_Arms%2C_Nunhead%2C_SE15_%286295068995%29.jpg/330px-Pyrotechnists_Arms%2C_Nunhead%2C_SE15_%286295068995%29.jpg', name:'The Pyrotechnists Arms', area:'Nunhead', pc:'SE15', cat:'pub', year:1874, era:'Built c.1874',
       lat:51.4661, lon:-0.0581, addr:'39 Nunhead Green, SE15',
@@ -2441,10 +2484,11 @@
       short:'A Victorian pub on Nunhead Green, named after the fireworks-factory workers who drank here.',
       refs:['https://camra.org.uk/pubs/pyrotechnists-arms-nunhead-158581', 'https://en.wikipedia.org/wiki/Nunhead'] },
 
-    { id:'the-queen-of-catford', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Catford_Centre%2C_SE6_-_geograph.org.uk_-_2430147.jpg/330px-Catford_Centre%2C_SE6_-_geograph.org.uk_-_2430147.jpg', name:'The Queen of Catford', area:'Catford', pc:'SE6', cat:'art', year:null, era:'Completed 2021',
+    { id:'the-queen-of-catford', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Catford_Centre%2C_SE6_-_geograph.org.uk_-_2430147.jpg/330px-Catford_Centre%2C_SE6_-_geograph.org.uk_-_2430147.jpg', name:'The Queen of Catford', area:'Catford', pc:'SE6', cat:'art', year:2021, era:'Completed 2021',
       lat:51.446, lon:-0.0181, addr:'Near the Catford Centre',
-      text:'A residential building by Tsuruta Architects decorated with over 27,000 individual cat faces, inside and out. As part of the design, the architects invented a fictional backstory for two former residents &mdash; "Ford" and "Bjorn" &mdash; supposedly linked to the real Windsor Film Studios that operated in Catford during the silent-film era (1914&ndash;1921), and commissioned two official-looking blue plaques mimicking English Heritage\'s style to commemorate the invented pair. It sits in playful architectural conversation with the real [[the-catford-cat|Catford Cat]] nearby &mdash; one an unexplained icon, the other an invented history hiding in plain sight.',
-      short:'A housing block covered in over 27,000 cat faces, with two mock blue plaques for an invented pair of former residents &mdash; a playful nod to the Catford Cat nearby.' },
+      text:'The Queen of Catford is a block of five flats by Tsuruta Architects, finished in 2021 and decorated inside and out with more than 27,000 tiny cat faces. As part of the scheme, the local writer Chris Roberts invented two former residents, Katherine Ford and Raven Bjorn, whose names play on Catford and the River Ravensbourne, and gave them official-looking blue plaques in the style of English Heritage&rsquo;s.\n\nThe plaques tie the pair to the real Windsor film studios, which made silent films in Catford in the 1910s. Some local campaigners objected that fake plaques blur the area&rsquo;s real past, calling it &ldquo;whitewashing our history&rdquo;, but the building was highly commended at the New London Awards in 2021. It nods to the [[the-catford-cat|Catford Cat]], the giant fibreglass cat a short walk away.',
+      short:'Five flats covered in more than 27,000 cat faces, with fake blue plaques to two invented former residents whose names pun on Catford and the River Ravensbourne.',
+      refs:['https://www.dezeen.com/?p=1715429', 'https://nla.london/projects/the-queen-of-catford', 'https://londonnewsonline.co.uk/?p=180411'] },
 
     { id:'the-southwark-martyrs', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Church_of_the_English_Martyrs%2C_Southwark_-_geograph.org.uk_-_5291053.jpg/330px-Church_of_the_English_Martyrs%2C_Southwark_-_geograph.org.uk_-_5291053.jpg', name:'The Southwark Martyrs', area:'Elephant &amp; Castle', pc:'SE1', cat:'memory', year:1557, era:'Executed May 1557',
       lat:null, lon:null, addr:'',
@@ -2556,9 +2600,9 @@
 
     { id:'blackheath-rugby-club', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Blackheath_Rugby_Club_pavilion_-_geograph.org.uk_-_6372431.jpg/330px-Blackheath_Rugby_Club_pavilion_-_geograph.org.uk_-_6372431.jpg', name:'Blackheath Rugby Club', area:'Blackheath', pc:'SE3', cat:'memory', year:1858, era:'Founded 1858',
       lat:51.4676, lon:0.0086, addr:'',
-      text:'Founded in 1858, Blackheath is one of the oldest rugby clubs in the world; its members organised the first-ever rugby international, England against Scotland, played in Edinburgh in 1871.',
-      short:'Founded in 1858, Blackheath is one of the oldest rugby clubs in the world; its members organised the first-ever rugby international, England against Scotland, played in Edinburgh in 1871.',
-      refs:['https://en.wikipedia.org/wiki/Blackheath,_London'] },
+      text:'Blackheath was founded in 1858 by old boys of Blackheath Proprietary School, who played the &ldquo;carrying&rdquo; game of football made popular by Rugby School. It is the oldest open rugby club in continuous existence in the world, and the fourth-oldest rugby club of any kind.\n\nIts members helped organise the world&rsquo;s first rugby international, England against Scotland in Edinburgh on 27 March 1871, and ten years later Blackheath hosted the first match between England and Wales; the players met and changed at the Princess of Wales pub.',
+      short:'Founded in 1858, the world&rsquo;s oldest open rugby club helped organise the first rugby international in 1871 and hosted the first England v Wales match.',
+      refs:['https://en.wikipedia.org/wiki/Blackheath,_London', 'https://en.wikipedia.org/wiki/Blackheath_F.C.'] },
 
     { id:'bob-hope-eltham', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Bob_Hope_1969_Publicity_Photo.jpg/330px-Bob_Hope_1969_Publicity_Photo.jpg', name:'Bob Hope', area:'Eltham', pc:'SE9', cat:'plaque', year:1903, era:'Born here 29 May 1903',
       lat:51.4588, lon:0.0531, addr:'44 Craigton Road, SE9',
@@ -3203,7 +3247,8 @@
     { id:'peckham-levels', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Peckham_Levels_-_geograph.org.uk_-_8189227.jpg/330px-Peckham_Levels_-_geograph.org.uk_-_8189227.jpg', name:'Peckham Levels', area:'Peckham', pc:'SE15', cat:'grand', year:2017, era:'Built 1982; converted to Peckham Levels 2017',
       lat:51.4709, lon:-0.0679, addr:'95a Rye Lane, SE15 4ST',
       text:'A 700-space multi-storey car park commissioned by Sainsbury\'s in 1980 and built in 1982, sitting empty and derelict for decades until artist Hannah Barry began staging shows on its rooftop in 2007 (now [[bold-tendencies|Bold Tendencies]]). Following a 2015 open competition and a 5,000-strong community petition to save the building from demolition, Southwark Council handed floors 1&ndash;6 to a scheme called Peckham Levels, which opened in 2017 with 85 artist studios, co-working space, a food hall and community event space designed by Turner Works. Together with Bold Tendencies on the roof and the PeckhamPlex cinema at ground level, the building is now a single, layered case study in reusing a piece of unglamorous 1980s infrastructure rather than knocking it down.',
-      short:'A derelict 1982 car park saved from demolition and reopened in 2017 as Peckham Levels &mdash; artist studios, a food hall and event space beneath Bold Tendencies on the roof.' },
+      short:'A derelict 1982 car park saved from demolition and reopened in 2017 as Peckham Levels &mdash; artist studios, a food hall and event space beneath Bold Tendencies on the roof.',
+      refs:['https://boldtendencies.com/history/'] },
 
     { id:'peckham-manor-house', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Peckham_Hill_Street%2C_SE15_-_geograph.org.uk_-_223855.jpg/330px-Peckham_Hill_Street%2C_SE15_-_geograph.org.uk_-_223855.jpg', name:'Peckham Manor House', area:'Peckham', pc:'SE15', cat:'grand', year:1672, era:'Rebuilt 1672; demolished 1797',
       lat:51.4742, lon:-0.0687, addr:'Peckham Hill Street, SE15',
@@ -3243,8 +3288,9 @@
 
     { id:'the-dolehouse-squat', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Peckham_High_Street_-_geograph.org.uk_-_58042.jpg/330px-Peckham_High_Street_-_geograph.org.uk_-_58042.jpg', name:'The Dolehouse squat', area:'Peckham', pc:'SE15', cat:'memory', year:1989, era:'Active 1989&ndash;1990',
       lat:51.4735, lon:-0.0717, addr:'Peckham High Street, SE15',
-      text:'In the early 1990s, a disused two-floor DHSS building near Peckham High Street became known as the Dolehouse, a large squat that hosted regular underground music gigs and parties from 1989, run by squatters who adopted the name Dole House Crew alongside another local group, the Green Circus. The building already had a place in music history, having featured on the cover of a 1980s pictorial biography of 1960s mods posing on their scooters outside the same site, then the Camberwell Labour Exchange. The squat was evicted in late October 1990, after which its scene dispersed to venues across South East London.',
-      short:'A disused benefits office that became the Dolehouse, a squat hosting underground gigs and parties from 1989 until its eviction in October 1990.' },
+      text:'In 1989 and 1990 a disused DHSS building near Peckham High Street became the Dole House, a large squat that hosted underground gigs and parties. According to Jon Sevink of the Levellers, who played there, it was organised largely through a Peckham band called Ruff Ruff n Ready, and the Levellers played a benefit gig there on the day of the Poll Tax march.\n\nLocal accounts say the building had once been the Camberwell Labour Exchange, and that it appeared, with mods and their scooters outside, on the cover of a 1980s book about the 1960s mod scene. The squat was evicted in late 1990, and its scene scattered to venues across South East London.',
+      short:'A disused benefits office that became the Dolehouse, a squat hosting underground gigs and parties from 1989 until its eviction in October 1990.',
+      refs:['https://www.dazeddigital.com/artsandculture/article/16990/1/the-rise-and-fall-and-rise-of-the-art-squat'] },
 
     { id:'the-grand-surrey-canal-branch-to-peckham', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Timber_merchant%2C_Peckham_Hill_Street_-_geograph.org.uk_-_4040175.jpg/330px-Timber_merchant%2C_Peckham_Hill_Street_-_geograph.org.uk_-_4040175.jpg', name:'The Grand Surrey Canal branch to Peckham', area:'Peckham', pc:'SE15', cat:'maritime', year:1826, era:'Built to 1826; drained and backfilled 1970',
       lat:51.4742, lon:-0.0687, addr:'Peckham Hill Street, SE15',
@@ -3264,10 +3310,11 @@
       short:'Legend says King John granted Peckham a fair after a good day&rsquo;s hunting. It grew into a rowdy three-week event, abolished in 1827.',
       refs:['https://en.wikipedia.org/wiki/Peckham'] },
 
-    { id:'thomas-tilling-s-omnibus-service', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Tilling%27s_four-horse_%27Times%27.png/330px-Tilling%27s_four-horse_%27Times%27.png', name:'Thomas Tilling\'s omnibus service', area:'Peckham', pc:'SE15', cat:'works', year:1851, era:'Started 1851',
+    { id:'thomas-tilling-s-omnibus-service', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Tilling%27s_four-horse_%27Times%27.png/330px-Tilling%27s_four-horse_%27Times%27.png', name:'Thomas Tilling\'s omnibus service', area:'Peckham', pc:'SE15', cat:'works', year:1850, era:'Peckham route from 1850',
       lat:null, lon:null, addr:'',
-      text:'In 1851, Thomas Tilling started an innovative horse-drawn omnibus service running from Peckham into central London. His buses were the first in the capital to use pre-arranged, fixed stops, allowing them to run to a reliable timetable rather than picking up passengers wherever hailed &mdash; a genuine first in London public transport. The Tilling network eventually expanded to cover much of the city, until his horses were requisitioned by the Army during the First World War.',
-      short:'In 1851 Thomas Tilling started a horse-drawn bus from Peckham to central London &mdash; the first in the capital to use fixed stops and a reliable timetable.' },
+      text:'Thomas Tilling started in business in 1846 as a jobmaster in Walworth, with a single horse and carriage, and in January 1850 bought a horse-drawn omnibus with the right to run four journeys a day between Peckham and Oxford Street. His buses stopped at fixed points and kept to a timetable, making them more punctual than their rivals&rsquo;.\n\nTilling became London&rsquo;s biggest supplier of horses and vehicles, with 4,000 horses by his death in 1893, and in 1904 the firm put London&rsquo;s first double-decker motor buses into service. The last Tilling horse bus ran between Honor Oak and Peckham Rye in 1914, just before the horses were requisitioned for the war.',
+      short:'Thomas Tilling&rsquo;s horse buses ran from Peckham to Oxford Street from 1850, stopping at fixed points to a timetable. His firm later ran London&rsquo;s first double-decker motor buses.',
+      refs:['https://en.wikipedia.org/wiki/Tilling_Group', 'https://en.wikipedia.org/wiki/Peckham'] },
 
     { id:'blythe-hill-fields', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/London_skyline_from_Blythe_Hill_fields.jpg/330px-London_skyline_from_Blythe_Hill_fields.jpg', name:'Blythe Hill Fields', area:'Forest Hill', pc:'SE23', cat:'green', year:1935, era:'Opened as a park 1935',
       lat:51.4471, lon:-0.0356, addr:'Blythe Hill Lane, SE23',
@@ -3291,17 +3338,20 @@
       lat:51.4406, lon:-0.061, addr:'Horniman Gardens, London Road, SE23 3PQ',
       text:'A cast-iron and glass conservatory built in 1894 by the Glasgow ironworks MacFarlane&rsquo;s &mdash; then a world leader in ornamental architectural ironwork &mdash; for Coombe Cliff House in Croydon, the home of Frederick Horniman&rsquo;s parents. Panels, friezes and roof spandrels inside, and fish-scale detailing and cresting outside, show off the full range of MacFarlane&rsquo;s patterns across a structure 56 feet long, 22 feet wide and 20 feet tall.\n\nA fire badly damaged the conservatory in 1977. It was dismantled in 1981 and its components stored at Crystal Palace Park until 1987, when reconstruction began on a new site in the Horniman&rsquo;s own gardens &mdash; a distinct building from Charles Harrison Townsend&rsquo;s museum next door. It reopened to the public in October 1989 and now hosts music, film, dance and poetry performances.',
       short:'A cast-iron and glass conservatory built in 1894 for Horniman&rsquo;s parents&rsquo; house in Croydon. Damaged by fire, it was dismantled and rebuilt in the Horniman gardens, reopening in 1989.',
+      refs:['https://www.horniman.ac.uk/?p=2370', 'https://historicengland.org.uk/listing/the-list/list-entry/1080773'],
       web:'https://www.horniman.ac.uk/' },
 
     { id:'ted-christmas', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Dartmouth_Road%2C_Forest_Hill_-_geograph.org.uk_-_1253374.jpg/330px-Dartmouth_Road%2C_Forest_Hill_-_geograph.org.uk_-_1253374.jpg', name:'Ted Christmas', area:'Forest Hill', pc:'SE23', cat:'resident', year:1867, era:'1867&ndash;1936',
       lat:51.4373, lon:-0.0545, addr:'55 Dartmouth Road (original workshop)',
-      text:'Local builder born Edward Charles Christmas in Lewisham in 1867, who set up his own business around 1890 in a converted cottage at 55 Dartmouth Road, having trained as a carpenter\'s apprentice from age 14. Working in an Arts and Crafts-influenced style, he built large detached houses in Forest Hill\'s Edwardian heyday before turning, between the wars, to cheaper houses and flat conversions in the Perry Vale area, where his distinctive style remains easy to spot today. He is best remembered locally for a playful architectural signature: naming groups of his houses so their first letters spelled out words (the Christmas Houses on Perry Vale). He died in 1936 at Bolney Court, Lawrie Park Road, leaving an estate worth &pound;131,632; his firm continued trading as E. C. Christmas estate agents into the early 1970s.',
-      short:'A Forest Hill builder whose Arts and Crafts houses are still easy to spot &mdash; and who named groups of them so their first letters spelled out words.' },
+      text:'Ted Christmas was born Edward Charles Christmas in Lewisham in 1867, the son of a gardener, and was a carpenter&rsquo;s apprentice by the age of fourteen. Around 1890 he set up as a builder at 55 Dartmouth Road, Forest Hill.\n\nHe built large detached houses in Forest Hill&rsquo;s Edwardian heyday, then cheaper houses in the Perry Vale area, where his Arts and Crafts-influenced style is still easy to spot. He is best remembered for a playful signature: naming groups of houses so that their first letters spelled out words, including his own name and his wife Laura&rsquo;s (the Christmas Houses on Perry Vale). He died at King&rsquo;s College Hospital in 1936, leaving &pound;131,632, and his firm carried on as E. C. Christmas estate agents into the early 1970s.',
+      short:'The Forest Hill builder who named rows of his houses so that their first letters spelled out his own name and his wife Laura&rsquo;s.',
+      refs:['https://londonremembers.com/subjects/ted-christmas', 'https://ideal-homes.gre.ac.uk/lewisham/assets/galleries/forest-hill/christmas-builder.html', 'https://sydenhamforesthillhistory.blogspot.com/2008/11/spirit-of-christmas.html'] },
 
     { id:'the-christmas-houses-perry-vale-acrostic-estate', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Perry_Vale%2C_Forest_Hill_-_geograph.org.uk_-_4629464.jpg/330px-Perry_Vale%2C_Forest_Hill_-_geograph.org.uk_-_4629464.jpg', name:'The Christmas Houses (Perry Vale acrostic estate)', area:'Forest Hill', pc:'SE23', cat:'grand', year:1901, era:'Built from 1901',
       lat:51.4318, lon:-0.0507, addr:'Perry Vale, Sunderland Road and Gaynesford Road',
-      text:'A cluster of early 20th-century houses built by local builder [[ted-christmas|Ted Christmas]], distinctive for a playful bid at immortality: he named each group of houses so their first letters spelled out a word. In 1901 he completed 108&ndash;116 Perry Vale &mdash; Linstead, Ashdale, Ulverston, Rosaville and Aberleigh &mdash; spelling LAURA, after his wife. A little later, 131&ndash;153 Perry Vale spelled out TED CHRISTMAS, and 64&ndash;72 Sunderland Road spelled GRACE, after his daughter. Further Christmas houses can be found on Gaynesford Road and scattered elsewhere nearby, all recognisable by their shared Arts and Crafts detailing. The area has since been informally dubbed Forest Hill\'s "Christmas Conservation Area" following a local campaign by the Forest Hill Society to protect its character.',
-      short:'Ted Christmas named groups of his houses so their initials spelled words: LAURA for his wife, GRACE for his daughter, and TED CHRISTMAS himself.' },
+      text:'Most of the houses on Perry Vale, Gaynesford Road, Sunderland Road and Church Rise were built between 1901 and 1906 by the local builder [[ted-christmas|Ted Christmas]], who named groups of them so that their first letters spelled out words. In 1901 he finished 108&ndash;116 Perry Vale: Linstead, Ashdale, Ulverston, Rosaville and Aberleigh, spelling LAURA, after his wife.\n\nA little later, 131&ndash;153 Perry Vale spelled out TED CHRISTMAS, and 64&ndash;72 Sunderland Road spelled GRACE. The houses share Arts and Crafts detailing, and after a campaign by the Forest Hill Society the area is now protected as the Perry Vale and Christmas Estate Conservation Area.',
+      short:'Edwardian houses whose names spell out words: LAURA, after the builder&rsquo;s wife, and TED CHRISTMAS, after the builder himself. The area is now a conservation area.',
+      refs:['https://en.wikipedia.org/wiki/Perry_Vale', 'https://lewisham.gov.uk/myservices/planning/conservation/conservation-areas/perry-vale-and-the-christmas-estate', 'https://ideal-homes.gre.ac.uk/lewisham/assets/galleries/forest-hill/christmas-builder.html'] },
 
     { id:'172-172a-172b-old-road', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/172%2C_172A%2C_and_172B_Old_Road%2C_Crayford_%2801%29.jpg/330px-172%2C_172A%2C_and_172B_Old_Road%2C_Crayford_%2801%29.jpg', name:'172, 172A &amp; 172B Old Road', area:'Bexley', pc:'DA5', cat:'grand', year:1650, era:'17th century',
       lat:51.44, lon:0.1533, addr:'172, 172A and 172B Old Road, Crayford, DA1',
@@ -3347,8 +3397,8 @@
 
     { id:'axel-scheffler', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Axel_Scheffler.jpg/330px-Axel_Scheffler.jpg', name:'Axel Scheffler', area:'Blackheath', pc:'SE3', cat:'resident', year:null, era:'',
       lat:null, lon:null, addr:'',
-      text:'Book illustrator best known worldwide for illustrating The Gruffalo and other Julia Donaldson children\'s books, who lives in Blackheath.',
-      short:'Book illustrator best known worldwide for illustrating The Gruffalo and other Julia Donaldson children\'s books, who lives in Blackheath.',
+      text:'Axel Scheffler, born in Hamburg in 1957, came to England in 1982 to study at the Bath Academy of Art and has been based in London ever since. He is best known worldwide for illustrating The Gruffalo and many other picture books written by Julia Donaldson.\n\nHe is sometimes said to live in Blackheath, but his first London home was in Streatham Hill, and no Blackheath link has been confirmed.',
+      short:'The illustrator of The Gruffalo, born in Hamburg in 1957 and based in London since the 1980s. He is sometimes said to live in Blackheath, but that link is unconfirmed.',
       refs:['https://en.wikipedia.org/wiki/Axel_Scheffler'] },
 
     { id:'baron-warner-of-brockley', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/Official_portrait_of_Lord_Warner%2C_2019.jpg/330px-Official_portrait_of_Lord_Warner%2C_2019.jpg', name:'Baron Warner of Brockley', area:'Brockley', pc:'SE4', cat:'resident', year:null, era:'',
@@ -3465,10 +3515,10 @@
       short:'Militant suffragette, born in Blackheath, who became one of the movement\'s most famous figures after stepping in front of King George V\'s horse at the 1913 Epsom Derby in protest, dying from her injuries four days later.',
       refs:['https://en.wikipedia.org/wiki/Emily_Davison'] },
 
-    { id:'emma-thompson', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/Emma_Thompson_at_the_78th_Locarno_Film_Festival_photocall_01_%28cropped%29.jpg/330px-Emma_Thompson_at_the_78th_Locarno_Film_Festival_photocall_01_%28cropped%29.jpg', name:'Emma Thompson', area:'Camberwell', pc:'SE5', cat:'resident', year:null, era:'',
+    { id:'emma-thompson', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/Emma_Thompson_at_the_78th_Locarno_Film_Festival_photocall_01_%28cropped%29.jpg/330px-Emma_Thompson_at_the_78th_Locarno_Film_Festival_photocall_01_%28cropped%29.jpg', name:'Emma Thompson', area:'Camberwell', pc:'SE5', cat:'resident', year:1959, era:'Born 1959',
       lat:null, lon:null, addr:'',
-      text:'Academy Award-winning actress and screenwriter associated with Camberwell, celebrated for roles in Sense and Sensibility (which she also wrote and won an Oscar for) and Howards End, among many others.',
-      short:'Academy Award-winning actress and screenwriter associated with Camberwell, celebrated for roles in Sense and Sensibility (which she also wrote and won an Oscar for) and Howards End, among many others.',
+      text:'Emma Thompson was born in Hammersmith in 1959, the daughter of the actors Eric Thompson and Phyllida Law, grew up in West Hampstead and joined the Footlights at Newnham College, Cambridge. She won the Oscar for Best Actress for Howards End (1992) and another for her screenplay of Sense and Sensibility (1995), the only person to have won Academy Awards for both acting and writing.\n\nShe is often listed among Camberwell&rsquo;s notable people, but no firm link to Camberwell has been found.',
+      short:'The only person to win Oscars for both acting and screenwriting. She is often linked with Camberwell, though she was born in Hammersmith and grew up in West Hampstead.',
       refs:['https://en.wikipedia.org/wiki/Emma_Thompson'] },
 
     { id:'florence-welch', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/FlorenceRAHProms110924_%2868_of_76%29_%2853989416201%29_%28cropped%29.jpg/330px-FlorenceRAHProms110924_%2868_of_76%29_%2853989416201%29_%28cropped%29.jpg', name:'Florence Welch', area:'Camberwell', pc:'SE5', cat:'resident', year:null, era:'',
@@ -3527,9 +3577,9 @@
 
     { id:'james-callaghan', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/James_Callaghan_%281975%29.jpg/330px-James_Callaghan_%281975%29.jpg', name:'James Callaghan', area:'Blackheath', pc:'SE3', cat:'resident', year:1976, era:'PM 1976&ndash;1979',
       lat:null, lon:null, addr:'',
-      text:'Labour politician who served as Prime Minister of the United Kingdom from 1976 to 1979 &mdash; the only person to have held all four of the Great Offices of State (Chancellor, Home Secretary, Foreign Secretary and Prime Minister). He lived in Blackheath through the 1950s and 60s, and his daughter Margaret attended Blackheath High School.',
-      short:'The only person to hold all four Great Offices of State, including Prime Minister from 1976 to 1979, lived in Blackheath through the 1950s and 60s.',
-      refs:['https://en.wikipedia.org/wiki/James_Callaghan'] },
+      text:'James Callaghan was Labour Prime Minister from 1976 to 1979, and the only person to have held all four Great Offices of State: Chancellor, Home Secretary, Foreign Secretary and Prime Minister.\n\nAround 1960 the architects Gordon and Ursula Bowyer built a modern semi-detached pair at 17 and 17a Montpelier Row, on the edge of the heath: one house for themselves and the other for Callaghan, then an MP, and his family. His daughter Margaret went to Blackheath High School.',
+      short:'The only person to hold all four Great Offices of State lived in a modern house built for him on Montpelier Row, Blackheath, around 1960.',
+      refs:['https://en.wikipedia.org/wiki/James_Callaghan', 'https://ukmoho.co.uk/html/building/1442.html'] },
 
     { id:'james-robertson-justice', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/James_Robertson_Justice_in_The_Lady_Says_No_%281950%29.jpg/330px-James_Robertson_Justice_in_The_Lady_Says_No_%281950%29.jpg', name:'James Robertson Justice', area:'Lee', pc:'SE12', cat:'resident', year:1907, era:'Born 1907',
       lat:51.4437, lon:0.015, addr:'Baring Road',
@@ -3635,8 +3685,8 @@
 
     { id:'mitch-mitchell', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Mitch_Mitchell.png/330px-Mitch_Mitchell.png', name:'Mitch Mitchell', area:'Greenwich', pc:'SE10', cat:'resident', year:1946, era:'Born 1946',
       lat:null, lon:null, addr:'',
-      text:'Drummer of the Jimi Hendrix Experience, born in Greenwich in 1946, whose inventive, jazz-influenced drumming style helped define the sound of one of rock music\'s most celebrated power trios.',
-      short:'Drummer of the Jimi Hendrix Experience, born in Greenwich in 1946, whose inventive, jazz-influenced drumming style helped define the sound of one of rock music\'s most celebrated power trios.',
+      text:'Mitch Mitchell, drummer of the Jimi Hendrix Experience, is often said to have been born in Greenwich, but he was born in Ealing, west London, on 9 July 1946. He started out as a child actor in the BBC children&rsquo;s series Jennings at School before turning to the drums in the early 1960s.\n\nHis fast, jazz-influenced playing helped define the sound of Hendrix&rsquo;s trio, and he was inducted into the Rock and Roll Hall of Fame in 1992. He died in Portland, Oregon, in 2008. No firm Greenwich link has been found.',
+      short:'The Jimi Hendrix Experience&rsquo;s drummer is often said to have been born in Greenwich, but he was born in Ealing in 1946, and no firm Greenwich link has been found.',
       refs:['https://en.wikipedia.org/wiki/Mitch_Mitchell'] },
 
     { id:'montague-john-druitt', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/Montague_Druitt_oval.jpg/330px-Montague_Druitt_oval.jpg', name:'Montague John Druitt', area:'Blackheath', pc:'SE3', cat:'resident', year:null, era:'Lived here 1880s',
@@ -3705,16 +3755,16 @@
       short:'The only actor with three best-actor Oscars, who grew up on Crooms Hill in Greenwich, the son of the poet Cecil Day-Lewis.',
       refs:['https://en.wikipedia.org/wiki/Daniel_Day-Lewis'] },
 
-    { id:'sir-kenneth-branagh', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/Kenneth_Branagh_2010.jpg/330px-Kenneth_Branagh_2010.jpg', name:'Sir Kenneth Branagh', area:'Camberwell', pc:'SE5', cat:'resident', year:null, era:'',
+    { id:'sir-kenneth-branagh', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/Kenneth_Branagh_2010.jpg/330px-Kenneth_Branagh_2010.jpg', name:'Sir Kenneth Branagh', area:'Camberwell', pc:'SE5', cat:'resident', year:1960, era:'Born 1960',
       lat:null, lon:null, addr:'',
-      text:'Academy Award-winning actor and director born in Camberwell, celebrated for his Shakespearean film adaptations (Henry V, Hamlet) as well as a long career across stage, film and television.',
-      short:'Academy Award-winning actor and director born in Camberwell, celebrated for his Shakespearean film adaptations (Henry V, Hamlet) as well as a long career across stage, film and television.',
+      text:'Kenneth Branagh was born in Belfast in 1960 and raised mainly in Reading, then trained at RADA, which he later served as president. He made his name with Shakespeare on screen, directing and starring in Henry V (1989) and Hamlet (1996), and won the Oscar for best original screenplay for Belfast (2021), a film about his own childhood. He was knighted in 2012.\n\nHe is sometimes said to have been born in Camberwell, which is wrong, and no other Camberwell link has been found.',
+      short:'The actor and director of Henry V and Belfast was born in Belfast, not Camberwell as is sometimes said, and no other Camberwell link has been found.',
       refs:['https://en.wikipedia.org/wiki/Kenneth_Branagh'] },
 
     { id:'sir-nicholas-serota', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/2006%2C_Stuckist_Turner_Prize_demo_2006_%281%29_crop.jpg/330px-2006%2C_Stuckist_Turner_Prize_demo_2006_%281%29_crop.jpg', name:'Sir Nicholas Serota', area:'Camberwell', pc:'SE5', cat:'resident', year:null, era:'',
       lat:null, lon:null, addr:'',
-      text:'Art curator associated with Camberwell, who served as director of the Tate Gallery (later Tate) from 1988 to 2017, overseeing its transformation into one of the world\'s most significant contemporary art institutions, including the creation of [[tate-modern|Tate Modern]].',
-      short:'Art curator associated with Camberwell, who served as director of the Tate Gallery (later Tate) from 1988 to 2017, overseeing its transformation into one of the world\'s most significant contemporary art institutions, including the creation of Tate Modern.',
+      text:'Nicholas Serota, born in 1946 and raised in Hampstead, ran Modern Art Oxford and then the Whitechapel Gallery before becoming director of the Tate in 1988. Over nearly thirty years he oversaw the creation of [[tate-modern|Tate Modern]] in the old Bankside power station, which opened in 2000, and turned the Tate into one of the world&rsquo;s leading art institutions. He was knighted in 1999.\n\nHe is listed among Camberwell&rsquo;s notable people, but the connection has not been confirmed.',
+      short:'Director of the Tate from 1988 to 2017, who oversaw the creation of Tate Modern. He is listed among Camberwell&rsquo;s notable people, but the link is unconfirmed.',
       refs:['https://en.wikipedia.org/wiki/Nicholas_Serota'] },
 
     { id:'sir-richard-branson', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Richard_Branson_March_2015_%28cropped%29.jpg/330px-Richard_Branson_March_2015_%28cropped%29.jpg', name:'Sir Richard Branson', area:'Blackheath', pc:'SE3', cat:'resident', year:null, era:'',
@@ -3741,11 +3791,11 @@
       short:'Comedian, actor and filmmaker born in Camberwell, best known as a founding member of Monty Python, one of the most influential comedy troupes in British history.',
       refs:['https://en.wikipedia.org/wiki/Terry_Jones'] },
 
-    { id:'the-cator-estate', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/Former_lodge_to_the_Cator_Estate%2C_Manor_Way%2C_SE3_-_geograph.org.uk_-_2406048.jpg/330px-Former_lodge_to_the_Cator_Estate%2C_Manor_Way%2C_SE3_-_geograph.org.uk_-_2406048.jpg', name:'The Cator Estate', area:'Blackheath', pc:'SE3', cat:'grand', year:null, era:'Developed from the 18th century',
+    { id:'the-cator-estate', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/Former_lodge_to_the_Cator_Estate%2C_Manor_Way%2C_SE3_-_geograph.org.uk_-_2406048.jpg/330px-Former_lodge_to_the_Cator_Estate%2C_Manor_Way%2C_SE3_-_geograph.org.uk_-_2406048.jpg', name:'The Cator Estate', area:'Blackheath', pc:'SE3', cat:'grand', year:1783, era:'Developed from the 1780s',
       lat:null, lon:null, addr:'',
-      text:'Much of Blackheath\'s elegant Georgian street layout owes its shape to developer John Cator, who acquired land in the area in the 18th century and laid out the planned estate that still bears his name. In much the same way [[ted-christmas|Ted Christmas]] would later stamp his own family\'s names onto Forest Hill\'s Perry Vale over a century afterward, Cator\'s development gave a single individual\'s decisions a lasting, recognisable shape across an entire neighbourhood &mdash; just on a far grander, more aristocratic scale.',
-      short:'Much of Blackheath&rsquo;s elegant Georgian street plan was laid out by John Cator, who bought land here in the eighteenth century.',
-      refs:['https://en.wikipedia.org/wiki/Blackheath,_London'] },
+      text:'John Cator (1728&ndash;1806) was a timber merchant from a Quaker family whose firm traded from Mould Strand Wharf on Bankside, where Tate Modern now stands. He was an MP between 1772 and 1793, and put his money into land on the edge of the growing city, with estates in Blackheath, Beckenham, Addington and Croydon.\n\nAround 1783 he bought Sir Gregory Page&rsquo;s Wricklemarsh mansion at Blackheath, with its 250-acre estate, for a bargain &pound;22,250. The Palladian house was gradually demolished from 1787, and Cator broke the estate up into plots to be developed one by one. The upmarket Blackheath Park neighbourhood south-east of the heath is still known as the Cator Estate.',
+      short:'The timber merchant John Cator bought the Wricklemarsh estate around 1783, demolished its Palladian mansion and broke the land into plots: today&rsquo;s Blackheath Park, still called the Cator Estate.',
+      refs:['https://en.wikipedia.org/wiki/Blackheath,_London', 'https://en.wikipedia.org/wiki/John_Cator'] },
 
     { id:'the-fan-museum', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/The_Fan_Museum_%283400819225%29.jpg/330px-The_Fan_Museum_%283400819225%29.jpg', name:'The Fan Museum', area:'Greenwich', pc:'SE10', cat:'culture', year:1991, era:'Founded 1991',
       lat:51.4791, lon:-0.0081, addr:'12 Crooms Hill, SE10 8ER',
@@ -3755,10 +3805,11 @@
       web:'https://www.thefanmuseum.org.uk',
       ig:'https://www.instagram.com/thefanmuseum/' },
 
-    { id:'the-ha-ha-ha-ha-road', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Street_nameplate%2C_Ha-Ha_Road%2C_Woolwich_-_geograph.org.uk_-_4190951.jpg/330px-Street_nameplate%2C_Ha-Ha_Road%2C_Woolwich_-_geograph.org.uk_-_4190951.jpg', name:'The Ha-Ha, Ha-Ha Road', area:'Woolwich', pc:'SE18', cat:'grand', year:null, era:'Established early 19th century',
+    { id:'the-ha-ha-ha-ha-road', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Street_nameplate%2C_Ha-Ha_Road%2C_Woolwich_-_geograph.org.uk_-_4190951.jpg/330px-Street_nameplate%2C_Ha-Ha_Road%2C_Woolwich_-_geograph.org.uk_-_4190951.jpg', name:'The Ha-Ha, Ha-Ha Road', area:'Woolwich', pc:'SE18', cat:'grand', year:null, era:'Early 19th century',
       lat:51.4805, lon:0.0605, addr:'Ha-Ha Road, SE18',
-      text:'A "ha-ha" is a sunken ditch-and-wall boundary, built so it\'s invisible from a distance &mdash; keeping a view uninterrupted while still fencing off land, a favourite trick of 18th and 19th-century landscape designers. This one, established in the early 19th century on the edge of Woolwich Common as part of the military landscape around the [[royal-artillery-barracks|Royal Artillery Barracks]], gave its name directly to the road that still runs alongside it today: Ha-Ha Road, one of London\'s more unusual street names hiding a genuine piece of landscape engineering history.',
-      short:'A ha-ha is a sunken ditch-and-wall boundary, invisible from a distance. This early nineteenth-century one on Woolwich Common gave Ha-Ha Road its name.' },
+      text:'A ha-ha is a sunken ditch with a wall on one side, built so that a boundary cannot be seen from a distance and the view stays open. This one runs east to west across Woolwich Common and marks the southern edge of Barrack Field, the parade ground of the [[royal-artillery-barracks|Royal Artillery Barracks]], on land the Board of Ordnance acquired in 1773.\n\nHistoric England dates the ha-ha to the early 19th century, though a roadside ha-ha may have enclosed Barrack Field as early as the late 1770s. It is Grade II listed, and gave its name to the road that runs beside it: Ha-Ha Road.',
+      short:'A sunken ditch-and-wall boundary across Woolwich Common, marking the edge of the Royal Artillery&rsquo;s parade ground, which gave Ha-Ha Road its name.',
+      refs:['https://historicengland.org.uk/listing/the-list/list-entry/1078959', 'https://www.parksandgardens.org/places/woolwich-common-and-royal-artillery-barracks'] },
 
     { id:'the-john-penn-and-widow-smith-almshouses', img:'', name:'The John Penn and Widow Smith Almshouses', area:'Greenwich', pc:'SE10', cat:'grand', year:1884, era:'Built 1884',
       lat:51.4816, lon:-0.009, addr:'SE10',
@@ -3805,7 +3856,8 @@
     { id:'tomb-of-jane-mary-clouston', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Monument_to_Jane_Clouson%2C_Brockley_Cemetery_%2801%29.jpg/330px-Monument_to_Jane_Clouson%2C_Brockley_Cemetery_%2801%29.jpg', name:'Tomb of Jane Mary Clouson', area:'Brockley', pc:'SE4', cat:'memory', year:1871, era:'c.1871',
       lat:51.4586, lon:-0.0298, addr:'Brockley Cemetery',
       text:'A striking Victorian memorial in Brockley Cemetery, dating from around 1871 and designed by J. Lord, a mason of Deptford, in the form of a Portland stone figure of a kneeling infant at prayer, looking heavenward. It marks the grave of Jane Mary Clouson, a motherless young girl murdered in Kidbrooke Lane, Eltham, on the night of 25 April 1871; she died at [[guys-hospital|Guy\'s Hospital]] five days later. The tomb was paid for by public subscription &mdash; an outpouring of collective grief and sentiment characteristic of the Victorian era, still standing as a small, poignant piece of true-crime history.',
-      short:'A Portland stone infant kneeling in prayer marks the grave of Jane Mary Clouson, a young girl murdered in Eltham in 1871. Public subscription paid for it.' },
+      short:'A Portland stone infant kneeling in prayer marks the grave of Jane Mary Clouson, a young girl murdered in Eltham in 1871. Public subscription paid for it.',
+      refs:['https://historicengland.org.uk/listing/the-list/list-entry/1245064', 'https://en.wikipedia.org/wiki/Murder_of_Jane_Clouson', 'https://foblc.org.uk/posts/a-young-girl-is-murdered/'] },
 
     { id:'tommy-steele', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Tommy_Steele_1957_crop.jpg/330px-Tommy_Steele_1957_crop.jpg', name:'Tommy Steele', area:'Bermondsey', pc:'SE1', cat:'resident', year:null, era:'',
       lat:null, lon:null, addr:'',
@@ -3867,10 +3919,11 @@
       short:'The curved Art Deco Town Hall Chambers of 1932, opened by the future George VI, is the oldest surviving part of the complex &mdash; set to become a Goldsmiths art school.',
       refs:['https://en.wikipedia.org/wiki/Lewisham_Town_Hall'] },
 
-    { id:'meridian-west', img:'', name:'Meridian West', area:'Blackheath', pc:'SE3', cat:'grand', year:1965, era:'Built 1965',
+    { id:'meridian-west', img:'', name:'Meridian West', area:'Blackheath', pc:'SE3', cat:'grand', year:1965, era:'Built 1963&ndash;65',
       lat:null, lon:null, addr:'',
-      text:'A Grade II listed Modernist house built in 1965 by architect Julian Sofaer, one of a notable concentration of one-off modern houses built by architects for themselves or important clients across Blackheath in the postwar decades &mdash; so dense that a 1973 RIBA newsletter described the district as "over-architected to the tune of 38 [architects] to the square mile."',
-      short:'A Grade II-listed Modernist house of 1965 by Julian Sofaer, one of so many postwar architect-built homes that Blackheath was called &ldquo;over-architected&rdquo;.' },
+      text:'Meridian West is a modernist house built in 1963&ndash;65 by the architect Julian Sofaer for the entrepreneur Brant Screeton. Historic England calls it a fine and little-altered example of Sofaer&rsquo;s distinctive work, and his principal house design; it was listed Grade II in 2007.\n\nIt is one of a cluster of one-off modern houses that architects built across Blackheath after the war, so many that a 1973 RIBA newsletter described the district as &ldquo;over-architected to the tune of 38 [architects] to the square mile&rdquo;.',
+      short:'A modernist house of 1963&ndash;65 by Julian Sofaer, his principal house design, one of many one-off modern houses built across post-war Blackheath.',
+      refs:['https://historicengland.org.uk/listing/the-list/list-entry/1392348'] },
 
     { id:'nelson-house', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/Rotherhithe%2C_Nelson_House%2C_265_Rotherhithe_Street_-_geograph.org.uk_-_6166872.jpg/330px-Rotherhithe%2C_Nelson_House%2C_265_Rotherhithe_Street_-_geograph.org.uk_-_6166872.jpg', name:'Nelson House', area:'Rotherhithe', pc:'SE16', cat:'grand', year:1740, era:'Built c.1740',
       lat:51.5047, lon:-0.0336, addr:'265 Rotherhithe Street',
@@ -3904,14 +3957,15 @@
 
     { id:'the-royal-arsenal-and-woolwich-on-screen', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Royal_Arsenal%2C_Woolwich.jpg/330px-Royal_Arsenal%2C_Woolwich.jpg', name:'The Royal Arsenal and Woolwich on screen', area:'Woolwich', pc:'SE18', cat:'art', year:null, era:'',
       lat:null, lon:null, addr:'Royal Arsenal Riverside',
-      text:'The Royal Arsenal\'s grand Georgian and Victorian buildings have made it one of the UK\'s most in-demand filming backdrops. Woolwich ([[royal-arsenal|Royal Arsenal]]) Pier played a starring role as the location in BBC One\'s Line of Duty series five, one of the biggest British television events of recent years. The site has also stood in for a Bond villain\'s lair in Skyfall (2012), doubled for Victorian and Edwardian London across the Sherlock Holmes franchise starring Robert Downey Jr., and featured in the Bourne series. Nearby Calderwood Street, by the Old Town Hall, was used for Alfonso Cuarón\'s dystopian Children of Men (2006), and Thor: The Dark World filmed scenes at the [[old-royal-naval-college-domes|Old Royal Naval College]] just along the river in Greenwich.',
-      short:'The Arsenal&rsquo;s Georgian and Victorian buildings are a favourite filming backdrop &mdash; from Line of Duty and Skyfall to the Sherlock Holmes films.' },
+      text:'Woolwich has become a busy filming location, with the Royal Arsenal&rsquo;s Georgian and Victorian buildings and riverside at its centre. Woolwich ([[royal-arsenal|Royal Arsenal]]) Pier was a key location in the fifth series of BBC One&rsquo;s Line of Duty in 2019, and Jason Bourne (2016) filmed at Woolwich Arsenal DLR station and on Plumstead Road.\n\nAlfonso Cuarón shot parts of Children of Men (2006) on Calderwood Street, Thomas Street and Powis Street in the town centre. Claims that Skyfall and the Sherlock Holmes films used the Arsenal are not borne out by Greenwich&rsquo;s own list of productions, which places them at the [[old-royal-naval-college-domes|Old Royal Naval College]] along the river.',
+      short:'Woolwich on screen: the Royal Arsenal Pier in Line of Duty, the DLR station in Jason Bourne, and town-centre streets in Children of Men.',
+      refs:['https://visitgreenwich.org.uk/ideas-and-inspiration/film-and-tv', 'https://visitgreenwich.org.uk/ideas-and-inspiration/blog/read/2024/08/famous-film-locations-in-greenwich-b91'] },
 
     { id:'we-the-ragamuffin-1992-film', img:'', name:'We the Ragamuffin (1992 film)', area:'Peckham', pc:'SE15', cat:'art', year:1992, era:'1992',
       lat:null, lon:null, addr:'',
-      text:'A 30-minute musical film by Julian Henriques, shot on the North Peckham Estate, capturing British Caribbean dancehall culture through an improvised script performed by local musicians &mdash; an early, distinctive piece of screen work made with and about the community it portrays, rather than simply using the estate as a backdrop.',
+      text:'We the Ragamuffin is a 30-minute musical film by Julian Henriques, shot in 1992 on the North Peckham Estate, which captures British Caribbean dancehall culture through an improvised script performed by local musicians. It was made with and about the community it portrays, rather than using the estate as a backdrop.\n\nHenriques went on to write and direct Babymother (1998), often described as the first Black British musical, and became a professor at Goldsmiths, studying reggae sound systems.',
       short:'Julian Henriques&rsquo;s 1992 musical short, shot on the North Peckham Estate with local musicians, captures British Caribbean dancehall culture from inside the community.',
-      refs:['https://en.wikipedia.org/wiki/Peckham'] },
+      refs:['https://en.wikipedia.org/wiki/Peckham', 'https://en.wikipedia.org/wiki/Julian_Henriques'] },
 
     { id:'fight-club-mural', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/%27Fight_Club%27_by_Conor_Harrington_based_on_%27Massacre_of_the_Innocents%27_by_Charles_Le_Brun_in_Dulwich_Picture_Gallery.jpg/330px-%27Fight_Club%27_by_Conor_Harrington_based_on_%27Massacre_of_the_Innocents%27_by_Charles_Le_Brun_in_Dulwich_Picture_Gallery.jpg', name:'Fight Club mural', area:'Spurling Road, East Dulwich', pc:'SE22', cat:'art', year:2013, era:'Painted 2013, Dulwich Outdoor Gallery',
       lat:51.4602, lon:-0.0748, addr:'Spurling Road, opposite the East Dulwich Tavern, SE22',
@@ -10600,10 +10654,10 @@
       short:'The Port of London Authority&rsquo;s grand headquarters of 1922, with Father Thames on its tower, now a hotel.',
       refs:['https://en.wikipedia.org/wiki/10_Trinity_Square', 'https://historicengland.org.uk/listing/the-list/list-entry/1079138'] },
 
-    { id:'fifteen-old-bailey', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Green_Arbour_Court_Holborn_Viaduct_and_Newgate_St_%2814065195266%29.jpg/330px-Green_Arbour_Court_Holborn_Viaduct_and_Newgate_St_%2814065195266%29.jpg', name:'15 Old Bailey', area:'Old Bailey, St Paul&rsquo;s', pc:'EC4', cat:'grand', year:null, era:'Built 1900s',
+    { id:'fifteen-old-bailey', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Green_Arbour_Court_Holborn_Viaduct_and_Newgate_St_%2814065195266%29.jpg/330px-Green_Arbour_Court_Holborn_Viaduct_and_Newgate_St_%2814065195266%29.jpg', name:'15 Old Bailey', area:'Old Bailey, St Paul&rsquo;s', pc:'EC4', cat:'grand', year:1874, era:'Completed 1874',
       lat:51.5163, lon:-0.1027, addr:'15 Old Bailey, EC4M 7EF',
-      text:'15 Old Bailey, also numbered 1&ndash;8 Holborn Viaduct, is a Grade II listed building opposite the Central Criminal Court, built as a hotel. It stands on the corner where Old Bailey meets Holborn Viaduct.',
-      short:'A Grade II listed former hotel opposite the Central Criminal Court, on the corner of Holborn Viaduct.',
+      text:'15 Old Bailey, also numbered 1&ndash;8 Holborn Viaduct, was completed in 1874 as a hotel for Felix Spiers and Christopher Pond, partners who ran several of London&rsquo;s big hotels. Evans Cronk designed it in a French Second Empire style, then fashionable for hotels, in cream brick under a tall slate mansard roof with ornate dormers.\n\nSpiers and Pond opened the Holborn Viaduct Station Hotel next door the same year, in a similar style; that was demolished after bomb damage in 1941. This one survived, was refurbished for Friends Provident in the 1980s, and is a hotel again. It is Grade II listed.',
+      short:'A French Second Empire-style hotel of 1874, opposite the Central Criminal Court, built for the hoteliers Spiers and Pond and now a hotel again.',
       refs:['https://en.wikipedia.org/wiki/15_Old_Bailey', 'https://historicengland.org.uk/listing/the-list/list-entry/1375723'] },
 
     { id:'three-to-six-guilford-place', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/3-6_Guilford_Place%2C_London_04.jpg/330px-3-6_Guilford_Place%2C_London_04.jpg', name:'3&ndash;6 Guilford Place', area:'Guilford Place, Holborn', pc:'WC1', cat:'grand', year:1793, era:'Built 1791&ndash;1793',
@@ -10624,10 +10678,10 @@
       short:'The Westminster Bank&rsquo;s head office of 1923&ndash;31, by the architects of the Ritz, opposite the Bank of England.',
       refs:['https://en.wikipedia.org/wiki/41_Lothbury', 'https://historicengland.org.uk/listing/the-list/list-entry/1079136'] },
 
-    { id:'forty-nine-fleet-street', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/49_and_50_Fleet_Street%2C_London%2C_December_2022.jpg/330px-49_and_50_Fleet_Street%2C_London%2C_December_2022.jpg', name:'49&ndash;50 Fleet Street', area:'Fleet Street', pc:'EC4', cat:'grand', year:null, era:'Edwardian',
+    { id:'forty-nine-fleet-street', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/49_and_50_Fleet_Street%2C_London%2C_December_2022.jpg/330px-49_and_50_Fleet_Street%2C_London%2C_December_2022.jpg', name:'49&ndash;50 Fleet Street', area:'Fleet Street', pc:'EC4', cat:'grand', year:1911, era:'Built 1911',
       lat:51.514, lon:-0.1089, addr:'49&ndash;50 Fleet Street, EC4Y 1BE',
-      text:'49&ndash;50 Fleet Street, sometimes called the Norwich Union Insurance Building, is an Edwardian former office block on Fleet Street. It is Grade II listed.',
-      short:'An Edwardian former insurance office on Fleet Street, Grade II listed.',
+      text:'49&ndash;50 Fleet Street, sometimes called the Norwich Union Insurance Building, was built in 1911 to designs by Jack McMullens Brooks, in an elaborate Edwardian Baroque style. Its site has a long insurance history: from the 1730s it was the office of the Amicable Society, founded in 1707 and often called the world&rsquo;s first life insurance company, which Norwich Union took over in 1866.\n\nThe central niche holds Stanley Young&rsquo;s sculpture of Prudence, Justice and Liberality. In 2018 the building became part of the Apex Hotel next door. It is Grade II listed.',
+      short:'An Edwardian Baroque office block of 1911 on the site of the Amicable Society, often called the world&rsquo;s first life insurance company.',
       refs:['https://en.wikipedia.org/wiki/49%E2%80%9350_Fleet_Street', 'https://historicengland.org.uk/listing/the-list/list-entry/1064695'] },
 
     { id:'sixty-carey-street', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/60_Carey_Street_%28geograph_5380549%29.jpg/330px-60_Carey_Street_%28geograph_5380549%29.jpg', name:'60 Carey Street', area:'Carey Street, Holborn', pc:'WC2', cat:'grand', year:null, era:'Georgian',
@@ -10636,10 +10690,10 @@
       short:'A Georgian house among the law courts and Inns, now owned by the Law Society.',
       refs:['https://en.wikipedia.org/wiki/60_Carey_Street', 'https://historicengland.org.uk/listing/the-list/list-entry/1244098'] },
 
-    { id:'eighty-coleman-street', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/2014-08-07_80_coleman_street_0209_v1.jpg/330px-2014-08-07_80_coleman_street_0209_v1.jpg', name:'80 Coleman Street', area:'Coleman Street, Monument', pc:'EC2', cat:'grand', year:null, era:'Edwardian',
+    { id:'eighty-coleman-street', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/2014-08-07_80_coleman_street_0209_v1.jpg/330px-2014-08-07_80_coleman_street_0209_v1.jpg', name:'80 Coleman Street', area:'Coleman Street, Monument', pc:'EC2', cat:'grand', year:null, era:'18th century, altered c.1800',
       lat:51.517, lon:-0.0897, addr:'80 Coleman Street, EC2R 5BJ',
-      text:'80 Coleman Street is an Edwardian office building near the Guildhall. From 1999 it was the home of the Institute of Marine Engineering, Science and Technology, until the institute moved to Aldgate. It is Grade II listed.',
-      short:'An Edwardian office building near the Guildhall, home of the Institute of Marine Engineering from 1999.',
+      text:'80 Coleman Street, near the Guildhall, was the home of the Institute of Marine Engineering, Science and Technology from 1999 until the institute moved to Aldgate. Wikipedia calls it an Edwardian building, but Historic England&rsquo;s listing describes a former house of the early to mid 18th century, altered around 1800 and again in the late 20th century, which still has its original open-well staircase with turned balusters inside.\n\nColeman Street itself is thought to take its name from the charcoal-burners, or coalmen, who worked here around the time of the Norman Conquest. The building is Grade II listed.',
+      short:'A Grade II listed former house on Coleman Street, dated by Historic England to the 18th century, that was home to the Institute of Marine Engineering from 1999.',
       refs:['https://en.wikipedia.org/wiki/80_Coleman_Street', 'https://historicengland.org.uk/listing/the-list/list-entry/1251862'] },
 
     { id:'eighty-fetter-lane', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/80_Fetter_Lane%2C_London_%288474952439%29.jpg/330px-80_Fetter_Lane%2C_London_%288474952439%29.jpg', name:'80 Fetter Lane', area:'Fetter Lane, Holborn', pc:'EC4', cat:'grand', year:null, era:'Edwardian',
@@ -10703,10 +10757,10 @@
       short:'George Dance the Younger&rsquo;s first major work, built against the line of the old City wall in the 1760s.',
       refs:['https://en.wikipedia.org/wiki/All_Hallows-on-the-Wall', 'https://historicengland.org.uk/listing/the-list/list-entry/1064632'] },
 
-    { id:'angler-restaurant', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Angler%2C_Moorgate_2025-08-16.jpg/330px-Angler%2C_Moorgate_2025-08-16.jpg', name:'Angler', area:'South Place, Monument', pc:'EC2', cat:'food', year:null, era:'Restaurant',
+    { id:'angler-restaurant', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Angler%2C_Moorgate_2025-08-16.jpg/330px-Angler%2C_Moorgate_2025-08-16.jpg', name:'Angler', area:'South Place, Monument', pc:'EC2', cat:'food', year:2012, era:'Opened 2012',
       lat:51.5191, lon:-0.0864, addr:'3 South Place, EC2M 2AF',
-      text:'Angler is a seafood restaurant on the top floor of the South Place Hotel, just north of Finsbury Circus. It serves fish and shellfish from British waters, and has a roof terrace looking over the City.',
-      short:'A seafood restaurant with a roof terrace on the top floor of the South Place Hotel.',
+      text:'Angler is a seafood restaurant on the seventh floor of the South Place Hotel, just north of Finsbury Circus, which opened with the hotel in 2012. It cooks fish and shellfish from British waters, with Mediterranean, Asian, French and Nordic influences and a focus on sustainable sourcing.\n\nIt won a Michelin star in 2014, and has a roof terrace looking out over the City.',
+      short:'A seafood restaurant on the top floor of the South Place Hotel, opened in 2012, which won a Michelin star in 2014.',
       refs:['https://en.wikipedia.org/wiki/Angler_(London_restaurant)'],
       web:'https://anglerrestaurant.com/' },
 
@@ -10813,10 +10867,10 @@
       short:'Henry VIII&rsquo;s palace by the Fleet became a house of correction, and its name came to mean a prison.',
       refs:['https://en.wikipedia.org/wiki/Bridewell_Palace'] },
 
-    { id:'britannia-house-city', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/16-17_Old_Bailey_%28geograph_2503414%29.jpg/330px-16-17_Old_Bailey_%28geograph_2503414%29.jpg', name:'Britannia House', area:'Old Bailey, St Paul&rsquo;s', pc:'EC4', cat:'grand', year:null, era:'Edwardian',
+    { id:'britannia-house-city', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/16-17_Old_Bailey_%28geograph_2503414%29.jpg/330px-16-17_Old_Bailey_%28geograph_2503414%29.jpg', name:'Britannia House', area:'Old Bailey, St Paul&rsquo;s', pc:'EC4', cat:'grand', year:1920, era:'Built 1912&ndash;20',
       lat:51.516, lon:-0.1025, addr:'Old Bailey, EC4M',
-      text:'Britannia House is an Edwardian office block on Old Bailey, a short walk from the Central Criminal Court. It is Grade II listed.',
-      short:'A Grade II listed Edwardian office block on Old Bailey.',
+      text:'Britannia House was built between 1912 and 1920, to designs by Arthur Frederick Usher, for the London, Chatham and Dover Railway, close to its Holborn Viaduct terminus. It is Portland stone in an Edwardian Baroque style with French touches, under a high mansard roof of Westmorland slate with copper detailing.\n\nAbove the doorway, allegorical sculptures represent travel by rail and by sea. The interior was refurbished in 2019&ndash;21, keeping the historic front. It is Grade II listed.',
+      short:'An Edwardian Baroque office block built in 1912&ndash;20 for the London, Chatham and Dover Railway, with sculptures of rail and sea travel over its door.',
       refs:['https://en.wikipedia.org/wiki/Britannia_House', 'https://historicengland.org.uk/listing/the-list/list-entry/1251982'] },
 
     { id:'britannic-house', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Finsbury_Circus%2C_EC2_%284%29_-_geograph.org.uk_-_5033261.jpg/330px-Finsbury_Circus%2C_EC2_%284%29_-_geograph.org.uk_-_5033261.jpg', name:'Britannic House', area:'Finsbury Circus, Monument', pc:'EC2', cat:'grand', year:1925, era:'Built 1921&ndash;1925',
@@ -10837,10 +10891,10 @@
       short:'An Edwardian office block with interiors by C. F. A. Voysey, wrapped around All Hallows-on-the-Wall.',
       refs:['https://en.wikipedia.org/wiki/Cable_House,_London', 'https://historicengland.org.uk/listing/the-list/list-entry/1064588'] },
 
-    { id:'carlisle-house-holborn', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Carlisle_House%2C_8_and_10_Southampton_Row%2C_Holborn%2C_February_2025.jpg/330px-Carlisle_House%2C_8_and_10_Southampton_Row%2C_Holborn%2C_February_2025.jpg', name:'Carlisle House', area:'Southampton Row, Holborn', pc:'WC1', cat:'grand', year:null, era:'Edwardian',
+    { id:'carlisle-house-holborn', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Carlisle_House%2C_8_and_10_Southampton_Row%2C_Holborn%2C_February_2025.jpg/330px-Carlisle_House%2C_8_and_10_Southampton_Row%2C_Holborn%2C_February_2025.jpg', name:'Carlisle House', area:'Southampton Row, Holborn', pc:'WC1', cat:'grand', year:1906, era:'Built 1905&ndash;06',
       lat:51.5182, lon:-0.1203, addr:'Southampton Row, WC1B',
-      text:'Carlisle House is a Grade II listed Edwardian office block on Southampton Row, one of a group of buildings put up when the street was widened in the early 1900s.',
-      short:'A Grade II listed Edwardian office block on Southampton Row.',
+      text:'Carlisle House is one of the Edwardian office blocks put up when the southern end of Southampton Row was widened in the early 1900s, as a continuation of the new Kingsway. It was designed by Bradshaw Gass &amp; Hope and built in 1905&ndash;06, an early London example of a steel-framed building.\n\nIt was listed Grade II in 1988 and is part of the Kingsway conservation area.',
+      short:'An early steel-framed office block of 1905&ndash;06, built when Southampton Row was widened as a continuation of Kingsway.',
       refs:['https://en.wikipedia.org/wiki/Carlisle_House,_Holborn', 'https://historicengland.org.uk/listing/the-list/list-entry/1378785'] },
 
     { id:'carmelite-house', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Carmelite_House%2C_Carmelite_Street%2C_London%2C_June_2023.jpg/330px-Carmelite_House%2C_Carmelite_Street%2C_London%2C_June_2023.jpg', name:'Carmelite House', area:'Carmelite Street, Fleet Street', pc:'EC4', cat:'grand', year:1898, era:'Built 1890s',
@@ -10985,10 +11039,10 @@
       short:'The hall of the Dyers&rsquo; Company, which shares ownership of the Thames swans with the Crown and the Vintners.',
       refs:['https://en.wikipedia.org/wiki/Worshipful_Company_of_Dyers', 'https://historicengland.org.uk/listing/the-list/list-entry/1359153'] },
 
-    { id:'east-india-arms', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Eastern_City_of_London_08.03.2013_16-14-33_east_india_arms.jpg/330px-Eastern_City_of_London_08.03.2013_16-14-33_east_india_arms.jpg', name:'East India Arms', area:'Fenchurch Street, Monument', pc:'EC3', cat:'pub', year:null, era:'Pub',
+    { id:'east-india-arms', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Eastern_City_of_London_08.03.2013_16-14-33_east_india_arms.jpg/330px-Eastern_City_of_London_08.03.2013_16-14-33_east_india_arms.jpg', name:'East India Arms', area:'Fenchurch Street, Monument', pc:'EC3', cat:'pub', year:1829, era:'Built 1829',
       lat:51.5123, lon:-0.0792, addr:'67 Fenchurch Street, EC3M 4BR',
-      text:'The East India Arms is a small pub on Fenchurch Street, close to where the East India Company had its headquarters on Leadenhall Street. The company, which ruled much of India from London, gave the pub its name.',
-      short:'A small Fenchurch Street pub named after the East India Company, whose headquarters stood nearby.',
+      text:'The East India Arms is a small pub on Fenchurch Street, close to where the East India Company had its headquarters on Leadenhall Street. The building dates from 1829, part of a block of four-storey red-brick houses that held merchants trading with the company; the rest of the block was demolished in 1910.\n\nThe site is believed to have been a pub, the Magpie Ale House, since at least 1645. The 1829 building is the oldest in the Lloyd&rsquo;s Avenue Conservation Area, and is said to be the only place in the City still linked by name to the company. Today it is a Shepherd Neame pub with bar stools and standing room only.',
+      short:'A small pub of 1829 near the old East India Company headquarters, on a site that has probably held a pub since 1645.',
       refs:['https://en.wikipedia.org/wiki/East_India_Arms'] },
 
     { id:'holborn-viaduct-power-station', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Edison_Electric_Light_Station%2C_Holborn_Viaduct%2C_London.jpg/330px-Edison_Electric_Light_Station%2C_Holborn_Viaduct%2C_London.jpg', name:'Edison&rsquo;s Holborn Viaduct power station', area:'Holborn Viaduct, Holborn', pc:'EC1', cat:'works', year:1882, era:'Opened 1882',
@@ -11178,10 +11232,10 @@
       short:'Alfred Waterhouse&rsquo;s vast red terracotta Gothic headquarters for the Prudential, finished in 1901.',
       refs:['https://en.wikipedia.org/wiki/Holborn_Bars', 'https://historicengland.org.uk/listing/the-list/list-entry/1379064'] },
 
-    { id:'holborn-town-hall', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Holborn_Town_Hall_-_geograph.org.uk_-_668999.jpg/330px-Holborn_Town_Hall_-_geograph.org.uk_-_668999.jpg', name:'Holborn Town Hall', area:'High Holborn, Holborn', pc:'WC1', cat:'grand', year:1908, era:'Built 1906&ndash;1908',
+    { id:'holborn-town-hall', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Holborn_Town_Hall_-_geograph.org.uk_-_668999.jpg/330px-Holborn_Town_Hall_-_geograph.org.uk_-_668999.jpg', name:'Holborn Town Hall', area:'High Holborn, Holborn', pc:'WC1', cat:'grand', year:1908, era:'Opened 1908',
       lat:51.5169, lon:-0.1227, addr:'193&ndash;197 High Holborn, WC1V 7BD',
-      text:'Holborn Town Hall was built in the early 1900s for the Metropolitan Borough of Holborn, which merged into Camden in 1965. It was later used by the council and as offices. It is Grade II listed.',
-      short:'The Edwardian town hall of the old Metropolitan Borough of Holborn.',
+      text:'Holborn Town Hall grew out of a public library of 1894 on High Holborn, designed by William Rushworth in a French Renaissance style. When the Metropolitan Borough of Holborn was created in 1900, the council added a new central and western wing to match, and the enlarged building was opened by the Lord Mayor on 13 October 1908.\n\nIt held a court room and a council chamber. When Holborn merged into the London Borough of Camden in 1965 it stopped being a seat of local government, and it was converted to restaurants and offices. It is Grade II listed.',
+      short:'A public library of 1894, extended into Holborn&rsquo;s town hall in 1908 and converted to restaurants and offices after Holborn merged into Camden in 1965.',
       refs:['https://en.wikipedia.org/wiki/Holborn_Town_Hall', 'https://historicengland.org.uk/listing/the-list/list-entry/1378893'] },
 
     { id:'holborn-viaduct', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Holborn_Viaduct%2C_London-14440858913.jpg/330px-Holborn_Viaduct%2C_London-14440858913.jpg', name:'Holborn Viaduct', area:'Holborn Viaduct, Holborn', pc:'EC1', cat:'works', year:1869, era:'Opened 1869',
@@ -11978,8 +12032,8 @@
 
     { id:'st-pancras-soper-lane', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Pancras_Lane_site_of_St_Pancras_Soper_Lane.JPG/330px-Pancras_Lane_site_of_St_Pancras_Soper_Lane.JPG', name:'St Pancras, Soper Lane', area:'Pancras Lane, St Paul&rsquo;s', pc:'EC4', cat:'green', year:1666, era:'Destroyed 1666',
       lat:51.5132, lon:-0.0919, addr:'Pancras Lane, EC4N',
-      text:'St Pancras, Soper Lane, was a medieval parish church destroyed in the Great Fire of 1666 and never rebuilt. Its churchyard survives as a tiny garden on Pancras Lane. A plaque marks the site of the church.',
-      short:'A tiny garden on the churchyard of a medieval church destroyed in the Great Fire and never rebuilt.',
+      text:'St Pancras, Soper Lane, was a small medieval parish church in Cheap ward, first built in the 12th century, with a tower of five bells. Its parish had some wealthy residents: in 1617 Thomas Chapman gave it a monument to Elizabeth I, and he and other benefactors paid for its renovation in 1621.\n\nIt was destroyed in the Great Fire of 1666 and never rebuilt; the parish was joined to St Mary-le-Bow. Its churchyard survives as a tiny garden on Pancras Lane, where a plaque marks the site of the church.',
+      short:'A small medieval church destroyed in the Great Fire of 1666 and never rebuilt. Its churchyard survives as a tiny garden on Pancras Lane.',
       refs:['https://en.wikipedia.org/wiki/St_Pancras,_Soper_Lane'] },
 
     { id:'st-pauls-cathedral', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/St_Pauls_aerial_%28cropped%29.jpg/330px-St_Pauls_aerial_%28cropped%29.jpg', name:'St Paul&rsquo;s Cathedral', area:'St Paul&rsquo;s Churchyard, St Paul&rsquo;s', pc:'EC4', cat:'grand', year:1710, era:'Built 1675&ndash;1710',
@@ -12192,8 +12246,8 @@
 
     { id:'the-centre-page', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Centre_Page%2C_St_Pauls%2C_EC4_%283778235055%29.jpg/330px-Centre_Page%2C_St_Pauls%2C_EC4_%283778235055%29.jpg', name:'The Centre Page', area:'Knightrider Street, St Paul&rsquo;s', pc:'EC4', cat:'pub', year:null, era:'Mid 19th century',
       lat:51.5125, lon:-0.0986, addr:'29 Knightrider Street, EC4V 5BH',
-      text:'The Centre Page is a Grade II listed pub at 29&ndash;33 Knightrider Street, built in the mid 19th century and formerly called the Horn Tavern.',
-      short:'A Grade II listed Victorian pub near St Paul&rsquo;s, formerly the Horn Tavern.',
+      text:'The Centre Page is a Grade II listed pub at 29&ndash;33 Knightrider Street, made up of three mid-19th-century buildings, and was previously called the Horn Tavern. No. 29 is a five-storey brick building with stucco window surrounds, and Nos. 31 and 33 are a pair with arched upper windows and a steep mansard roof.\n\nAll three share a pilastered pub front, and a large corner lantern on Sermon Lane is still lettered &ldquo;Horn Tavern&rdquo;.',
+      short:'A Grade II listed mid-19th-century pub near St Paul&rsquo;s, once the Horn Tavern; its corner lantern still carries the old name.',
       refs:['https://en.wikipedia.org/wiki/The_Centre_Page', 'https://historicengland.org.uk/listing/the-list/list-entry/1064623'] },
 
     { id:'the-cheshire-cheese-temple', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/Cheshire_Cheese%2C_Strand%2C_2025-10-07.jpg/330px-Cheshire_Cheese%2C_Strand%2C_2025-10-07.jpg', name:'The Cheshire Cheese, Little Essex Street', area:'Little Essex Street, Fleet Street', pc:'WC2', cat:'pub', year:1928, era:'Rebuilt 1928',
@@ -12232,10 +12286,10 @@
       short:'The tavern where Ben Jonson&rsquo;s Apollo Club met, demolished in 1787 to expand Child&rsquo;s bank.',
       refs:['https://en.wikipedia.org/wiki/The_Devil_Tavern', 'https://www.cityoflondon.gov.uk/assets/Services-DCCS/City-of-London-Blue-Plaques-Directory.pdf'] },
 
-    { id:'duke-of-york-roger-street', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Duke%2C_Bloomsbury%2C_WC1_%282843228043%29.jpg/330px-Duke%2C_Bloomsbury%2C_WC1_%282843228043%29.jpg', name:'The Duke of York, Roger Street', area:'Roger Street, Holborn', pc:'WC1', cat:'pub', year:null, era:'Pub',
+    { id:'duke-of-york-roger-street', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Duke%2C_Bloomsbury%2C_WC1_%282843228043%29.jpg/330px-Duke%2C_Bloomsbury%2C_WC1_%282843228043%29.jpg', name:'The Duke of York, Roger Street', area:'Roger Street, Holborn', pc:'WC1', cat:'pub', year:1938, era:'Built 1937&ndash;38',
       lat:51.5228, lon:-0.1165, addr:'7 Roger Street, WC1N 2PB',
-      text:'The Duke of York is a Grade II listed pub on Roger Street. It is a quiet corner pub in the back streets between Gray&rsquo;s Inn and Lamb&rsquo;s Conduit Street.',
-      short:'A Grade II listed 1930s corner pub in the back streets near Gray&rsquo;s Inn.',
+      text:'The Duke of York is a corner pub in the back streets between Gray&rsquo;s Inn and Lamb&rsquo;s Conduit Street. It is part of Mytre House, built in 1937&ndash;38 by the architect D. E. Harrington, and is on CAMRA&rsquo;s National Inventory of Historic Pub Interiors.\n\nRoger Street&rsquo;s curve follows a lost brook, a small tributary of the River Fleet sometimes called Lamb&rsquo;s Conduit, which once marked the boundary between the parishes of Holborn and St Pancras. The pub was listed Grade II in 2010.',
+      short:'A 1930s corner pub with a historic interior, on a street whose curve follows a lost tributary of the River Fleet.',
       refs:['https://en.wikipedia.org/wiki/Duke_of_York,_Bloomsbury', 'https://historicengland.org.uk/listing/the-list/list-entry/1393968'] },
 
     { id:'the-edgar-wallace', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/The_Edgar_Wallace_Pub_%284856116057%29.jpg/330px-The_Edgar_Wallace_Pub_%284856116057%29.jpg', name:'The Edgar Wallace', area:'Essex Street, Fleet Street', pc:'WC2', cat:'pub', year:1777, era:'Dates from 1777',
@@ -12294,7 +12348,7 @@
 
     { id:'the-harrow-whitefriars', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/The_Harrow_Pub%2C_Whitefriars_Street_-_City_Of_London._%284856951782%29.jpg/330px-The_Harrow_Pub%2C_Whitefriars_Street_-_City_Of_London._%284856951782%29.jpg', name:'The Harrow', area:'Whitefriars Street, Fleet Street', pc:'EC4', cat:'pub', year:1720, era:'Early 18th century',
       lat:51.5129, lon:-0.1068, addr:'22 Whitefriars Street, EC4Y 8JJ',
-      text:'The Harrow on Whitefriars Street is a Grade II listed pub built in the early 18th century, originally as two houses. It was a favourite of Fleet Street journalists.',
+      text:'The Harrow on Whitefriars Street was built in the early 18th century as two houses: three storeys of red brick with a mansard roof, given a pilastered pub front in the 19th century. Its back faces Primrose Hill, a tiny lane behind.\n\nIt was a favourite of Fleet Street journalists when the newspapers were still next door. It has been Grade II listed since 1950.',
       short:'An early 18th-century pub made from two houses, once a haunt of Fleet Street journalists.',
       refs:['https://en.wikipedia.org/wiki/The_Harrow,_London', 'https://historicengland.org.uk/listing/the-list/list-entry/1285203'] },
 
@@ -12401,7 +12455,7 @@
 
     { id:'ship-tavern-lime-street', img:'https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Ship_Tavern%2C_City%2C_EC3_%283781448104%29.jpg/330px-Ship_Tavern%2C_City%2C_EC3_%283781448104%29.jpg', name:'The Ship, Lime Street', area:'Lime Street, Monument', pc:'EC3', cat:'pub', year:null, era:'Mid 19th century',
       lat:51.512, lon:-0.0835, addr:'27 Lime Street, EC3M 7HR',
-      text:'The Ship was a pub at 27 Lime Street in a Grade II listed building of the mid 19th century. It closed in 2010 and is now a restaurant, but the building and its pub frontage survive among the towers of the insurance district.',
+      text:'The Ship was a pub at 27 Lime Street, in a mid-19th-century classical building of gault brick with a slated mansard roof. When it was listed in 1972, Historic England described its pilastered ground floor with arched wooden window and door frames and decorated glass, and an interior that was plain but little altered.\n\nThe pub closed in 2010 and the building is now a restaurant, but its Victorian front survives among the towers of the insurance district. It is Grade II listed.',
       short:'A Grade II listed Victorian pub building in Lime Street, closed as a pub in 2010 but surviving among the towers.',
       refs:['https://en.wikipedia.org/wiki/The_Ship_Tavern,_Lime_Street', 'https://historicengland.org.uk/listing/the-list/list-entry/1193443'] },
 
