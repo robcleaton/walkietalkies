@@ -104,6 +104,11 @@
       history:'Eltham Palace was a royal residence from the 13th century, hosting a public Christmas under Henry III in 1270 and parliaments under Edward III in the 1370s. Well Hall, another manor within the parish, later housed the Tudor scholar Margaret Roper and, much later, the socialist writers Hubert Bland and Edith Nesbit. Eltham remained part of Kent until 1889, then passed through the Metropolitan Borough of Woolwich before joining the London Borough of Greenwich in 1965. The Bexleyheath railway line, opened in 1895, triggered decades of suburban estate-building, from Archibald Cameron Corbett\'s Edwardian houses to the wartime Progress Estate of 1915 and further council estates into the 1960s &mdash; all wrapped around a medieval palace that Stephen Courtauld dramatically remodelled in Art Deco style in the 1930s.',
       image:'' },
 
+    'fleet street': { name:'Fleet Street', postcodes:'EC4, WC2',
+      overview:'Fleet Street runs from Ludgate Circus to the Royal Courts of Justice, with the Inner and Middle Temple between it and the river. For three centuries it was the home of Britain&rsquo;s newspapers, and it is still full of old taverns, courts, alleys and lawyers&rsquo; chambers.',
+      history:'The street takes its name from the River Fleet, now buried beneath Farringdon Street. The Knights Templar built their round church here in 1185, and lawyers took over their precinct in the 14th century. The first daily newspaper was printed beside the Fleet in 1702, and printers and journalists filled the street until the papers moved away in the 1980s. Samuel Johnson compiled his Dictionary in Gough Square, and Temple Bar marked the City&rsquo;s boundary with Westminster.',
+      image:'' },
+
     'forest hill': { name:'Forest Hill', postcodes:'SE23',
       overview:'Forest Hill sits on the steep slope above the old Great North Wood, a district shaped almost entirely by two 19th-century arrivals &mdash; a railway and a museum &mdash; that turned a patch of forest into a distinctly varied stretch of Victorian and Edwardian streets.',
       history:'The name simply describes what was here before development &mdash; woodland, part of the ancient Great North Wood. A canal opened through the area in 1809 but failed commercially and was converted into a railway by 1839, and once the Crystal Palace relocated to neighbouring Sydenham in 1854, Forest Hill filled in quickly with new housing. London\'s oldest surviving swimming pool opened on Dartmouth Road in 1884, and in 1901 the tea merchant Frederick Horniman gave his private museum and gardens to the public, creating the Horniman Museum &mdash; still the district\'s best-known landmark, home to an eccentric mix of taxidermy, musical instruments and the world\'s first mounted walrus.',
@@ -122,6 +127,11 @@
     'herne hill': { name:'Herne Hill', postcodes:'SE24',
       overview:'Herne Hill is a district of terraced Victorian streets straddling Lambeth and Southwark, built up around its own railway station from the 1860s, and known today for Brockwell Park and its 1891 velodrome.',
       history:'The land here formed part of the Manor of Milkwell from at least 1291, a mix of farms and woodland split between the Camberwell and Lambeth parishes. Samuel Sanders began leasing plots to wealthy families from 1783, and by the mid-19th century Herne Hill was a prosperous merchant suburb of substantial villas &mdash; the young John Ruskin grew up in one of them from the age of four. The railway\'s arrival in 1862 brought demand for smaller housing, and the terraced streets that define the area today mostly date from the following decades. Herne Hill Velodrome, opened in 1891, went on to host the track cycling at the 1948 London Olympics, and remains one of the oldest cycling tracks still in regular use anywhere in the world.',
+      image:'' },
+
+    'holborn': { name:'Holborn', postcodes:'EC1, EC4, WC1, WC2',
+      overview:'Holborn lies between the City and Bloomsbury: Gray&rsquo;s Inn, Lincoln&rsquo;s Inn and Lincoln&rsquo;s Inn Fields, the jewellers of Hatton Garden&rsquo;s edge, Chancery Lane and Holborn Viaduct, and the Georgian streets around Red Lion Square, Lamb&rsquo;s Conduit Street and Great Ormond Street.',
+      history:'Holborn grew along the main road west out of the City, where lawyers settled in the Inns of Court and Chancery from the 14th century. Lincoln&rsquo;s Inn Fields, laid out in the 1630s, became London&rsquo;s largest square, and Nicholas Barbon built Red Lion Square in 1684. Dickens lived on Doughty Street, and Britain&rsquo;s first children&rsquo;s hospital opened on Great Ormond Street in 1852. The Victorians cut Holborn Viaduct across the Fleet valley and Kingsway through the slums, and Edison lit the viaduct with the first public power station in 1882.',
       image:'' },
 
     'honor oak': { name:'Honor Oak', postcodes:'SE23',
@@ -157,6 +167,11 @@
     'limehouse': { name:'Limehouse', postcodes:'E14',
       overview:'Limehouse sits on the north bank of the Thames between Wapping and the Isle of Dogs, where the Regent&rsquo;s Canal meets the river at Limehouse Basin. It mixes riverside pubs and warehouses with Hawksmoor&rsquo;s St Anne&rsquo;s church and modern flats.',
       history:'Limehouse takes its name from the lime kilns, or &ldquo;lime oasts&rdquo;, that worked here from the 14th century. It became a centre of shipbuilding, rope making and trade with the sea, and the home of sailors from around the world. In the late 19th century Chinese seamen settled around Limehouse Causeway and Pennyfields, creating London&rsquo;s first Chinatown, which was badly damaged in the Blitz and gradually moved to Soho. The docks closed in the 1960s and 70s, and in 1981 Limehouse gave its name to the Limehouse Declaration, which led to the founding of the Social Democratic Party.',
+      image:'' },
+
+    'monument': { name:'Monument', postcodes:'EC2, EC3, EC4',
+      overview:'The eastern half of the City of London, around Bank junction and the Monument: the Bank of England, the Royal Exchange and the Mansion House, the towers of the insurance district, Leadenhall Market, and the lanes running down to the Thames at London Bridge. It is the financial heart of the Square Mile, threaded with Wren churches, livery halls and old coffee-house alleys.',
+      history:'This was the centre of Roman Londinium, whose forum and basilica stood beneath Leadenhall Market, and the old London Bridge landed here for more than 600 years. The Great Fire began in Pudding Lane in September 1666, and Wren and Hooke&rsquo;s Monument marks the spot. Merchants traded in the coffee houses of Cornhill and Lombard Street, where Lloyd&rsquo;s and the Stock Exchange began, and the Bank of England moved to Threadneedle Street in 1734. IRA bombs in 1992 and 1993 led to the City&rsquo;s &rsquo;ring of steel&rsquo;, and the skyscrapers of the 21st century now rise above the medieval street plan.',
       image:'' },
 
     'new cross': { name:'New Cross', postcodes:'SE14',
@@ -202,6 +217,11 @@
     'spitalfields': { name:'Spitalfields', postcodes:'E1',
       overview:'Spitalfields lies just east of the City, between Bishopsgate and Brick Lane, around Hawksmoor&rsquo;s Christ Church and the old covered market. Its narrow streets of early Georgian houses have survived better than almost anywhere else in London.',
       history:'The area takes its name from the priory and hospital of St Mary Spital, founded in 1197, whose fields gave the district its name. From the late 17th century French Huguenot refugees made Spitalfields the centre of London&rsquo;s silk-weaving industry, building the tall houses with wide attic windows that still line Fournier Street and Princelet Street. As the silk trade collapsed the houses fell into tenements, and successive waves of Irish, Jewish and Bangladeshi immigrants passed through, a history told by the building at the corner of Brick Lane that has been a chapel, a synagogue and a mosque. Campaigners saved the Georgian streets from demolition from the 1970s, and the old fruit and vegetable market moved out in 1991.',
+      image:'' },
+
+    'st paul’s': { name:'St Paul&rsquo;s', postcodes:'EC1, EC2, EC4',
+      overview:'The western half of the City of London, around St Paul&rsquo;s Cathedral on Ludgate Hill: Cheapside and the Guildhall, the Old Bailey on the site of Newgate Prison, the livery halls and Wren churches of the streets down to the river, and Blackfriars, where the Millennium Bridge crosses to Bankside.',
+      history:'A cathedral dedicated to St Paul has stood on Ludgate Hill since 604. Cheapside was the City&rsquo;s main market street, and the Guildhall has been its town hall since the Middle Ages. Shakespeare&rsquo;s company played at Blackfriars, Thomas More and John Milton were born nearby, and Newgate Prison stood at the City&rsquo;s western gate for 700 years. The Great Fire destroyed Old St Paul&rsquo;s in 1666, and Wren&rsquo;s new cathedral was finished in 1710. In the Blitz the cathedral survived as the streets around it burned.',
       image:'' },
 
     'stratford': { name:'Stratford', postcodes:'E15, E20',
