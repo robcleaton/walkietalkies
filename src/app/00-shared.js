@@ -60,7 +60,11 @@
     'stratford': 'Railway works and industrial marshes, cleared and rebuilt for the 2012 Olympic Games.',
     'bow': 'The match factory where the matchgirls struck in 1888, by the tide mills on the River Lea.',
     'clerkenwell': 'Priories, wells and radicals on the City’s northern edge, from St John’s Gate to Smithfield’s meat market.',
-    'barbican': 'Concrete towers on a Blitz bomb site, around a medieval church, the Roman wall and Smithfield’s ancient priory.'
+    'barbican': 'Concrete towers on a Blitz bomb site, around a medieval church, the Roman wall and Smithfield’s ancient priory.',
+    'monument': 'Where the Great Fire began: the Bank of England, coffee-house trading, Wren churches and the towers of the Square Mile.',
+    'st paul’s': 'Wren’s cathedral on Ludgate Hill, among livery halls, the Guildhall, the Old Bailey and the Roman temple of Mithras.',
+    'fleet street': 'Newspapers, taverns and the lawyers of the Temple, from St Bride’s to the Royal Courts of Justice.',
+    'holborn': 'Inns of Court, Georgian squares and Dickens’s house, from Lincoln’s Inn Fields to Great Ormond Street.'
   };
   // Areas with a page that's reached only through search: no homepage
   // chip, hero tile or Discover card. Each value is the chip's style, as
@@ -78,7 +82,12 @@
     'bow': 'background:#A1262E;color:#fff',
     // City fringe: also kept off the homepage.
     'clerkenwell': 'background:#5C4B8B;color:#fff',
-    'barbican': 'background:#6B6B66;color:#fff'
+    'barbican': 'background:#6B6B66;color:#fff',
+    // The City and Holborn: also kept off the homepage.
+    'monument': 'background:#C9A227;color:#171717',
+    'st paul’s': 'background:#3E5C76;color:#fff',
+    'fleet street': 'background:#8C2F39;color:#fff',
+    'holborn': 'background:#2F6B4F;color:#fff'
   };
   function areaListed(area) { return !UNLISTED_AREAS[area]; }
   // A stop on an unlisted area's page. Nothing on the homepage shows these:
@@ -86,8 +95,8 @@
   function inUnlistedArea(s) {
     return Object.keys(UNLISTED_AREAS).some(function (a) { return stopInArea(s, a); });
   }
-  var AREA_TITLES = { elephant: 'Elephant & Castle' };
-  var AREA_SLUGS = { elephant: 'elephant-and-castle' };
+  var AREA_TITLES = { elephant: 'Elephant & Castle', 'st paul’s': 'St Paul’s' };
+  var AREA_SLUGS = { elephant: 'elephant-and-castle', 'st paul’s': 'st-pauls' };
   var AREA_SLUGS_REVERSE = {};
   Object.keys(AREA_SLUGS).forEach(function (k) { AREA_SLUGS_REVERSE[AREA_SLUGS[k]] = k; });
 
@@ -106,9 +115,17 @@
   }
 
   // Stops whose name happens to contain an area's name but which are
-  // somewhere else: "The Hoxton, Southwark" is on Blackfriars Road, and
-  // Limehouse Studios stood at Canary Wharf.
-  var NOT_IN_AREA = { 'hoxton': ['hoxton-southwark'], 'limehouse': ['limehouse-studios'] };
+  // somewhere else: "The Hoxton, Southwark" is on Blackfriars Road,
+  // Limehouse Studios stood at Canary Wharf, St Mary-le-Bow is in the City
+  // and the other St Paul's churches and monuments are nowhere near them.
+  var NOT_IN_AREA = {
+    'hoxton': ['hoxton-southwark'],
+    'limehouse': ['limehouse-studios'],
+    'bow': ['st-mary-le-bow'],
+    'monument': ['sir-john-call-monument', 'national-windrush-monument', 'virginia-quay-settlers-monument'],
+    'st paul’s': ['deptford-war-memorial', 'st-pauls-deptford', 'st-pauls-herne-hill', 'the-space-isle-of-dogs',
+      'st-paul-s-bow-common', 'st-paul-s-shadwell', 'st-paul-s-old-ford']
+  };
   function stopInArea(s, area) {
     if (NOT_IN_AREA[area] && NOT_IN_AREA[area].indexOf(s.id) !== -1) return false;
     if (Array.isArray(s.areas)) {
@@ -116,10 +133,12 @@
       for (var i = 0; i < s.areas.length; i++) { if (plainLower(s.areas[i]) === title) return true; }
       return false;
     }
-    return new RegExp('\\b' + escapeRegExp(area) + '\\b').test(plainLower(s.name + ' ' + s.area));
+    return new RegExp('\\b' + escapeRegExp(plainLower(area)) + '\\b').test(plainLower(s.name + ' ' + s.area));
   }
+  // Apostrophes, straight, curly or as entities, all become ’ so that
+  // an area key such as "st paul’s" matches however the text spells it.
   function plainLower(str) {
-    return String(str).replace(/&amp;/g, '&').replace(/&[a-z]+;/g, ' ').toLowerCase();
+    return String(str).replace(/&rsquo;|&lsquo;|&#0?39;|&#x27;|&apos;|['‘]/g, '’').replace(/&amp;/g, '&').replace(/&[a-z]+;/g, ' ').toLowerCase();
   }
 
   // Page paths (no leading slash: index.html has <base href="/">, so they
