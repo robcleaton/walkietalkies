@@ -27,6 +27,7 @@ This file holds the workflow and the rules shared by every category. Each catego
 | `nhle_listings.py --area "<Area>"` | everything on Historic England's National Heritage List for the area — listed buildings, scheduled monuments, registered parks and gardens, battlefields, protected wrecks, World Heritage Sites — each with its postcode, and marked `[on site: <id>]` when an existing stop is within 50 m, or `[on site?]` when no stop is that close but an existing stop's name matches the listing's name (a weak hint, often a namesake elsewhere — check it), or `[names stop: <id>]` (see "Listed buildings across every area") (`--new-only` hides both `[on site…]` kinds, so an `[on site?]` namesake can hide a real gap; skim the hidden count; `--types` to narrow; hides minor street furniture unless `--minor`; `--grade II*` for the top grades) |
 | `nhle_listings.py --all-areas --new-only --out <dir>` | the same for **every area page on the site** at once (areas read from `app.js`), each entry filed under its nearest area and kept only if its postcode is one the site covers; prints a summary table and writes `<dir>/<area>.txt` |
 | `websites.py --area "<Area>"` (or `--all`, `--id <id>`, `--name … --lat … --lon … --wiki …`) | official-website candidates for venue stops with none yet — Wikidata's "official website" via the stop's Wikipedia source, and the website on the matching OpenStreetMap feature within 200 m — each checked live with its page title. A shortlist to read, not answers (see "Websites") |
+| `landmarks.py [--area "<Area>"] [--template "Template:<navbox>"]` | every place in Wikipedia's **London landmarks** navbox (the box at the foot of pages like Leadenhall Market) with no stop yet, grouped by kind: bridges, stations, markets, skyscrapers, theatres, stadiums, royal parks, streets and squares. Site-wide with no `--area`. See "London landmarks" |
 | `check_images.py [--area "<Area>"] [--url <image url>…]` | photos used by more than one stop; `--url` checks whether a proposed photo is already taken |
 
 The scripts use only the Python standard library, take the area's extent from OpenStreetMap, and mark anything that looks like an existing stop in the repo's `data.js` (pass `--data` if it isn't found automatically). Run them from this skill's `scripts/` folder.
@@ -106,11 +107,12 @@ Propose the key, display name, blurb and postcodes first. Then run `npm run buil
 
 2. **Read the area's own Wikipedia page end to end** — before any borough-wide list, which is consistently less complete (Brockley's own page named 40+ residents the Lewisham list omits). Go through the History section (a separate pass — see `references/history-events.md`), any landmarks/notable buildings section, the "Notable people" section (`references/people.md`), image captions, and footnote titles.
 
-3. **Run the three sweeps** — they find what the area page never mentions. The listed-buildings search (`nhle_listings.py`) is **required for every area**, including areas that already have stops — it's how 549 Lordship Lane, the Grade II Concrete House, was found missing after East Dulwich had been "done":
+3. **Run the four sweeps** — they find what the area page never mentions. The listed-buildings search (`nhle_listings.py`) and the landmarks check (`landmarks.py`) are **required for every area**, including areas that already have stops. The listings search is how 549 Lordship Lane, the Grade II Concrete House, was found missing after East Dulwich had been "done"; the landmarks check is how Greenwich Park, London Bridge and the Roman wall were found missing in December 2026:
    ```
    python3 scripts/geosearch.py --area "<Area>"
    python3 scripts/category_sweep.py --area "<Area>" --also "<parent or neighbouring name>"
    python3 scripts/nhle_listings.py --area "<Area>" --new-only
+   python3 scripts/landmarks.py --area "<Area>"
    ```
    Add `--borough <X> --listed` to the category sweep for the borough's listed-building categories.
 
@@ -150,6 +152,31 @@ Propose the key, display name, blurb and postcodes first. Then run `npm run buil
    - **Re-narrating older stops.** Re-narrate every existing stop that uses the name: `plan.js --match=<Name>`, then `run.sh --force`. Each `plan.js` run replaces the last plan, so do one name at a time.
 
 10. **Commit only when asked.** Run `npm run build` first, because the `npm run dev` watcher leaves a development `build/app.js`. "Push" means branch, commit, push, open a PR, merge it, then pull `main`.
+
+## London landmarks
+
+The places everyone has heard of are the easiest to miss, because each sweep looks for something else: listings, plaques, pubs, people. **Every landmark in Wikipedia's "London landmarks" navbox (`Template:London landmarks`, shown at the foot of pages such as Leadenhall Market) that sits inside an area page's patch gets a stop.** Run `landmarks.py` for the area, and site-wide (no `--area`) whenever a new area page is added.
+
+- **Read the area's own navboxes too.** Borough and district pages carry their own boxes (for example `Template:London Borough of Southwark` or `Template:City of London`). Pass each one with `--template` so its landmarks are checked the same way.
+- **The navbox's groups cut across the twelve categories.** File each one like this:
+
+  | Navbox group | Category |
+  |---|---|
+  | Bridges, stations, the cable car, airports | River & sea (bridges, piers) or Industry & invention (stations, transport) |
+  | Skyscrapers, government buildings, palaces, other structures | Great building |
+  | Theatres, cinemas, concert halls, arenas | Museum & gallery for venues with a building story; Art & artists for a film or show tied to the place |
+  | Football stadia and other sports venues | Sport & leisure |
+  | Museums and galleries | Museum & gallery |
+  | Places of worship | Great building |
+  | Markets, shopping centres and historic shops | Food & drink for food markets; Great building for halls and arcades |
+  | Royal parks, parks and commons | Park & burial ground |
+  | Memorials and monuments (Cenotaph, the Monument) | Memorial & protest |
+  | Squares, streets and public spaces | the category that fits the street's story (Fleet Street: Industry & invention, for the press) |
+
+- **Streets and squares count.** Fleet Street, Cheapside, Cornhill and Lombard Street are landmarks in their own right, not only the buildings on them. Give a famous street its own stop when the area page has no stop telling its story.
+- **A landmark split across stops still needs its own.** Greenwich Park had stops for its Roman temple and Anglo-Saxon cemetery but none for the park itself. The medieval London Bridge was a stop, the bridge that stands there today was not.
+- **Check MISSING against nearby stops before proposing.** A stop within 120 m may already be the same place under another name (the O2 is the `millennium-dome` stop). Then add the landmark's Wikipedia URL to that stop's Sources, so the next run marks it covered.
+- **Out of the site's patch, leave it out.** Site-wide runs list Westminster and the West End because South Bank stops are across the river. Report them as out of scope rather than adding them.
 
 ## Areas with another name
 
