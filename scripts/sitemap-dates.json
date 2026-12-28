@@ -1,7 +1,7 @@
 {
  "": {
-  "hash": "6ea5531afedc",
-  "date": "2026-12-19"
+  "hash": "ac62faa6c5f9",
+  "date": "2026-12-27"
  },
  "areas/elephant-and-castle/": {
   "hash": "6a7fd89e9b3f",
@@ -20,16 +20,16 @@
   "date": "2026-12-06"
  },
  "areas/greenwich/": {
-  "hash": "fe0e4df843a7",
-  "date": "2026-12-06"
+  "hash": "11ffb7d6ab16",
+  "date": "2026-12-27"
  },
  "areas/new-cross/": {
   "hash": "1529eaf45701",
   "date": "2026-12-06"
  },
  "areas/rotherhithe/": {
-  "hash": "afd3e4d6c8c9",
-  "date": "2026-12-06"
+  "hash": "634c87ebf4cc",
+  "date": "2026-12-27"
  },
  "areas/woolwich/": {
   "hash": "a8cb548c6f46",
@@ -44,12 +44,12 @@
   "date": "2026-12-06"
  },
  "areas/kennington/": {
-  "hash": "b927cd59c813",
-  "date": "2026-12-06"
+  "hash": "908288c18e21",
+  "date": "2026-12-27"
  },
  "areas/forest-hill/": {
-  "hash": "bb72e02b83ee",
-  "date": "2026-12-06"
+  "hash": "ceb8bfd469fa",
+  "date": "2026-12-27"
  },
  "areas/crystal-palace/": {
   "hash": "47d5d5a1aa5f",
@@ -60,8 +60,8 @@
   "date": "2026-12-06"
  },
  "areas/deptford/": {
-  "hash": "32968b3d1f76",
-  "date": "2026-12-06"
+  "hash": "4703731853e1",
+  "date": "2026-12-27"
  },
  "areas/lee/": {
   "hash": "5124d5be021f",
@@ -72,8 +72,8 @@
   "date": "2026-12-06"
  },
  "areas/bermondsey/": {
-  "hash": "fbce2f9fd8d4",
-  "date": "2026-12-06"
+  "hash": "52f0a69245b0",
+  "date": "2026-12-27"
  },
  "areas/dulwich/": {
   "hash": "9de21ab199d4",
@@ -84,8 +84,8 @@
   "date": "2026-12-06"
  },
  "areas/penge/": {
-  "hash": "29109b151b22",
-  "date": "2026-12-06"
+  "hash": "e5dafe141f04",
+  "date": "2026-12-27"
  },
  "areas/abbey-wood/": {
   "hash": "9de8323338bd",
@@ -100,8 +100,8 @@
   "date": "2026-12-06"
  },
  "areas/bankside/": {
-  "hash": "0c39d5adf19a",
-  "date": "2026-12-06"
+  "hash": "65a9d418ac07",
+  "date": "2026-12-27"
  },
  "areas/catford/": {
   "hash": "2d1427cda231",
@@ -136,35 +136,35 @@
   "date": "2026-12-06"
  },
  "areas/south-norwood/": {
-  "hash": "545f1ccbdde7",
-  "date": "2026-12-06"
+  "hash": "a4ffba18ab46",
+  "date": "2026-12-27"
  },
  "areas/south-bank/": {
-  "hash": "3bacc380268f",
-  "date": "2026-12-06"
+  "hash": "d8d295b5adda",
+  "date": "2026-12-27"
  },
  "areas/west-norwood/": {
   "hash": "ebd1a5cde4fe",
   "date": "2026-12-09"
  },
  "areas/borough/": {
-  "hash": "89b6defda129",
-  "date": "2026-12-06"
+  "hash": "ef48b73312c4",
+  "date": "2026-12-27"
  },
  "areas/canary-wharf/": {
-  "hash": "02eb9eef4282",
-  "date": "2026-12-24"
+  "hash": "37183b1114db",
+  "date": "2026-12-27"
  },
  "areas/whitechapel/": {
-  "hash": "92beb4a50d62",
+  "hash": "332ef02ab74e",
   "date": "2026-12-27"
  },
  "areas/spitalfields/": {
-  "hash": "0350e24afb9e",
+  "hash": "51f72d1c007f",
   "date": "2026-12-27"
  },
  "areas/shoreditch/": {
-  "hash": "6c821b3ae048",
+  "hash": "e90ca1a4547b",
   "date": "2026-12-27"
  },
  "areas/hoxton/": {
@@ -180,8 +180,8 @@
   "date": "2026-12-24"
  },
  "areas/stratford/": {
-  "hash": "dec211092b8e",
-  "date": "2026-12-24"
+  "hash": "f5fba32bfe8f",
+  "date": "2026-12-27"
  },
  "areas/bow/": {
   "hash": "621feea50f9c",
@@ -196,15 +196,15 @@
   "date": "2026-12-24"
  },
  "areas/monument/": {
-  "hash": "4f915bbc5187",
+  "hash": "0e712123a71f",
   "date": "2026-12-27"
  },
  "areas/st-pauls/": {
-  "hash": "754d81bf480e",
+  "hash": "4dc6fa0dfa30",
   "date": "2026-12-27"
  },
  "areas/fleet-street/": {
-  "hash": "9310db6997d9",
+  "hash": "8949a3394b72",
   "date": "2026-12-27"
  },
  "areas/holborn/": {
@@ -8429,6 +8429,242 @@
  },
  "stops/village-underground-wall/": {
   "hash": "87c6319c0900",
+  "date": "2026-12-27"
+ },
+ "stops/hundred-bishopsgate/": {
+  "hash": "e145c66cae82",
+  "date": "2026-12-27"
+ },
+ "stops/twenty-two-bishopsgate/": {
+  "hash": "ea89c32990f6",
+  "date": "2026-12-27"
+ },
+ "stops/forty-bank-street/": {
+  "hash": "824b3be7eb0d",
+  "date": "2026-12-27"
+ },
+ "stops/forty-leadenhall/": {
+  "hash": "63d9002b4cf6",
+  "date": "2026-12-27"
+ },
+ "stops/eight-bishopsgate/": {
+  "hash": "545d8fce2399",
+  "date": "2026-12-27"
+ },
+ "stops/aldgate-station/": {
+  "hash": "894097e296e5",
+  "date": "2026-12-27"
+ },
+ "stops/aldwych/": {
+  "hash": "0cb89a72c607",
+  "date": "2026-12-27"
+ },
+ "stops/amory-tower/": {
+  "hash": "64802cb30500",
+  "date": "2026-12-27"
+ },
+ "stops/baltimore-tower/": {
+  "hash": "eea0af7d5fd5",
+  "date": "2026-12-27"
+ },
+ "stops/bfi-imax/": {
+  "hash": "07580136a005",
+  "date": "2026-12-27"
+ },
+ "stops/bishopsgate/": {
+  "hash": "34a0271566e3",
+  "date": "2026-12-27"
+ },
+ "stops/blackfriars-station/": {
+  "hash": "10e341bfb453",
+  "date": "2026-12-27"
+ },
+ "stops/broadgate-tower/": {
+  "hash": "25447cf02be7",
+  "date": "2026-12-27"
+ },
+ "stops/canada-water-station/": {
+  "hash": "f7eac7edc324",
+  "date": "2026-12-27"
+ },
+ "stops/canary-wharf-tube-station/": {
+  "hash": "88fb029e2921",
+  "date": "2026-12-27"
+ },
+ "stops/cannon-street-station/": {
+  "hash": "045c6a4bc2e0",
+  "date": "2026-12-27"
+ },
+ "stops/cheapside/": {
+  "hash": "d9e3a10fef69",
+  "date": "2026-12-27"
+ },
+ "stops/citypoint/": {
+  "hash": "1c4691618bf8",
+  "date": "2026-12-27"
+ },
+ "stops/cleopatras-needle/": {
+  "hash": "ac563b7b33ae",
+  "date": "2026-12-27"
+ },
+ "stops/cornhill/": {
+  "hash": "61409ea8dc80",
+  "date": "2026-12-27"
+ },
+ "stops/courtauld-gallery/": {
+  "hash": "600353aa6342",
+  "date": "2026-12-27"
+ },
+ "stops/croydon-transmitter/": {
+  "hash": "371b687fd07b",
+  "date": "2026-12-27"
+ },
+ "stops/deptford-station/": {
+  "hash": "bca6c57277c4",
+  "date": "2026-12-27"
+ },
+ "stops/fenchurch-street/": {
+  "hash": "1b482f9d5b69",
+  "date": "2026-12-27"
+ },
+ "stops/fleet-street/": {
+  "hash": "d9f7580de506",
+  "date": "2026-12-27"
+ },
+ "stops/forest-hill-station/": {
+  "hash": "743ecd065b75",
+  "date": "2026-12-27"
+ },
+ "stops/greenwich-park/": {
+  "hash": "ae997a294395",
+  "date": "2026-12-27"
+ },
+ "stops/greenwich-station/": {
+  "hash": "bc639745212f",
+  "date": "2026-12-27"
+ },
+ "stops/heron-tower/": {
+  "hash": "bb7a8483a6cb",
+  "date": "2026-12-27"
+ },
+ "stops/hms-belfast/": {
+  "hash": "e404c95194b1",
+  "date": "2026-12-27"
+ },
+ "stops/lambeth-bridge/": {
+  "hash": "95e0595fbe8b",
+  "date": "2026-12-27"
+ },
+ "stops/lombard-street/": {
+  "hash": "57f7357a6596",
+  "date": "2026-12-27"
+ },
+ "stops/london-bridge/": {
+  "hash": "fa216aa917a3",
+  "date": "2026-12-27"
+ },
+ "stops/london-bridge-station/": {
+  "hash": "0ae55e232619",
+  "date": "2026-12-27"
+ },
+ "stops/london-wall-tower-hill/": {
+  "hash": "63f5b433f316",
+  "date": "2026-12-27"
+ },
+ "stops/manhattan-loft-gardens/": {
+  "hash": "428c749b7b5e",
+  "date": "2026-12-27"
+ },
+ "stops/north-greenwich-station/": {
+  "hash": "5e75b40d2139",
+  "date": "2026-12-27"
+ },
+ "stops/one-blackfriars/": {
+  "hash": "e193a836e993",
+  "date": "2026-12-27"
+ },
+ "stops/one-leadenhall/": {
+  "hash": "5cd6ad876f47",
+  "date": "2026-12-27"
+ },
+ "stops/one-new-change/": {
+  "hash": "1c84ef57add8",
+  "date": "2026-12-27"
+ },
+ "stops/penge-east-station/": {
+  "hash": "dcc99e943e23",
+  "date": "2026-12-27"
+ },
+ "stops/petticoat-lane-market/": {
+  "hash": "0fb291de23c4",
+  "date": "2026-12-27"
+ },
+ "stops/principal-tower/": {
+  "hash": "be11baa6ff77",
+  "date": "2026-12-27"
+ },
+ "stops/somerset-house/": {
+  "hash": "e3913ba96c95",
+  "date": "2026-12-27"
+ },
+ "stops/southbank-tower/": {
+  "hash": "01d41623357f",
+  "date": "2026-12-27"
+ },
+ "stops/southwark-tube-station/": {
+  "hash": "397827753d18",
+  "date": "2026-12-27"
+ },
+ "stops/st-helens-aviva-tower/": {
+  "hash": "225b29aa9eec",
+  "date": "2026-12-27"
+ },
+ "stops/stratford-station/": {
+  "hash": "84600fb91579",
+  "date": "2026-12-27"
+ },
+ "stops/the-scalpel/": {
+  "hash": "2e3fb7600ca7",
+  "date": "2026-12-27"
+ },
+ "stops/sis-building/": {
+  "hash": "ce2b7a029ab6",
+  "date": "2026-12-27"
+ },
+ "stops/stock-exchange-tower/": {
+  "hash": "fd09852edd13",
+  "date": "2026-12-27"
+ },
+ "stops/strand/": {
+  "hash": "3d7e2c3dbf3e",
+  "date": "2026-12-27"
+ },
+ "stops/willis-building/": {
+  "hash": "f3f164685ffc",
+  "date": "2026-12-27"
+ },
+ "stops/tower-gateway-station/": {
+  "hash": "8f529e6921f9",
+  "date": "2026-12-27"
+ },
+ "stops/vauxhall-bridge/": {
+  "hash": "85312843e778",
+  "date": "2026-12-27"
+ },
+ "stops/victoria-embankment/": {
+  "hash": "4e03ce0977ae",
+  "date": "2026-12-27"
+ },
+ "stops/wardian-london/": {
+  "hash": "997a7a8760f2",
+  "date": "2026-12-27"
+ },
+ "stops/westfield-stratford-city/": {
+  "hash": "afe3d637200e",
+  "date": "2026-12-27"
+ },
+ "stops/whitechapel-station/": {
+  "hash": "2f09d2bd8e8a",
   "date": "2026-12-27"
  },
  "tours/beer-mile/": {
