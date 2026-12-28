@@ -122,6 +122,7 @@ PRONOUNCE = {
     "Perronet": "Pairo-nay",  # PAIR-oh-nay, Perronet House
     "Xinjiang": "Shin-jyang",  # SHIN-jyang
     "Laban": "Lahban",  # LAH-ban, Rudolf Laban and the Laban Building
+    "Beaulieu": "Beulee",  # BEW-lee, Beaulieu Heights
     "Heneghan": "Hennahan",  # HEN-a-han, Heneghan Peng the architects
     "Lifschutz": "Lifshoots",  # LIF-shoots, Lifschutz Davidson Sandilands
     "Hawkins\\Brown": "Hawkins Brown",  # the architects; don't read the backslash

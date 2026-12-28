@@ -112,7 +112,7 @@ Propose the key, display name, blurb and postcodes first. Then run `npm run buil
    python3 scripts/geosearch.py --area "<Area>"
    python3 scripts/category_sweep.py --area "<Area>" --also "<parent or neighbouring name>"
    python3 scripts/nhle_listings.py --area "<Area>" --new-only
-   python3 scripts/landmarks.py --area "<Area>"
+   python3 scripts/landmarks.py --area "<Area>" --full
    ```
    Add `--borough <X> --listed` to the category sweep for the borough's listed-building categories.
 
@@ -173,6 +173,11 @@ The places everyone has heard of are the easiest to miss, because each sweep loo
   | Memorials and monuments (Cenotaph, the Monument) | Memorial & protest |
   | Squares, streets and public spaces | the category that fits the street's story (Fleet Street: Industry & invention, for the press) |
 
+- **Skyscrapers, structures and transport are required, not optional.** The navbox lists only a handful of each, so always run with `--full`. That adds Wikipedia's list of the tallest buildings and structures in London, every National Rail, Underground and DLR station, and the River Services piers.
+  - **Towers:** every completed tower in the area over about 150 metres gets a stop, and so does any shorter one with a story: a famous architect, a first (Citypoint was the first City building taller than St Paul’s), a bombing or a famous tenant. Leave out proposals and towers still being built, and report them.
+  - **Stations:** a station gets a stop when it is listed, among the first of its kind (Deptford, 1836, is London’s oldest working station), a celebrated design (the Jubilee Line Extension stations) or the scene of an event. Ordinary suburban stations don’t, but name them in the report as checked.
+  - **Piers** rarely have a story of their own; report them as checked.
+  - **Structures** include masts and transmitters (Croydon, Crystal Palace), obelisks and memorials as well as towers.
 - **Streets and squares count.** Fleet Street, Cheapside, Cornhill and Lombard Street are landmarks in their own right, not only the buildings on them. Give a famous street its own stop when the area page has no stop telling its story.
 - **A landmark split across stops still needs its own.** Greenwich Park had stops for its Roman temple and Anglo-Saxon cemetery but none for the park itself. The medieval London Bridge was a stop, the bridge that stands there today was not.
 - **Check MISSING against nearby stops before proposing.** A stop within 120 m may already be the same place under another name (the O2 is the `millennium-dome` stop). Then add the landmark's Wikipedia URL to that stop's Sources, so the next run marks it covered.

@@ -7343,5 +7343,370 @@
     "file": "kokoro/whitechapel/whitechapel-gallery.mp3",
     "fileHash": "c7da017b1ea26899",
     "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "forty-nine-fleet-street": {
+    "file": "kokoro/fleet-street/forty-nine-fleet-street.mp3",
+    "fileHash": "8455399228dd8e99",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "the-harrow-whitefriars": {
+    "file": "kokoro/fleet-street/the-harrow-whitefriars.mp3",
+    "fileHash": "2b43da5206411d96",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "carlisle-house-holborn": {
+    "file": "kokoro/holborn/carlisle-house-holborn.mp3",
+    "fileHash": "0e9cb7add81d9035",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "duke-of-york-roger-street": {
+    "file": "kokoro/holborn/duke-of-york-roger-street.mp3",
+    "fileHash": "6c3137f97033ffb0",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "holborn-town-hall": {
+    "file": "kokoro/holborn/holborn-town-hall.mp3",
+    "fileHash": "2980217bea5895bb",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "angler-restaurant": {
+    "file": "kokoro/monument/angler-restaurant.mp3",
+    "fileHash": "cd20486991563885",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "east-india-arms": {
+    "file": "kokoro/monument/east-india-arms.mp3",
+    "fileHash": "669b9ea45aa772be",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "eighty-coleman-street": {
+    "file": "kokoro/monument/eighty-coleman-street.mp3",
+    "fileHash": "86296cad5f9eb5a1",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "leadenhall-market": {
+    "file": "kokoro/monument/leadenhall-market.mp3",
+    "fileHash": "2c85817d13e83583",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "ship-tavern-lime-street": {
+    "file": "kokoro/monument/ship-tavern-lime-street.mp3",
+    "fileHash": "5abb8f04bdbce575",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "britannia-house-city": {
+    "file": "kokoro/other/britannia-house-city.mp3",
+    "fileHash": "c7bc8468968cacfa",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "fifteen-old-bailey": {
+    "file": "kokoro/other/fifteen-old-bailey.mp3",
+    "fileHash": "9c742f75894ee328",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "st-pancras-soper-lane": {
+    "file": "kokoro/other/st-pancras-soper-lane.mp3",
+    "fileHash": "4c217da63ad1736f",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "the-centre-page": {
+    "file": "kokoro/other/the-centre-page.mp3",
+    "fileHash": "a429775bcffb43ae",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "one-blackfriars": {
+    "file": "kokoro/bankside/one-blackfriars.mp3",
+    "fileHash": "be88767eb02de476",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "hms-belfast": {
+    "file": "kokoro/bermondsey/hms-belfast.mp3",
+    "fileHash": "b33f50d2f158dcff",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "london-bridge-station": {
+    "file": "kokoro/bermondsey/london-bridge-station.mp3",
+    "fileHash": "41c560ce4441beff",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "london-bridge": {
+    "file": "kokoro/borough/london-bridge.mp3",
+    "fileHash": "cee027d56c994d4f",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "amory-tower": {
+    "file": "kokoro/canary-wharf/amory-tower.mp3",
+    "fileHash": "cd6f9a9750720191",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "baltimore-tower": {
+    "file": "kokoro/canary-wharf/baltimore-tower.mp3",
+    "fileHash": "294cd420c58c6c3a",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "canary-wharf-tube-station": {
+    "file": "kokoro/canary-wharf/canary-wharf-tube-station.mp3",
+    "fileHash": "75af0a855229e81d",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "forty-bank-street": {
+    "file": "kokoro/canary-wharf/forty-bank-street.mp3",
+    "fileHash": "293f8c78861549d3",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "wardian-london": {
+    "file": "kokoro/canary-wharf/wardian-london.mp3",
+    "fileHash": "633730d841e5fe2a",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "deptford-station": {
+    "file": "kokoro/deptford/deptford-station.mp3",
+    "fileHash": "625c832e56180605",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "aldwych": {
+    "file": "kokoro/fleet-street/aldwych.mp3",
+    "fileHash": "b6fe68c55d3e8ad8",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "cleopatras-needle": {
+    "file": "kokoro/fleet-street/cleopatras-needle.mp3",
+    "fileHash": "69e6e81f3e424d8a",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "courtauld-gallery": {
+    "file": "kokoro/fleet-street/courtauld-gallery.mp3",
+    "fileHash": "b0939582b4f78053",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "fleet-street": {
+    "file": "kokoro/fleet-street/fleet-street.mp3",
+    "fileHash": "03ffcace8850e0a0",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "somerset-house": {
+    "file": "kokoro/fleet-street/somerset-house.mp3",
+    "fileHash": "f37f4de4a844d601",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "strand": {
+    "file": "kokoro/fleet-street/strand.mp3",
+    "fileHash": "a664d890ce25cd48",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "victoria-embankment": {
+    "file": "kokoro/fleet-street/victoria-embankment.mp3",
+    "fileHash": "6aaf49ef8c45f9b5",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "forest-hill-station": {
+    "file": "kokoro/forest-hill/forest-hill-station.mp3",
+    "fileHash": "4cca450154bf30a6",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "greenwich-park": {
+    "file": "kokoro/greenwich/greenwich-park.mp3",
+    "fileHash": "ffb980acc94a9491",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "greenwich-station": {
+    "file": "kokoro/greenwich/greenwich-station.mp3",
+    "fileHash": "043ebf422631b882",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "north-greenwich-station": {
+    "file": "kokoro/greenwich/north-greenwich-station.mp3",
+    "fileHash": "5533f06178500646",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "sis-building": {
+    "file": "kokoro/kennington/sis-building.mp3",
+    "fileHash": "c5939a0682202db1",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "vauxhall-bridge": {
+    "file": "kokoro/kennington/vauxhall-bridge.mp3",
+    "fileHash": "d8b41d5777160dab",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "bishopsgate": {
+    "file": "kokoro/monument/bishopsgate.mp3",
+    "fileHash": "6c8ae888357da041",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "broadgate-tower": {
+    "file": "kokoro/monument/broadgate-tower.mp3",
+    "fileHash": "c6043242f98f85c9",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "cannon-street-station": {
+    "file": "kokoro/monument/cannon-street-station.mp3",
+    "fileHash": "1b7837c11b9e97c0",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "citypoint": {
+    "file": "kokoro/monument/citypoint.mp3",
+    "fileHash": "2894924ff99c1af1",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "cornhill": {
+    "file": "kokoro/monument/cornhill.mp3",
+    "fileHash": "62ce55476f2eae7f",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "eight-bishopsgate": {
+    "file": "kokoro/monument/eight-bishopsgate.mp3",
+    "fileHash": "5ca7d9978b04a20b",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "fenchurch-street": {
+    "file": "kokoro/monument/fenchurch-street.mp3",
+    "fileHash": "19fa7ed5ffcf4688",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "forty-leadenhall": {
+    "file": "kokoro/monument/forty-leadenhall.mp3",
+    "fileHash": "a8724977d713be60",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "heron-tower": {
+    "file": "kokoro/monument/heron-tower.mp3",
+    "fileHash": "dfef8e6b2dba9550",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "hundred-bishopsgate": {
+    "file": "kokoro/monument/hundred-bishopsgate.mp3",
+    "fileHash": "0023ee3e4645e528",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "lombard-street": {
+    "file": "kokoro/monument/lombard-street.mp3",
+    "fileHash": "02a058ae1a7c2637",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "one-leadenhall": {
+    "file": "kokoro/monument/one-leadenhall.mp3",
+    "fileHash": "99e7e38a180858b8",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "st-helens-aviva-tower": {
+    "file": "kokoro/monument/st-helens-aviva-tower.mp3",
+    "fileHash": "b326d801c455c3ea",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "stock-exchange-tower": {
+    "file": "kokoro/monument/stock-exchange-tower.mp3",
+    "fileHash": "9ba69277371fce83",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "the-scalpel": {
+    "file": "kokoro/monument/the-scalpel.mp3",
+    "fileHash": "40afc999fa8ff8cf",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "twenty-two-bishopsgate": {
+    "file": "kokoro/monument/twenty-two-bishopsgate.mp3",
+    "fileHash": "baf7dbf622fb6ff9",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "willis-building": {
+    "file": "kokoro/monument/willis-building.mp3",
+    "fileHash": "815c37f17f83c2bc",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "blackfriars-station": {
+    "file": "kokoro/other/blackfriars-station.mp3",
+    "fileHash": "f5325a378d7f2842",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "cheapside": {
+    "file": "kokoro/other/cheapside.mp3",
+    "fileHash": "6ec72a3c092079f2",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "one-new-change": {
+    "file": "kokoro/other/one-new-change.mp3",
+    "fileHash": "b4f630eacfbd45cd",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "penge-east-station": {
+    "file": "kokoro/penge/penge-east-station.mp3",
+    "fileHash": "606051abe870cfd6",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "canada-water-station": {
+    "file": "kokoro/rotherhithe/canada-water-station.mp3",
+    "fileHash": "161e80ee716cdf5d",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "principal-tower": {
+    "file": "kokoro/shoreditch/principal-tower.mp3",
+    "fileHash": "72e84a05dcb11378",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "bfi-imax": {
+    "file": "kokoro/south-bank/bfi-imax.mp3",
+    "fileHash": "b78a84a1682f7ad5",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "lambeth-bridge": {
+    "file": "kokoro/south-bank/lambeth-bridge.mp3",
+    "fileHash": "efc80222f44ea546",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "southbank-tower": {
+    "file": "kokoro/south-bank/southbank-tower.mp3",
+    "fileHash": "1aeb0ad8dbaaee50",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "southwark-tube-station": {
+    "file": "kokoro/south-bank/southwark-tube-station.mp3",
+    "fileHash": "5684c4d7e010fff7",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "croydon-transmitter": {
+    "file": "kokoro/south-norwood/croydon-transmitter.mp3",
+    "fileHash": "75c59cb24b224827",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "petticoat-lane-market": {
+    "file": "kokoro/spitalfields/petticoat-lane-market.mp3",
+    "fileHash": "32cdd15c2b453c7f",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "manhattan-loft-gardens": {
+    "file": "kokoro/stratford/manhattan-loft-gardens.mp3",
+    "fileHash": "a2ae6f80e505e304",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "stratford-station": {
+    "file": "kokoro/stratford/stratford-station.mp3",
+    "fileHash": "bd48685f903e2d5d",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "westfield-stratford-city": {
+    "file": "kokoro/stratford/westfield-stratford-city.mp3",
+    "fileHash": "71876a5d0aa3c786",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "aldgate-station": {
+    "file": "kokoro/whitechapel/aldgate-station.mp3",
+    "fileHash": "d5d28e31d1d060d4",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "london-wall-tower-hill": {
+    "file": "kokoro/whitechapel/london-wall-tower-hill.mp3",
+    "fileHash": "5e94efc98e21c041",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "tower-gateway-station": {
+    "file": "kokoro/whitechapel/tower-gateway-station.mp3",
+    "fileHash": "0296dcae698b7325",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "whitechapel-station": {
+    "file": "kokoro/whitechapel/whitechapel-station.mp3",
+    "fileHash": "5668303651735913",
+    "fileVoice": "kokoro-v1.0/bf_alice"
   }
 }
