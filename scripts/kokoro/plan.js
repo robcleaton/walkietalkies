@@ -49,7 +49,7 @@ for (const m of unlisted ? unlisted[1].matchAll(/'([^']+)'\s*:/g) : []) {
   if (!areas.has(m[1])) areas.set(m[1], m[1].replace(/\b\w/g, (c) => c.toUpperCase()));
 }
 // Mirrors src/app AREA_SLUGS.
-const AREA_SLUGS = { elephant: 'elephant-and-castle' };
+const AREA_SLUGS = { elephant: 'elephant-and-castle', 'st paul’s': 'st-pauls' };
 const slugOf = (key) => AREA_SLUGS[key] || key.replace(/\s+/g, '-');
 
 const plainLower = (s) => String(s).replace(/&amp;/g, '&').replace(/&[a-z]+;/g, ' ').toLowerCase();
