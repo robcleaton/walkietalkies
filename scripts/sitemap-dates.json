@@ -1,7 +1,7 @@
 {
  "": {
-  "hash": "ac62faa6c5f9",
-  "date": "2026-12-27"
+  "hash": "7df1a38fea88",
+  "date": "2026-12-29"
  },
  "areas/elephant-and-castle/": {
   "hash": "6a7fd89e9b3f",
@@ -20,12 +20,12 @@
   "date": "2026-12-06"
  },
  "areas/greenwich/": {
-  "hash": "11ffb7d6ab16",
-  "date": "2026-12-27"
+  "hash": "932459341b3e",
+  "date": "2026-12-29"
  },
  "areas/new-cross/": {
-  "hash": "1529eaf45701",
-  "date": "2026-12-06"
+  "hash": "acb2f4de4590",
+  "date": "2026-12-29"
  },
  "areas/rotherhithe/": {
   "hash": "634c87ebf4cc",
@@ -60,8 +60,8 @@
   "date": "2026-12-06"
  },
  "areas/deptford/": {
-  "hash": "4703731853e1",
-  "date": "2026-12-27"
+  "hash": "689912d1712e",
+  "date": "2026-12-29"
  },
  "areas/lee/": {
   "hash": "5124d5be021f",
@@ -8667,6 +8667,54 @@
   "hash": "2f09d2bd8e8a",
   "date": "2026-12-27"
  },
+ "stops/carrington-house-deptford/": {
+  "hash": "7a147f10aef4",
+  "date": "2026-12-29"
+ },
+ "stops/crossfields-estate/": {
+  "hash": "9552d1f5dbf9",
+  "date": "2026-12-29"
+ },
+ "stops/broadway-theatre-deptford/": {
+  "hash": "d750c8b7aade",
+  "date": "2026-12-29"
+ },
+ "stops/deptford-market/": {
+  "hash": "941d72f04b9e",
+  "date": "2026-12-29"
+ },
+ "stops/deptford-odeon/": {
+  "hash": "9d5ddd1d4ab3",
+  "date": "2026-12-29"
+ },
+ "stops/mumfords-mill/": {
+  "hash": "7a8d8b258cef",
+  "date": "2026-12-29"
+ },
+ "stops/olympia-convoys-wharf/": {
+  "hash": "c4d0ba94938f",
+  "date": "2026-12-29"
+ },
+ "stops/pepys-estate/": {
+  "hash": "11784516e444",
+  "date": "2026-12-29"
+ },
+ "stops/reginald-square-v1/": {
+  "hash": "7054206c5b53",
+  "date": "2026-12-29"
+ },
+ "stops/tanners-hill-shops/": {
+  "hash": "b7a7cdb05b95",
+  "date": "2026-12-29"
+ },
+ "stops/deptford-anchor/": {
+  "hash": "4d8aa3565827",
+  "date": "2026-12-29"
+ },
+ "stops/rachel-mcmillan-nursery/": {
+  "hash": "757c68fb9598",
+  "date": "2026-12-29"
+ },
  "tours/beer-mile/": {
   "hash": "bbeb07af13c9",
   "date": "2026-12-10"
@@ -8735,6 +8783,10 @@
   "hash": "d9229e25e1d6",
   "date": "2026-12-13"
  },
+ "tours/london-bridges/": {
+  "hash": "1816f19b84d7",
+  "date": "2026-12-29"
+ },
  "tours/boxing-day-walk-se13-se4/": {
   "hash": "30ef3108471a",
   "date": "2026-12-16"
@@ -8760,8 +8812,8 @@
   "date": "2026-12-16"
  },
  "tours/": {
-  "hash": "26d33c3efbb0",
-  "date": "2026-12-16"
+  "hash": "b1f93a6cc621",
+  "date": "2026-12-29"
  },
  "tours/boxing-day/": {
   "hash": "625544c3740b",
