@@ -166,7 +166,9 @@ PRONOUNCE = {
     # City and East London names.
     "Holborn": "Hoh-bun",
     "Clerkenwell": "Clarken-well",
-    "Brunel": "Broo-nell",
+    "Brunel": "Broonell",  # broo-NEL
+    "Brunels": "Broonells",
+    "Pepys": "Peeps",
     "Lubetkin": "Loo-bet-kin",
     "Coutts": "Koots",
     "Chiswell": "Chizwell",

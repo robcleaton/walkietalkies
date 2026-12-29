@@ -306,7 +306,7 @@
   },
   "the-crystal-palace-fire": {
     "file": "kokoro/crystal-palace/the-crystal-palace-fire.mp3",
-    "fileHash": "c4b1e7b4ecf4646c",
+    "fileHash": "804ca37a34e273d7",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "andrew-bonar-law-penge": {
@@ -521,7 +521,7 @@
   },
   "donkin-hall-and-gamble": {
     "file": "kokoro/bermondsey/donkin-hall-and-gamble.mp3",
-    "fileHash": "985edd0e1164e2e6",
+    "fileHash": "a78fc5cde84d7967",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "edward-iii-s-bermondsey-manor-house": {
@@ -656,7 +656,7 @@
   },
   "tower-bridge": {
     "file": "kokoro/bermondsey/tower-bridge.mp3",
-    "fileHash": "d0997663bb3767e6",
+    "fileHash": "4906f39f50712676",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "trivet": {
@@ -1451,7 +1451,7 @@
   },
   "ray-blk": {
     "file": "kokoro/catford/ray-blk.mp3",
-    "fileHash": "09e89d9a9afe9370",
+    "fileHash": "7f2584c0e6569737",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "river-ravensbourne-at-catford-bridge": {
@@ -1521,7 +1521,7 @@
   },
   "barlow-plaque": {
     "file": "kokoro/charlton/barlow-plaque.mp3",
-    "fileHash": "0eff9f0d4b133526",
+    "fileHash": "0cab50375fb430a3",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "charlton-assembly-rooms": {
@@ -2146,7 +2146,7 @@
   },
   "bernardine-evaristo": {
     "file": "kokoro/eltham/bernardine-evaristo.mp3",
-    "fileHash": "fc4d5489d1851763",
+    "fileHash": "777973c841e96a65",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "bob-hope-eltham": {
@@ -2291,7 +2291,7 @@
   },
   "enderbys-wharf-cable-hauler": {
     "file": "kokoro/greenwich/enderbys-wharf-cable-hauler.mp3",
-    "fileHash": "093bb2284f17fca4",
+    "fileHash": "366716944edad3db",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "francis-chichester-gipsy-moth": {
@@ -3371,7 +3371,7 @@
   },
   "brunel-tunnel": {
     "file": "kokoro/rotherhithe/brunel-tunnel.mp3",
-    "fileHash": "030722c2651f6266",
+    "fileHash": "368a4b652f76ff86",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "cuckold-s-point": {
@@ -3386,7 +3386,7 @@
   },
   "isambard-kingdom-brunel": {
     "file": "kokoro/rotherhithe/isambard-kingdom-brunel.mp3",
-    "fileHash": "1fe3baeff23657c4",
+    "fileHash": "cae844adb0db368c",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "king-mutesa-ii": {
@@ -3396,7 +3396,7 @@
   },
   "marc-isambard-brunel": {
     "file": "kokoro/rotherhithe/marc-isambard-brunel.mp3",
-    "fileHash": "53dc6eb32f036ee4",
+    "fileHash": "6acbd56511d864ad",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "mayflower-departure-1620": {
@@ -3481,7 +3481,7 @@
   },
   "pettit-smith-plaque": {
     "file": "kokoro/sydenham/pettit-smith-plaque.mp3",
-    "fileHash": "891f6e0e65164f55",
+    "fileHash": "b3dbd0f7017fbe28",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "queen-victoria-memorial-sydenham": {
@@ -3846,7 +3846,7 @@
   },
   "area:rotherhithe": {
     "file": "kokoro/areas/rotherhithe.mp3",
-    "fileHash": "5d52f3bf92673d45",
+    "fileHash": "5775ca0ff7703cb2",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "area:sydenham": {
@@ -3886,7 +3886,7 @@
   },
   "brunel-water-towers": {
     "file": "kokoro/crystal-palace/brunel-water-towers.mp3",
-    "fileHash": "59aa071d2681ac7a",
+    "fileHash": "9bc29f289c95eeb4",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "crystal-palace-bowl": {
@@ -4406,7 +4406,7 @@
   },
   "brunel-rotherhithe": {
     "file": "kokoro/rotherhithe/brunel-rotherhithe.mp3",
-    "fileHash": "eac687913576ee8e",
+    "fileHash": "5dd701725e6a18bb",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "greenland-dock": {
@@ -4416,7 +4416,7 @@
   },
   "ship-rotherhithe": {
     "file": "kokoro/rotherhithe/ship-rotherhithe.mp3",
-    "fileHash": "1b8bfb4f96fa9247",
+    "fileHash": "b0687826279f7373",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "county-hall": {
@@ -6096,7 +6096,7 @@
   },
   "hungerford-golden-jubilee-bridges": {
     "file": "kokoro/south-bank/hungerford-golden-jubilee-bridges.mp3",
-    "fileHash": "311986e7b31a75ee",
+    "fileHash": "00993fab116b7ae3",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "ibm-building-south-bank": {
@@ -6986,7 +6986,7 @@
   },
   "burrells-wharf": {
     "file": "kokoro/isle-of-dogs/burrells-wharf.mp3",
-    "fileHash": "8d3d46ce99d2fd09",
+    "fileHash": "a7400e4c286a911d",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "christ-church-cubitt-town": {
@@ -7001,7 +7001,7 @@
   },
   "great-eastern-launch-site": {
     "file": "kokoro/isle-of-dogs/great-eastern-launch-site.mp3",
-    "fileHash": "dcaf69f9f9f3b718",
+    "fileHash": "a5836bfa8a879a7f",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "island-gardens": {
@@ -7706,7 +7706,7 @@
   },
   "whitechapel-station": {
     "file": "kokoro/whitechapel/whitechapel-station.mp3",
-    "fileHash": "5668303651735913",
+    "fileHash": "d017631088b33013",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "artillery-ground": {
@@ -8171,7 +8171,7 @@
   },
   "thames-ironworks": {
     "file": "kokoro/canary-wharf/thames-ironworks.mp3",
-    "fileHash": "4f5937796aaa5bf7",
+    "fileHash": "06933834d8e5fa00",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "the-poplar-rates-rebellion": {
@@ -8501,7 +8501,7 @@
   },
   "brunel-statue": {
     "file": "kokoro/fleet-street/brunel-statue.mp3",
-    "fileHash": "5b4f2376ae17cad0",
+    "fileHash": "91c5de3e0b161fa6",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "carmelite-house": {
@@ -10726,7 +10726,7 @@
   },
   "wapping-station": {
     "file": "kokoro/whitechapel/wapping-station.mp3",
-    "fileHash": "6dc8cd8e174c253e",
+    "fileHash": "72600e91dd344e72",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "whitechapel-threads": {
@@ -10791,7 +10791,7 @@
   },
   "area:isle-of-dogs": {
     "file": "kokoro/areas/isle-of-dogs.mp3",
-    "fileHash": "7224a2990a08efe2",
+    "fileHash": "0be442b6a35b4772",
     "fileVoice": "kokoro-v1.0/bf_alice"
   },
   "area:limehouse": {
@@ -10827,6 +10827,66 @@
   "area:whitechapel": {
     "file": "kokoro/areas/whitechapel.mp3",
     "fileHash": "486c77f998e706b9",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "carrington-house-deptford": {
+    "file": "kokoro/deptford/carrington-house-deptford.mp3",
+    "fileHash": "e01ffb2d2f891e11",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "crossfields-estate": {
+    "file": "kokoro/deptford/crossfields-estate.mp3",
+    "fileHash": "8f3e0ada44e65701",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "deptford-anchor": {
+    "file": "kokoro/deptford/deptford-anchor.mp3",
+    "fileHash": "e73fd21bc3f9987d",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "deptford-market": {
+    "file": "kokoro/deptford/deptford-market.mp3",
+    "fileHash": "9b3b3351d48b9f57",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "deptford-odeon": {
+    "file": "kokoro/deptford/deptford-odeon.mp3",
+    "fileHash": "c117b1b346d0003e",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "olympia-convoys-wharf": {
+    "file": "kokoro/deptford/olympia-convoys-wharf.mp3",
+    "fileHash": "ebf1a01ad8a60121",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "pepys-estate": {
+    "file": "kokoro/deptford/pepys-estate.mp3",
+    "fileHash": "fa8d3e22d08935b3",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "rachel-mcmillan-nursery": {
+    "file": "kokoro/deptford/rachel-mcmillan-nursery.mp3",
+    "fileHash": "f56b4ad32c85fa5d",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "reginald-square-v1": {
+    "file": "kokoro/deptford/reginald-square-v1.mp3",
+    "fileHash": "6f3b16001ab4e4c3",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "tanners-hill-shops": {
+    "file": "kokoro/deptford/tanners-hill-shops.mp3",
+    "fileHash": "c807ff0b7434c1d5",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "mumfords-mill": {
+    "file": "kokoro/greenwich/mumfords-mill.mp3",
+    "fileHash": "6e710f23d20de85b",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "broadway-theatre-deptford": {
+    "file": "kokoro/new-cross/broadway-theatre-deptford.mp3",
+    "fileHash": "2de9b75ad1d84919",
     "fileVoice": "kokoro-v1.0/bf_alice"
   }
 }

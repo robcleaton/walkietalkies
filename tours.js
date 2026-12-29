@@ -13,7 +13,7 @@
 // encoded polyline (precision 5), and km, that line's length; without them
 // the map and distance use straight lines between the stops. loop: true
 // means the walk finishes back at its first stop (don't list it twice).
-// The Boxing Day paths are OpenStreetMap foot routes (routing.openstreetmap.de),
+// The paths are OpenStreetMap foot routes (routing.openstreetmap.de),
 // so changing a tour's stops means making its path and km again.
 //
 // Optional: openPubs, a highlighted box of pubs open on a given day:
@@ -235,6 +235,27 @@ var TOURS = [
       'dulwich-park',
       'thierry-noir-dulwich-park',
       'belair-house'
+    ]
+  },
+  {
+    id: 'london-bridges',
+    cover: 'tower-bridge',
+    name: 'London&rsquo;s bridges: Vauxhall to Tower Bridge',
+    intro: 'There are ten bridges you can walk across between Vauxhall and Tower Bridge, and this tour crosses all of them, zigzagging from bank to bank as it heads downstream. Start on the south side at Vauxhall Bridge, where eight bronze figures stand on the piers, facing the water. Lambeth Bridge is red for the House of Lords and Westminster Bridge green for the Commons. After the Golden Jubilee footbridges comes Waterloo Bridge, known as the Ladies&rsquo; Bridge after the women who helped build it in the Second World War. Then it&rsquo;s Blackfriars, the Millennium Bridge, which wobbled so much that it closed two days after opening, and quiet Southwark Bridge. Cross London Bridge to St Magnus the Martyr, where stones from the medieval bridge survive in the churchyard, and finish on Tower Bridge, which still lifts for ships. It&rsquo;s a long walk, but you can stop at any bridge and pick it up another day.',
+    km: 10.3,
+    path: 'w~fyHxpWGKOUCA?BQ^Sh@yAhEuCnIAB?B?\\?`@KZYz@GEKKKI?ADQ?AEEGGCCCCEHOMACACk@cACIEIa@eAOg@g@gB[kA]k@sFiEi@a@_@Yc@YeDkAc@Ms@C}ABqEJUCCAEEMKACAECEEOAK?G?EB]\\}G^{HBS@MB?FBRDHCGGMAIAo@MQEI@cAQ}@OiBYs@EaH}@OAaHu@o@IyEm@@MQCC?C?CAC?CAE?CAKAE??V?BIvJIpI?VC?C?OAK?ECAHCHGLOAw@EuAOUAWGkB[e@Ky@Qc@Ii@KE?uAU}AWGAOAOEA?g@KyBo@e@OoA]g@YCAAFAD?B?@OI?BCNCJCDEAECCACA?AAAE?ELABKt@AXAH?HCLAAGAFw@Ly@tDgQjAwFEEAACJCAw@k@@MACGE@GBUDICQF[|@uDJa@FW]_@q@w@FO]c@SO@UUq@EKOa@EQEMAEbAy@@G@CbA}@BCHAB?AC?ECCG@EDoAfAkAbAQN{@t@SJQN_JxHiB|Ac@\\UZeDtCGJu@j@KJ_@VULa@RKHEBCIAEAICI?A^U@Ch@a@BC@?BA@Cl@c@BCBA@A@A`@YDEROUmAs@cEEUJI@?BCKc@SoASmADIBG@E?GEK?ACM?EAEIaAQ{BUaD?CB?JCJA@?AW@?@AB?BAGiAGeBAWA_AE_D?_FBkD@sC?a@?Q?kA?_@@i@?oA?eA?}@DO?}@?MA]?]?WG{BCu@AEBA?E?EAQJANAX?F?`BB`A?P?dCBh@@r@@LAHKBARCRAHA?M?Ei@CE@?YAAO?C??K?aA@MDI@G?E?w@?c@KgAAI@E?_CJQLc@@M?y@?_@AGGMCI?c@CIGOAG?_@H_F@Y@u@BGDm@?M@KD@@?j@@?LuAOEC{AEcFMYAqCIE?DK@?h@@R@B}@Du@VaDUI@Ec@M]MAAACAE?i@?EBc@?C?EDc@Bi@@G@G?E@IDc@?MHw@Ba@@E@ABA@?B@@C?Eb@L\\Lr@^`@gCTOPqBIg@@CYOAEB?HD`Ad@JF~Av@ZN^R~@d@jAh@RLDB?DQIC?ETFCJDHEL}@MWCMT}A\\}BDIFEJEFEXaA@Ed@?F@?U?{@@m@A[?ODc@B]Fc@Hy@J}@?MBM@OBCFI\\JJGDOFKXMHC?CAM?AAC}@_@CCCE?EAE?EDY@IJaADi@T}B@IA?KE?Eq@QYG}A_@kCq@a@MwA]gBe@GAa@MC@OCACRDFeA?IOEKC?GHcADa@@@?E@EB@D@EACAAD?DAA@W@IH_A?C@I@I@a@HqA?C@I@I?EFeAXyE@M@M?C?CBWViERkDDg@@I@A?ABKACVyA@MJm@Jq@n@wD?G?Cc@]BADATc@PJDD@C@@F[@@FBD?BAHC\\JCVBBD@DO@@DEJNFMCEEGFOFF@BHMZgB?I?AMI@C@CHFB?@?D[CIHu@Fo@Ho@XsBJ{@Po@Ni@BQJiAReBYU@GHo@?A@AJD?BGVCRHF@ERRdCzACP@HBFDBD?DCDQlBhACLHDBHDBDABKj@XrBjARLj@Z',
+    stops: [
+      'vauxhall-bridge',
+      'lambeth-bridge',
+      'westminster-bridge',
+      'hungerford-golden-jubilee-bridges',
+      'waterloo-bridge',
+      'blackfriars-bridge',
+      'millennium-bridge',
+      'southwark-bridge',
+      'london-bridge',
+      'old-london-bridge',
+      'tower-bridge'
     ]
   },
   {
