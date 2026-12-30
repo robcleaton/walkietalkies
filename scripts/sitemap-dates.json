@@ -1,7 +1,7 @@
 {
  "": {
-  "hash": "7df1a38fea88",
-  "date": "2026-12-29"
+  "hash": "d4d1d5c79475",
+  "date": "2026-12-30"
  },
  "areas/elephant-and-castle/": {
   "hash": "6a7fd89e9b3f",
@@ -20,36 +20,36 @@
   "date": "2026-12-06"
  },
  "areas/greenwich/": {
-  "hash": "932459341b3e",
-  "date": "2026-12-29"
+  "hash": "bfe48697d67c",
+  "date": "2026-12-30"
  },
  "areas/new-cross/": {
-  "hash": "acb2f4de4590",
-  "date": "2026-12-29"
+  "hash": "d08dbe418a4d",
+  "date": "2026-12-30"
  },
  "areas/rotherhithe/": {
   "hash": "634c87ebf4cc",
   "date": "2026-12-27"
  },
  "areas/woolwich/": {
-  "hash": "a8cb548c6f46",
-  "date": "2026-12-06"
+  "hash": "e7789cd7775e",
+  "date": "2026-12-30"
  },
  "areas/sydenham/": {
   "hash": "8fc9b5b51ec3",
   "date": "2026-12-16"
  },
  "areas/herne-hill/": {
-  "hash": "0c84ef42997f",
-  "date": "2026-12-06"
+  "hash": "f541f58ae64c",
+  "date": "2026-12-30"
  },
  "areas/kennington/": {
-  "hash": "908288c18e21",
-  "date": "2026-12-27"
+  "hash": "30a544a7248d",
+  "date": "2026-12-30"
  },
  "areas/forest-hill/": {
-  "hash": "ceb8bfd469fa",
-  "date": "2026-12-27"
+  "hash": "981f96319a01",
+  "date": "2026-12-30"
  },
  "areas/crystal-palace/": {
   "hash": "47d5d5a1aa5f",
@@ -60,20 +60,20 @@
   "date": "2026-12-06"
  },
  "areas/deptford/": {
-  "hash": "689912d1712e",
-  "date": "2026-12-29"
+  "hash": "f5d201fb354d",
+  "date": "2026-12-30"
  },
  "areas/lee/": {
-  "hash": "5124d5be021f",
-  "date": "2026-12-09"
+  "hash": "d94db0747655",
+  "date": "2026-12-30"
  },
  "areas/peckham/": {
   "hash": "7b9a52f17a03",
   "date": "2026-12-06"
  },
  "areas/bermondsey/": {
-  "hash": "52f0a69245b0",
-  "date": "2026-12-27"
+  "hash": "e7bf50b9ea36",
+  "date": "2026-12-30"
  },
  "areas/dulwich/": {
   "hash": "9de21ab199d4",
@@ -104,24 +104,24 @@
   "date": "2026-12-27"
  },
  "areas/catford/": {
-  "hash": "2d1427cda231",
-  "date": "2026-12-19"
+  "hash": "b1c1bd283d27",
+  "date": "2026-12-30"
  },
  "areas/eltham/": {
   "hash": "3ae782012a39",
   "date": "2026-12-06"
  },
  "areas/lewisham/": {
-  "hash": "11a5fdcc22f6",
-  "date": "2026-12-06"
+  "hash": "844a374d812c",
+  "date": "2026-12-30"
  },
  "areas/nunhead/": {
   "hash": "e580899b4294",
   "date": "2026-12-09"
  },
  "areas/walworth/": {
-  "hash": "abc3b3458a93",
-  "date": "2026-12-06"
+  "hash": "5e2a5d81744a",
+  "date": "2026-12-30"
  },
  "areas/east-dulwich/": {
   "hash": "7187995b859b",
@@ -140,20 +140,20 @@
   "date": "2026-12-27"
  },
  "areas/south-bank/": {
-  "hash": "d8d295b5adda",
-  "date": "2026-12-27"
+  "hash": "cb9824b321d1",
+  "date": "2026-12-30"
  },
  "areas/west-norwood/": {
-  "hash": "ebd1a5cde4fe",
-  "date": "2026-12-09"
+  "hash": "3ca3903bdabe",
+  "date": "2026-12-30"
  },
  "areas/borough/": {
   "hash": "ef48b73312c4",
   "date": "2026-12-27"
  },
  "areas/canary-wharf/": {
-  "hash": "37183b1114db",
-  "date": "2026-12-27"
+  "hash": "98bac07efdbe",
+  "date": "2026-12-30"
  },
  "areas/whitechapel/": {
   "hash": "332ef02ab74e",
@@ -164,36 +164,36 @@
   "date": "2026-12-27"
  },
  "areas/shoreditch/": {
-  "hash": "e90ca1a4547b",
-  "date": "2026-12-27"
+  "hash": "ca161d820882",
+  "date": "2026-12-30"
  },
  "areas/hoxton/": {
   "hash": "aca851ce5c42",
   "date": "2026-12-27"
  },
  "areas/limehouse/": {
-  "hash": "25b01cd89df7",
-  "date": "2026-12-24"
+  "hash": "310791d8d2d9",
+  "date": "2026-12-30"
  },
  "areas/isle-of-dogs/": {
-  "hash": "2aab78c7867a",
-  "date": "2026-12-24"
+  "hash": "0a527743675f",
+  "date": "2026-12-30"
  },
  "areas/stratford/": {
-  "hash": "f5fba32bfe8f",
-  "date": "2026-12-27"
+  "hash": "7c1b3d7832f7",
+  "date": "2026-12-30"
  },
  "areas/bow/": {
-  "hash": "621feea50f9c",
-  "date": "2026-12-24"
+  "hash": "c995edde4833",
+  "date": "2026-12-30"
  },
  "areas/clerkenwell/": {
   "hash": "d8bdff25a33a",
   "date": "2026-12-27"
  },
  "areas/barbican/": {
-  "hash": "cde2081c1e08",
-  "date": "2026-12-24"
+  "hash": "87460ebc90e6",
+  "date": "2026-12-30"
  },
  "areas/monument/": {
   "hash": "0e712123a71f",
@@ -208,8 +208,8 @@
   "date": "2026-12-27"
  },
  "areas/holborn/": {
-  "hash": "e6033442f5d0",
-  "date": "2026-12-27"
+  "hash": "1c0f4c2d0b82",
+  "date": "2026-12-30"
  },
  "stops/royal-observatory/": {
   "hash": "173956b91cff",
@@ -1007,10 +1007,6 @@
   "hash": "2ef4ceb71d24",
   "date": "2026-09-11"
  },
- "stops/woolworths-v2/": {
-  "hash": "562fe908400b",
-  "date": "2026-09-11"
- },
  "stops/tallis-plaque/": {
   "hash": "8f387cbfe78c",
   "date": "2026-09-11"
@@ -1128,8 +1124,8 @@
   "date": "2026-09-11"
  },
  "stops/dietrich-bonhoeffer-plaque/": {
-  "hash": "d4d4ec1e00fc",
-  "date": "2026-09-11"
+  "hash": "d05e47301617",
+  "date": "2026-12-30"
  },
  "stops/jim-connell-plaque/": {
   "hash": "44b88d5c5b40",
@@ -1728,8 +1724,8 @@
   "date": "2026-09-17"
  },
  "stops/site-of-catford-stadium/": {
-  "hash": "ebfad6d8c033",
-  "date": "2026-09-17"
+  "hash": "374b4bb8dfa7",
+  "date": "2026-12-30"
  },
  "stops/spencer-perceval/": {
   "hash": "aa9495488daa",
@@ -2024,8 +2020,8 @@
   "date": "2026-09-18"
  },
  "stops/new-cross-v2-bombing/": {
-  "hash": "2851885cc3e6",
-  "date": "2026-09-18"
+  "hash": "ef5736fcdc78",
+  "date": "2026-12-30"
  },
  "stops/peek-freans-biscuit-town/": {
   "hash": "88c05fa70d2f",
@@ -2060,8 +2056,8 @@
   "date": "2026-09-18"
  },
  "stops/brockwell-lido/": {
-  "hash": "58ccb1f4a770",
-  "date": "2026-09-18"
+  "hash": "9b68b1f88906",
+  "date": "2026-12-30"
  },
  "stops/charles-haddon-spurgeon/": {
   "hash": "870d52e6489e",
@@ -2076,8 +2072,8 @@
   "date": "2026-09-18"
  },
  "stops/herne-hill-velodrome/": {
-  "hash": "c5415004a9ca",
-  "date": "2026-09-18"
+  "hash": "5b82664861e7",
+  "date": "2026-12-30"
  },
  "stops/joseph-chamberlain/": {
   "hash": "48ab65f93140",
@@ -2136,8 +2132,8 @@
   "date": "2026-09-18"
  },
  "stops/dadabhai-naoroji-penge/": {
-  "hash": "0945b3993f09",
-  "date": "2026-09-18"
+  "hash": "d2825cec6b29",
+  "date": "2026-12-30"
  },
  "stops/emile-zola-crystal-palace/": {
   "hash": "c3572a119216",
@@ -8714,6 +8710,174 @@
  "stops/rachel-mcmillan-nursery/": {
   "hash": "757c68fb9598",
   "date": "2026-12-29"
+ },
+ "stops/anita-brookner/": {
+  "hash": "e56104114e61",
+  "date": "2026-12-30"
+ },
+ "stops/ann-radcliffe/": {
+  "hash": "af68dddfb370",
+  "date": "2026-12-30"
+ },
+ "stops/anna-kingsford/": {
+  "hash": "de0afc1df195",
+  "date": "2026-12-30"
+ },
+ "stops/astleys-amphitheatre/": {
+  "hash": "e81486586607",
+  "date": "2026-12-30"
+ },
+ "stops/barry-sheene/": {
+  "hash": "89a184824fce",
+  "date": "2026-12-30"
+ },
+ "stops/beefeater-distillery/": {
+  "hash": "bd1e3c922350",
+  "date": "2026-12-30"
+ },
+ "stops/colin-blythe/": {
+  "hash": "bf1f8379abc7",
+  "date": "2026-12-30"
+ },
+ "stops/curlew-rowing-club/": {
+  "hash": "53be6bf3449b",
+  "date": "2026-12-30"
+ },
+ "stops/derek-jarman/": {
+  "hash": "b3cb041a486f",
+  "date": "2026-12-30"
+ },
+ "stops/druid-street-arch-bombing/": {
+  "hash": "5a9194fcc682",
+  "date": "2026-12-30"
+ },
+ "stops/dudgeons-wharf-explosion/": {
+  "hash": "185dff76d060",
+  "date": "2026-12-30"
+ },
+ "stops/eleanor-coade/": {
+  "hash": "1911acf442ab",
+  "date": "2026-12-30"
+ },
+ "stops/elizabeth-siddal/": {
+  "hash": "1c6f99eea5a3",
+  "date": "2026-12-30"
+ },
+ "stops/folkestone-gardens-v2/": {
+  "hash": "29848aea0a1e",
+  "date": "2026-12-30"
+ },
+ "stops/g-kelly-pie-mash/": {
+  "hash": "7653cf0e0b89",
+  "date": "2026-12-30"
+ },
+ "stops/general-gordon/": {
+  "hash": "629d1f1fba68",
+  "date": "2026-12-30"
+ },
+ "stops/george-julian-harney/": {
+  "hash": "3c711b172121",
+  "date": "2026-12-30"
+ },
+ "stops/gerard-manley-hopkins/": {
+  "hash": "bf4f4e79e009",
+  "date": "2026-12-30"
+ },
+ "stops/heddle-nash/": {
+  "hash": "0df120ca6b5b",
+  "date": "2026-12-30"
+ },
+ "stops/ludwig-wittgenstein-guys/": {
+  "hash": "1f20f388ea1b",
+  "date": "2026-12-30"
+ },
+ "stops/michael-nyman/": {
+  "hash": "5171f8169ab5",
+  "date": "2026-12-30"
+ },
+ "stops/montpelier-cricket-club/": {
+  "hash": "aa9895093f8e",
+  "date": "2026-12-30"
+ },
+ "stops/new-cross-stadium/": {
+  "hash": "0d095b7095a5",
+  "date": "2026-12-30"
+ },
+ "stops/norwood-jewish-orphanage/": {
+  "hash": "0904a5d09907",
+  "date": "2026-12-30"
+ },
+ "stops/p-c-wren/": {
+  "hash": "c3a1c0c35ca8",
+  "date": "2026-12-30"
+ },
+ "stops/parkesine-works/": {
+  "hash": "c0ce95219f40",
+  "date": "2026-12-30"
+ },
+ "stops/pc-alfred-smith/": {
+  "hash": "cdea77c849e0",
+  "date": "2026-12-30"
+ },
+ "stops/peerless-pool/": {
+  "hash": "ca4fac944d58",
+  "date": "2026-12-30"
+ },
+ "stops/phineas-pett/": {
+  "hash": "718d067404c5",
+  "date": "2026-12-30"
+ },
+ "stops/private-banks-sports-ground/": {
+  "hash": "def587125b92",
+  "date": "2026-12-30"
+ },
+ "stops/r-v-jones/": {
+  "hash": "22fff87b004f",
+  "date": "2026-12-30"
+ },
+ "stops/st-john-groser/": {
+  "hash": "ef9916fead08",
+  "date": "2026-12-30"
+ },
+ "stops/roddy-mcdowall/": {
+  "hash": "f195c3a14ecf",
+  "date": "2026-12-30"
+ },
+ "stops/john-barbirolli/": {
+  "hash": "8d6472257f5f",
+  "date": "2026-12-30"
+ },
+ "stops/stainer-street-arch-bombing/": {
+  "hash": "d742940550c9",
+  "date": "2026-12-30"
+ },
+ "stops/thankfull-sturdee/": {
+  "hash": "0d66cc703272",
+  "date": "2026-12-30"
+ },
+ "stops/birds-nest-deptford/": {
+  "hash": "d73777008b28",
+  "date": "2026-12-30"
+ },
+ "stops/dog-and-bell-deptford/": {
+  "hash": "5f382a5ce513",
+  "date": "2026-12-30"
+ },
+ "stops/ledger-building/": {
+  "hash": "456b6fc0eac6",
+  "date": "2026-12-30"
+ },
+ "stops/rose-of-lee/": {
+  "hash": "1b98cf03637e",
+  "date": "2026-12-30"
+ },
+ "stops/william-caslon/": {
+  "hash": "b86b8b224301",
+  "date": "2026-12-30"
+ },
+ "stops/witcomb-cycles/": {
+  "hash": "063ebbfc2e6e",
+  "date": "2026-12-30"
  },
  "tours/beer-mile/": {
   "hash": "bbeb07af13c9",
