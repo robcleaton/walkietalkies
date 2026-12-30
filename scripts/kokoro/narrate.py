@@ -206,6 +206,18 @@ PRONOUNCE = {
     "NGA": "N G A",
     "HAC": "Aitch Eigh See",
     "ITV": "Eye Tee Vee",
+    # Stops added 30 December 2026.
+    "Passchendaele": "Pashendale",  # PASH-en-dale
+    "Dudgeon": "Dudjen",  # DUD-jun, Dudgeon's Wharf
+    "Geste": "Zhest",  # Beau Geste
+    "Crêpe": "Crep",
+    "Cicely": "Sissily",  # SISS-i-lee
+    "Courtneidge": "Cortnidge",  # KORT-nij, Cicely Courtneidge
+    "Serotta": "Suh-rotter",  # suh-ROT-a, Ben Serotta
+    "Witcomb": "Witcum",  # WIT-cum, Witcomb Cycles
+    "Parkesine": "Parkezeen",  # PARK-a-zeen
+    "Gotha": "Gohta",  # GOH-ta, the German bombers
+    "Barbirolli": "Barby-Rolley",  # stress on the third syllable, Sir John Barbirolli
 }
 
 # Regnal numbers: Henry VIII → Henry the Eighth, John Paul II → John Paul
