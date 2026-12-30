@@ -1,6 +1,6 @@
 {
  "": {
-  "hash": "d4d1d5c79475",
+  "hash": "b84ea3591a19",
   "date": "2026-12-30"
  },
  "areas/elephant-and-castle/": {
@@ -8,8 +8,8 @@
   "date": "2026-12-23"
  },
  "areas/honor-oak/": {
-  "hash": "057b3d229be4",
-  "date": "2026-12-06"
+  "hash": "e16520202986",
+  "date": "2026-12-30"
  },
  "areas/blackheath/": {
   "hash": "d215ace19627",
@@ -36,11 +36,11 @@
   "date": "2026-12-30"
  },
  "areas/sydenham/": {
-  "hash": "8fc9b5b51ec3",
-  "date": "2026-12-16"
+  "hash": "cf57aad01e6d",
+  "date": "2026-12-30"
  },
  "areas/herne-hill/": {
-  "hash": "f541f58ae64c",
+  "hash": "1527b8dd2606",
   "date": "2026-12-30"
  },
  "areas/kennington/": {
@@ -52,8 +52,8 @@
   "date": "2026-12-30"
  },
  "areas/crystal-palace/": {
-  "hash": "47d5d5a1aa5f",
-  "date": "2026-12-06"
+  "hash": "299bc762a393",
+  "date": "2026-12-30"
  },
  "areas/camberwell/": {
   "hash": "9898ae15e6a7",
@@ -64,60 +64,60 @@
   "date": "2026-12-30"
  },
  "areas/lee/": {
-  "hash": "d94db0747655",
+  "hash": "af779bc6316b",
   "date": "2026-12-30"
  },
  "areas/peckham/": {
-  "hash": "7b9a52f17a03",
-  "date": "2026-12-06"
+  "hash": "c07a8e65b688",
+  "date": "2026-12-30"
  },
  "areas/bermondsey/": {
   "hash": "e7bf50b9ea36",
   "date": "2026-12-30"
  },
  "areas/dulwich/": {
-  "hash": "9de21ab199d4",
-  "date": "2026-12-06"
+  "hash": "2b462f6a4e53",
+  "date": "2026-12-30"
  },
  "areas/bexley/": {
-  "hash": "6aaf71ce335a",
-  "date": "2026-12-06"
+  "hash": "5edb028089a9",
+  "date": "2026-12-30"
  },
  "areas/penge/": {
-  "hash": "e5dafe141f04",
-  "date": "2026-12-27"
+  "hash": "46d30bbb9074",
+  "date": "2026-12-30"
  },
  "areas/abbey-wood/": {
-  "hash": "9de8323338bd",
-  "date": "2026-12-09"
+  "hash": "2e938b8496c9",
+  "date": "2026-12-30"
  },
  "areas/thamesmead/": {
-  "hash": "95da75f17d82",
-  "date": "2026-12-09"
+  "hash": "998a291b71a0",
+  "date": "2026-12-30"
  },
  "areas/brockley/": {
   "hash": "e0c04ccdb7f8",
   "date": "2026-12-06"
  },
  "areas/bankside/": {
-  "hash": "65a9d418ac07",
-  "date": "2026-12-27"
+  "hash": "3624b5e0f1af",
+  "date": "2026-12-30"
  },
  "areas/catford/": {
   "hash": "b1c1bd283d27",
   "date": "2026-12-30"
  },
  "areas/eltham/": {
-  "hash": "3ae782012a39",
-  "date": "2026-12-06"
+  "hash": "91a5bcf31cb0",
+  "date": "2026-12-30"
  },
  "areas/lewisham/": {
-  "hash": "844a374d812c",
+  "hash": "3328559b708f",
   "date": "2026-12-30"
  },
  "areas/nunhead/": {
-  "hash": "e580899b4294",
-  "date": "2026-12-09"
+  "hash": "f572ffd769b4",
+  "date": "2026-12-30"
  },
  "areas/walworth/": {
   "hash": "5e2a5d81744a",
@@ -128,8 +128,8 @@
   "date": "2026-12-06"
  },
  "areas/bexleyheath/": {
-  "hash": "92c94f2eea01",
-  "date": "2026-12-06"
+  "hash": "3048f0524262",
+  "date": "2026-12-30"
  },
  "areas/gipsy-hill/": {
   "hash": "39ec50b55638",
@@ -144,24 +144,24 @@
   "date": "2026-12-30"
  },
  "areas/west-norwood/": {
-  "hash": "3ca3903bdabe",
+  "hash": "bc3c18bb38b7",
   "date": "2026-12-30"
  },
  "areas/borough/": {
-  "hash": "ef48b73312c4",
-  "date": "2026-12-27"
+  "hash": "865d8b86267d",
+  "date": "2026-12-30"
  },
  "areas/canary-wharf/": {
   "hash": "98bac07efdbe",
   "date": "2026-12-30"
  },
  "areas/whitechapel/": {
-  "hash": "332ef02ab74e",
-  "date": "2026-12-27"
+  "hash": "2376b9f1c5cd",
+  "date": "2026-12-30"
  },
  "areas/spitalfields/": {
-  "hash": "51f72d1c007f",
-  "date": "2026-12-27"
+  "hash": "0f6a64305043",
+  "date": "2026-12-30"
  },
  "areas/shoreditch/": {
   "hash": "ca161d820882",
@@ -172,11 +172,11 @@
   "date": "2026-12-27"
  },
  "areas/limehouse/": {
-  "hash": "310791d8d2d9",
+  "hash": "1b8918e1d9bd",
   "date": "2026-12-30"
  },
  "areas/isle-of-dogs/": {
-  "hash": "0a527743675f",
+  "hash": "a3cc9bc0c9f9",
   "date": "2026-12-30"
  },
  "areas/stratford/": {
@@ -184,7 +184,7 @@
   "date": "2026-12-30"
  },
  "areas/bow/": {
-  "hash": "c995edde4833",
+  "hash": "cf1bc9b2c076",
   "date": "2026-12-30"
  },
  "areas/clerkenwell/": {
@@ -200,12 +200,12 @@
   "date": "2026-12-27"
  },
  "areas/st-pauls/": {
-  "hash": "4dc6fa0dfa30",
-  "date": "2026-12-27"
+  "hash": "0c910217c89f",
+  "date": "2026-12-30"
  },
  "areas/fleet-street/": {
-  "hash": "8949a3394b72",
-  "date": "2026-12-27"
+  "hash": "830b3c1b0974",
+  "date": "2026-12-30"
  },
  "areas/holborn/": {
   "hash": "1c0f4c2d0b82",
@@ -792,8 +792,8 @@
   "date": "2026-12-27"
  },
  "stops/rivoli-ballroom/": {
-  "hash": "058ad7361fa7",
-  "date": "2026-09-11"
+  "hash": "d1f3c12f6830",
+  "date": "2026-12-30"
  },
  "stops/ivy-house/": {
   "hash": "c46b205be21a",
@@ -1072,8 +1072,8 @@
   "date": "2026-09-11"
  },
  "stops/forest-hill-pools/": {
-  "hash": "8a33989a676b",
-  "date": "2026-09-11"
+  "hash": "8282c79fa98f",
+  "date": "2026-12-30"
  },
  "stops/forest-hill-library/": {
   "hash": "8d71d7c81389",
@@ -1648,8 +1648,8 @@
   "date": "2026-09-17"
  },
  "stops/nunhead-f-c/": {
-  "hash": "4381a6dc899c",
-  "date": "2026-09-17"
+  "hash": "dec8bca65409",
+  "date": "2026-12-30"
  },
  "stops/olaudah-equiano/": {
   "hash": "6def99f266e7",
@@ -1940,8 +1940,8 @@
   "date": "2026-09-18"
  },
  "stops/royal-blackheath-golf-club/": {
-  "hash": "5bd330806eb4",
-  "date": "2026-09-18"
+  "hash": "de6a7e1320d5",
+  "date": "2026-12-30"
  },
  "stops/siemens-brothers-telegraph-works/": {
   "hash": "fee712ed2a83",
@@ -2820,8 +2820,8 @@
   "date": "2026-11-11"
  },
  "stops/babur/": {
-  "hash": "121a72c77a44",
-  "date": "2026-11-11"
+  "hash": "bc000d7766c8",
+  "date": "2026-12-30"
  },
  "stops/brockleys-rock/": {
   "hash": "3be6f0b0ab63",
@@ -3924,8 +3924,8 @@
   "date": "2026-11-26"
  },
  "stops/ministry-of-sound/": {
-  "hash": "90e7138b443f",
-  "date": "2026-11-26"
+  "hash": "dcd54d27295a",
+  "date": "2026-12-30"
  },
  "stops/perronet-house/": {
   "hash": "8efa5b2c7da3",
@@ -8877,6 +8877,114 @@
  },
  "stops/witcomb-cycles/": {
   "hash": "063ebbfc2e6e",
+  "date": "2026-12-30"
+ },
+ "stops/anchor-brewery-park-street/": {
+  "hash": "19f2c062f7e5",
+  "date": "2026-12-30"
+ },
+ "stops/andertons-hotel/": {
+  "hash": "46603fe295c2",
+  "date": "2026-12-30"
+ },
+ "stops/aquarius-golf-club/": {
+  "hash": "fe25cea51b8a",
+  "date": "2026-12-30"
+ },
+ "stops/bexley-cricket-club/": {
+  "hash": "73f92c7ef134",
+  "date": "2026-12-30"
+ },
+ "stops/bexleyheath-golf-club/": {
+  "hash": "7b614ece72e3",
+  "date": "2026-12-30"
+ },
+ "stops/bird-house-brewery/": {
+  "hash": "aeba90410f2b",
+  "date": "2026-12-30"
+ },
+ "stops/bow-running-grounds/": {
+  "hash": "22ac55408aea",
+  "date": "2026-12-30"
+ },
+ "stops/co-op-jam-factory/": {
+  "hash": "7a78b1d3a2cf",
+  "date": "2026-12-30"
+ },
+ "stops/crystal-palace-indoor-bowling-club/": {
+  "hash": "a74a12c017cf",
+  "date": "2026-12-30"
+ },
+ "stops/dulwich-wells/": {
+  "hash": "bf70dc24a82f",
+  "date": "2026-12-30"
+ },
+ "stops/f-c-soper/": {
+  "hash": "ac0939e41b89",
+  "date": "2026-12-30"
+ },
+ "stops/good-friends-limehouse/": {
+  "hash": "1b8781b3159c",
+  "date": "2026-12-30"
+ },
+ "stops/ignition-brewery/": {
+  "hash": "3eaec2266d03",
+  "date": "2026-12-30"
+ },
+ "stops/james-figg-southwark-fair/": {
+  "hash": "2ce215cc14b0",
+  "date": "2026-12-30"
+ },
+ "stops/lewisham-market/": {
+  "hash": "f4f7adc631d8",
+  "date": "2026-12-30"
+ },
+ "stops/mcdougalls-flour-mill/": {
+  "hash": "985f78a214ca",
+  "date": "2026-12-30"
+ },
+ "stops/northbrook-cricket-club/": {
+  "hash": "8b99e3783296",
+  "date": "2026-12-30"
+ },
+ "stops/old-artillery-ground/": {
+  "hash": "58c10eeb40d1",
+  "date": "2026-12-30"
+ },
+ "stops/peckham-rye-lido/": {
+  "hash": "ec9820467d67",
+  "date": "2026-12-30"
+ },
+ "stops/reffells-bexley-brewery/": {
+  "hash": "47092939a636",
+  "date": "2026-12-30"
+ },
+ "stops/tayyabs/": {
+  "hash": "c0b2a7bb04bc",
+  "date": "2026-12-30"
+ },
+ "stops/thamesmead-town-fc/": {
+  "hash": "29c4f35286ff",
+  "date": "2026-12-30"
+ },
+ "stops/cheapside-tournament/": {
+  "hash": "de589eda0940",
+  "date": "2026-12-30"
+ },
+ "stops/the-ring-blackfriars/": {
+  "hash": "886d6a7c49a1",
+  "date": "2026-12-30"
+ },
+ "stops/tudor-barn-eltham/": {
+  "hash": "a5bb36c03b98",
+  "date": "2026-12-30"
+ },
+ "stops/west-norwood-fc/": {
+  "hash": "f41ca1efc2d0",
+  "date": "2026-12-30"
+ },
+ "stops/whitechapel-market/": {
+  "hash": "4a32a411eecf",
   "date": "2026-12-30"
  },
  "tours/beer-mile/": {

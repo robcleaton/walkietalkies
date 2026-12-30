@@ -62,6 +62,10 @@ YEAR_RE = re.compile(r"(?<![\d,.£$])(1\d{3}|20\d{2})(s?)(?![\d,]\d|\d)")
 # Words Kokoro mispronounces, respelled so it says them as locals do.
 # Whole words only; add more as they turn up.
 PRONOUNCE = {
+    "Tayyab": "Tie-yab",  # Mohammed Tayyab, Tayyabs restaurant
+    "Tayyabs": "Tie-yabs",
+    "Haynau": "High-now",  # Austrian general
+    "Costermongers": "Coster-mungguhs",
     "Clottey": "Klottee",  # Serge Attukwei Clottey
     "Attukwei": "Ah-took-way",
     "Sofaer": "So-fair",  # Julian Sofaer, architect
@@ -272,6 +276,8 @@ def speakable(line):
     line = line.replace("!Wowow!", "Wow-wow")
     line = REGNAL_RE.sub(lambda m: f"{m.group(1)} the {ORDINAL[ROMAN[m.group(2)]]}", line)
     line = GRADE_RE.sub(lambda m: "Grade " + ("one" if m.group(1) == "I" else "two") + ("-star" if m.group(2) else ""), line)
+    # A football score to nil: 1–0 → "one nil", as people say it.
+    line = re.sub(r"(?<![\d–.])(\d)–0(?![\d–])", r"\1 nil", line)
     line = YEAR_RE.sub(repl, line)
     return PRICE_RE.sub(price_words, line)
 
@@ -279,7 +285,7 @@ def speakable(line):
 # Prices said as people say them: £290 million → 290 million pounds,
 # £3.5m → 3.5 million pounds, £298.86 → 298 pounds 86, £1 → 1 pound.
 # Runs after the year fix, so £1850 isn't read as a year.
-PRICE_RE = re.compile(r"£(\d[\d,]*(?:\.\d+)?)(?:\s?(million|billion|thousand)\b|(m|bn|k)\b)?")
+PRICE_RE = re.compile(r"£(\d+(?:,\d{3})*(?:\.\d+)?)(?:\s?(million|billion|thousand)\b|(m|bn|k)\b)?")
 PRICE_UNITS = {"m": "million", "bn": "billion", "k": "thousand"}
 
 

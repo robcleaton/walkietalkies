@@ -11093,5 +11093,145 @@
     "file": "kokoro/woolwich/general-gordon.mp3",
     "fileHash": "cfcee5fe304132b3",
     "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "co-op-jam-factory": {
+    "file": "kokoro/abbey-wood/co-op-jam-factory.mp3",
+    "fileHash": "9ecba91cb7f64965",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "woolworths-v2": {
+    "file": "kokoro/new-cross/woolworths-v2.mp3",
+    "fileHash": "c9ab6c8bfd24d6ce",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "anchor-brewery-park-street": {
+    "file": "kokoro/bankside/anchor-brewery-park-street.mp3",
+    "fileHash": "8e00bfccb33e90a7",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "the-ring-blackfriars": {
+    "file": "kokoro/bankside/the-ring-blackfriars.mp3",
+    "fileHash": "eb7dc6064dfc23b2",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "bexley-cricket-club": {
+    "file": "kokoro/bexley/bexley-cricket-club.mp3",
+    "fileHash": "72c19a1af375dc16",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "reffells-bexley-brewery": {
+    "file": "kokoro/bexley/reffells-bexley-brewery.mp3",
+    "fileHash": "e2847c52f6ec2d84",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "bexleyheath-golf-club": {
+    "file": "kokoro/bexleyheath/bexleyheath-golf-club.mp3",
+    "fileHash": "cbb3450fc4a614ff",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "james-figg-southwark-fair": {
+    "file": "kokoro/borough/james-figg-southwark-fair.mp3",
+    "fileHash": "748da58a998a15b0",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "bow-running-grounds": {
+    "file": "kokoro/bow/bow-running-grounds.mp3",
+    "fileHash": "452b6fa0f1ae4829",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "crystal-palace-indoor-bowling-club": {
+    "file": "kokoro/crystal-palace/crystal-palace-indoor-bowling-club.mp3",
+    "fileHash": "c5daea505926f9a6",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "dulwich-wells": {
+    "file": "kokoro/dulwich/dulwich-wells.mp3",
+    "fileHash": "9b8fddcb17bc76f5",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "tudor-barn-eltham": {
+    "file": "kokoro/eltham/tudor-barn-eltham.mp3",
+    "fileHash": "1f428ee2d52a00af",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "andertons-hotel": {
+    "file": "kokoro/fleet-street/andertons-hotel.mp3",
+    "fileHash": "0eccee8b4c7484da",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "bird-house-brewery": {
+    "file": "kokoro/herne-hill/bird-house-brewery.mp3",
+    "fileHash": "186830a590e9723e",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "aquarius-golf-club": {
+    "file": "kokoro/honor-oak/aquarius-golf-club.mp3",
+    "fileHash": "aa8f37a251d51280",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "mcdougalls-flour-mill": {
+    "file": "kokoro/isle-of-dogs/mcdougalls-flour-mill.mp3",
+    "fileHash": "88759b8a2d97e445",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "northbrook-cricket-club": {
+    "file": "kokoro/lee/northbrook-cricket-club.mp3",
+    "fileHash": "be8fec44acc4b3c1",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "lewisham-market": {
+    "file": "kokoro/lewisham/lewisham-market.mp3",
+    "fileHash": "dec32d342129df81",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "good-friends-limehouse": {
+    "file": "kokoro/limehouse/good-friends-limehouse.mp3",
+    "fileHash": "c66311c8204edc8f",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "f-c-soper": {
+    "file": "kokoro/nunhead/f-c-soper.mp3",
+    "fileHash": "d13e9d19161aaaaa",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "cheapside-tournament": {
+    "file": "kokoro/other/cheapside-tournament.mp3",
+    "fileHash": "1d29ebc1eee60851",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "peckham-rye-lido": {
+    "file": "kokoro/peckham/peckham-rye-lido.mp3",
+    "fileHash": "c2c7bb7689e7cf02",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "old-artillery-ground": {
+    "file": "kokoro/spitalfields/old-artillery-ground.mp3",
+    "fileHash": "c21de43e4de436eb",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "ignition-brewery": {
+    "file": "kokoro/sydenham/ignition-brewery.mp3",
+    "fileHash": "faf5b2c74d856dcd",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "thamesmead-town-fc": {
+    "file": "kokoro/thamesmead/thamesmead-town-fc.mp3",
+    "fileHash": "973d580bff9b09ab",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "west-norwood-fc": {
+    "file": "kokoro/west-norwood/west-norwood-fc.mp3",
+    "fileHash": "fc41ff5e3856dd1d",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "tayyabs": {
+    "file": "kokoro/whitechapel/tayyabs.mp3",
+    "fileHash": "27c7d8571d02da25",
+    "fileVoice": "kokoro-v1.0/bf_alice"
+  },
+  "whitechapel-market": {
+    "file": "kokoro/whitechapel/whitechapel-market.mp3",
+    "fileHash": "d652b3c16e8f0fb1",
+    "fileVoice": "kokoro-v1.0/bf_alice"
   }
 }
